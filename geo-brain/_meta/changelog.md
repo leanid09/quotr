@@ -2,7 +2,7 @@
 
 **What this page is for:** A dated record of every meaningful change to this knowledge brain: what changed, why, which files, and who checked it. Anyone updating the brain adds an entry here, newest first, using the template at the bottom.
 
-**Last updated:** 2026-09-25
+**Last updated:** 2026-11-30
 
 **Sources:** the QA and integration record in [qa-log.md](qa-log.md); the research files listed in [../sources.md](../sources.md).
 
@@ -19,6 +19,20 @@
 ---
 
 ## Entries
+
+### 2026-11-30 — GEO OS added (v1.1)
+
+**Type:** Added
+**Changed by:** GEO consultant, with an AI assistant
+**Checked by:** relative-link check across the brain (0 broken links); Quotr facts on the new pages checked against the fact sheet
+
+**What happened**
+- Added `09-geo-os/` (11 pages): the operating method for all GEO work, distilled from an internal client-neutral GEO/AEO content-system design ("Knowledge Company OS", August–November 2026). Only the GEO/AEO method was kept; tooling, CMS, scripting, publishing-automation and billing material was left out.
+- Covers: 23 rules and two gates (information gain, verification), risk tiers, the 11-stage page pipeline, copy-paste stage prompts, claim and observation records, the measurement loop (selection vs absorption, diagnostic ladder, intervention menu A–L, event-driven refresh, GEO score), prompt-cluster design, links/crawlers/publish gate, refresh decision rules, a 16-signal citability rubric, and the Quotr rollout.
+- Quotr-specific additions: the 53-prompt tracking set is reframed as a brand-health panel (too small per topic to attribute lift); proposed first clusters (`procurement@v1` etc.); four new tasks OS-1 to OS-4; mapped changes to 30-60-90 tasks A1–A16, B3, B5, B8.
+- Updated [../README.md](../README.md) (file map, page count 68 → 79, reading path, task row) and [../ai-context-pack.md](../ai-context-pack.md) (GEO OS rules line and pointer).
+
+**Not changed:** no Quotr fact was added or altered. Method differences (for example 3 runs per prompt per engine vs the tracking set's 1–2) are flagged as the target standard; the existing routine stays until the team adopts it.
 
 ### 2026-09-25 — Brain created (v1.0)
 

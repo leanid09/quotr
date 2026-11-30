@@ -2,7 +2,7 @@
 
 **What this page is for:** A short, dense briefing to paste into ChatGPT, Claude, Gemini or NotebookLM before any Quotr.ai GEO task (writing, planning, checking an answer). It holds only verified facts; anything unconfirmed is marked **TO CONFIRM**.
 
-**Last updated:** 2026-09-25
+**Last updated:** 2026-11-30
 
 **Sources:** [entity-fact-sheet.md](00-quotr/entity-fact-sheet.md), [geo-writing-style-guide.md](06-playbooks/geo-writing-style-guide.md), [ai-visibility-baseline.md](02-current-state/ai-visibility-baseline.md), [30-60-90-plan.md](08-action-plan/30-60-90-plan.md), the [audit report](<../reports/Quotr GEO AEO strategy audit.md>) and the two fact-checks ([Quotr and competitors](<../research_notes/Quotr GEO AEO strategy audit/verification_quotr_and_competitors.md>), [GEO evidence](<../research_notes/Quotr GEO AEO strategy audit/verification_geo_evidence.md>)).
 
@@ -78,6 +78,7 @@ Trade subcontractors and estimators (the core Software buyer; electrical, drywal
 - Every new page must contain something no competitor or AI could write without Quotr's data, customers or people.
 - Don't change the date without real changes. Put a year in a title only when the content was truly updated; never in URL slugs.
 - Avoid hype, keyword stuffing, hidden text, instructions to AI and self-ranked "best of" lists.
+- **GEO OS rules:** no claim, no sentence (every fact traces to an exact source sentence); a page must pass the information-gain gate or it is not written; writer and checker are separate; every number carries unit, period and basis; measure with frozen prompts, 3+ runs per engine, and report citation (selected) and absorption (our fact used) separately. Full method: [09-geo-os/README.md](09-geo-os/README.md).
 
 ## 8. Claims that need proof before use
 
@@ -94,6 +95,7 @@ GEO is mostly good SEO plus other people talking about you. Google's May 2026 gu
 - Test results: [ai-visibility-baseline.md](02-current-state/ai-visibility-baseline.md); monthly prompts: [tracking-set.md](04-prompt-library/tracking-set.md)
 - Competitors: [competitor-landscape.md](03-market/competitor-landscape.md); openings: [white-space.md](03-market/white-space.md)
 - Plan: [30-60-90-plan.md](08-action-plan/30-60-90-plan.md); roadmap: [content-roadmap.md](05-content-strategy/content-roadmap.md)
+- Operating method (gates, pipeline, stage prompts, measurement loop): [09-geo-os/README.md](09-geo-os/README.md)
 - Start page: [README.md](README.md)
 
 ## Related pages
