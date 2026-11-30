@@ -86,6 +86,7 @@ Trade subcontractors and estimators (the core Software buyer; electrical, drywal
 - Every new page must contain something no competitor or AI could write without Quotr's data, customers or people.
 - Don't change the date without real changes. Put a year in a title only when the content was truly updated; never in URL slugs.
 - Avoid hype, keyword stuffing, hidden text, instructions to AI and self-ranked "best of" lists.
+- **GEO OS rules:** no claim, no sentence (every fact traces to an exact source sentence); a page must pass the information-gain gate or it is not written; writer and checker are separate; every number carries unit, period and basis; measure with frozen prompts, 3+ runs per engine, and report citation (selected) and absorption (our fact used) separately. Full method: [[GEO OS]].
 
 ## 8. Claims that need proof before use
 
@@ -102,6 +103,7 @@ GEO is mostly good SEO plus other people talking about you. Google's May 2026 gu
 - Test results: [[AI visibility baseline]]; monthly prompts: [[Tracking set]]
 - Competitors: [[Competitor landscape]]; openings: [[White space]]
 - Plan: [[30-60-90 plan]]; roadmap: [[Content roadmap]]
+- Operating method (gates, pipeline, stage prompts, measurement loop): [[GEO OS]]
 - Start page: [[Start here]]
 
 ## Related pages

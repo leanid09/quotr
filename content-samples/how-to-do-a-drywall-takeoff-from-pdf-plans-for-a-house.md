@@ -4,10 +4,10 @@
 
 | Item | Detail |
 |---|---|
-| Reader (ICP) | Persona 1: owner or estimator at a small drywall subcontractor who bids houses, often after hours ([audiences-and-personas.md](../geo-brain/00-quotr/audiences-and-personas.md) §3) |
+| Reader (ICP) | Persona 1: owner or estimator at a small drywall subcontractor who bids houses, often after hours ([[Audiences and personas]] §3) |
 | Why this piece | Roadmap item R-24. Quotr's only drywall how-to is commercial, and residential is the biggest content gap |
 | Target prompts | L-047 "how to estimate drywall for a house" (T27), L-048, L-051 "how to do a drywall takeoff from blueprints" |
-| Template | [trade-how-to-guide.md](../geo-brain/06-playbooks/templates/trade-how-to-guide.md), written to the [style guide](../geo-brain/06-playbooks/geo-writing-style-guide.md) |
+| Template | [[Trade how-to guide template]], written to the [[GEO writing style guide\|style guide]] |
 | Suggested slug | `/blog/drywall-takeoff-from-pdf-plans-house/` |
 
 **Before this can be published:**

@@ -22,7 +22,7 @@ This folder holds everything we know about making **Quotr.ai** show up in AI ans
 
 Quotr.ai (formerly Quotr.io) is AI construction takeoff, estimating and bid software from FLOZ Inc., with a done-for-you estimating service and factory-direct material procurement.
 
-The brain has 72 pages: three at the top level (this page, the AI context pack and the source list), the rest in nine numbered topic folders and `_meta` (QA log and changelog). It also has 510 small notes for the things you track: 282 buyer prompts, 64 AI test runs, 68 planned content pieces, 48 tasks and 48 open questions. It covers who Quotr is, how AI search works, where Quotr stands today, competitors, the questions buyers ask, what to publish, step-by-step playbooks and templates, how to measure progress, and a 90-day plan. It was built from a September 2026 research audit and two independent fact-checks (see [[Sources]]).
+The brain has 83 pages: three at the top level (this page, the AI context pack and the source list), the rest in ten numbered topic folders and `_meta` (QA log and changelog). It also has 510 small notes for the things you track: 282 buyer prompts, 64 AI test runs, 68 planned content pieces, 48 tasks and 48 open questions. It covers who Quotr is, how AI search works, where Quotr stands today, competitors, the questions buyers ask, what to publish, step-by-step playbooks and templates, how to measure progress, a 90-day plan, and the **GEO OS**: the operating method every piece of GEO work runs on (gates, pipeline, measurement loop). It was built from a September 2026 research audit and two independent fact-checks (see [[Sources]]).
 
 **Who it is for:**
 - **The GEO consultant** advising Quotr (meeting prep, planning, monthly reviews).
@@ -95,6 +95,7 @@ Plain-text copies of these tables, for AI tools and for reading on GitHub, are i
 | **Quotr's marketing lead** | This page → [[Meeting brief]] → [[Entity fact sheet]] (decide the TO CONFIRM items) → [[30-60-90 plan]] → [[Optimize vs create]] (the fact-fix sweep) → [[Content roadmap]] → [[Off-site earned media plan]] → [[KPIs and dashboard]] | 2 hours |
 | **A content writer** | [[AI context pack]] → [[GEO writing style guide]] → [[Entity fact sheet]] §1, §3, §5 → the template for your page type in [[Page templates]] → target prompts in [[Prompt library]] → [[Buyer questions by trade]] and [[Construction glossary]] → [[Page refresh checklist]] and the post's article note (see [[Blog health audit]]) when updating an old page | 1 hour, then per task |
 | **The GEO consultant** (selling and running the blog work) | [[Blog health audit]] → [[What went wrong]] → [[Publishing patterns and correlations]] → [[Google search updates 2025-2026]] → [[Refresh plan Q4 2026]] → [[Retainer scope and value case]] (internal draft) | 1 hour |
+| **Whoever runs GEO day to day** (producing pages, running the monthly tests) | [[GEO OS]] → [[Principles and gates]] → [[Measurement loop]] → [[Rollout for Quotr]] → [[Article pipeline]] and [[Stage prompts]] per page | 1–2 hours |
 | **A developer** | [[Website audit]] (crawler access, sitemaps, llms.txt, hosts) → [[Schema markup kit]] → [[Tracking setup]] → [[How AI engines choose sources]] (crawlers and what blocking them does) → tasks A9–A12 and A15 in [[30-60-90 plan]] → [[Entity fact sheet]] §2a (hosts and domains) | 1–2 hours |
 
 ### Conventions used on every page
@@ -143,6 +144,7 @@ The live tables (prompts, test runs, roadmap, tasks, open questions, blog articl
 | **Outreach emails** (lists, press, partners) | [[AI context pack]], [[Listicle and PR outreach]], [[Citation sources map]], [[Off-site earned media plan]] | "Use only confirmed facts; no pay-for-placement." |
 | **Review requests** | [[Review generation]], [[Entity fact sheet]] | "Follow G2's rules; ask all real customers, not only happy ones." |
 | **Schema or technical fixes** | [[Schema markup kit]], [[Website audit]], [[Entity fact sheet]] | "Use the fact sheet for every value; leave TO CONFIRM values out." |
+| **Producing or refreshing a page under the GEO OS** | [[AI context pack]], [[Stage prompts]] (the shared rules block plus one stage prompt per chat), [[Entity fact sheet]], the matching template; for refreshes also [[Refresh decision rules]] | "Run one stage only. If the gain gate fails, stop. Writer and auditor in separate chats." |
 | **Explaining GEO to someone new** | [[GEO glossary]], [[How AI engines choose sources]], [[Signals that matter]] | "Label correlations as correlations and vendor studies as vendor studies." |
 
 ---
@@ -168,6 +170,7 @@ Do this in the first week of each month. It takes about half a day, plus the pro
 - [[Entity fact sheet]]: the source of truth for Quotr facts
 - [[Meeting brief]]: the meeting summary
 - [[30-60-90 plan]]: the plan
+- [[GEO OS]]: the GEO OS operating method
 - [[Sources]]: every outside source, grouped
 - [[QA log]]: quality checks and the full TO CONFIRM list
 - [[Changelog]]: change history

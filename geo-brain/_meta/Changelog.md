@@ -25,6 +25,20 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-11-30 — GEO OS added
+
+**Type:** Added
+**Changed by:** GEO consultant, with an AI assistant
+**Checked by:** vault check (`python3 .claude/scripts/vault_check.py`); Quotr facts on the new pages checked against the fact sheet
+
+**What happened**
+- Added `09-geo-os/` (11 pages): the operating method for all GEO work, distilled from an internal client-neutral GEO/AEO content-system design ("Knowledge Company OS", August–November 2026). Only the GEO/AEO method was kept; tooling, CMS, scripting, publishing-automation and billing material was left out.
+- Covers: 23 rules and two gates (information gain, verification), risk tiers, the 11-stage page pipeline, copy-paste stage prompts, claim and observation records, the measurement loop (selection vs absorption, diagnostic ladder, intervention menu A–L, event-driven refresh, GEO score), prompt-cluster design, links/crawlers/publish gate, refresh decision rules, a 16-signal citability rubric, and the Quotr rollout.
+- Quotr-specific additions: the 53-prompt tracking set is reframed as a brand-health panel (too small per topic to attribute lift); proposed first clusters (`procurement@v1` etc.); four new tasks OS-1 to OS-4; mapped changes to 30-60-90 tasks A1–A16, B3, B5, B8.
+- The pages were written against the pre-Obsidian layout and converted to vault format on merge (properties, callouts, `[[links]]`, Title-case file names). Updated [[Start here]] (page count 72 → 83, reading path, task row) and [[AI context pack]] (GEO OS rules line and pointer).
+
+**Not changed:** no Quotr fact was added or altered. Method differences (for example 3 runs per prompt per engine vs the tracking set's 1–2) are flagged as the target standard; the existing routine stays until the team adopts it.
+
 ### 2026-09-27 — Blog audit tidy-up: BP-17 merge order and "cited by AI" wording
 
 **Type:** Other

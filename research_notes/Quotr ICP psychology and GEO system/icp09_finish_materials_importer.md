@@ -13,17 +13,17 @@ ICP 9 is the person who signs or steers the purchase of a finish package (window
 **Buyer sub-types (the definition)**
 | Sub-type | Role / title | Typical ticket (evidence) | Fit with Quotr Procurement |
 |---|---|---|---|
-| 9a. Developer / homebuilder procurement lead | Project manager or purchasing manager at a for-sale or build-to-rent developer | Quotr's three Bay Area project cards: $30,437, $97,000 and $108,290 of materials against "market" ranges of $58K–$76K, $187K–$218K and $195K–$245K ([/procurement/](https://quotr.ai/procurement/), via [product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)) | Core. All three published proofs are single addresses in Saratoga, Monte Sereno and Hillsborough |
-| 9b. Multifamily developer / purchaser | Development manager, owner's rep | Port2Site targets 50–500+ unit multifamily, BTR and student housing, and recommends 50+ units or $50K+ of materials ([port2site.com/direct-import](https://www.port2site.com/direct-import), via [procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md)) | Contested by Port2Site and Wirko (see I) |
-| 9c. Hospitality FF&E/OS&E purchaser | Purchasing agent, owner's rep | No sizing found. Quotr has one post, "hospitality-procurement-consolidated-sourcing" (2026-07-21) ([website-audit.md](../../geo-brain/02-current-state/website-audit.md)) | Peripheral today |
-| 9d. Supply-and-install contractor | Window/door, cabinet, flooring or tile sub that buys material and installs it | No sizing found | Strong fit with Quotr Software (Plus plan includes "10% off procurement") ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)) |
-| 9e. Owner-builder | High-net-worth owner building one custom home or rebuild | Quotr's "Residential LA Fire Rebuilding" sample deliverable suggests rebuild demand ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)) | Fits the Bay Area card sizes |
+| 9a. Developer / homebuilder procurement lead | Project manager or purchasing manager at a for-sale or build-to-rent developer | Quotr's three Bay Area project cards: $30,437, $97,000 and $108,290 of materials against "market" ranges of $58K–$76K, $187K–$218K and $195K–$245K ([/procurement/](https://quotr.ai/procurement/), via [[Products and features]]) | Core. All three published proofs are single addresses in Saratoga, Monte Sereno and Hillsborough |
+| 9b. Multifamily developer / purchaser | Development manager, owner's rep | Port2Site targets 50–500+ unit multifamily, BTR and student housing, and recommends 50+ units or $50K+ of materials ([port2site.com/direct-import](https://www.port2site.com/direct-import), via [[Procurement and sourcing players]]) | Contested by Port2Site and Wirko (see I) |
+| 9c. Hospitality FF&E/OS&E purchaser | Purchasing agent, owner's rep | No sizing found. Quotr has one post, "hospitality-procurement-consolidated-sourcing" (2026-07-21) ([[Website audit]]) | Peripheral today |
+| 9d. Supply-and-install contractor | Window/door, cabinet, flooring or tile sub that buys material and installs it | No sizing found | Strong fit with Quotr Software (Plus plan includes "10% off procurement") ([[Products and features]]) |
+| 9e. Owner-builder | High-net-worth owner building one custom home or rebuild | Quotr's "Residential LA Fire Rebuilding" sample deliverable suggests rebuild demand ([[Products and features]]) | Fits the Bay Area card sizes |
 
 **Size anchors found**
-- Tariff cost per new home: $7,500–$10,900 (Joint Economic Committee, April 2026). Brookings: about $30B added cost, about 90% of it on new construction ([JEC](https://www.jec.senate.gov/public/_cache/files/fe5d79b2-97cb-4c55-aeba-3e31fdd235fd/april-2026-final-jec-report-on-housing.pdf); [Brookings](https://www.brookings.edu/articles/recent-tariffs-threaten-residential-construction/), via [white-space.md](../../geo-brain/03-market/white-space.md)).
+- Tariff cost per new home: $7,500–$10,900 (Joint Economic Committee, April 2026). Brookings: about $30B added cost, about 90% of it on new construction ([JEC](https://www.jec.senate.gov/public/_cache/files/fe5d79b2-97cb-4c55-aeba-3e31fdd235fd/april-2026-final-jec-report-on-housing.pdf); [Brookings](https://www.brookings.edu/articles/recent-tariffs-threaten-residential-construction/), via [[White space]]).
 - Import flows are contracting: ceramic tile imports fell 25% and vinyl flooring imports 16% in November (reported February 2026; vinyl dollars down 10% year on year) ([Floor Daily](https://www.floordaily.net/flooring-news/ceramic-imports-declined-25-in-november-vinyl-imports-down-16)).
-- Contractor behaviour (AGC, January 2026 survey): 40% raised bid prices because of tariffs, 35% passed most or all tariff costs to owners, 32% bought early. Input costs rose 8.9% from August 2025 to August 2026 ([AGC Jan 2026](https://www.agc.org/news/2026/01/14/construction-costs-rise-fastest-rate-january-2023-november-outpacing-increases-contractors-bid); [AGC Sep 2026](https://www.agc.org/news/2026/09/10/construction-input-costs-climb-89-between-august-2025-and-august-2026-association-survey-finds-war), via Perplexity in [buyer-questions-by-trade.md](../../geo-brain/04-prompt-library/buyer-questions-by-trade.md)).
-- Lumber and plywood prices were up 9.9% year on year by July 2026 ([AGC](https://www.agc.org/news/2026/08/13/construction-input-costs-climb-71-percent-between-july-2025-and-july-2026-impacts-war-and-tariffs), via [prompt-library.md](../../geo-brain/04-prompt-library/prompt-library.md)).
+- Contractor behaviour (AGC, January 2026 survey): 40% raised bid prices because of tariffs, 35% passed most or all tariff costs to owners, 32% bought early. Input costs rose 8.9% from August 2025 to August 2026 ([AGC Jan 2026](https://www.agc.org/news/2026/01/14/construction-costs-rise-fastest-rate-january-2023-november-outpacing-increases-contractors-bid); [AGC Sep 2026](https://www.agc.org/news/2026/09/10/construction-input-costs-climb-89-between-august-2025-and-august-2026-association-survey-finds-war), via Perplexity in [[Buyer questions by trade]]).
+- Lumber and plywood prices were up 9.9% year on year by July 2026 ([AGC](https://www.agc.org/news/2026/08/13/construction-input-costs-climb-71-percent-between-july-2025-and-july-2026-impacts-war-and-tariffs), via [[Prompt library]]).
 
 **HTS headings to pull from USITC DataWeb (HS 2022/2026; verify each 10-digit line at [hts.usitc.gov](https://hts.usitc.gov/))**
 | Category | Heading(s) | Verified in-session? |
@@ -102,9 +102,9 @@ Chinese-origin wooden cabinets (China-wide AD rate 251.64%) and quartz (AD ~295�
 - **Transshipment:** if CBP finds goods were transshipped (Chinese goods routed via Vietnam without substantial transformation), China's Section 301 rates plus penalties apply ([GingerControl](https://gingercontrol.com/blog/vietnam-vs-china-import-tariff)).
 
 **How DDP pricing and landed cost respond (mechanics)**
-- Landed cost = product + packing + freight + insurance + duties/tariffs + customs fees + inland delivery ([repo glossary](../../geo-brain/04-prompt-library/construction-glossary.md)). Importing guides put landed cost at 1.3–1.7× FOB, but the exact source page was not isolated ([prompt-library L-112](../../geo-brain/04-prompt-library/prompt-library.md)).
+- Landed cost = product + packing + freight + insurance + duties/tariffs + customs fees + inland delivery ([[Construction glossary|repo glossary]]). Importing guides put landed cost at 1.3–1.7× FOB, but the exact source page was not isolated ([[Prompt library|prompt-library L-112]]).
 - Importing guides warn newcomers about DDP when antidumping duties apply ([SinoEuro Ruida](https://www.snrida.com/blog/complete-guide-importing-building-materials-china), via repo).
-- Under Incoterms 2020, DDP delivery happens on the arriving vehicle "ready for unloading". Unloading is normally the buyer's job ([repo glossary template](../../geo-brain/06-playbooks/templates/glossary-entry.md); [ICC](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).
+- Under Incoterms 2020, DDP delivery happens on the arriving vehicle "ready for unloading". Unloading is normally the buyer's job ([[Glossary entry template|repo glossary template]]; [ICC](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).
 
 ### Inferences
 - **DDP flips tariff risk from buyer to seller.** Between quote date and entry date, any rate change (for example the Jan 1, 2027 cabinet step-up) either eats Quotr's margin or forces a repricing clause. Buyers will ask "is the duty locked?" That is the single most important DDP proof point for late 2026. The quote needs three dates: the quote date, the rate date and the entry window.
@@ -131,11 +131,11 @@ Chinese-origin wooden cabinets (China-wide AD rate 251.64%) and quartz (AD ~295�
 Finish savings matter most where dealer and installer pricing is highest and project values are large. Quotr's only proof is Bay Area custom homes, so the defensible geo strategy is one California hub plus one Bay Area spoke now. Add an LA rebuild spoke and a Florida impact-window page only if Quotr confirms it delivers there and has the certifications. Templated city pages for Seattle, NYC or Boston are not justified without local proof.
 
 ### Cited Findings
-- Quotr's three proof projects are in Saratoga, Monte Sereno and Hillsborough (Bay Area) ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)).
-- Quotr's delivery area conflicts on the same page: "Final-mile delivery to your CA jobsite" versus "any US port or jobsite, coast to coast" (**TO CONFIRM**) ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)).
-- Quotr is a BIA Bay Area member and has attended IBS 2026, PCBC 2026, Dallas Build Expo 2026, RE:Forge SF and the CBD Fair 2026 in China ([quotr_offsite_presence.md](../Quotr%20GEO%20AEO%20strategy%20audit/quotr_offsite_presence.md); [geo-tactics-already-used.md](../../geo-brain/02-current-state/geo-tactics-already-used.md)).
-- Quotr's Service line has a "Fast Cost Estimation (Residential LA Fire Rebuilding)" sample ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)).
-- NFRC rates and labels window U-factor and SHGC. Energy codes and inspectors often require NFRC-certified ratings. CARB Phase 2 / TSCA Title VI limit formaldehyde in composite wood used in cabinets. cUPC is IAPMO's plumbing listing mark ([repo glossary](../../geo-brain/04-prompt-library/construction-glossary.md)).
+- Quotr's three proof projects are in Saratoga, Monte Sereno and Hillsborough (Bay Area) ([[Products and features]]).
+- Quotr's delivery area conflicts on the same page: "Final-mile delivery to your CA jobsite" versus "any US port or jobsite, coast to coast" (**TO CONFIRM**) ([[Products and features]]).
+- Quotr is a BIA Bay Area member and has attended IBS 2026, PCBC 2026, Dallas Build Expo 2026, RE:Forge SF and the CBD Fair 2026 in China ([[quotr_offsite_presence]]; [[GEO tactics already used]]).
+- Quotr's Service line has a "Fast Cost Estimation (Residential LA Fire Rebuilding)" sample ([[Products and features]]).
+- NFRC rates and labels window U-factor and SHGC. Energy codes and inspectors often require NFRC-certified ratings. CARB Phase 2 / TSCA Title VI limit formaldehyde in composite wood used in cabinets. cUPC is IAPMO's plumbing listing mark ([[Construction glossary|repo glossary]]).
 
 **Priority geo segments (evidence rows; segment logic is inference)**
 | # | Segment | Evidence row | Job | Regulatory hook (verify) | Priority |
@@ -165,8 +165,8 @@ Finish savings matter most where dealer and installer pricing is highest and pro
 There are four core jobs, all expressed as risk-bounded savings: get the finish package under budget, keep spec and code control, make landed cost and timeline predictable, and avoid becoming the person who got scammed. These are working statements drawn from repo personas and observed prompt and title wording. No interview or forum verbatims backed them in this session.
 
 ### Cited Findings
-- Persona 6 goals: "Lower material cost, predictable landed price, code-compliant products, on-time delivery." Pains: "Dealer markups; tariff uncertainty; surprise freight and duty bills; quality risk when importing directly; long lead times" ([audiences-and-personas.md](../../geo-brain/00-quotr/audiences-and-personas.md)).
-- Observed public phrasing: "How to buy and import building materials from China? For house owner / builder / real estate" ([YouTube](https://www.youtube.com/watch?v=BP4TXwEm954)); "How to import building materials to finish your house from China" ([YouTube](https://www.youtube.com/watch?v=3JMRpzvsFoQ)); "Saved $50k with windows from China…" ([YouTube short](https://www.youtube.com/shorts/eUEi-uEzSj8)) (titles via [buyer-questions-by-trade.md](../../geo-brain/04-prompt-library/buyer-questions-by-trade.md)).
+- Persona 6 goals: "Lower material cost, predictable landed price, code-compliant products, on-time delivery." Pains: "Dealer markups; tariff uncertainty; surprise freight and duty bills; quality risk when importing directly; long lead times" ([[Audiences and personas]]).
+- Observed public phrasing: "How to buy and import building materials from China? For house owner / builder / real estate" ([YouTube](https://www.youtube.com/watch?v=BP4TXwEm954)); "How to import building materials to finish your house from China" ([YouTube](https://www.youtube.com/watch?v=3JMRpzvsFoQ)); "Saved $50k with windows from China…" ([YouTube short](https://www.youtube.com/shorts/eUEi-uEzSj8)) (titles via [[Buyer questions by trade]]).
 - Supplier titles show the "what it does to my number" framing: "Cabinet Tariffs 2026–2027: What They Mean for Your Quote" ([TC Wholesale](https://tcwholesalecabinetry.com/blog/cabinet-tariffs-2026-2027)); "The 2026 Cabinet Tariff Map: What Multifamily Developers Need to Know Before Spec Lock" ([Wirko](https://www.wirkobuildingsolutions.com/insights/2026-cabinet-tariff-map/)); "Will A Quartz Tariff Double Your Countertop Cost?" ([Kitchen Design Partners](https://kitchendesignpartners.com/blog/quartz-tariff-kitchen-countertop-cost/)).
 
 ### Inferences (working JTBD statements — **not verbatim**)
@@ -192,7 +192,7 @@ This buyer's dominant restraining force is **anxiety, not habit**: fear of scams
 - Time pressure shifts consumers to noncompensatory rules and unique features ([Dhar & Nowlis 1999](https://profiles.wustl.edu/en/publications/the-effect-of-time-pressure-on-consumer-choice-deferral/)).
 - Trust in AI alone drops from 42% for purchases under $50 to **5% over $500**; 86% of shoppers who used AI verified elsewhere ([MarTech](https://martech.org/the-ai-shopping-stats-2026-what-you-need-to-know/), via framework).
 - Contractors' top AI worries: data accuracy 57%, security 54%. Construction leaders' trust in AI fell 14 points year on year ([Dodge/CMiC via Construction Dive](https://www.constructiondive.com/news/builders-ai-transform-businesses-survey/807555/); [Autodesk](https://www.autodesk.com/blogs/construction/state-of-design-make-spotlight-construction/), via personas file).
-- Persona 6 objections: "Quality and certification: will it pass inspection (NFRC, CARB, cUPC)?"; "What if something arrives damaged or wrong?"; "About 90 days is a long lead time." ([audiences-and-personas.md](../../geo-brain/00-quotr/audiences-and-personas.md); these are Quotr-written assumptions, not customer verbatims).
+- Persona 6 objections: "Quality and certification: will it pass inspection (NFRC, CARB, cUPC)?"; "What if something arrives damaged or wrong?"; "About 90 days is a long lead time." ([[Audiences and personas]]; these are Quotr-written assumptions, not customer verbatims).
 
 ### Inferences
 | Dimension | This ICP | Design implication |
@@ -230,8 +230,8 @@ This buyer's dominant restraining force is **anxiety, not habit**: fear of scams
 | 5 | Anxiety | "Kitchen Cabinet Tariffs 2026: 319.81% Duty From China" | Retailer page title | [ChinaHomeSource](https://www.chinahomesource.com/us/tariffs/kitchen-cabinets/) |
 | 6 | Push (timing) | "…What Multifamily Developers Need to Know Before Spec Lock" | Competitor insight title | [Wirko](https://www.wirkobuildingsolutions.com/insights/2026-cabinet-tariff-map/) |
 | 7 | Habit / anxiety | "Local vs imported materials: a GC's guide to navigating the tariffs" | Competitor blog title | [Handoff](https://www.handoff.ai/blog/local-vs-imported-materials-a-gcs-guide-to-navigating-the-tariffs) |
-| 8 | Market gap | "the search results do not show a single platform explicitly marketed as a factory-direct marketplace for all building materials" | Perplexity answer text (Sep 2026) | [quotr_offsite_presence.md](../Quotr%20GEO%20AEO%20strategy%20audit/quotr_offsite_presence.md) |
-| 9 | Brand perception | "Quotr.ai and FBM Sourcing emphasize sourcing and procurement more than AI takeoff" | Perplexity answer text (re-run) | [verification_quotr_and_competitors.md](../Quotr%20GEO%20AEO%20strategy%20audit/verification_quotr_and_competitors.md) |
+| 8 | Market gap | "the search results do not show a single platform explicitly marketed as a factory-direct marketplace for all building materials" | Perplexity answer text (Sep 2026) | [[quotr_offsite_presence]] |
+| 9 | Brand perception | "Quotr.ai and FBM Sourcing emphasize sourcing and procurement more than AI takeoff" | Perplexity answer text (re-run) | [[verification_quotr_and_competitors]] |
 | 10 | Pull (claim) | Savings "up to 65%" vs traditional US suppliers; "Saves 15–30%", removes "3–5 layers of margin" | Competitor claims (Build Source; Port2Site) | [buildsourcedirect.com](https://buildsourcedirect.com/); [port2site.com](https://www.port2site.com/direct-import) (search summaries via repo) |
 
 **Forces map (from findings above, the personas file and section B)**
@@ -276,9 +276,9 @@ Triggers are unusually datable for this ICP: tariff effective dates, truce expir
 | April (annual) | Cabinet AD review finals have been published in April (2026-04-23) | "cabinet antidumping rate 2027" | [FR](https://www.federalregister.gov/documents/2026/04/23/2026-07866/wooden-cabinet-and-vanities-and-components-thereof-from-the-peoples-republic-of-china-final-results) |
 | Open | Section 301 excess-capacity action (21 sectors, 16+ economies including Vietnam); IEEPA refund litigation at CIT | "vietnam tariff 2027", "IEEPA refund who gets it" | [Helen of Troy 10-Q](https://www.sec.gov/Archives/edgar/data/0000916789/000091678926000138/hele-20260831.htm); [A&O Shearman](https://www.aoshearman.com/en/insights/scotus-rejects-ieepa-tariffs-refund-opportunities-and-uncertainty-emerge) |
 | April & October | Canton Fair. The building and decoration materials phase is usually Phase 2 **(unverified — training knowledge)** | "canton fair building materials 2027" | — |
-| Summer (Jul–Aug) | CBD Fair (China Building & Decoration Fair, Guangzhou); Quotr attended in 2026 and posted on 2026-08-27 | "CBD fair 2027" | [website-audit.md](../../geo-brain/02-current-state/website-audit.md) |
+| Summer (Jul–Aug) | CBD Fair (China Building & Decoration Fair, Guangzhou); Quotr attended in 2026 and posted on 2026-08-27 | "CBD fair 2027" | [[Website audit]] |
 | Event-driven | Ocean freight rate spikes; port congestion | "container rate China to Oakland" | Not sourced this session |
-| Project-driven | Buyout window: roughly 90–120 days before cabinet/window install for a ~90-day DDP lead (inference from Quotr's "about 90 days", **TO CONFIRM**) | "lead time windows from China to California" | [product-and-features.md](../../geo-brain/00-quotr/product-and-features.md) |
+| Project-driven | Buyout window: roughly 90–120 days before cabinet/window install for a ~90-day DDP lead (inference from Quotr's "about 90 days", **TO CONFIRM**) | "lead time windows from China to California" | [[Products and features]] |
 | Show calendar | IBS/KBIS (Feb **(unverified)**), PCBC (Jun **(unverified)**), HD Expo (spring **(unverified)**), BDNY (Nov **(unverified)**) | Brand and category prompts after shows | — |
 
 ### Inferences
@@ -296,7 +296,7 @@ Triggers are unusually datable for this ICP: tariff effective dates, truce expir
 The prompt changes from situational ("my cabinet quote is $90k") to categorical ("factory direct cabinets") to evaluative and branded ("Quotr vs sourcing agent", "is X legit"). Each stage needs a different page and proof.
 
 ### Cited Findings
-- Framework timeline: first thought → passive looking → active looking → deciding → consuming. Problem-aware prompts have no category noun; solution-aware prompts name a category; product-aware prompts name brands. ChatGPT injects "best" into 24.3% of advice-question fan-outs ([framework](/root/.claude/uploads/0814826c-2913-57ec-9cf0-acc28e8d23b1/3fb5eb52-ICP_depth_framework_for_GEO.md); [PPC Land/Peec](https://ppc.land/what-chatgpt-actually-searches-for-5-million-fanout-queries-analyzed/)).
+- Framework timeline: first thought → passive looking → active looking → deciding → consuming. Problem-aware prompts have no category noun; solution-aware prompts name a category; product-aware prompts name brands. ChatGPT injects "best" into 24.3% of advice-question fan-outs (framework; [PPC Land/Peec](https://ppc.land/what-chatgpt-actually-searches-for-5-million-fanout-queries-analyzed/)).
 
 ### Inferences
 | Stage | What's happening | Prompt form (example; constructed, not observed) | Page that should answer |
@@ -321,13 +321,13 @@ Each alternative solves one slice. Dealers and big-box give accountability witho
 ### Cited Findings
 | Alternative | What it offers | Evidence | What it fails to satisfy |
 |---|---|---|---|
-| Domestic distributors / dealers | Local accountability, returns, credit | Quotr market ranges $58K–$245K per address vs $30K–$108K DDP ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md)) | Price (dealer layers; Port2Site cites "3–5 layers of margin"); pass-through of tariffs |
-| Big-box pro desks | Speed, availability; integrated into Buildxact (Home Depot) and Handoff (Lowe's) | [competitors/procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md) | Limited spec range; domestic pricing only |
-| Local "factory direct" dealers | Named in AI answers for C14: Platinum Direct, Floor Daddy Depot, Shop At Home Cabinets, SD Wood, Universal Factory Direct, Northeast Factory Direct | [quotr_ai_visibility_tests.md](../Quotr%20GEO%20AEO%20strategy%20audit/quotr_ai_visibility_tests.md) | "Factory direct" is a label, not an import; savings unclear |
-| Alibaba / B2B marketplaces | Price discovery, huge catalog (C10: Alibaba, Global Trade Plaza, AGTS, Marteu, BRKZ, ZeroGap, Commervia) | [tracking-set T10](../../geo-brain/04-prompt-library/tracking-set.md) | No quality or logistics responsibility; buyer becomes importer of record and owns AD/CVD and ISF risk (ISF $5,000 liquidated damages per violation) ([CBP](https://www.help.cbp.gov/s/article/Article-1868), via repo) |
-| Sourcing agents (FBM Sourcing, Go Global "5,000+ verified manufacturers", Trillion Sources, Spotyard) | Factory access, QC visits | [competitor_geo_benchmark.md](../Quotr%20GEO%20AEO%20strategy%20audit/competitor_geo_benchmark.md) | Fee on top (5–10% commission per brief, **unverified**); usually FOB not DDP; no US liability or software |
-| Container-scale importers (Port2Site; Build Source "supplier and seller of record"; Wirko Building Solutions) | Factory-direct packages, "tariff-smart" VE, multi-country (China, Vietnam, Malaysia, Turkey, Mexico) | [procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md); [Wirko](https://www.wirkobuildingsolutions.com/insights/2026-cabinet-tariff-map/) | Port2Site floor of 50 units / $50K; no takeoff or estimating |
-| Procurement software (Field Materials AI, Trimble Materials, Archdesk, Procore, Precoro) | Purchasing workflow; Field Materials claims 5–10% savings | [procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md) | Does not source cheaper product |
+| Domestic distributors / dealers | Local accountability, returns, credit | Quotr market ranges $58K–$245K per address vs $30K–$108K DDP ([[Products and features]]) | Price (dealer layers; Port2Site cites "3–5 layers of margin"); pass-through of tariffs |
+| Big-box pro desks | Speed, availability; integrated into Buildxact (Home Depot) and Handoff (Lowe's) | [[Procurement and sourcing players\|competitors/procurement-and-sourcing.md]] | Limited spec range; domestic pricing only |
+| Local "factory direct" dealers | Named in AI answers for C14: Platinum Direct, Floor Daddy Depot, Shop At Home Cabinets, SD Wood, Universal Factory Direct, Northeast Factory Direct | [[quotr_ai_visibility_tests]] | "Factory direct" is a label, not an import; savings unclear |
+| Alibaba / B2B marketplaces | Price discovery, huge catalog (C10: Alibaba, Global Trade Plaza, AGTS, Marteu, BRKZ, ZeroGap, Commervia) | [[Tracking set\|tracking-set T10]] | No quality or logistics responsibility; buyer becomes importer of record and owns AD/CVD and ISF risk (ISF $5,000 liquidated damages per violation) ([CBP](https://www.help.cbp.gov/s/article/Article-1868), via repo) |
+| Sourcing agents (FBM Sourcing, Go Global "5,000+ verified manufacturers", Trillion Sources, Spotyard) | Factory access, QC visits | [[competitor_geo_benchmark]] | Fee on top (5–10% commission per brief, **unverified**); usually FOB not DDP; no US liability or software |
+| Container-scale importers (Port2Site; Build Source "supplier and seller of record"; Wirko Building Solutions) | Factory-direct packages, "tariff-smart" VE, multi-country (China, Vietnam, Malaysia, Turkey, Mexico) | [[Procurement and sourcing players]]; [Wirko](https://www.wirkobuildingsolutions.com/insights/2026-cabinet-tariff-map/) | Port2Site floor of 50 units / $50K; no takeoff or estimating |
+| Procurement software (Field Materials AI, Trimble Materials, Archdesk, Procore, Precoro) | Purchasing workflow; Field Materials claims 5–10% savings | [[Procurement and sourcing players]] | Does not source cheaper product |
 | Buying trips / trade fairs (Canton, CBD Fair) | See factories in person | Quotr attended CBD Fair 2026 | Time, language, follow-through, no delivered price |
 | Do nothing / value-engineer | Swap to cheaper domestic spec | AGC: 40% raised bids | Erodes product quality and sale price |
 
@@ -356,14 +356,14 @@ WTP is anchored on the **dealer quote**: buyers will pay a managed premium over 
 ### Cited Findings
 | Anchor | Value | Source |
 |---|---|---|
-| Quotr savings claim | "40–55% average cost reduction per project" (also "up to 50%", "40–50%" elsewhere: conflicting) | [product-and-features.md](../../geo-brain/00-quotr/product-and-features.md); [procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md) |
+| Quotr savings claim | "40–55% average cost reduction per project" (also "up to 50%", "40–50%" elsewhere: conflicting) | [[Products and features]]; [[Procurement and sourcing players]] |
 | Quotr project math (computed from the cards) | Myren Dr $97,000 vs $187K–$218K = 48–56% below; Stratford Ct $108,290 vs $195K–$245K = 44–56%; Skyfarm Dr $30,437 vs $58K–$76K = 48–60% | Arithmetic on [/procurement/](https://quotr.ai/procurement/) card figures |
 | Port2Site | Saves 15–30%; lead 10–14 weeks; 50+ units or $50K+ | [port2site.com](https://www.port2site.com/direct-import) (via repo) |
 | Build Source | "up to 65%" vs US suppliers | [buildsourcedirect.com](https://buildsourcedirect.com/) (via repo) |
-| Field Materials AI | 5–10% material savings | [procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md) |
-| Landed vs FOB | 1.3–1.7× FOB (guides; exact page not isolated) | [prompt-library L-112](../../geo-brain/04-prompt-library/prompt-library.md) |
-| Software tie-in | Plus plan $299.90/seat/month includes "10% off procurement" | [product-and-features.md](../../geo-brain/00-quotr/product-and-features.md) |
-| Quote and delivery time | Quote in ~3–5 business days; delivery "typically within about 90 days" (**TO CONFIRM**) | [product-and-features.md](../../geo-brain/00-quotr/product-and-features.md) |
+| Field Materials AI | 5–10% material savings | [[Procurement and sourcing players]] |
+| Landed vs FOB | 1.3–1.7× FOB (guides; exact page not isolated) | [[Prompt library\|prompt-library L-112]] |
+| Software tie-in | Plus plan $299.90/seat/month includes "10% off procurement" | [[Products and features]] |
+| Quote and delivery time | Quote in ~3–5 business days; delivery "typically within about 90 days" (**TO CONFIRM**) | [[Products and features]] |
 | Who pays tariffs | 35% of contractors pass most or all tariff costs to owners | [AGC](https://www.agc.org/news/2026/01/14/construction-costs-rise-fastest-rate-january-2023-november-outpacing-increases-contractors-bid) (via repo) |
 
 ### Inferences
@@ -384,9 +384,9 @@ These buyers use incoterm, customs and compliance vocabulary that marketing page
 ### Cited Findings
 | Term | Plain meaning / current fact | Source |
 |---|---|---|
-| DDP (Delivered Duty Paid) | Seller delivers to a named place with duties paid and customs cleared; unloading is normally the buyer's job | [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) via [glossary](../../geo-brain/04-prompt-library/construction-glossary.md) |
+| DDP (Delivered Duty Paid) | Seller delivers to a named place with duties paid and customs cleared; unloading is normally the buyer's job | [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) via [[Construction glossary|glossary]] |
 | FOB / EXW / CIF | FOB: seller loads at origin port, then buyer risk (sea only). EXW: buyer collects at factory. CIF: seller pays freight and insurance, risk passes at loading | Same |
-| Landed cost | Product + packing + freight + insurance + duties + customs fees + inland delivery | [glossary](../../geo-brain/04-prompt-library/construction-glossary.md) |
+| Landed cost | Product + packing + freight + insurance + duties + customs fees + inland delivery | [[Construction glossary\|glossary]] |
 | HTS code | 10-digit US code; first 6 = HS; sets duty | [USITC](https://www.usitc.gov/tariff_affairs/about_hts.htm) |
 | Section 301 (lists; forced-labor 2026) | USTR trade-remedy duties; China list duties often 25%; forced-labor duty 12.5% for China since 2026-07-24 | [EY](https://taxnews.ey.com/news/2026-1607-ustr-finalizes-section-301-forced-labor-tariffs-on-60-economies-additional-tariffs-of-10-percent-or-125-percent-take-effect-24-july-2026) |
 | Section 232 (wood; metals) | National-security tariffs: cabinets/vanities 25% (→50% 2027-01-01); metals on full value since 2026-04-06 | Section B |
@@ -398,10 +398,10 @@ These buyers use incoterm, customs and compliance vocabulary that marketing page
 | 9903 headings (e.g. 9903.76.03, 9903.05.90, 9903.45.30/31) | Chapter 99 lines that carry the extra duties | Section B sources |
 | Full customs value / Annex I-A / I-B | Metals 232 basis since Apr 2026 | [Thompson Coburn](https://www.thompsoncoburn.com/insights/74-april-2-2026-new-proclamation-makes-major-revisions-to-section-232-tariffs-on-steel-aluminum-copper/) |
 | CBP Form 7501 (entry summary); importer of record (IOR); customs broker; ISF 10+2 | 7501 and IOR **(unverified definitions — training knowledge)**; ISF due 24h before loading, $5,000 liquidated damages per violation | [CBP ISF](https://www.help.cbp.gov/s/article/Article-1868) |
-| FCL / LCL; 20 ft / 40 ft container | Full vs shared container | [glossary](../../geo-brain/04-prompt-library/construction-glossary.md) |
+| FCL / LCL; 20 ft / 40 ft container | Full vs shared container | [[Construction glossary\|glossary]] |
 | QC inspection (pre-shipment, during production); factory audit; golden sample | Vendor-side quality gates | **(unverified — standard trade usage)** |
 | Shop drawings; submittals; spec lock; OFCI | Architect/GC approval vocabulary; "spec lock" seen in Wirko's title | [Wirko](https://www.wirkobuildingsolutions.com/insights/2026-cabinet-tariff-map/) |
-| NFRC; U-factor; SHGC; Title 24 | Window rating label; CA energy code | [glossary](../../geo-brain/04-prompt-library/construction-glossary.md) |
+| NFRC; U-factor; SHGC; Title 24 | Window rating label; CA energy code | [[Construction glossary\|glossary]] |
 | CARB Phase 2 / TSCA Title VI | Formaldehyde limits on composite wood | Same |
 | cUPC | IAPMO plumbing listing | Same |
 | Miami-Dade NOA / Florida Product Approval | Impact-window approvals | **(unverified — training knowledge)** |
@@ -423,14 +423,14 @@ Public discussion by this ICP is thin on Reddit. One earlier Perplexity check fo
 ### Cited Findings
 | Channel type | Named outlets seen | Evidence |
 |---|---|---|
-| YouTube creators | Import-from-China building-materials videos and shorts ("Saved $50k with windows from China…") | [buyer-questions-by-trade.md](../../geo-brain/04-prompt-library/buyer-questions-by-trade.md) |
+| YouTube creators | Import-from-China building-materials videos and shorts ("Saved $50k with windows from China…") | [[Buyer questions by trade]] |
 | Trade press (flooring/stone/cabinet) | Floor Daily, FCNews, Floor Trends, Stone World, Stone Update, KCMA insights | Search results in this session ([Floor Daily](https://www.floordaily.net/flooring-news/ceramic-imports-declined-25-in-november-vinyl-imports-down-16); [FCNews](https://www.fcnews.net/2020/08/tariffs-cant-derail-lvts-momentum); [Floor Trends](https://www.floortrendsmag.com/articles/103853-us-trade-rep-finalizes-tariffs-on-chinese-imports); [Stone World](https://www.stoneworld.com/articles/95779-trump-imposes-four-year-tariff-rate-quota-on-imported-quartz-surface-products); [KCMA](https://kcma.org/insights/quartz-surface-products-201-safeguard-determination)) |
 | Law-firm / forwarder / customs alerts | Thompson Hine, Thompson Coburn, Wiley, STR, Allyn, Green Worldwide, C.H. Robinson, Expeditors, Mondaq, A&O Shearman, White & Case | Section B |
 | Programmatic tariff tools | ustariffrates.com, tariffs.wove.com, tarifflens.ai, tariffstool.com, tariffschart.com, htshero.com, gingercontrol.com, tariffsapi.com, airliftusa.com | Search results (O2) |
 | Supplier/dealer explainers | NextDay Cabinets, TC Wholesale Cabinetry, Cabinex, ChinaHomeSource, Wirko, Carmel Imports, Rockheads, HanStone | Search results (O2) |
-| Trade shows | IBS 2026, PCBC 2026, Dallas Build Expo 2026, CBD Fair 2026 (Quotr attended); KBIS, HD Expo, BDNY, Canton Fair (**not verified in-session**) | [offsite-presence.md](../../geo-brain/02-current-state/offsite-presence.md) |
-| Associations | BIA Bay Area (Quotr member); KCMA (domestic cabinet makers, petitioner-aligned) | [quotr_offsite_presence.md](../Quotr%20GEO%20AEO%20strategy%20audit/quotr_offsite_presence.md); [KCMA](https://kcma.org/insights/kcma-applauds-positive-step-forward-commerce-unfairly-traded-cabinet-imports-malaysia-and) |
-| Communities (Reddit/BiggerPockets/Houzz) | r/Construction, r/Contractor, r/ConstructionManagers listed in Quotr's playbook; no member counts | [reddit-and-community.md](../../geo-brain/06-playbooks/offsite/reddit-and-community.md) |
+| Trade shows | IBS 2026, PCBC 2026, Dallas Build Expo 2026, CBD Fair 2026 (Quotr attended); KBIS, HD Expo, BDNY, Canton Fair (**not verified in-session**) | [[Off-site presence]] |
+| Associations | BIA Bay Area (Quotr member); KCMA (domestic cabinet makers, petitioner-aligned) | [[quotr_offsite_presence]]; [KCMA](https://kcma.org/insights/kcma-applauds-positive-step-forward-commerce-unfairly-traded-cabinet-imports-malaysia-and) |
+| Communities (Reddit/BiggerPockets/Houzz) | r/Construction, r/Contractor, r/ConstructionManagers listed in Quotr's playbook; no member counts | [[Reddit and community]] |
 
 ### Inferences
 - For Google AI surfaces, YouTube is the strongest owned-media lever: the framework puts YouTube at about 21% of AIO mentions. A chaptered factory-QC and landed-cost walkthrough video fits the ICP's existing YouTube behaviour.
@@ -448,7 +448,7 @@ Proof escalates from dated facts (tariff tables, definitions) to per-SKU documen
 
 ### Cited Findings
 - 86% of AI-assisted shoppers verify elsewhere; trust in AI alone is 5% over $500 ([MarTech](https://martech.org/the-ai-shopping-stats-2026-what-you-need-to-know/)). So every AI-facing claim needs a one-click-verifiable anchor.
-- Quotr's current proof: three priced project cards (with a "Client saved ~$0" display bug), a catalog PDF, a case-study PDF and a 6-question FAQ. No QC or certification page exists ([product-and-features.md](../../geo-brain/00-quotr/product-and-features.md); [buyer-questions-by-trade.md](../../geo-brain/04-prompt-library/buyer-questions-by-trade.md)).
+- Quotr's current proof: three priced project cards (with a "Client saved ~$0" display bug), a catalog PDF, a case-study PDF and a 6-question FAQ. No QC or certification page exists ([[Products and features]]; [[Buyer questions by trade]]).
 
 **Proof by stage**
 | Stage | Proof required | Quotr has today? |
@@ -482,7 +482,7 @@ There are 12 full-context first-person prompts, 6 short category prompts and 3 b
 
 ### Cited Findings
 - Comparative "ask for a pick" prompts earn a 22.8% brand-recommendation rate vs 8.0% for topic-only ([Momentic](https://momenticmarketing.com/blog/prompt-set-worth-tracking)). Comparative prompts earn a 43.3% mention rate vs 18% for informational ([Semrush](https://semrush.com/blog/the-ghost-citations-study/)). Brand prompts must be tracked separately ([Peec](https://peec.ai/blog/how-to-choose-the-right-prompts-for-llm-tracking)).
-- Existing tracked prompts for this ICP: T09, T10, T14, T29, T33, T42, T43, T46, T48 ([tracking-set.md](../../geo-brain/04-prompt-library/tracking-set.md)).
+- Existing tracked prompts for this ICP: T09, T10, T14, T29, T33, T42, T43, T46, T48 ([[Tracking set]]).
 
 ### Inferences
 **Full-context prompts (persona facts embedded)**
@@ -565,7 +565,7 @@ There are 12 full-context first-person prompts, 6 short category prompts and 3 b
 - N1/T48 (cabinet/vanity tariffs from China): White House, CNN, C.H. Robinson, Clark Hill, STR, Allyn; no vendor.
 - T43 (Quotr-worded control prompt): Quotr 3rd of 6.
 
-Sources: [quotr_ai_visibility_tests.md](../Quotr%20GEO%20AEO%20strategy%20audit/quotr_ai_visibility_tests.md); [tracking-set.md](../../geo-brain/04-prompt-library/tracking-set.md).
+Sources: [[quotr_ai_visibility_tests]]; [[Tracking set]].
 
 **(3) Gap verdict per prompt cluster**
 | Cluster | Who owns it now | Quotr status | Winnability | What wins |
@@ -593,8 +593,8 @@ Sources: [quotr_ai_visibility_tests.md](../Quotr%20GEO%20AEO%20strategy%20audit/
 Build one procurement hub with two modes, a monthly tariff tracker, a landed-cost calculator, three compliance answer pages and category pages for the categories where China DDP still wins. Back them with a quarterly landed-cost index and honest triage. Off-site, prioritize trade-press pickup of the index, a YouTube QC/landed-cost video, procurement-roundup listings and "vs" comparisons. Gate everything on fixing Quotr's conflicting facts (50+/220+ factories; 40–55% vs "up to 50%"; CA-only vs coast-to-coast; "saved ~$0" bug) and on customs-broker review.
 
 ### Cited Findings
-- Roadmap items that already exist: R-07 (DDP vs FOB), R-08 (what is factory-direct procurement), R-09 (import guide), R-10 (cabinet tariff explainer), R-11, R-12 (quarterly tariffs), R-13, R-19/R-51 (price index), R-20 (calculator), R-29 (tariffs per house), R-30 (certifications), R-31 (is importing still worth it), R-38 (lead times monthly), R-59 (route decision guide) ([content-roadmap.md](../../geo-brain/05-content-strategy/content-roadmap.md)).
-- Framework rules: one page per intent cluster; urgent vs considered modes; 40–60-word answer-first blocks; about one sourced stat per 150 words; monthly refresh for pricing/comparison/status pages (citation half-life ~4.5 weeks); no self-ranked "best" listicles; schema and llms.txt are not citation levers ([framework](/root/.claude/uploads/0814826c-2913-57ec-9cf0-acc28e8d23b1/3fb5eb52-ICP_depth_framework_for_GEO.md)).
+- Roadmap items that already exist: R-07 (DDP vs FOB), R-08 (what is factory-direct procurement), R-09 (import guide), R-10 (cabinet tariff explainer), R-11, R-12 (quarterly tariffs), R-13, R-19/R-51 (price index), R-20 (calculator), R-29 (tariffs per house), R-30 (certifications), R-31 (is importing still worth it), R-38 (lead times monthly), R-59 (route decision guide) ([[Content roadmap]]).
+- Framework rules: one page per intent cluster; urgent vs considered modes; 40–60-word answer-first blocks; about one sourced stat per 150 words; monthly refresh for pricing/comparison/status pages (citation half-life ~4.5 weeks); no self-ranked "best" listicles; schema and llms.txt are not citation levers (framework).
 - Product and pricing pages lead ChatGPT retrieval at 16.4% after the GPT-5.6 shift ([Peec](https://docs.peec.ai/research/gpt-56-product-pages-vs-listicles), via framework).
 
 ### Inferences
@@ -629,7 +629,7 @@ Build one procurement hub with two modes, a monthly tariff tracker, a landed-cos
 **Off-site placements ranked by leverage per hour (inference)**
 1. Pitch the Landed-Cost Index to Floor Daily, Stone World and KCMA-adjacent cabinet press, plus Construction Dive or Supply Chain Dive. These already cover per-category tariffs (L).
 2. One chaptered YouTube video, "Inside a Foshan cabinet QC + what tariffs add in 2027". It meets the existing YouTube behaviour and Google AIO weighting.
-3. Listings in construction procurement roundups (Capterra resources, F6S category) and a claimed F6S profile ([procurement-and-sourcing.md](../../geo-brain/03-market/competitors/procurement-and-sourcing.md)).
+3. Listings in construction procurement roundups (Capterra resources, F6S category) and a claimed F6S profile ([[Procurement and sourcing players]]).
 4. Guest explainer for BIA Bay Area members on the Jan 2027 cabinet tariff.
 5. Customer reviews on G2 and Google Business Profile from procurement buyers (G2 reportedly 0 reviews).
 6. Disclosed founder answers in r/HomeBuilding and r/RealEstateDevelopment threads on importing (a 3–6-month play; low priority given thin Reddit activity).
@@ -662,7 +662,7 @@ Build one procurement hub with two modes, a monthly tariff tracker, a landed-cos
 | FTC "Made in USA" | Never imply US-made; avoid flags or "American" framing on imported lines | **(unverified — training knowledge)** FTC Made in USA Labeling Rule, 16 CFR Part 323 |
 | Savings claims | "40–55%" only with a dated, comparable-spec dealer quote set, n and method; fix the conflicting claims and the "$0" bug | FTC deceptive-pricing principles **(unverified)**; repo conflicts |
 | Certification claims | "NFRC-certified" only for lines with NFRC certification and labels; CARB/TSCA only with TPC-certified panels and labels; cUPC only with a listing number | Glossary definitions |
-| Not legal advice | Customs-broker review footer; "consult your licensed customs broker" | [white-space.md](../../geo-brain/03-market/white-space.md) risk note |
+| Not legal advice | Customs-broker review footer; "consult your licensed customs broker" | [[White space]] risk note |
 | IEEPA refunds | State that refunds go to the importer of record, and Quotr's policy for DDP customers | Section B |
 
 **Do / skip / ignore**

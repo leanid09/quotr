@@ -47,7 +47,7 @@ The buyer is the person who owns the number before buyout: a preconstruction man
   - **Speculative:** team size is unmeasured.
   - **Likely:** the low end (2–4 people) is typical for $20–100M GCs; dedicated precon departments of 6–15 are typical for $300M+.
 - **Cost of capacity.** A precon manager at about $122K base × ~1.3 load (assumption) ≈ $160K a year, or about $77/hour. One senior estimator equals the cost of ~13 Quotr Service SD budgets on 40,000 sf jobs ($0.25 × 40,000 = $10,000 each), or ~44 Plus seat-years ($299.90 × 12 = $3,599). This arithmetic is the core of the "precon capacity without headcount" story.
-- **Salisbury Moore.** Quotr's files describe it only as an "active commercial estimating customer" (search-index text) — [local entity fact sheet](/home/user/quotr/geo-brain/00-quotr/entity-fact-sheet.md). Its firm type (GC, sub or developer) is not established, so **do not present it as a GC reference until Quotr confirms**.
+- **Salisbury Moore.** Quotr's files describe it only as an "active commercial estimating customer" (search-index text) — [[Entity fact sheet|local entity fact sheet]]. Its firm type (GC, sub or developer) is not established, so **do not present it as a GC reference until Quotr confirms**.
 
 ### Gaps
 - **Current firm counts.** 2022 SUSB/Economic Census counts of 236220 firms by receipts size, and 2023 CBP establishments by state, could not be pulled. census.gov is blocked in this sandbox. Route: `api.census.gov/data/2023/cbp?get=ESTAB,EMP,PAYANN&for=state:*&NAICS2017=236220`, plus SUSB 2022 "receipts size" tables.
@@ -367,7 +367,7 @@ Price anchors for one estimating seat run about $3,000–$5,000 a year (STACK, P
   - DESTINI from $4,600/yr (one listing, conflicting)
   - Sage Estimating ~$365/user/month (SelectHub, unverified)
 
-  Sources: [local competitor-landscape.md](/home/user/quotr/geo-brain/03-market/competitor-landscape.md); [SelectHub](https://www.selecthub.com/p/construction-estimating-software/sage-estimating/)
+  Sources: [[Competitor landscape|local competitor-landscape.md]]; [SelectHub](https://www.selecthub.com/p/construction-estimating-software/sage-estimating/)
 - **Buyer expectations:** Capterra construction buyers expect about **$1,600–$4,000/yr**, and estimating is the most-requested feature. Software Advice says **72%** of 5,000+ construction buyer conversations asked about estimating (via prior audit) — [Capterra Buyer Insight](https://www.capterra.com/resources/construction-software-buyer-insight/); [Software Advice](https://www.softwareadvice.com/construction/cost-estimating-software-comparison/)
 - **Security is a top concern:** **54%** in Dodge/CMiC (via prior audit) — [BusinessWire](https://www.businesswire.com/news/home/20251205015633/en/New-Research-Reveals-Strong-Contractor-Optimism-About-AIs-Transformative-Impact-on-Construction-Industry)
 - **Quotr facts (local files):**
@@ -377,7 +377,7 @@ Price anchors for one estimating seat run about $3,000–$5,000 a year (STACK, P
   - **no SOC 2 statement**, no Procore App Marketplace listing found, integrations unnamed
   - Service turnaround is stated **inconsistently** (24 hours vs 3–4 business days vs 1–3 days vs 72 hours)
 
-  Sources: [product-and-features.md](/home/user/quotr/geo-brain/00-quotr/product-and-features.md); [entity-fact-sheet.md](/home/user/quotr/geo-brain/00-quotr/entity-fact-sheet.md)
+  Sources: [[Products and features]]; [[Entity fact sheet]]
 
 ### Inferences
 - **Budget owner (Likely).**
@@ -455,7 +455,7 @@ This ICP learns from peers, associations and trade media more than from vendor b
 ### Cited Findings
 - **LinkedIn** appears in **11%** of AI responses (No. 1 for professional topics). Articles are 50–66% of cited LinkedIn content (Semrush, via prior audit) — [Search Engine Land](https://searchengineland.com/ai-search-engines-cite-reddit-youtube-and-linkedin-most-study-473138)
 - **Reddit's ChatGPT citations** fell from **3.83% to 0.52%** in August 2026 (Promptwatch, via prior audit) — [Axios](https://www.axios.com/2026/08/20/chatgpt-reddit-citations-geo-strategy)
-- **r/estimators** appeared in **6 of 45** Perplexity runs in Quotr's category tests, with **no Quotr mentions** — [local citation-sources-map.md](/home/user/quotr/geo-brain/03-market/citation-sources-map.md)
+- **r/estimators** appeared in **6 of 45** Perplexity runs in Quotr's category tests, with **no Quotr mentions** — [[Citation sources map|local citation-sources-map.md]]
 - **Trade press:** ENR and For Construction Pros publish estimating and bidding tech stories, and none mention Quotr (prior audit) — [ENR example](https://www.enr.com/articles/63634-construction-is-about-to-leave-124b-on-the-table-due-to-outdated-bidding)
 - **Construction Dive** runs sponsored precon-AI content, which shows a paid content slot exists — [Construction Dive (sponsored)](https://www.constructiondive.com/spons/why-ai-will-become-the-backbone-of-preconstruction/808560/)
 - **Review directories** dominate brand "reviews/cons" retrieval for DESTINI, ProEst, Sage Estimating, Procore Estimating and BuildingConnected: Capterra (plus ~10 country mirrors), GetApp, Software Advice, TrustRadius, G2, SelectHub, SourceForge, SoftwareFinder (Section O proxies)
@@ -486,7 +486,7 @@ The proof gate for this ICP is "accuracy vs final cost on jobs like mine". Every
 ### Cited Findings
 - Data accuracy (57%) and security (54%) are the top AI concerns (Dodge/CMiC) — [BusinessWire](https://www.businesswire.com/news/home/20251205015633/en/New-Research-Reveals-Strong-Contractor-Optimism-About-AIs-Transformative-Impact-on-Construction-Industry)
 - 50% of daily-chatbot B2B buyers cite review sites as their No. 1 confidence signal (G2, via prior audit) — [G2 report](https://learn.g2.com/g2-2026-ai-search-insight-report)
-- Quotr's case studies are qualitative: the RL Electric page lists outcomes as "AI-assisted", "Reduced", "Dozens", and Salisbury Moore's type of firm is unconfirmed — [local geo-tactics-already-used.md](/home/user/quotr/geo-brain/02-current-state/geo-tactics-already-used.md)
+- Quotr's case studies are qualitative: the RL Electric page lists outcomes as "AI-assisted", "Reduced", "Dozens", and Salisbury Moore's type of firm is unconfirmed — [[GEO tactics already used|local geo-tactics-already-used.md]]
 
 ### Inferences
 
@@ -535,7 +535,7 @@ There are eight chains. Chains 1, 3 and 5 are hot and service-led (Quotr Service
 The matrix has 12 full-context prompts with persona facts, 6 short category prompts and 3 brand prompts. Brand prompts are tracked separately, because they mention the brand ~92% of the time vs ~20% for non-brand prompts (Momentic, per the framework). Demand tiers are **estimates** (heuristic: Reddit/thread density seen in prior audits, presence in vendor content, and fan-out obviousness). They are not measured volumes.
 
 ### Cited Findings
-- Existing tracked GC prompts and results: T07 (C7, bid management for GCs → ConstructConnect, BuildingConnected, SmartBid, PlanHub, Procore, Kahua, Dodge; Quotr absent) and T41 (bid leveling → Buildertrend, Buildxact, SmartBid, Procore, Contractor Foreman; Quotr absent). The existing library also has GC prompts E-016, E-021 and E-079 — [local tracking-set.md](/home/user/quotr/geo-brain/04-prompt-library/tracking-set.md); [prompt-library.md](/home/user/quotr/geo-brain/04-prompt-library/prompt-library.md)
+- Existing tracked GC prompts and results: T07 (C7, bid management for GCs → ConstructConnect, BuildingConnected, SmartBid, PlanHub, Procore, Kahua, Dodge; Quotr absent) and T41 (bid leveling → Buildertrend, Buildxact, SmartBid, Procore, Contractor Foreman; Quotr absent). The existing library also has GC prompts E-016, E-021 and E-079 — [[Tracking set|local tracking-set.md]]; [[Prompt library]]
 
 ### Inferences
 
@@ -654,7 +654,7 @@ Build one GC hub, two urgent service pages and three considered method pages, th
 - Engines rewrite prompts into sub-queries with "best/reviews/2026/vs/price/official", and title/slug match to sub-queries predicts citation — framework file; [Ahrefs](https://ahrefs.com/blog/why-chatgpt-cites-pages/) (via prior audit)
 - Self-ranked listicles backfire: 69% of the time the publisher was not recommended — [ALM Corp / Lily Ray](https://almcorp.com/news/self-promotional-listicles-ai-overviews-help-competitors-lily-ray-study/) (via prior audit)
 - Original data earns ~3.3× citation density (Growth Memo) — [Growth Memo](https://www.growth-memo.com/p/why-most-original-data-never-gets) (via prior audit)
-- Quotr has no GC page, GC case study or bid-leveling page; the preconstruction-services post pitches Service as capacity — [local audiences-and-personas.md](/home/user/quotr/geo-brain/00-quotr/audiences-and-personas.md)
+- Quotr has no GC page, GC case study or bid-leveling page; the preconstruction-services post pitches Service as capacity — [[Audiences and personas|local audiences-and-personas.md]]
 
 ### Inferences — owning pages (titles and slugs; "U" = urgent mode, "C" = considered mode)
 
