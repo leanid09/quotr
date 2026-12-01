@@ -43,7 +43,8 @@ for bp, fn in POSTS.items():
         if fm.get(k): add('alt-text', str(fm[k]), None, f'frontmatter.{k}')
     if fm.get('schemaJsonLd'):
         try:
-            for path, s in walk(json.loads(fm['schemaJsonLd'])):
+            raw_ld = re.sub(r'^\s*<script[^>]*>|</script>\s*$', '', fm['schemaJsonLd'].strip())
+            for path, s in walk(json.loads(raw_ld)):
                 for a, b in cs.sentences(s) if len(s) > 200 else [(0, len(s))]:
                     add('schema', s[a:b], None, 'schemaJsonLd.' + path)
         except Exception as e:

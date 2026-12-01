@@ -41,6 +41,8 @@ status: todo
 ---
 # BP-39. Quotr ai vs beam ai takeoff estimating comparison
 
+> [!check] Sentence audit 2026-12-01: [[BP-39 sentence audit]] (56 problems, 17 high).
+
 > [!abstract] In one line
 > Quotr's only Beam AI head-to-head. Perplexity cited it for a High-priority brand prompt (D-025), but the web search tool did not return it in 5 targeted searches. Its content, byline, dates and any Quotr price have never been read.
 

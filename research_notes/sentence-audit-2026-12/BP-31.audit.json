@@ -1,0 +1,4237 @@
+{
+ "post": "BP-31",
+ "results": [
+  {
+   "id": "BP-31-S001",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Title says Quotr.ai \"bakes material escalation into every bid\". No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Tariff-Aware Estimating: How to Price Material Escalation Into Every Bid"
+  },
+  {
+   "id": "BP-31-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S003",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Lists \"escalation\" as something Quotr.ai connects. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "See how Quotr.ai keeps takeoff, pricing, supplier quote comparison and proposals in one estimate."
+  },
+  {
+   "id": "BP-31-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S006",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Title says Quotr.ai \"bakes material escalation into every bid\". No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Tariff-Aware Estimating: How to Price Material Escalation Into Every Bid"
+  },
+  {
+   "id": "BP-31-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S011",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S013",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (steel, aluminum, copper); \"15% tariff on industrial and electrical grid equipment\"; \"15% tariff on HVAC systems and components\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"10% global tariff on imports of softwood lumber\". S401–S402 same as S013.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S014",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S016",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S022",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, bid management, supplier price comparison and proposals. /software/: \"Quote requests & side-by-side bid comparison in-app\"; proposals \"Auto-generated from your live estimate\". S420–S422 same as S022.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S026",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S027",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Reasonable list, but it omits what makes an escalation clause work: a baseline price per material and an objective adjustment method. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\" AGC recommends \"the ConsensusDocs 200.1\" (https://www.agc.org/tariffs). No reviewer or \"not legal advice\" line. S430–S433 same as S027.",
+   "fix": "A tariff escalation clause or proposal note should state the proposal date and quote validity, list the affected materials with a baseline price for each, name how prices will be adjusted (an agreed price index or documented supplier invoices), set notice deadlines, and say what is excluded. AGC points contractors to the ConsensusDocs 200.1 escalation amendment; have legal counsel review any clause."
+  },
+  {
+   "id": "BP-31-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S029",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S030",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S031",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S032",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S036",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S041",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Quantities, supplier pricing and proposals tied to one estimate match CLM-011 (in-review); \"escalation assumptions\" does not. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Quotr.ai keeps quantities, pricing, supplier quote comparison and the proposal in one estimate, so you can see which line items carry tariff-exposed materials instead of hunting across tools."
+  },
+  {
+   "id": "BP-31-S042",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Quantities, supplier pricing and proposals tied to one estimate match CLM-011 (in-review); \"escalation assumptions\" does not. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Quotr.ai keeps quantities, pricing, supplier quote comparison and the proposal in one estimate, so you can see which line items carry tariff-exposed materials instead of hunting across tools."
+  },
+  {
+   "id": "BP-31-S043",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Quantities, supplier pricing and proposals tied to one estimate match CLM-011 (in-review); \"escalation assumptions\" does not. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Quotr.ai keeps quantities, pricing, supplier quote comparison and the proposal in one estimate, so you can see which line items carry tariff-exposed materials instead of hunting across tools."
+  },
+  {
+   "id": "BP-31-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S045",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S050",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S057",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S058",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S059",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S060",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S061",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S062",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S068",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S070",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S072",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S076",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S082",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S084",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S086",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S094",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S097",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S099",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S100",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S111",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S118",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S122",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"domestic equivalents to imported materials can experience a shift in additional demand due to tariffs\", which can \"cause the price of domestic materials to fluctuate as well\". S380–S381 same.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S123",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"domestic equivalents to imported materials can experience a shift in additional demand due to tariffs\", which can \"cause the price of domestic materials to fluctuate as well\". S380–S381 same.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S124",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"domestic equivalents to imported materials can experience a shift in additional demand due to tariffs\", which can \"cause the price of domestic materials to fluctuate as well\". S380–S381 same.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S128",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S130",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/ — \"Steel products, such as structural steel, decking and studs, have already seen sustained cost pressure\". Also https://www.agc.org/tariffs — \"25% tariffs on derivatives made substantially of steel\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S131",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/ — \"Steel products, such as structural steel, decking and studs, have already seen sustained cost pressure\". Also https://www.agc.org/tariffs — \"25% tariffs on derivatives made substantially of steel\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S132",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/ — \"Steel products, such as structural steel, decking and studs, have already seen sustained cost pressure\". Also https://www.agc.org/tariffs — \"25% tariffs on derivatives made substantially of steel\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S133",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/ — \"Steel products, such as structural steel, decking and studs, have already seen sustained cost pressure\". Also https://www.agc.org/tariffs — \"25% tariffs on derivatives made substantially of steel\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S135",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" and \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; HVAC components at \"15%\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S136",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" and \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; HVAC components at \"15%\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S137",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" and \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; HVAC components at \"15%\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S138",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states — steel and aluminum duty raised \"to 50 percent\", effective June 4, 2025 (from 25%, itself raised from 10% for aluminum in March 2025).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S139",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states — steel and aluminum duty raised \"to 50 percent\", effective June 4, 2025 (from 25%, itself raised from 10% for aluminum in March 2025).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S141",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (incl. copper; copper 50% since Aug 1, 2025, Proclamation 10962) and \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S142",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (incl. copper; copper 50% since Aug 1, 2025, Proclamation 10962) and \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S143",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (incl. copper; copper 50% since Aug 1, 2025, Proclamation 10962) and \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S144",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S146",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S147",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S148",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\"; \"15% tariff on HVAC systems and components\". (15% is a combined-duty cap for Annex III products until Dec 31, 2027.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S149",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\"; \"15% tariff on HVAC systems and components\". (15% is a combined-duty cap for Annex III products until Dec 31, 2027.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S150",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\"; \"15% tariff on HVAC systems and components\". (15% is a combined-duty cap for Annex III products until Dec 31, 2027.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S151",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S152",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S154",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S155",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"The Proclamation imposes a 10% global tariff on imports of softwood lumber\" and 25% on \"kitchen cabinets and vanities\". https://www.agc.org/tariffs — \"Various derivatives of lumber and timber are set at a 25% tariff.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S156",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"The Proclamation imposes a 10% global tariff on imports of softwood lumber\" and 25% on \"kitchen cabinets and vanities\". https://www.agc.org/tariffs — \"Various derivatives of lumber and timber are set at a 25% tariff.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S157",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"The Proclamation imposes a 10% global tariff on imports of softwood lumber\" and 25% on \"kitchen cabinets and vanities\". https://www.agc.org/tariffs — \"Various derivatives of lumber and timber are set at a 25% tariff.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S159",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S161",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Same as S001. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "## How to build material escalation into every bid (and where Quotr.ai helps)"
+  },
+  {
+   "id": "BP-31-S162",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Presents escalation as part of the Quotr workflow. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Quotr.ai keeps takeoff, pricing and proposals in one workspace, which makes it easier to add escalation to the right line items instead of a last-minute spreadsheet adjustment."
+  },
+  {
+   "id": "BP-31-S163",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Presents escalation as part of the Quotr workflow. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Quotr.ai keeps takeoff, pricing and proposals in one workspace, which makes it easier to add escalation to the right line items instead of a last-minute spreadsheet adjustment."
+  },
+  {
+   "id": "BP-31-S164",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S167",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S168",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S169",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S170",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S171",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Upload and AI review of PDF/image plans matches CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\" No live page describes drawing-revision tracking that ensures \"the current plan set\".",
+   "fix": "Quotr.ai lets teams upload PDF or image plan sets, and its AI counts symbols, measures lengths and calculates areas across every sheet."
+  },
+  {
+   "id": "BP-31-S172",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Upload and AI review of PDF/image plans matches CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\" No live page describes drawing-revision tracking that ensures \"the current plan set\".",
+   "fix": "Quotr.ai lets teams upload PDF or image plan sets, and its AI counts symbols, measures lengths and calculates areas across every sheet."
+  },
+  {
+   "id": "BP-31-S173",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Upload and AI review of PDF/image plans matches CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\" No live page describes drawing-revision tracking that ensures \"the current plan set\".",
+   "fix": "Quotr.ai lets teams upload PDF or image plan sets, and its AI counts symbols, measures lengths and calculates areas across every sheet."
+  },
+  {
+   "id": "BP-31-S174",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S175",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S176",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S178",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S179",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S180",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S181",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S184",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Organizing by assembly is supported (/software/ FAQ: \"outputs structured quantities — by assembly and location\"). Flagging tariff-exposed materials is not on any live page. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "After quantities are extracted, Quotr.ai organizes them by assembly and location, so estimators can mark the steel, aluminum, copper, lumber and imported items that carry tariff exposure."
+  },
+  {
+   "id": "BP-31-S185",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Organizing by assembly is supported (/software/ FAQ: \"outputs structured quantities — by assembly and location\"). Flagging tariff-exposed materials is not on any live page. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "After quantities are extracted, Quotr.ai organizes them by assembly and location, so estimators can mark the steel, aluminum, copper, lumber and imported items that carry tariff exposure."
+  },
+  {
+   "id": "BP-31-S186",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Organizing by assembly is supported (/software/ FAQ: \"outputs structured quantities — by assembly and location\"). Flagging tariff-exposed materials is not on any live page. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "After quantities are extracted, Quotr.ai organizes them by assembly and location, so estimators can mark the steel, aluminum, copper, lumber and imported items that carry tariff exposure."
+  },
+  {
+   "id": "BP-31-S187",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Organizing by assembly is supported (/software/ FAQ: \"outputs structured quantities — by assembly and location\"). Flagging tariff-exposed materials is not on any live page. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "After quantities are extracted, Quotr.ai organizes them by assembly and location, so estimators can mark the steel, aluminum, copper, lumber and imported items that carry tariff exposure."
+  },
+  {
+   "id": "BP-31-S188",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Organizing by assembly is supported (/software/ FAQ: \"outputs structured quantities — by assembly and location\"). Flagging tariff-exposed materials is not on any live page. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "After quantities are extracted, Quotr.ai organizes them by assembly and location, so estimators can mark the steel, aluminum, copper, lumber and imported items that carry tariff exposure."
+  },
+  {
+   "id": "BP-31-S189",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S190",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S191",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S192",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S193",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S194",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S195",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S196",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S197",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S198",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S200",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S201",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S202",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S203",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S204",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S205",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S206",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S207",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S208",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S209",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S210",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S211",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S212",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S213",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S214",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Implies Quotr has a feature that ties escalation assumptions to scopes. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature. Line items do link to markups (\"Line items tied to markups\").",
+   "fix": "Because Quotr.ai line items stay tied to the drawing markups, estimators can price escalation on the specific scopes that need it instead of burying it in one contingency line."
+  },
+  {
+   "id": "BP-31-S215",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Implies Quotr has a feature that ties escalation assumptions to scopes. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature. Line items do link to markups (\"Line items tied to markups\").",
+   "fix": "Because Quotr.ai line items stay tied to the drawing markups, estimators can price escalation on the specific scopes that need it instead of burying it in one contingency line."
+  },
+  {
+   "id": "BP-31-S216",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Implies Quotr has a feature that ties escalation assumptions to scopes. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature. Line items do link to markups (\"Line items tied to markups\").",
+   "fix": "Because Quotr.ai line items stay tied to the drawing markups, estimators can price escalation on the specific scopes that need it instead of burying it in one contingency line."
+  },
+  {
+   "id": "BP-31-S217",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S218",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S219",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S220",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Requesting and comparing supplier quotes is supported: /software/ \"Quote requests & side-by-side bid comparison in-app\" (CLM-011, in-review). An \"AI bid-comparison parser\" appears on no live page, and no page shows tariff-inclusion, validity or lead-time fields.",
+   "fix": "Quotr.ai lets contractors send quote requests to suppliers and compare bids side by side, so the estimator can check which quotes include tariffs, how long each is valid and when each supplier can deliver."
+  },
+  {
+   "id": "BP-31-S221",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Requesting and comparing supplier quotes is supported: /software/ \"Quote requests & side-by-side bid comparison in-app\" (CLM-011, in-review). An \"AI bid-comparison parser\" appears on no live page, and no page shows tariff-inclusion, validity or lead-time fields.",
+   "fix": "Quotr.ai lets contractors send quote requests to suppliers and compare bids side by side, so the estimator can check which quotes include tariffs, how long each is valid and when each supplier can deliver."
+  },
+  {
+   "id": "BP-31-S222",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Requesting and comparing supplier quotes is supported: /software/ \"Quote requests & side-by-side bid comparison in-app\" (CLM-011, in-review). An \"AI bid-comparison parser\" appears on no live page, and no page shows tariff-inclusion, validity or lead-time fields.",
+   "fix": "Quotr.ai lets contractors send quote requests to suppliers and compare bids side by side, so the estimator can check which quotes include tariffs, how long each is valid and when each supplier can deliver."
+  },
+  {
+   "id": "BP-31-S223",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Requesting and comparing supplier quotes is supported: /software/ \"Quote requests & side-by-side bid comparison in-app\" (CLM-011, in-review). An \"AI bid-comparison parser\" appears on no live page, and no page shows tariff-inclusion, validity or lead-time fields.",
+   "fix": "Quotr.ai lets contractors send quote requests to suppliers and compare bids side by side, so the estimator can check which quotes include tariffs, how long each is valid and when each supplier can deliver."
+  },
+  {
+   "id": "BP-31-S224",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Requesting and comparing supplier quotes is supported: /software/ \"Quote requests & side-by-side bid comparison in-app\" (CLM-011, in-review). An \"AI bid-comparison parser\" appears on no live page, and no page shows tariff-inclusion, validity or lead-time fields.",
+   "fix": "Quotr.ai lets contractors send quote requests to suppliers and compare bids side by side, so the estimator can check which quotes include tariffs, how long each is valid and when each supplier can deliver."
+  },
+  {
+   "id": "BP-31-S225",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S226",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S227",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S228",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S229",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S230",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S231",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S232",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S233",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S234",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S235",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S236",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S237",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S238",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S239",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Claims Quotr connects pricing to buyout timing, price holds and long-lead status. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Before you submit, note for each tariff-exposed item when it will be bought, how long the quote is valid, whether the supplier holds price, and whether the proposal needs escalation language or an early-buy recommendation."
+  },
+  {
+   "id": "BP-31-S240",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Claims Quotr connects pricing to buyout timing, price holds and long-lead status. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Before you submit, note for each tariff-exposed item when it will be bought, how long the quote is valid, whether the supplier holds price, and whether the proposal needs escalation language or an early-buy recommendation."
+  },
+  {
+   "id": "BP-31-S241",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Claims Quotr connects pricing to buyout timing, price holds and long-lead status. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Before you submit, note for each tariff-exposed item when it will be bought, how long the quote is valid, whether the supplier holds price, and whether the proposal needs escalation language or an early-buy recommendation."
+  },
+  {
+   "id": "BP-31-S242",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Claims Quotr connects pricing to buyout timing, price holds and long-lead status. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Before you submit, note for each tariff-exposed item when it will be bought, how long the quote is valid, whether the supplier holds price, and whether the proposal needs escalation language or an early-buy recommendation."
+  },
+  {
+   "id": "BP-31-S243",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Claims Quotr connects pricing to buyout timing, price holds and long-lead status. No live Quotr page (/software/, /pricing/, homepage, saved 2026-12-01) mentions escalation, tariff flags, quote validity, lead times or buyout timing. https://quotr.ai/software/ (saved 2026-12-01) lists AI takeoff, AI Agent, \"Your cost database or zip-level averages\", \"Client-ready proposals\", \"RFQs and bid comparison when you need them\". CLM-011 covers no escalation feature.",
+   "fix": "Before you submit, note for each tariff-exposed item when it will be bought, how long the quote is valid, whether the supplier holds price, and whether the proposal needs escalation language or an early-buy recommendation."
+  },
+  {
+   "id": "BP-31-S244",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S245",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S246",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S247",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S248",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S249",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S250",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S251",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S252",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S253",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S254",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Supported in part: /software/ proposals are \"Auto-generated from your live estimate\" with \"Your scope, exclusions & pricing\". In context \"they\" means escalation allowances, pass-through clauses and price holds; no live page shows these carried into the proposal.",
+   "fix": "Quotr.ai generates the proposal from your live estimate, with your scope, exclusions and pricing, so escalation notes you add as exclusions or allowances stay in step with the numbers."
+  },
+  {
+   "id": "BP-31-S255",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Supported in part: /software/ proposals are \"Auto-generated from your live estimate\" with \"Your scope, exclusions & pricing\". In context \"they\" means escalation allowances, pass-through clauses and price holds; no live page shows these carried into the proposal.",
+   "fix": "Quotr.ai generates the proposal from your live estimate, with your scope, exclusions and pricing, so escalation notes you add as exclusions or allowances stay in step with the numbers."
+  },
+  {
+   "id": "BP-31-S256",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Supported in part: /software/ proposals are \"Auto-generated from your live estimate\" with \"Your scope, exclusions & pricing\". In context \"they\" means escalation allowances, pass-through clauses and price holds; no live page shows these carried into the proposal.",
+   "fix": "Quotr.ai generates the proposal from your live estimate, with your scope, exclusions and pricing, so escalation notes you add as exclusions or allowances stay in step with the numbers."
+  },
+  {
+   "id": "BP-31-S257",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Supported in part: /software/ proposals are \"Auto-generated from your live estimate\" with \"Your scope, exclusions & pricing\". In context \"they\" means escalation allowances, pass-through clauses and price holds; no live page shows these carried into the proposal.",
+   "fix": "Quotr.ai generates the proposal from your live estimate, with your scope, exclusions and pricing, so escalation notes you add as exclusions or allowances stay in step with the numbers."
+  },
+  {
+   "id": "BP-31-S258",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S259",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S260",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S261",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S262",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S263",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S264",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S265",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S266",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review). /software/: \"Quantities & pricing stay in sync\"; \"One workspace — costs stay synced everywhere\"; \"Layer in your own pricing and supplier costs\"; \"Line items tied to markups\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S267",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review). /software/: \"Quantities & pricing stay in sync\"; \"One workspace — costs stay synced everywhere\"; \"Layer in your own pricing and supplier costs\"; \"Line items tied to markups\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S268",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review). /software/: \"Quantities & pricing stay in sync\"; \"One workspace — costs stay synced everywhere\"; \"Layer in your own pricing and supplier costs\"; \"Line items tied to markups\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S269",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review). /software/: \"Quantities & pricing stay in sync\"; \"One workspace — costs stay synced everywhere\"; \"Layer in your own pricing and supplier costs\"; \"Line items tied to markups\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S270",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S271",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S272",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S273",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S274",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S275",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S276",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S277",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S278",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S279",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Arithmetic is correct and the post says \"(Figures illustrative.)\". But 5–7% for steel, aluminum and copper is far below actual moves: https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other — \"Prices jumped year-over-year by 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes.\"",
+   "fix": "Keep the row, and add under the table: \"These percentages are for illustration only. In the year to October 2026, producer prices rose 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes (AGC, BLS data). Use current supplier quotes, not these numbers.\""
+  },
+  {
+   "id": "BP-31-S280",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Arithmetic is correct and the post says \"(Figures illustrative.)\". But 5–7% for steel, aluminum and copper is far below actual moves: https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other — \"Prices jumped year-over-year by 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes.\"",
+   "fix": "Keep the row, and add under the table: \"These percentages are for illustration only. In the year to October 2026, producer prices rose 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes (AGC, BLS data). Use current supplier quotes, not these numbers.\""
+  },
+  {
+   "id": "BP-31-S281",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Arithmetic is correct and the post says \"(Figures illustrative.)\". But 5–7% for steel, aluminum and copper is far below actual moves: https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other — \"Prices jumped year-over-year by 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes.\"",
+   "fix": "Keep the row, and add under the table: \"These percentages are for illustration only. In the year to October 2026, producer prices rose 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes (AGC, BLS data). Use current supplier quotes, not these numbers.\""
+  },
+  {
+   "id": "BP-31-S282",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S283",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S284",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S285",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S286",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S287",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative; arithmetic checked: base 510,500, adjusted 544,410, impact 33,910 (each row = base × (1+rate)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S288",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S289",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S290",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S291",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S292",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S293",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S294",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S295",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S296",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S297",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S298",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S299",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S300",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S301",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S302",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S303",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S304",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S305",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S306",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S307",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S308",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S309",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S310",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S311",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S312",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S313",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S314",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sample says prices \"may require price adjustment\" but gives no baseline prices, adjustment method or notice step, so owners may read it as an open reopener. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\"",
+   "fix": "> \"Pricing is based on supplier quotes dated [date] and tariff rates in effect on the proposal date. If the cost of steel, aluminum, copper, electrical equipment, mechanical equipment or imported materials changes before purchase, the contract price will be adjusted by the documented difference from the baseline prices listed in Schedule A, with written notice and supplier invoices.\""
+  },
+  {
+   "id": "BP-31-S315",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S316",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S317",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S318",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S319",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S320",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S321",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S322",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S323",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S324",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S325",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S326",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S327",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S328",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S329",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S330",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S331",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S332",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S333",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S334",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S335",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S336",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S337",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S338",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S339",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S340",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S341",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S342",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S343",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S344",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S345",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S346",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S347",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S348",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S349",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S350",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S351",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S352",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S353",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S354",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "low",
+   "evidence": "Link target slug \"…underwriting-grade-estimates-72-hours\" states a 72-hour turnaround. Turnaround is to-confirm (CLM-049): \"as fast as 24 hours\" vs 3–4 business days; rubric: \"72 hours\" = blocked.",
+   "fix": "Desk](https://quotr.ai/blog/quotr-developer-desk-underwriting-grade-estimates-72-hours/) — keep the link only after that post drops the 72-hour claim (or link https://quotr.ai/service/ instead)."
+  },
+  {
+   "id": "BP-31-S355",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S356",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S357",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S358",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S359",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S360",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S361",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S362",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S363",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S364",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S365",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S366",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S367",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S368",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S369",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S370",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S371",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S372",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S373",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S374",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S375",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S376",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S377",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S378",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S379",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S380",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"domestic equivalents to imported materials can experience a shift in additional demand due to tariffs\", which can \"cause the price of domestic materials to fluctuate as well\". S380–S381 same.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S381",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"domestic equivalents to imported materials can experience a shift in additional demand due to tariffs\", which can \"cause the price of domestic materials to fluctuate as well\". S380–S381 same.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S382",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S383",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S384",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S385",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S386",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S387",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S388",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S389",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S390",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S391",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S392",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S393",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S394",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S395",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S396",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S397",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S398",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S399",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S400",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S401",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (steel, aluminum, copper); \"15% tariff on industrial and electrical grid equipment\"; \"15% tariff on HVAC systems and components\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"10% global tariff on imports of softwood lumber\". S401–S402 same as S013.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S402",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (steel, aluminum, copper); \"15% tariff on industrial and electrical grid equipment\"; \"15% tariff on HVAC systems and components\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"10% global tariff on imports of softwood lumber\". S401–S402 same as S013.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S403",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S404",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S405",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S406",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S407",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S408",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; \"15% tariff on industrial and electrical grid equipment\". https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — 25% on \"kitchen cabinets and vanities\". Steel conduit is a steel article at 50% (round-3 check).",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S409",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S410",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S411",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S412",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S413",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S414",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S415",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S416",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S417",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S418",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S419",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S420",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, bid management, supplier price comparison and proposals. /software/: \"Quote requests & side-by-side bid comparison in-app\"; proposals \"Auto-generated from your live estimate\". S420–S422 same as S022.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S421",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, bid management, supplier price comparison and proposals. /software/: \"Quote requests & side-by-side bid comparison in-app\"; proposals \"Auto-generated from your live estimate\". S420–S422 same as S022.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S422",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, bid management, supplier price comparison and proposals. /software/: \"Quote requests & side-by-side bid comparison in-app\"; proposals \"Auto-generated from your live estimate\". S420–S422 same as S022.",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S423",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S424",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S425",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S426",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S427",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S428",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S429",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S430",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Reasonable list, but it omits what makes an escalation clause work: a baseline price per material and an objective adjustment method. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\" AGC recommends \"the ConsensusDocs 200.1\" (https://www.agc.org/tariffs). No reviewer or \"not legal advice\" line. S430–S433 same as S027.",
+   "fix": "A tariff escalation clause or proposal note should state the proposal date and quote validity, list the affected materials with a baseline price for each, name how prices will be adjusted (an agreed price index or documented supplier invoices), set notice deadlines, and say what is excluded. AGC points contractors to the ConsensusDocs 200.1 escalation amendment; have legal counsel review any clause."
+  },
+  {
+   "id": "BP-31-S431",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Reasonable list, but it omits what makes an escalation clause work: a baseline price per material and an objective adjustment method. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\" AGC recommends \"the ConsensusDocs 200.1\" (https://www.agc.org/tariffs). No reviewer or \"not legal advice\" line. S430–S433 same as S027.",
+   "fix": "A tariff escalation clause or proposal note should state the proposal date and quote validity, list the affected materials with a baseline price for each, name how prices will be adjusted (an agreed price index or documented supplier invoices), set notice deadlines, and say what is excluded. AGC points contractors to the ConsensusDocs 200.1 escalation amendment; have legal counsel review any clause."
+  },
+  {
+   "id": "BP-31-S432",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Reasonable list, but it omits what makes an escalation clause work: a baseline price per material and an objective adjustment method. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\" AGC recommends \"the ConsensusDocs 200.1\" (https://www.agc.org/tariffs). No reviewer or \"not legal advice\" line. S430–S433 same as S027.",
+   "fix": "A tariff escalation clause or proposal note should state the proposal date and quote validity, list the affected materials with a baseline price for each, name how prices will be adjusted (an agreed price index or documented supplier invoices), set notice deadlines, and say what is excluded. AGC points contractors to the ConsensusDocs 200.1 escalation amendment; have legal counsel review any clause."
+  },
+  {
+   "id": "BP-31-S433",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Reasonable list, but it omits what makes an escalation clause work: a baseline price per material and an objective adjustment method. https://www.consensusdocs.org/price-escalation-clause/ — \"A material price escalation clause adjusts the contract price based on a particular metric, usually an objective index.\" AGC recommends \"the ConsensusDocs 200.1\" (https://www.agc.org/tariffs). No reviewer or \"not legal advice\" line. S430–S433 same as S027.",
+   "fix": "A tariff escalation clause or proposal note should state the proposal date and quote validity, list the affected materials with a baseline price for each, name how prices will be adjusted (an agreed price index or documented supplier invoices), set notice deadlines, and say what is excluded. AGC points contractors to the ConsensusDocs 200.1 escalation amendment; have legal counsel review any clause."
+  },
+  {
+   "id": "BP-31-S434",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S435",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S436",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S437",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S438",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S439",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S440",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S441",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S442",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S443",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S444",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S445",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S446",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S447",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S448",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S449",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S450",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S451",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S452",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S453",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S454",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S455",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S456",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S457",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S458",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-31-S459",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044",
+    "CLM-001"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): headquarters is San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI-powered construction estimating, takeoff and procurement platform built by FLOZ Inc."
+  },
+  {
+   "id": "BP-31-S460",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044",
+    "CLM-001"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): headquarters is San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI-powered construction estimating, takeoff and procurement platform built by FLOZ Inc."
+  }
+ ]
+}

@@ -1,0 +1,5259 @@
+{
+ "post": "BP-36",
+ "results": [
+  {
+   "id": "BP-36-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Title/description/alt text; no factual claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Title/description/alt text; no factual claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Title/description/alt text; no factual claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Title/description/alt text; no factual claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQPage JSON-LD in a valid <script type=\"application/ld+json\"> wrapper (checker flags it only because of the wrapper). Answers repeat body FAQ S535–S554; 100×10×2 = 2,000 SF checked. Google stopped FAQ rich results in May 2026 (CLM-041).",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S014",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S016",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (how-to-do-a-construction-takeoff-from-a-pdf-blueprint…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S036",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (how-to-bid-commercial-construction-projects-as-a-subcontractor…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S050",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (ai-that-reads-construction-drawings-chat-with-your-blueprints…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S066",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S077",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S091",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "A typical one-hour steel stud partition has ONE layer of 5/8\" Type X each side; two layers each side is the usual two-hour build. https://www.nationalgypsum.com/design-resource-center/fire-sound-assemblies/v438-u465 — 1-hour steel stud wall: Side 1 \"1 layer of 5/8\" Fire-Shield Gypsum Board\", Side 2 \"1 layer of 5/8\" Fire-Shield Gypsum Board\". Calling a two-layer-per-side wall \"one-hour\" teaches readers to over-quantify 1-hr walls (double board, screws, finishing).",
+   "fix": "A 100-foot standard partition is not the same as a 100-foot two-hour rated wall with two layers of board on each side."
+  },
+  {
+   "id": "BP-36-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Generic label; no layer count stated here.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S101",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S111",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example takeoff row; no assembly claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S119",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced ranking (\"one of the most common ... errors\"); searched for an estimating-error survey ranking wall height, none found.",
+   "fix": "Wall height is easy to get wrong, and it changes almost every quantity in the wall."
+  },
+  {
+   "id": "BP-36-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S124",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S128",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "100×9 = 900 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S131",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "100×14 = 1,400 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S134",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S135",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S136",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S137",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S138",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S139",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S141",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S143",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Formula correct (length × height × sides × layers).",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S144",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S146",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S147",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S148",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S150",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "250×10×2 = 5,000 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S151",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same issue as S155: example labelled one-hour but uses 2 layers each side. https://www.nationalgypsum.com/design-resource-center/fire-sound-assemblies/v438-u465 — 1-hour steel stud wall: Side 1 \"1 layer of 5/8\" Fire-Shield Gypsum Board\", Side 2 \"1 layer of 5/8\" Fire-Shield Gypsum Board\".",
+   "fix": "Example 2: Two-hour rated partition (two layers of 5/8-inch Type X each side, per the wall type schedule)"
+  },
+  {
+   "id": "BP-36-S152",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S154",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S155",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "A typical one-hour steel stud partition has ONE layer of 5/8\" Type X each side; two layers each side is the usual two-hour build. https://www.nationalgypsum.com/design-resource-center/fire-sound-assemblies/v438-u465 — 1-hour steel stud wall: Side 1 \"1 layer of 5/8\" Fire-Shield Gypsum Board\", Side 2 \"1 layer of 5/8\" Fire-Shield Gypsum Board\". Calling a two-layer-per-side wall \"one-hour\" teaches readers to over-quantify 1-hr walls (double board, screws, finishing). Arithmetic in S157 (250×12×2×2 = 12,000) is correct.",
+   "fix": "- Layers: 2 each side (as specified for this two-hour wall type; many one-hour steel stud walls use one layer of 5/8-inch Type X each side)"
+  },
+  {
+   "id": "BP-36-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S157",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "250×12×2×2 = 12,000 SF checked (the layer count is the S155 issue).",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S159",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S160",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S161",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S162",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S163",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S164",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.buildsite.com/pdf/usg/Sheetrock-Brand-Firecode-X-Panels-Type-X-Submittal-Sheet-2169764.pdf — USG Firecode X submittal: \"Lengths 8-16 ft. (2438-4877 mm)\", \"Width 4 ft. (1219 mm), 54 in.\". Area arithmetic (4×L) checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S165",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.buildsite.com/pdf/usg/Sheetrock-Brand-Firecode-X-Panels-Type-X-Submittal-Sheet-2169764.pdf — USG Firecode X submittal: \"Lengths 8-16 ft. (2438-4877 mm)\", \"Width 4 ft. (1219 mm), 54 in.\". Area arithmetic (4×L) checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S166",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.buildsite.com/pdf/usg/Sheetrock-Brand-Firecode-X-Panels-Type-X-Submittal-Sheet-2169764.pdf — USG Firecode X submittal: \"Lengths 8-16 ft. (2438-4877 mm)\", \"Width 4 ft. (1219 mm), 54 in.\". Area arithmetic (4×L) checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S167",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.buildsite.com/pdf/usg/Sheetrock-Brand-Firecode-X-Panels-Type-X-Submittal-Sheet-2169764.pdf — USG Firecode X submittal: \"Lengths 8-16 ft. (2438-4877 mm)\", \"Width 4 ft. (1219 mm), 54 in.\". Area arithmetic (4×L) checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S168",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.buildsite.com/pdf/usg/Sheetrock-Brand-Firecode-X-Panels-Type-X-Submittal-Sheet-2169764.pdf — USG Firecode X submittal: \"Lengths 8-16 ft. (2438-4877 mm)\", \"Width 4 ft. (1219 mm), 54 in.\". Area arithmetic (4×L) checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S169",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S170",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Formula correct.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S171",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S172",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S173",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S174",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S175",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S176",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "5,000÷48 = 104.17 → 104.2 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S177",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced 10% drywall waste factor presented as the step to apply. No standards body (GA, ASTM C840) publishes an estimating waste factor; it should be labelled an example assumption from job history.",
+   "fix": "Add a waste allowance from your own job history (this example uses 10%):"
+  },
+  {
+   "id": "BP-36-S178",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "104.2×1.10 = 114.62 → 114.6 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S180",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Rounded up from 114.6; checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S181",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S184",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S185",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S186",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S187",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S188",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S189",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S190",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S191",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S192",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S193",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S194",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S195",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "3×7 = 21 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S196",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S197",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "21×2 = 42 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S198",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S200",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S201",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S202",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S203",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S204",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S205",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S206",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S207",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S208",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S209",
+   "class": "external-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General, reasonable statement; no number.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S210",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S211",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S212",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Standard layout rule (length ÷ spacing + 1) is correct.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S213",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S214",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S215",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "100×12 = 1,200 in checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S216",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S217",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S218",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "1,200÷16 = 75 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S219",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S220",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "75+1 = 76 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S221",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S222",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S223",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S224",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S225",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S226",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S227",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S228",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S229",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S230",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S231",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S232",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S233",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S234",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Matches S220.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S235",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S236",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S237",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced 5% stud waste/extras allowance. Arithmetic is consistent: (76+12+8)×1.05 = 100.8 → 101.",
+   "fix": "| Waste and extras | Allowance from your job history (5% used here) |"
+  },
+  {
+   "id": "BP-36-S238",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "(76+12+8) = 96 × 1.05 = 100.8 → 101 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S239",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S240",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S241",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S242",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Correct for top + bottom track.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S243",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S244",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S245",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S246",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S247",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "100+100 = 200 LF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S248",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Conditional (\"If track comes in 10-foot pieces\"); 10 ft is a common stock length. No claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S249",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "200÷10 = 20 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S250",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S251",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S252",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S253",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S254",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S255",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S256",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S257",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S258",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S259",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S260",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S261",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S262",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S263",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S264",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced ranking (\"one of the most common sources of missed cost\"); no survey found.",
+   "fix": "Openings are a frequent source of missed cost in drywall and framing estimates."
+  },
+  {
+   "id": "BP-36-S265",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S266",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S267",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S268",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S269",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S270",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S271",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S272",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S273",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S274",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S275",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S276",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S277",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S278",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S279",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S280",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S281",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S282",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S283",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S284",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S285",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S286",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S287",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S288",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S289",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S290",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S291",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S292",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S293",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S294",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S295",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S296",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S297",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S298",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S299",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S300",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S301",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S302",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S303",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S304",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S305",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S306",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S307",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S308",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S309",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S310",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S311",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S312",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S313",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S314",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S315",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S316",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S317",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S318",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://nationalgypsum.com/ngconnects/blog/building-knowledge/level-4-vs-level-5-drywall-finish-differences — \"The Level 5 finish incurs higher costs due to the additional skim coat and increased labor.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S319",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S320",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S321",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S322",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S323",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S324",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S325",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S326",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S327",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S328",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S329",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S330",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S331",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S332",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S333",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S334",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S335",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S336",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S337",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S338",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S339",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S340",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S341",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S342",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S343",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S344",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S345",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S346",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S347",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S348",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S349",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S350",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S351",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S352",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S353",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S354",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S355",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S356",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S357",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S358",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S359",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S360",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S361",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S362",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (how-to-price-a-construction-job…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S363",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S364",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S365",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S366",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S367",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S368",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S369",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S370",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S371",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S372",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S373",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S374",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S375",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S376",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S377",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S378",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S379",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S380",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S381",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S382",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S383",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S384",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S385",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S386",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S387",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S388",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S389",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S390",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S391",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S392",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S393",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S394",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S395",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S396",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S397",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S398",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S399",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S400",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S401",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S402",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S403",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S404",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S405",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S406",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S407",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (AI construction estimating post), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S408",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S409",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S410",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S411",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S412",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S413",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S414",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example assumption; 3-5/8\" studs at 16\" o.c. is a common interior partition layout. No standards claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S415",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S416",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S177: 10% drywall waste is an unsourced assumption.",
+   "fix": "- Drywall waste allowance from your own job history (10% used here)"
+  },
+  {
+   "id": "BP-36-S417",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S418",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "500×10×2 = 10,000 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S419",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S420",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "10,000÷48 = 208.33 → 208.3 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S421",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S422",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "208.3×1.10 = 229.13 → 229.1 checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S423",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S424",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Rounded up from 229.1; checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S425",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S426",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "500×12 = 6,000 in checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S427",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "6,000÷16 = 375 checked (end stud added in S428).",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S428",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S429",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S430",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Range 400–430 implies 24–54 extra studs over the 376 base (375 + end stud) with no door, corner or waste count given, so the reader cannot reproduce it.",
+   "fix": "Estimated stud count: 376 base studs (375 + 1 end stud), plus jamb, corner, intersection and waste studs counted from the actual layout and door schedule."
+  },
+  {
+   "id": "BP-36-S431",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S432",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "500×2 = 1,000 LF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S433",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S434",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S435",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Range 1,050–1,150 LF (+5–15%) has no stated opening count or detail basis; not reproducible.",
+   "fix": "Estimated track: 1,000 LF of top and bottom track, plus header, sill, deflection and waste track counted from the details and door schedule."
+  },
+  {
+   "id": "BP-36-S436",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S437",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S438",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S439",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S440",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S441",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General description of AI-assisted estimating; no Quotr-specific or numeric claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S442",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet. AI counts symbols, measures lengths, and calculates areas across the full set.\" Includes \"an AI Agent that answers questions about the drawings\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S443",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "AI Agent is described for \"symbol counts, room dimensions, and spec answers\" (/software/); totalling linear feet by partition type is not stated, and AI wall detection is a Plus feature (\"AI area/symbol/wall detection tools\").",
+   "fix": "- “Where are the P1 partitions on Level 2?” [confirm with Quotr that the AI Agent can total linear feet by wall type]"
+  },
+  {
+   "id": "BP-36-S444",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI Agent answers questions about the drawings. https://quotr.ai/software/ (saved 2026-12-01) — AI Agent: \"Ask about symbol counts, room dimensions, openings — anything on the drawing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S445",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI Agent answers questions about the drawings. https://quotr.ai/software/ (saved 2026-12-01) — AI Agent: \"Ask about symbol counts, room dimensions, openings — anything on the drawing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S446",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI Agent answers questions about the drawings. https://quotr.ai/software/ (saved 2026-12-01) — AI Agent: \"Ask about symbol counts, room dimensions, openings — anything on the drawing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S447",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI Agent answers questions about the drawings. https://quotr.ai/software/ (saved 2026-12-01) — AI Agent: \"Ask about symbol counts, room dimensions, openings — anything on the drawing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S448",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Comparing drawing sets/addenda is not on /software/ (snapshot 2026-12-01) or in the registry; \"Revision / addendum updates\" appears only on /service/ (done-for-you). Same verdict as BP-20-S070, BP-26-S103.",
+   "fix": "delete (or add back once Quotr confirms how the AI Agent handles revisions)"
+  },
+  {
+   "id": "BP-36-S449",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI Agent answers questions about the drawings. https://quotr.ai/software/ (saved 2026-12-01) — AI Agent: \"Ask about symbol counts, room dimensions, openings — anything on the drawing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S450",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S451",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S452",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (buyer’s guide), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S453",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (best AI estimating software 2026), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S454",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (ai-construction-estimating-software-that-turns-plans-into-prices-in-minutes), but the sentence carries no hyperlink in the source. Add the link. \"In minutes\" echoes /software/ (\"detect quantities in minutes\"); title only, not a measured claim here (as BP-18-S292).",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S455",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (how-quotr-ai-turns-a-pdf-blueprint-into-a-priced-estimate…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S456",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S457",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/llms.txt (saved 2026-12-01) — \"built for subcontractors, general contractors, and developers\". \"Not clean textbook examples\" is framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S458",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Lead-in text; no claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S459",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Quotr.ai supports both commercial and residential plans, including commercial buildings\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S460",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — Plus plan: \"AI area/symbol/wall detection tools\" (Plus only; Lite has \"AI symbol detection\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S461",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet. AI counts symbols, measures lengths, and calculates areas across the full set.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S462",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review); /software/: \"Chat in plain language\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S463",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S448: revision comparison is not on /software/ or in the registry; only /service/ lists \"Revision / addendum updates\".",
+   "fix": "delete (or: Re-run takeoff on revised sheets [confirm with Quotr how revisions are handled])"
+  },
+  {
+   "id": "BP-36-S464",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"outputs structured quantities — by assembly and location\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S465",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"measures areas directly from your plans — no manual tracing required\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S466",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review); /software/: \"detect quantities in minutes\". No speed multiple stated.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S467",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-012"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): bid management and supplier price comparison; CLM-012 (in-review): procurement optional.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S468",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (quotr-ai-vs-excel…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S469",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S470",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S471",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S472",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S473",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S474",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S475",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S476",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S477",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S478",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S479",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S480",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S481",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S482",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S483",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S484",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S485",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S486",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S487",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S488",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S489",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S490",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S491",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S492",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S493",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S494",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S495",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S496",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S497",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S498",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S499",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S500",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S501",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S502",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S503",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S504",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S505",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S506",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S507",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S508",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S509",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S510",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S511",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S512",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S513",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S514",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S515",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S516",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S517",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S518",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S519",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S520",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S521",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S522",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S523",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S524",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S525",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S526",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S527",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S528",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S529",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S530",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S531",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S532",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Cross-reference to a Quotr post that exists in the blog repo (12-construction-estimating-mistakes-to-avoid…), but the sentence carries no hyperlink in the source. Add the link.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S533",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S534",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S535",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S536",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "100×10×2 = 2,000 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S537",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S538",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S212.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S539",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S540",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S541",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S542",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S543",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S544",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S545",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; same as schema S005 FAQ.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S546",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S547",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S548",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S549",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S550",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S551",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S552",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S553",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General statement about AI tools (\"can help\"), not a Quotr claim; same text in schema S005.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S554",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S555",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S556",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S557",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S558",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S559",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S560",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet. AI counts symbols, measures lengths, and calculates areas across the full set.\" Agent answers drawing questions; \"move faster\" is not quantified.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S561",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S562",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S563",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S534: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S564",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S535: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S565",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same example with units spelled out (100 LF x 10 FT x 2 sides = 2,000 SF). Same as S536: 100×10×2 = 2,000 SF checked.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S566",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S537: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S567",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema joins S538 and S539 (S539 is n/a advice). Same as S538: Same as S212.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S568",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S540: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S569",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema expands \"It depends\" to \"on company estimating standards and project conditions\"; reasonable advice. Same as S541: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S570",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S542: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S571",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S544: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S572",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S545: Advice; same as schema S005 FAQ.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S573",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S546: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S574",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S547: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S575",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S548: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S576",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S549: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S577",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S550: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S578",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S551: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S579",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S552: Heading, list marker or table header.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S580",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S553: General statement about AI tools (\"can help\"), not a Quotr claim; same text in schema S005.",
+   "fix": ""
+  },
+  {
+   "id": "BP-36-S581",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S554: How-to step or reasonable trade advice; no checkable number, standard or Quotr claim.",
+   "fix": ""
+  }
+ ]
+}

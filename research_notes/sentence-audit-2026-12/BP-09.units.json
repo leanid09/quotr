@@ -770,6 +770,132 @@
    "line": 184,
    "text": "[Book a walkthrough](https://quotr.ai/book-demo) and see what it looks like on a real project.*",
    "registry": []
+  },
+  {
+   "id": "BP-09-S096",
+   "kind": "schema",
+   "where": "schemaJsonLd.headline",
+   "line": null,
+   "text": "RE//Forge SF 2026: Building Smarter Recap",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S097",
+   "kind": "schema",
+   "where": "schemaJsonLd.description",
+   "line": null,
+   "text": "Quotr.ai recap of Building Smarter at RE//Forge SF 2026 — what a room full of Bay Area developers said about AI, budget certainty, and the future of construction.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S098",
+   "kind": "schema",
+   "where": "schemaJsonLd.author[0].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S099",
+   "kind": "schema",
+   "where": "schemaJsonLd.publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S100",
+   "kind": "schema",
+   "where": "schemaJsonLd.mentions[0].name",
+   "line": null,
+   "text": "Ashish Agrawal",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S101",
+   "kind": "schema",
+   "where": "schemaJsonLd.mentions[1].name",
+   "line": null,
+   "text": "Jonathan Chang",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S102",
+   "kind": "schema",
+   "where": "schemaJsonLd.mentions[2].name",
+   "line": null,
+   "text": "RE//Forge SF",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S103",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[0]",
+   "line": null,
+   "text": "RE//Forge SF",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S104",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[1]",
+   "line": null,
+   "text": "AI in Construction",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S105",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[2]",
+   "line": null,
+   "text": "Real Estate Technology",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S106",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[3]",
+   "line": null,
+   "text": "PropTech",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S107",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[4]",
+   "line": null,
+   "text": "Budget Certainty",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S108",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[5]",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-09-S109",
+   "kind": "schema",
+   "where": "schemaJsonLd.keywords[6]",
+   "line": null,
+   "text": "Bay Area Developers",
+   "registry": [],
+   "supplement": true
   }
  ]
 }

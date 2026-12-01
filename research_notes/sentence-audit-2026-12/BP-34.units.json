@@ -1,0 +1,1369 @@
+{
+ "post": "BP-34",
+ "file": "quotr-ai-vs-stack-browser-first-takeoff-with-and-without-procurement.md",
+ "slug": "quotr-ai-vs-stack-browser-first-takeoff-procurement",
+ "title": "Quotr.ai vs STACK: AI Takeoff and Estimating Compared (2026)",
+ "pubDate": "2026-06-02 15:58:00-04:00",
+ "updatedDate": "2026-10-12 07:27:02.198000+00:00",
+ "authors": [
+  "xian-li"
+ ],
+ "units": [
+  {
+   "id": "BP-34-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Quotr.ai vs STACK: AI Takeoff and Estimating Compared (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Quotr.ai vs STACK (2026): two AI takeoff and estimating tools compared on AI features, procurement, a done-for-you option, and pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Stack vs Quotr.ai Banner",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Stack vs Quotr.ai card",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S005",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Quotr.ai vs STACK: AI Takeoff and Estimating Compared (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S006",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "Quotr.ai vs STACK in 2026: two AI takeoff and estimating tools compared on AI features, procurement, a done-for-you option, and pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S007",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Xian Li",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S008",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.jobTitle",
+   "line": null,
+   "text": "Cost Estimator",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S009",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.worksFor.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S010",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S011",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S012",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S013",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationSubCategory",
+   "line": null,
+   "text": "Construction Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S014",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S015",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].description",
+   "line": null,
+   "text": "AI-native takeoff, estimating, and bidding software with an AI assistant that answers questions about your plans and can run a takeoff or guide an estimator through one, plus factory-direct procurement and a done-for-you estimating service (Quotr.ai Service).",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S016",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].name",
+   "line": null,
+   "text": "Lite",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S017",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S018",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].description",
+   "line": null,
+   "text": "$79.90 per seat per month, or $828 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S019",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S020",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S021",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S022",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].name",
+   "line": null,
+   "text": "Plus",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S023",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S024",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].description",
+   "line": null,
+   "text": "$299.90 per seat per month, or $2,999 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S025",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S026",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S027",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S028",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].name",
+   "line": null,
+   "text": "Enterprise",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S029",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].description",
+   "line": null,
+   "text": "Custom pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S030",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].name",
+   "line": null,
+   "text": "STACK",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S031",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S032",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationSubCategory",
+   "line": null,
+   "text": "Construction Takeoff and Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S033",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S034",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "Cloud-based construction takeoff and estimating platform since 2000, with a deep assembly library, plan management (OCR, overlay, version control), STACK IQ natural-language AI, and bid tracking.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S035",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].aggregateRating.ratingValue",
+   "line": null,
+   "text": "4.5",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S036",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].aggregateRating.reviewCount",
+   "line": null,
+   "text": "78",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S037",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.description",
+   "line": null,
+   "text": "From about $2,599 to $2,999 per user per year, billed annually",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S038",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].name",
+   "line": null,
+   "text": "What is the main difference between Quotr.ai and STACK?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S039",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Both are browser-first AI takeoff and estimating platforms.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S040",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "STACK is the mature incumbent with a deep assembly library and strong plan management.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S041",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai is AI-native and goes further than the estimate: it adds factory-direct procurement, a done-for-you estimating service, and an AI assistant that reads your plans, at a lower monthly price.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S042",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].name",
+   "line": null,
+   "text": "How much does STACK cost compared to Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S043",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "STACK bills annually, roughly $2,599 to $2,999 per user per year, with AI features on the higher tier and discounts for teams of three or more.",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S044",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, 7-day free trial, no setup fee, monthly or annual.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S045",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Some STACK users report renewal increases.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S046",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].name",
+   "line": null,
+   "text": "Does STACK have AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S047",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S048",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "STACK offers AI through STACK Assist and, as of 2026, STACK IQ, which drives takeoff and estimating from natural-language prompts.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S049",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai is AI-native with confidence-scored takeoff and an assistant that can run a takeoff or guide an estimator through one, and it also connects the estimate to procurement and a done-for-you desk.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S050",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].name",
+   "line": null,
+   "text": "Does STACK include procurement or a done-for-you service?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S051",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Procurement is not a core STACK feature, and STACK is self-serve software without a done-for-you desk.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S052",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai builds factory-direct procurement into the workflow and offers Quotr.ai Service, where senior cost estimators return a priced estimate for you.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S053",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].name",
+   "line": null,
+   "text": "Can I ask Quotr.ai questions about my plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S054",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S055",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai's AI assistant reads your plan set, so you can ask in plain language and it answers cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S056",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "It can run the takeoff for you, or guide an estimator through one step by step.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S057",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].name",
+   "line": null,
+   "text": "Can Quotr.ai replace STACK?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S058",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "For teams that want AI-native takeoff, estimating, procurement, and a done-for-you option in one place, yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S059",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Teams deeply standardized on STACK's assembly library, plan management, or integrations should check workflow fit before switching.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "Quotr.ai and STACK are both browser-first AI takeoff and estimating platforms, so this is a true head-to-head, not a cloud-versus-desktop one.",
+   "registry": [
+    "CLM-056:review"
+   ]
+  },
+  {
+   "id": "BP-34-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "STACK is the established incumbent: in the business since 2000, with a deep assembly library and a large, loyal user base.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "Quotr.ai is the newer, AI-native platform that carries the work past the estimate into procurement, adds a done-for-you estimating service, and includes an AI assistant that reads your plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "It also starts lower and bills monthly.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "Here is how the two compare on AI, estimating, procurement, support, and pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S065",
+   "kind": "heading",
+   "where": "body",
+   "line": 46,
+   "text": "## Which tool is right for you",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S066",
+   "kind": "heading",
+   "where": "body",
+   "line": 48,
+   "text": "### Choose Quotr.ai if:",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "- You want AI-native takeoff with per-item confidence scores and an audit trail back to the sheet, rather than AI layered onto an older tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "- You want procurement connected to the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "Quotr.ai links quantities to factory-direct sourcing, so a priced estimate becomes bought materials.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 52,
+   "text": "- You want the option to hand a bid off.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 52,
+   "text": "Quotr.ai Service returns a priced estimate from senior cost estimators, which STACK's self-serve model does not offer.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "- You want an AI assistant you can ask about your plans, that can run a takeoff for you or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 54,
+   "text": "- You want a lower, monthly entry point and published pricing (from $79.90 per seat per month or $828 per seat per year on Lite) instead of an annual contract.",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S074",
+   "kind": "heading",
+   "where": "body",
+   "line": 55,
+   "text": "### Choose STACK if:",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 57,
+   "text": "- You want a proven, mature platform with a long track record and a large, established user base.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 58,
+   "text": "- You rely on a deep item and assembly library with years of refinement behind it.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 59,
+   "text": "- Plan management (OCR plan search, overlay, version control) and bid tracking are central to how you work.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 60,
+   "text": "- You prefer a widely adopted incumbent your peers already use, and an annual contract is fine.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S079",
+   "kind": "heading",
+   "where": "body",
+   "line": 63,
+   "text": "## Quotr.ai vs STACK at a glance",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S080",
+   "kind": "table-row",
+   "where": "body",
+   "line": 65,
+   "text": "| Decision criteria | Quotr.ai | STACK |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S081",
+   "kind": "table-row",
+   "where": "body",
+   "line": 67,
+   "text": "| **AI takeoff** | AI-native, 95–99% on clean vector PDFs (internal benchmarking), confidence-scored | STACK Assist and STACK IQ, AI on a mature platform |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S082",
+   "kind": "table-row",
+   "where": "body",
+   "line": 68,
+   "text": "| **AI assistant** | Ask plan questions; run a takeoff or guide an estimator through one, cited to the sheet | STACK IQ: natural-language takeoff and estimating prompts (launched 2026) |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S083",
+   "kind": "table-row",
+   "where": "body",
+   "line": 69,
+   "text": "| **Estimating** | Built in (your cost data or a database) | Built in, deep assembly library |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S084",
+   "kind": "table-row",
+   "where": "body",
+   "line": 70,
+   "text": "| **Procurement** | Built in (factory-direct, DDP) | Not a core feature |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S085",
+   "kind": "table-row",
+   "where": "body",
+   "line": 71,
+   "text": "| **Done-for-you option** | Yes, Quotr.ai Service (senior cost estimators return a priced estimate) | No, self-serve software only |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S086",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| **Plan management** | Supported | A core strength (OCR, overlay, version control) |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S087",
+   "kind": "table-row",
+   "where": "body",
+   "line": 73,
+   "text": "| **Pricing** | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom; monthly; 7-day trial; no setup fee | ~$2,599–$2,999/user/yr, annual; team discounts; 7-day trial |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S088",
+   "kind": "table-row",
+   "where": "body",
+   "line": 74,
+   "text": "| **Reviews** | Newer entrant; G2 profile live | 4.5/5 from ~78 G2 reviews |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S089",
+   "kind": "table-row",
+   "where": "body",
+   "line": 75,
+   "text": "| **Best fit** | AI-native takeoff plus estimating and procurement, with a done-for-you option | A proven, mature cloud takeoff and estimating platform |",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S090",
+   "kind": "heading",
+   "where": "body",
+   "line": 80,
+   "text": "## What each tool does well",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S091",
+   "kind": "heading",
+   "where": "body",
+   "line": 82,
+   "text": "### Quotr.ai strengths",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 84,
+   "text": "- AI-native takeoff with per-item confidence scores and an audit trail, 95 to 99% on clean vector PDFs in internal benchmarking.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 85,
+   "text": "- Procurement built in: factory-direct sourcing (DDP), so a priced estimate turns into bought materials instead of a handoff to other tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 86,
+   "text": "- A done-for-you option (Quotr.ai Service) staffed by senior cost estimators, returning a priced, decision-ready estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 87,
+   "text": "- An AI assistant that answers plan questions, cited to the sheet, and can run a takeoff or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 88,
+   "text": "- A lower monthly entry point ($79.90 per seat per month, or $828 per seat per year on Lite) with published pricing and a 7-day free trial.",
+   "registry": [
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S097",
+   "kind": "heading",
+   "where": "body",
+   "line": 89,
+   "text": "### STACK strengths",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S098",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "- A mature, proven platform, in the business since 2000, holding 4.5 out of 5 from about 78 G2 reviews.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "- A deep, long-refined item and assembly library, one of the most established in the category.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "- Strong plan management: OCR plan search, overlay, and version control.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "- STACK IQ, launched in 2026, brings AI-driven takeoff and estimating from natural-language prompts.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "- Bid tracking and cloud collaboration in one place.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "Reviewers consistently call it intuitive and easy to learn.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S104",
+   "kind": "heading",
+   "where": "body",
+   "line": 98,
+   "text": "## The AI assistant for your plan set",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 100,
+   "text": "One of Quotr.ai's defining features is its AI assistant.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 100,
+   "text": "You ask it questions the way you would ask ChatGPT, and it answers from your actual drawings, cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 100,
+   "text": "\"How many receptacles on level 2?\" \"What is the ceiling height in the lobby?\" \"Which sheet has the panel schedule?\" You get the answer without scrolling a 60-page set by hand.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 102,
+   "text": "It works two ways:",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "- **Guided.** The assistant walks an estimator through the takeoff one step at a time, pointing to what to measure and where to find it.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "Useful for a faster pass, or for bringing someone newer up to speed on a set.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "- **Automated.** The assistant runs the takeoff itself and returns it with per-item confidence scores, so you review the flagged items rather than counting from scratch.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 106,
+   "text": "STACK has its own AI in this space: STACK IQ (2026) takes natural-language prompts to drive takeoff and estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 106,
+   "text": "The practical difference is less \"who has AI\" and more how the rest of the workflow is built around it, which is where procurement and the done-for-you service come in below.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S114",
+   "kind": "heading",
+   "where": "body",
+   "line": 110,
+   "text": "## Two things STACK does not do: procurement and a done-for-you desk",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S115",
+   "kind": "sentence",
+   "where": "body",
+   "line": 112,
+   "text": "STACK takes you from plans to a takeoff to an estimate and a proposal, then hands you off.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 112,
+   "text": "Quotr.ai keeps going in two ways STACK's model does not cover:",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S117",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "- **Procurement.** Quotr.ai links your priced quantities to factory-direct material sourcing, delivered door-to-door, so the estimate supports the buyout rather than ending at a proposal.",
+   "registry": [
+    "CLM-013:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S118",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "- **A done-for-you desk.** When you would rather not run a bid in-house, Quotr.ai Service puts senior cost estimators on it and returns a priced estimate in 3 to 4 business days (or a pro forma in 2 to 3), scoped per project.",
+   "registry": [
+    "CLM-049:review"
+   ]
+  },
+  {
+   "id": "BP-34-S119",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "STACK is self-serve software only.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "Neither is a knock on STACK, which is a focused, well-built takeoff and estimating platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "They are simply workflow that Quotr.ai covers and STACK leaves to other systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S122",
+   "kind": "heading",
+   "where": "body",
+   "line": 120,
+   "text": "## When STACK is the better pick",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "Maturity is the clearest reason to choose STACK.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "It has been doing cloud takeoff since 2000, it carries a deep and heavily refined assembly library, and its 4.5/5 from about 78 G2 reviews reflects a product teams rely on daily.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "If a long track record and a large peer base matter to you, that is real.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "Plan management is another.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "STACK's OCR plan search, overlay, and version control are long-standing strengths that suit teams managing large, frequently-revised sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "And with STACK IQ, it now brings AI natively rather than leaving AI to a newer entrant.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "If your procurement already works and an annual contract fits your budget, STACK does its core job well.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 126,
+   "text": "The things to weigh: STACK bills annually (roughly $2,599 to $2,999 per user per year, with AI on the higher tier), and some users report renewal quotes rising well above the first-year price, so budget for that.",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S131",
+   "kind": "heading",
+   "where": "body",
+   "line": 130,
+   "text": "## Try it on your own plans",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 132,
+   "text": "Upload a plan set and run a real takeoff, estimate, and bid in one session, then see it carry into procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 132,
+   "text": "[Start a free trial](https://quotr.ai/sign-up), explore [Quotr.ai Software](https://quotr.ai/software), or [talk to our team](https://quotr.ai/contact-us/).",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S134",
+   "kind": "sentence",
+   "where": "body",
+   "line": 132,
+   "text": "For the wider field, see our [STACK alternatives roundup](https://quotr.ai/blog/stack-alternative/).",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S135",
+   "kind": "heading",
+   "where": "body",
+   "line": 136,
+   "text": "## FAQs",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S136",
+   "kind": "heading",
+   "where": "body",
+   "line": 138,
+   "text": "### What is the main difference between Quotr.ai and STACK?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "Both are browser-first AI takeoff and estimating platforms.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "STACK is the mature incumbent with a deep assembly library and strong plan management.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "Quotr.ai is AI-native and goes further than the estimate: it adds factory-direct procurement, a done-for-you estimating service, and an AI assistant that reads your plans, at a lower monthly price.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S140",
+   "kind": "heading",
+   "where": "body",
+   "line": 142,
+   "text": "### How much does STACK cost compared to Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "STACK bills annually, roughly $2,599 to $2,999 per user per year, with AI features on the higher tier and discounts for teams of three or more.",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S142",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "Quotr Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, monthly or annual with a 7-day trial, no setup fee.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-34-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "Some STACK users also report renewal increases, so budget beyond the first-year price.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S144",
+   "kind": "heading",
+   "where": "body",
+   "line": 146,
+   "text": "### Does STACK have AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "STACK offers AI through STACK Assist and, as of 2026, STACK IQ, which drives takeoff and estimating from natural-language prompts.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S147",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "Quotr.ai is AI-native, with confidence-scored takeoff and an assistant that can run a takeoff or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S148",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "The larger difference is that Quotr.ai also connects the estimate to procurement and a done-for-you desk.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S149",
+   "kind": "heading",
+   "where": "body",
+   "line": 150,
+   "text": "### Does STACK include procurement or a done-for-you service?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 152,
+   "text": "Procurement is not a core STACK feature, and STACK is self-serve software without a done-for-you desk.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 152,
+   "text": "Quotr.ai builds factory-direct procurement into the workflow and offers Quotr.ai Service, where senior cost estimators return a priced estimate for you.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S152",
+   "kind": "heading",
+   "where": "body",
+   "line": 154,
+   "text": "### Can I ask Quotr.ai questions about my plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S154",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "Quotr.ai's AI assistant reads your plan set, so you can ask in plain language, such as a device count, a room dimension, or which sheet holds a detail, and it answers cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "It can run the takeoff for you, or guide an estimator through one step by step.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S156",
+   "kind": "heading",
+   "where": "body",
+   "line": 158,
+   "text": "### Can Quotr.ai replace STACK?",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "For teams that want AI-native takeoff, estimating, procurement, and a done-for-you option in one place, yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "Teams deeply standardized on STACK's assembly library, plan management, or integrations should check workflow fit before switching.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S159",
+   "kind": "heading",
+   "where": "body",
+   "line": 164,
+   "text": "## About the author",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "**By Xian Li, Cost Estimator at Quotr.ai.** Xian estimates real construction projects on the platform day to day, so this comparison is written through an estimator's lens: not which tool has the longest feature list, but which one actually gets a team to a bid-ready number and a buyout faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "*Last updated: October 12, 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "Re-check both tools' pricing and feature claims quarterly.*",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "**Sources**",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S164",
+   "kind": "list-item",
+   "where": "body",
+   "line": 172,
+   "text": "- STACK pricing, [Dupple pricing overview](https://dupple.com/learn/best-construction-estimating-software) and [Capterra](https://www.capterra.com/p/147181/STACK-Takeoff/) (checked Oct 2026; confirm on STACK's site)",
+   "registry": []
+  },
+  {
+   "id": "BP-34-S165",
+   "kind": "list-item",
+   "where": "body",
+   "line": 173,
+   "text": "- STACK reviews, [STACK Takeoff & Estimate on G2](https://www.g2.com/products/stack-takeoff-estimate/reviews)",
+   "registry": []
+  }
+ ]
+}

@@ -1641,6 +1641,137 @@
    "severity": "medium",
    "evidence": "\"Live cost databases\" and \"supplier purchasing channels\" overstate it. Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055, CLM-013, in-review), not electrical materials. /software/: \"Use your cost database or Quotr's average costs by US zip code\" and \"RFQs and bid comparison when you need them\".",
    "fix": "Closing this loop ties takeoff quantities to your cost database, regional rates and supplier quotes in one place."
+  },
+  {
+   "id": "BP-30-S180",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-041"
+   ],
+   "severity": "medium",
+   "evidence": "Note: this post's schema uses the invalid script type \"application/ld-json\" (must be \"application/ld+json\"), so search engines ignore all of the schema units that follow. FAQ question itself matches the body heading S165. Same tag problem as S006; CLM-041 (in-review): Google no longer shows FAQ rich results.",
+   "fix": "Change the tag to <script type=\"application/ld+json\"> and copy the corrected FAQ answers from the body."
+  },
+  {
+   "id": "BP-30-S181",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S166.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S182",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S167.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S168.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S184",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S169: Unfair framing of unnamed competitors; \"vector pixel matching\" is contradictory. Several tools now use AI symbol detection (e.g., PlanSwift Takeoff BOOST, May 2026; Togal.AI), and manual tools rely on the estimator's reading of the legend.",
+   "fix": "Shape-matching count tools find look-alike symbols but do not read the legend or labels that tell them apart."
+  },
+  {
+   "id": "BP-30-S185",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S170.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S186",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S171: Same as S041: unsourced \"up to 5x per device\".",
+   "fix": "Without cross-referencing text labels and legend keys on every sheet, automated counters can assign the wrong assembly to a device, and the cost gap between look-alike devices can be several times."
+  },
+  {
+   "id": "BP-30-S187",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S172.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S188",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S173.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S189",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S174.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S190",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S176.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S191",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S177: Quotr's own term.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S192",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S178: Unfair framing: many takeoff tools include estimating (e.g., PlanSwift \"Takeoff and estimating in one\", planswift.com); re-keying into Excel/Word is not universal.",
+   "fix": "Many takeoff tools stop at quantities or a separate estimate, so estimators still move data by hand between takeoff, pricing and purchasing."
+  },
+  {
+   "id": "BP-30-S193",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "Schema keeps only the first clause (\"maps quantity takeoffs directly to live cost databases\"). Same as S179: \"Live cost databases\" and \"supplier purchasing channels\" overstate it. Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055, CLM-013, in-review), not electrical materials. /software/: \"Use your cost database or Quotr's average costs by US zip code\" and \"RFQs and bid comparison when you need them\".",
+   "fix": "Closing this loop ties takeoff quantities to your cost database and regional rates in one place."
   }
  ]
 }

@@ -1,0 +1,4680 @@
+{
+ "post": "BP-36",
+ "file": "how-to-estimate-drywall-and-framing-on-a-commercial-floor-plan.md",
+ "slug": "how-to-estimate-drywall-framing-commercial-floor-plan",
+ "title": "How to Estimate Drywall and Framing on a Commercial Floor Plan",
+ "pubDate": "2026-06-04 10:32:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-36-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "How to Estimate Drywall and Framing on a Commercial Floor Plan",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how to estimate drywall and framing from a commercial floor plan, including wall types, linear footage, studs, track, board area, openings, labor, waste, and AI-assisted takeoff workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "How to Estimate Drywall and Framing on a Commercial Floor Plan banner - quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "How to Estimate Drywall and Framing on a Commercial Floor Plan card - quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S005",
+   "kind": "schema",
+   "where": "schemaJsonLd (not valid JSON: Expecting value: line 1 column 1 (char 0))",
+   "line": null,
+   "text": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How do you calculate drywall square footage from a floor plan?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Mea",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S006",
+   "kind": "heading",
+   "where": "body",
+   "line": 92,
+   "text": "## Quick Answer: How Do You Estimate Drywall and Framing From a Commercial Floor Plan?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 94,
+   "text": "To estimate drywall and framing on a commercial floor plan, start by identifying every wall type, measuring the linear footage of each wall, confirming wall heights, calculating drywall square footage, estimating studs and track, adjusting for openings, and adding accessories, waste, labor, and scope notes.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 96,
+   "text": "The basic process is:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S009",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S010",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "Review the architectural floor plans, wall type schedule, reflected ceiling plans, sections, and specifications.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S011",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S012",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "Identify every partition type on the plan.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S013",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S014",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "Measure wall lengths by wall type.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S016",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "Confirm each wall height.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S017",
+   "kind": "list-item",
+   "where": "body",
+   "line": 102,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S018",
+   "kind": "list-item",
+   "where": "body",
+   "line": 102,
+   "text": "Calculate drywall area by side and layer.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 103,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 103,
+   "text": "Estimate metal studs, top track, bottom track, headers, jambs, and backing.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "Add drywall sheets, screws, tape, joint compound, corner bead, insulation, and control joints.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S023",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S024",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "Apply waste and labor production rates.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S025",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S026",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "Review addenda, alternates, exclusions, and scope gaps.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S027",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "10.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S028",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "Convert the takeoff into a bid-ready estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "For a broader takeoff workflow, see Quotr.ai’s guide on how to do construction takeoff from a PDF blueprint and the full construction takeoff guide.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S030",
+   "kind": "heading",
+   "where": "body",
+   "line": 113,
+   "text": "## Why Drywall and Framing Estimates Are Easy to Get Wrong",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S031",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "Drywall and framing are detail-heavy scopes in commercial construction.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "A missed partition type or wall height can affect framing, drywall board, insulation, firestopping, finishing, labor, equipment, and schedule.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 117,
+   "text": "Commercial drawings often include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "- Standard interior partitions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 120,
+   "text": "- Fire-rated partitions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 121,
+   "text": "- Sound-rated walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 122,
+   "text": "- Shaft walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 123,
+   "text": "- Demising walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 124,
+   "text": "- Corridor walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 125,
+   "text": "- Furred walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 126,
+   "text": "- Restroom partitions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S042",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "- High walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 128,
+   "text": "- Walls to deck",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 129,
+   "text": "- Soffits and bulkheads",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 130,
+   "text": "- Specialty board conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 131,
+   "text": "- Backing for casework, handrails, TVs, and equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 133,
+   "text": "The biggest mistake is estimating from the floor plan alone.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 133,
+   "text": "The floor plan shows where the walls are, but the wall schedule, sections, reflected ceiling plans, and specs explain what those walls actually are.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "If you are building a full bid workflow, this connects directly to Quotr.ai’s article on how to bid commercial construction projects as a subcontractor.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S050",
+   "kind": "heading",
+   "where": "body",
+   "line": 139,
+   "text": "## What Drawings Do You Need for a Drywall and Framing Estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "Before starting the takeoff, collect the full drawing set and review the documents that control the drywall and framing scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S052",
+   "kind": "table-row",
+   "where": "body",
+   "line": 143,
+   "text": "| Drawing or Document | Why It Matters |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S053",
+   "kind": "table-row",
+   "where": "body",
+   "line": 145,
+   "text": "| Architectural floor plans | Show wall locations and partition tags |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S054",
+   "kind": "table-row",
+   "where": "body",
+   "line": 146,
+   "text": "| Wall type schedule | Defines stud size, board layers, rating, insulation, and wall height |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S055",
+   "kind": "table-row",
+   "where": "body",
+   "line": 147,
+   "text": "| Reflected ceiling plans | Help confirm ceiling heights, soffits, and full-height walls |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S056",
+   "kind": "table-row",
+   "where": "body",
+   "line": 148,
+   "text": "| Door schedule | Helps count openings, rated frames, and jamb conditions |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S057",
+   "kind": "table-row",
+   "where": "body",
+   "line": 149,
+   "text": "| Window schedule | Helps identify borrowed lights, interior glazing, and large openings |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S058",
+   "kind": "table-row",
+   "where": "body",
+   "line": 150,
+   "text": "| Interior elevations | Show backing, tile board, wall finishes, and casework conditions |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S059",
+   "kind": "table-row",
+   "where": "body",
+   "line": 151,
+   "text": "| Building sections | Help confirm floor-to-floor heights and deck conditions |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S060",
+   "kind": "table-row",
+   "where": "body",
+   "line": 152,
+   "text": "| Life safety plans | Identify fire-rated corridors, exits, and separations |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S061",
+   "kind": "table-row",
+   "where": "body",
+   "line": 153,
+   "text": "| Specifications | Define materials, finish levels, tolerances, and installation requirements |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S062",
+   "kind": "table-row",
+   "where": "body",
+   "line": 154,
+   "text": "| Addenda | Capture drawing changes before final bid submission |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "For AI-assisted plan review, Quotr.ai’s guide to AI that reads construction drawings explains how contractors can ask questions directly against a drawing set.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S064",
+   "kind": "heading",
+   "where": "body",
+   "line": 160,
+   "text": "## Step 1: Identify Every Wall Type",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "Start by finding the wall tags or partition tags on the commercial floor plan.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "These may look like:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 164,
+   "text": "- P1",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 165,
+   "text": "- P2",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 166,
+   "text": "- A3",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 167,
+   "text": "- B1",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 168,
+   "text": "- 1HR",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 169,
+   "text": "- STC-50",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 170,
+   "text": "- S1",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 171,
+   "text": "- 6S",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 172,
+   "text": "- W1",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 174,
+   "text": "Each tag should connect to a wall type schedule.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 174,
+   "text": "The wall type schedule usually defines:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 176,
+   "text": "- Stud size",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S079",
+   "kind": "list-item",
+   "where": "body",
+   "line": 177,
+   "text": "- Stud gauge",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S080",
+   "kind": "list-item",
+   "where": "body",
+   "line": 178,
+   "text": "- Stud spacing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S081",
+   "kind": "list-item",
+   "where": "body",
+   "line": 179,
+   "text": "- Board thickness",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S082",
+   "kind": "list-item",
+   "where": "body",
+   "line": 180,
+   "text": "- Board type",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 181,
+   "text": "- Number of drywall layers per side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 182,
+   "text": "- Fire rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 183,
+   "text": "- Acoustic rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 184,
+   "text": "- Insulation",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 185,
+   "text": "- Deflection track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 186,
+   "text": "- Wall height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S089",
+   "kind": "list-item",
+   "where": "body",
+   "line": 187,
+   "text": "- Special notes",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 189,
+   "text": "Do not combine all wall footage into one number.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 189,
+   "text": "A 100-foot standard partition is not the same as a 100-foot one-hour rated wall with two layers of board on each side.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 191,
+   "text": "A clean estimate separates quantities by wall type.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S094",
+   "kind": "table-row",
+   "where": "body",
+   "line": 195,
+   "text": "| Wall Type | Description | Estimate Separately? |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S095",
+   "kind": "table-row",
+   "where": "body",
+   "line": 197,
+   "text": "| P1 | Standard interior partition | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S096",
+   "kind": "table-row",
+   "where": "body",
+   "line": 198,
+   "text": "| P2 | One-hour rated partition | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S097",
+   "kind": "table-row",
+   "where": "body",
+   "line": 199,
+   "text": "| P3 | Sound-rated office wall | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S098",
+   "kind": "table-row",
+   "where": "body",
+   "line": 200,
+   "text": "| P4 | Moisture-resistant restroom wall | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S099",
+   "kind": "table-row",
+   "where": "body",
+   "line": 201,
+   "text": "| S1 | Shaft wall assembly | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S100",
+   "kind": "table-row",
+   "where": "body",
+   "line": 202,
+   "text": "| F1 | Furred wall | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S101",
+   "kind": "heading",
+   "where": "body",
+   "line": 206,
+   "text": "## Step 2: Measure Linear Footage by Wall Type",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "After identifying the partition types, measure the linear footage of each wall type.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "For each wall segment, record:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 212,
+   "text": "- Level",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S105",
+   "kind": "list-item",
+   "where": "body",
+   "line": 213,
+   "text": "- Area or room",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S106",
+   "kind": "list-item",
+   "where": "body",
+   "line": 214,
+   "text": "- Wall type",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S107",
+   "kind": "list-item",
+   "where": "body",
+   "line": 215,
+   "text": "- Length",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S108",
+   "kind": "list-item",
+   "where": "body",
+   "line": 216,
+   "text": "- Height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 217,
+   "text": "- Rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 218,
+   "text": "- Notes",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 220,
+   "text": "Example takeoff table:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S112",
+   "kind": "table-row",
+   "where": "body",
+   "line": 222,
+   "text": "| Area | Wall Type | Length | Height | Notes |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S113",
+   "kind": "table-row",
+   "where": "body",
+   "line": 224,
+   "text": "| Level 2 Office Area | P1 | 420 LF | 10 FT | Standard partitions |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S114",
+   "kind": "table-row",
+   "where": "body",
+   "line": 225,
+   "text": "| Level 2 Corridor | C1 | 180 LF | To deck | One-hour rated |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S115",
+   "kind": "table-row",
+   "where": "body",
+   "line": 226,
+   "text": "| Restrooms | P4 | 95 LF | 10 FT | Moisture-resistant board |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S116",
+   "kind": "table-row",
+   "where": "body",
+   "line": 227,
+   "text": "| Mechanical Room | P5 | 60 LF | To deck | Fire-rated partition |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 229,
+   "text": "This structure makes the estimate easier to review, price, and revise when drawings change.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S118",
+   "kind": "heading",
+   "where": "body",
+   "line": 233,
+   "text": "## Step 3: Confirm Wall Heights",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 235,
+   "text": "Wall height is one of the most common drywall estimating errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 237,
+   "text": "A wall may stop at:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 239,
+   "text": "- Ceiling height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 240,
+   "text": "- Underside of structure",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 241,
+   "text": "- Deck above",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S124",
+   "kind": "list-item",
+   "where": "body",
+   "line": 242,
+   "text": "- A soffit",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 243,
+   "text": "- A bulkhead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S126",
+   "kind": "list-item",
+   "where": "body",
+   "line": 244,
+   "text": "- A rated head-of-wall condition",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S127",
+   "kind": "list-item",
+   "where": "body",
+   "line": 245,
+   "text": "- A partial-height condition",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 247,
+   "text": "Two walls can have the same linear footage but very different drywall and framing quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S130",
+   "kind": "list-item",
+   "where": "body",
+   "line": 251,
+   "text": "- 100 LF wall at 9 FT high = 900 SF per side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S131",
+   "kind": "list-item",
+   "where": "body",
+   "line": 252,
+   "text": "- 100 LF wall at 14 FT high = 1,400 SF per side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "That difference affects board, studs, track, screws, finish labor, lift requirements, and schedule.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 256,
+   "text": "Always confirm wall height using:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 258,
+   "text": "- Wall type schedule",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 259,
+   "text": "- Reflected ceiling plan",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 260,
+   "text": "- Building sections",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S137",
+   "kind": "list-item",
+   "where": "body",
+   "line": 261,
+   "text": "- Interior elevations",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 262,
+   "text": "- Details",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 263,
+   "text": "- Specifications",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S140",
+   "kind": "heading",
+   "where": "body",
+   "line": 267,
+   "text": "## Step 4: Calculate Drywall Square Footage",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 269,
+   "text": "Once wall length and height are confirmed, calculate drywall area.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S142",
+   "kind": "sentence",
+   "where": "body",
+   "line": 271,
+   "text": "Formula:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 273,
+   "text": "**Drywall area = wall length × wall height × number of sides × number of layers**",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 275,
+   "text": "Example 1: Standard partition",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S145",
+   "kind": "list-item",
+   "where": "body",
+   "line": 277,
+   "text": "- Length: 250 LF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S146",
+   "kind": "list-item",
+   "where": "body",
+   "line": 278,
+   "text": "- Height: 10 FT",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S147",
+   "kind": "list-item",
+   "where": "body",
+   "line": 279,
+   "text": "- Drywall sides: 2",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S148",
+   "kind": "list-item",
+   "where": "body",
+   "line": 280,
+   "text": "- Layers: 1 each side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "Calculation:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 284,
+   "text": "250 × 10 × 2 = 5,000 SF of drywall",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 286,
+   "text": "Example 2: One-hour rated partition",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S152",
+   "kind": "list-item",
+   "where": "body",
+   "line": 288,
+   "text": "- Length: 250 LF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S153",
+   "kind": "list-item",
+   "where": "body",
+   "line": 289,
+   "text": "- Height: 12 FT",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S154",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "- Drywall sides: 2",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S155",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "- Layers: 2 each side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S156",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "Calculation:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 295,
+   "text": "250 × 12 × 2 × 2 = 12,000 SF of drywall",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 297,
+   "text": "This is why wall type separation matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 297,
+   "text": "The same linear footage can create very different material and labor quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S160",
+   "kind": "heading",
+   "where": "body",
+   "line": 301,
+   "text": "## Step 5: Convert Drywall Area Into Sheet Count",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "Drywall is usually estimated in square footage first, then converted into sheet count based on board size.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 305,
+   "text": "Common drywall board sizes:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S163",
+   "kind": "table-row",
+   "where": "body",
+   "line": 307,
+   "text": "| Board Size | Square Feet Per Sheet |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S164",
+   "kind": "table-row",
+   "where": "body",
+   "line": 309,
+   "text": "| 4 FT × 8 FT | 32 SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S165",
+   "kind": "table-row",
+   "where": "body",
+   "line": 310,
+   "text": "| 4 FT × 10 FT | 40 SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S166",
+   "kind": "table-row",
+   "where": "body",
+   "line": 311,
+   "text": "| 4 FT × 12 FT | 48 SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S167",
+   "kind": "table-row",
+   "where": "body",
+   "line": 312,
+   "text": "| 4 FT × 14 FT | 56 SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S168",
+   "kind": "table-row",
+   "where": "body",
+   "line": 313,
+   "text": "| 4 FT × 16 FT | 64 SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "Formula:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S170",
+   "kind": "sentence",
+   "where": "body",
+   "line": 317,
+   "text": "**Number of sheets = total drywall square footage ÷ square footage per sheet**",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S171",
+   "kind": "sentence",
+   "where": "body",
+   "line": 319,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S172",
+   "kind": "list-item",
+   "where": "body",
+   "line": 321,
+   "text": "- Total drywall area: 5,000 SF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S173",
+   "kind": "list-item",
+   "where": "body",
+   "line": 322,
+   "text": "- Board size: 4 FT × 12 FT",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S174",
+   "kind": "list-item",
+   "where": "body",
+   "line": 323,
+   "text": "- Area per sheet: 48 SF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 325,
+   "text": "Calculation:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 327,
+   "text": "5,000 ÷ 48 = 104.2 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 329,
+   "text": "Add 10% waste:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "104.2 × 1.10 = 114.6 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S179",
+   "kind": "sentence",
+   "where": "body",
+   "line": 333,
+   "text": "Estimated order quantity:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S180",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "115 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S181",
+   "kind": "sentence",
+   "where": "body",
+   "line": 337,
+   "text": "Board size should be chosen based on wall height, installation strategy, stocking constraints, elevator access, waste, and crew preference.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S182",
+   "kind": "heading",
+   "where": "body",
+   "line": 341,
+   "text": "## Step 6: Deduct Openings Carefully",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S183",
+   "kind": "sentence",
+   "where": "body",
+   "line": 343,
+   "text": "Openings may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S184",
+   "kind": "list-item",
+   "where": "body",
+   "line": 345,
+   "text": "- Doors",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S185",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- Windows",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S186",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- Borrowed lights",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S187",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "- Storefront openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S188",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "- Interior glazing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S189",
+   "kind": "list-item",
+   "where": "body",
+   "line": 350,
+   "text": "- Access panels",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S190",
+   "kind": "list-item",
+   "where": "body",
+   "line": 351,
+   "text": "- Large mechanical openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S191",
+   "kind": "list-item",
+   "where": "body",
+   "line": 352,
+   "text": "- Pass-throughs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S192",
+   "kind": "sentence",
+   "where": "body",
+   "line": 354,
+   "text": "For small door openings, some estimators do not deduct every opening because the saved board may be offset by additional labor, corner bead, trim, framing, and waste.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S193",
+   "kind": "sentence",
+   "where": "body",
+   "line": 354,
+   "text": "For large openings, deductions usually matter.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S194",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S195",
+   "kind": "sentence",
+   "where": "body",
+   "line": 358,
+   "text": "A 3 FT × 7 FT door opening equals 21 SF per side.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 360,
+   "text": "If drywall is on both sides:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 362,
+   "text": "21 × 2 = 42 SF deduction",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 364,
+   "text": "But the opening may also require:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S199",
+   "kind": "list-item",
+   "where": "body",
+   "line": 366,
+   "text": "- Jamb studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S200",
+   "kind": "list-item",
+   "where": "body",
+   "line": 367,
+   "text": "- Header track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S201",
+   "kind": "list-item",
+   "where": "body",
+   "line": 368,
+   "text": "- Cripple studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S202",
+   "kind": "list-item",
+   "where": "body",
+   "line": 369,
+   "text": "- Reinforcement",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S203",
+   "kind": "list-item",
+   "where": "body",
+   "line": 370,
+   "text": "- Corner bead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S204",
+   "kind": "list-item",
+   "where": "body",
+   "line": 371,
+   "text": "- Additional finishing labor",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S205",
+   "kind": "list-item",
+   "where": "body",
+   "line": 372,
+   "text": "- Rated frame coordination",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S206",
+   "kind": "sentence",
+   "where": "body",
+   "line": 374,
+   "text": "The deduction is not the whole scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S207",
+   "kind": "sentence",
+   "where": "body",
+   "line": 374,
+   "text": "Openings reduce board area, but they add framing and labor complexity.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S208",
+   "kind": "heading",
+   "where": "body",
+   "line": 378,
+   "text": "## Step 7: Estimate Metal Studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S209",
+   "kind": "sentence",
+   "where": "body",
+   "line": 380,
+   "text": "Commercial interior partitions are often framed with metal studs.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 380,
+   "text": "The wall type schedule should define stud size, gauge, spacing, and height.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S211",
+   "kind": "sentence",
+   "where": "body",
+   "line": 382,
+   "text": "Formula:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 384,
+   "text": "**Stud count = wall length in inches ÷ stud spacing + 1**",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 386,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S214",
+   "kind": "list-item",
+   "where": "body",
+   "line": 388,
+   "text": "- Wall length: 100 LF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S215",
+   "kind": "list-item",
+   "where": "body",
+   "line": 389,
+   "text": "- Convert to inches: 100 × 12 = 1,200 inches",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S216",
+   "kind": "list-item",
+   "where": "body",
+   "line": 390,
+   "text": "- Stud spacing: 16 inches on center",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S217",
+   "kind": "sentence",
+   "where": "body",
+   "line": 392,
+   "text": "Calculation:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 394,
+   "text": "1,200 ÷ 16 = 75",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 396,
+   "text": "Add one end stud:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 398,
+   "text": "76 studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S221",
+   "kind": "sentence",
+   "where": "body",
+   "line": 400,
+   "text": "Then add extra studs for:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 402,
+   "text": "- Corners",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 403,
+   "text": "- Wall intersections",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S224",
+   "kind": "list-item",
+   "where": "body",
+   "line": 404,
+   "text": "- Door jambs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S225",
+   "kind": "list-item",
+   "where": "body",
+   "line": 405,
+   "text": "- Window jambs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S226",
+   "kind": "list-item",
+   "where": "body",
+   "line": 406,
+   "text": "- Openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S227",
+   "kind": "list-item",
+   "where": "body",
+   "line": 407,
+   "text": "- Backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S228",
+   "kind": "list-item",
+   "where": "body",
+   "line": 408,
+   "text": "- Bracing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S229",
+   "kind": "list-item",
+   "where": "body",
+   "line": 409,
+   "text": "- High wall conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S230",
+   "kind": "list-item",
+   "where": "body",
+   "line": 410,
+   "text": "- Fire-rated conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S231",
+   "kind": "list-item",
+   "where": "body",
+   "line": 411,
+   "text": "- Waste",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 413,
+   "text": "Example stud estimate:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S233",
+   "kind": "table-row",
+   "where": "body",
+   "line": 415,
+   "text": "| Item | Quantity |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S234",
+   "kind": "table-row",
+   "where": "body",
+   "line": 417,
+   "text": "| Base stud count | 76 studs |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S235",
+   "kind": "table-row",
+   "where": "body",
+   "line": 418,
+   "text": "| Door jamb studs | 12 studs |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S236",
+   "kind": "table-row",
+   "where": "body",
+   "line": 419,
+   "text": "| Intersections and corners | 8 studs |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S237",
+   "kind": "table-row",
+   "where": "body",
+   "line": 420,
+   "text": "| Waste and extras | 5% |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S238",
+   "kind": "table-row",
+   "where": "body",
+   "line": 421,
+   "text": "| Estimated total | 101 studs |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S239",
+   "kind": "heading",
+   "where": "body",
+   "line": 425,
+   "text": "## Step 8: Estimate Top Track and Bottom Track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S240",
+   "kind": "sentence",
+   "where": "body",
+   "line": 427,
+   "text": "Metal stud walls usually require top and bottom track.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S241",
+   "kind": "sentence",
+   "where": "body",
+   "line": 429,
+   "text": "Formula:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S242",
+   "kind": "sentence",
+   "where": "body",
+   "line": 431,
+   "text": "**Track = wall length × 2**",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S243",
+   "kind": "sentence",
+   "where": "body",
+   "line": 433,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S244",
+   "kind": "sentence",
+   "where": "body",
+   "line": 435,
+   "text": "For a 100 LF wall:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S245",
+   "kind": "list-item",
+   "where": "body",
+   "line": 437,
+   "text": "- 100 LF bottom track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S246",
+   "kind": "list-item",
+   "where": "body",
+   "line": 438,
+   "text": "- 100 LF top track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S247",
+   "kind": "list-item",
+   "where": "body",
+   "line": 439,
+   "text": "- Total: 200 LF of track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S248",
+   "kind": "sentence",
+   "where": "body",
+   "line": 441,
+   "text": "If track comes in 10-foot pieces:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S249",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "200 LF ÷ 10 FT = 20 pieces",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 445,
+   "text": "Then add track for:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S251",
+   "kind": "list-item",
+   "where": "body",
+   "line": 447,
+   "text": "- Openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S252",
+   "kind": "list-item",
+   "where": "body",
+   "line": 448,
+   "text": "- Headers",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S253",
+   "kind": "list-item",
+   "where": "body",
+   "line": 449,
+   "text": "- Sills",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S254",
+   "kind": "list-item",
+   "where": "body",
+   "line": 450,
+   "text": "- Deflection track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S255",
+   "kind": "list-item",
+   "where": "body",
+   "line": 451,
+   "text": "- Deep leg track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 452,
+   "text": "- Slip track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 453,
+   "text": "- Fire-rated head-of-wall details",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "- Soffits",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "- Bulkheads",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "- Waste",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S261",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "For commercial work, do not assume track is only top and bottom.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S262",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "The details often add more.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S263",
+   "kind": "heading",
+   "where": "body",
+   "line": 462,
+   "text": "## Step 9: Include Framing Around Doors, Windows, and Openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 464,
+   "text": "Openings are one of the most common sources of missed cost in drywall and framing estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S265",
+   "kind": "sentence",
+   "where": "body",
+   "line": 466,
+   "text": "For every door or window opening, include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S266",
+   "kind": "list-item",
+   "where": "body",
+   "line": 468,
+   "text": "- Jamb studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S267",
+   "kind": "list-item",
+   "where": "body",
+   "line": 469,
+   "text": "- Header track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S268",
+   "kind": "list-item",
+   "where": "body",
+   "line": 470,
+   "text": "- Cripple studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S269",
+   "kind": "list-item",
+   "where": "body",
+   "line": 471,
+   "text": "- Reinforcement",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S270",
+   "kind": "list-item",
+   "where": "body",
+   "line": 472,
+   "text": "- Clips",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S271",
+   "kind": "list-item",
+   "where": "body",
+   "line": 473,
+   "text": "- Fasteners",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S272",
+   "kind": "list-item",
+   "where": "body",
+   "line": 474,
+   "text": "- Backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S273",
+   "kind": "list-item",
+   "where": "body",
+   "line": 475,
+   "text": "- Layout labor",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S274",
+   "kind": "list-item",
+   "where": "body",
+   "line": 476,
+   "text": "- Corner bead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S275",
+   "kind": "list-item",
+   "where": "body",
+   "line": 477,
+   "text": "- Finishing at returns",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S276",
+   "kind": "list-item",
+   "where": "body",
+   "line": 478,
+   "text": "- Rated opening requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S277",
+   "kind": "sentence",
+   "where": "body",
+   "line": 480,
+   "text": "Door schedules are especially important.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S278",
+   "kind": "sentence",
+   "where": "body",
+   "line": 480,
+   "text": "The floor plan may show door location, but the schedule defines width, rating, frame type, and special requirements.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S279",
+   "kind": "sentence",
+   "where": "body",
+   "line": 482,
+   "text": "A rated corridor door is not the same as a standard private office door.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S280",
+   "kind": "heading",
+   "where": "body",
+   "line": 486,
+   "text": "## Step 10: Add Insulation, Backing, and Accessories",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S281",
+   "kind": "sentence",
+   "where": "body",
+   "line": 488,
+   "text": "Drywall and framing estimates often miss the materials inside and around the wall.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S282",
+   "kind": "sentence",
+   "where": "body",
+   "line": 490,
+   "text": "Common add-ons include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S283",
+   "kind": "list-item",
+   "where": "body",
+   "line": 492,
+   "text": "- Batt insulation",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S284",
+   "kind": "list-item",
+   "where": "body",
+   "line": 493,
+   "text": "- Acoustic insulation",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S285",
+   "kind": "list-item",
+   "where": "body",
+   "line": 494,
+   "text": "- Fire safing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S286",
+   "kind": "list-item",
+   "where": "body",
+   "line": 495,
+   "text": "- Sound sealant",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S287",
+   "kind": "list-item",
+   "where": "body",
+   "line": 496,
+   "text": "- Deflection track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S288",
+   "kind": "list-item",
+   "where": "body",
+   "line": 497,
+   "text": "- Resilient channel",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S289",
+   "kind": "list-item",
+   "where": "body",
+   "line": 498,
+   "text": "- Hat channel",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S290",
+   "kind": "list-item",
+   "where": "body",
+   "line": 499,
+   "text": "- Furring channel",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S291",
+   "kind": "list-item",
+   "where": "body",
+   "line": 500,
+   "text": "- Z-furring",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S292",
+   "kind": "list-item",
+   "where": "body",
+   "line": 501,
+   "text": "- Plywood backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S293",
+   "kind": "list-item",
+   "where": "body",
+   "line": 502,
+   "text": "- Heavy-gauge backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S294",
+   "kind": "list-item",
+   "where": "body",
+   "line": 503,
+   "text": "- Toilet accessory backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S295",
+   "kind": "list-item",
+   "where": "body",
+   "line": 504,
+   "text": "- Handrail backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S296",
+   "kind": "list-item",
+   "where": "body",
+   "line": 505,
+   "text": "- TV backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 506,
+   "text": "- Casework backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S298",
+   "kind": "list-item",
+   "where": "body",
+   "line": 507,
+   "text": "- Corner bead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S299",
+   "kind": "list-item",
+   "where": "body",
+   "line": 508,
+   "text": "- Control joints",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S300",
+   "kind": "list-item",
+   "where": "body",
+   "line": 509,
+   "text": "- Reveals",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S301",
+   "kind": "list-item",
+   "where": "body",
+   "line": 510,
+   "text": "- Access panels",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S302",
+   "kind": "list-item",
+   "where": "body",
+   "line": 511,
+   "text": "- Shaftwall components",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S303",
+   "kind": "sentence",
+   "where": "body",
+   "line": 513,
+   "text": "These items may appear in the specifications, elevations, finish plans, and details — not just on the floor plan.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S304",
+   "kind": "heading",
+   "where": "body",
+   "line": 517,
+   "text": "## Step 11: Estimate Drywall Finishing Materials",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S305",
+   "kind": "sentence",
+   "where": "body",
+   "line": 519,
+   "text": "Drywall finishing includes more than hanging board.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S306",
+   "kind": "sentence",
+   "where": "body",
+   "line": 521,
+   "text": "Typical finishing materials include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S307",
+   "kind": "list-item",
+   "where": "body",
+   "line": 523,
+   "text": "- Joint tape",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S308",
+   "kind": "list-item",
+   "where": "body",
+   "line": 524,
+   "text": "- Joint compound",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S309",
+   "kind": "list-item",
+   "where": "body",
+   "line": 525,
+   "text": "- Screws",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S310",
+   "kind": "list-item",
+   "where": "body",
+   "line": 526,
+   "text": "- Corner bead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S311",
+   "kind": "list-item",
+   "where": "body",
+   "line": 527,
+   "text": "- Trim bead",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S312",
+   "kind": "list-item",
+   "where": "body",
+   "line": 528,
+   "text": "- Control joint material",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S313",
+   "kind": "list-item",
+   "where": "body",
+   "line": 529,
+   "text": "- Sealant",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S314",
+   "kind": "list-item",
+   "where": "body",
+   "line": 530,
+   "text": "- Sanding materials",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S315",
+   "kind": "list-item",
+   "where": "body",
+   "line": 531,
+   "text": "- Texture, if required",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S316",
+   "kind": "list-item",
+   "where": "body",
+   "line": 532,
+   "text": "- Primer, if included in scope",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S317",
+   "kind": "sentence",
+   "where": "body",
+   "line": 534,
+   "text": "The finish level matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 534,
+   "text": "Level 4 and Level 5 finishes should not be priced the same.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S319",
+   "kind": "sentence",
+   "where": "body",
+   "line": 536,
+   "text": "Commercial spaces with long corridors, strong lighting, smooth walls, or premium finishes may require more finishing labor and material.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S320",
+   "kind": "heading",
+   "where": "body",
+   "line": 540,
+   "text": "## Step 12: Apply Waste Factors",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S321",
+   "kind": "sentence",
+   "where": "body",
+   "line": 542,
+   "text": "Waste depends on layout, wall height, board size, openings, cuts, damage, and installation strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 544,
+   "text": "Common waste factors vary by company and project, but estimators often apply different assumptions for different materials.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S323",
+   "kind": "table-row",
+   "where": "body",
+   "line": 546,
+   "text": "| Material | Waste Consideration |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S324",
+   "kind": "table-row",
+   "where": "body",
+   "line": 548,
+   "text": "| Drywall board | Cutoffs, openings, damage, layout inefficiency |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S325",
+   "kind": "table-row",
+   "where": "body",
+   "line": 549,
+   "text": "| Metal studs | Height cuts, openings, bent material, extras |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S326",
+   "kind": "table-row",
+   "where": "body",
+   "line": 550,
+   "text": "| Track | Cuts, headers, overlaps, deflection details |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S327",
+   "kind": "table-row",
+   "where": "body",
+   "line": 551,
+   "text": "| Corner bead | Corners, returns, small pieces, damage |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S328",
+   "kind": "table-row",
+   "where": "body",
+   "line": 552,
+   "text": "| Joint compound | Finish level, crew method, wall condition |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "Avoid applying one blanket waste factor to everything.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S330",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "Board, studs, track, and finishing materials do not waste in the same way.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S331",
+   "kind": "heading",
+   "where": "body",
+   "line": 558,
+   "text": "## Step 13: Build the Labor Estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S332",
+   "kind": "sentence",
+   "where": "body",
+   "line": 560,
+   "text": "Labor depends on the difficulty of the assembly, not just the quantity.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S333",
+   "kind": "sentence",
+   "where": "body",
+   "line": 562,
+   "text": "Labor is affected by:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S334",
+   "kind": "list-item",
+   "where": "body",
+   "line": 564,
+   "text": "- Wall height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S335",
+   "kind": "list-item",
+   "where": "body",
+   "line": 565,
+   "text": "- Board layers",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S336",
+   "kind": "list-item",
+   "where": "body",
+   "line": 566,
+   "text": "- Board thickness",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S337",
+   "kind": "list-item",
+   "where": "body",
+   "line": 567,
+   "text": "- Fire rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S338",
+   "kind": "list-item",
+   "where": "body",
+   "line": 568,
+   "text": "- Sound rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S339",
+   "kind": "list-item",
+   "where": "body",
+   "line": 569,
+   "text": "- Finish level",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S340",
+   "kind": "list-item",
+   "where": "body",
+   "line": 570,
+   "text": "- Access",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S341",
+   "kind": "list-item",
+   "where": "body",
+   "line": 571,
+   "text": "- Stocking distance",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S342",
+   "kind": "list-item",
+   "where": "body",
+   "line": 572,
+   "text": "- Floor level",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S343",
+   "kind": "list-item",
+   "where": "body",
+   "line": 573,
+   "text": "- Crew size",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S344",
+   "kind": "list-item",
+   "where": "body",
+   "line": 574,
+   "text": "- Schedule compression",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S345",
+   "kind": "list-item",
+   "where": "body",
+   "line": 575,
+   "text": "- Night work",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S346",
+   "kind": "list-item",
+   "where": "body",
+   "line": 576,
+   "text": "- Occupied conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S347",
+   "kind": "list-item",
+   "where": "body",
+   "line": 577,
+   "text": "- Lift requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S348",
+   "kind": "list-item",
+   "where": "body",
+   "line": 578,
+   "text": "- Number of openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S349",
+   "kind": "list-item",
+   "where": "body",
+   "line": 579,
+   "text": "- Amount of backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S350",
+   "kind": "list-item",
+   "where": "body",
+   "line": 580,
+   "text": "- Inspection requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S351",
+   "kind": "sentence",
+   "where": "body",
+   "line": 582,
+   "text": "Separate labor by activity:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S352",
+   "kind": "table-row",
+   "where": "body",
+   "line": 584,
+   "text": "| Activity | Unit |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S353",
+   "kind": "table-row",
+   "where": "body",
+   "line": 586,
+   "text": "| Layout | LF or floor area |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S354",
+   "kind": "table-row",
+   "where": "body",
+   "line": 587,
+   "text": "| Metal stud framing | LF or SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S355",
+   "kind": "table-row",
+   "where": "body",
+   "line": 588,
+   "text": "| Drywall hanging | SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S356",
+   "kind": "table-row",
+   "where": "body",
+   "line": 589,
+   "text": "| Taping and finishing | SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S357",
+   "kind": "table-row",
+   "where": "body",
+   "line": 590,
+   "text": "| Insulation | SF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S358",
+   "kind": "table-row",
+   "where": "body",
+   "line": 591,
+   "text": "| Shaftwall assembly | SF or LF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S359",
+   "kind": "table-row",
+   "where": "body",
+   "line": 592,
+   "text": "| Soffits and bulkheads | LF |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S360",
+   "kind": "table-row",
+   "where": "body",
+   "line": 593,
+   "text": "| High walls | SF with productivity adjustment |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S361",
+   "kind": "table-row",
+   "where": "body",
+   "line": 594,
+   "text": "| Fire-rated detailing | LF or allowance |",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S362",
+   "kind": "sentence",
+   "where": "body",
+   "line": 596,
+   "text": "For more on pricing work after takeoff, see Quotr.ai’s guide on how to price a construction job.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S363",
+   "kind": "heading",
+   "where": "body",
+   "line": 600,
+   "text": "## Step 14: Review Fire-Rated and Sound-Rated Walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S364",
+   "kind": "sentence",
+   "where": "body",
+   "line": 602,
+   "text": "Fire-rated and sound-rated partitions require special attention.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S365",
+   "kind": "sentence",
+   "where": "body",
+   "line": 604,
+   "text": "Check:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S366",
+   "kind": "list-item",
+   "where": "body",
+   "line": 606,
+   "text": "- Fire rating",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S367",
+   "kind": "list-item",
+   "where": "body",
+   "line": 607,
+   "text": "- Tested assembly",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S368",
+   "kind": "list-item",
+   "where": "body",
+   "line": 608,
+   "text": "- Number of board layers",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S369",
+   "kind": "list-item",
+   "where": "body",
+   "line": 609,
+   "text": "- Board type",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S370",
+   "kind": "list-item",
+   "where": "body",
+   "line": 610,
+   "text": "- Stud size",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S371",
+   "kind": "list-item",
+   "where": "body",
+   "line": 611,
+   "text": "- Stud gauge",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S372",
+   "kind": "list-item",
+   "where": "body",
+   "line": 612,
+   "text": "- Stud spacing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S373",
+   "kind": "list-item",
+   "where": "body",
+   "line": 613,
+   "text": "- Insulation",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S374",
+   "kind": "list-item",
+   "where": "body",
+   "line": 614,
+   "text": "- Sealant",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S375",
+   "kind": "list-item",
+   "where": "body",
+   "line": 615,
+   "text": "- Head-of-wall condition",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S376",
+   "kind": "list-item",
+   "where": "body",
+   "line": 616,
+   "text": "- Penetration requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S377",
+   "kind": "list-item",
+   "where": "body",
+   "line": 617,
+   "text": "- Continuity to deck",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S378",
+   "kind": "list-item",
+   "where": "body",
+   "line": 618,
+   "text": "- Rated doors and frames",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S379",
+   "kind": "sentence",
+   "where": "body",
+   "line": 620,
+   "text": "Sound-rated walls may require insulation, acoustic sealant, resilient channel, special board, and careful detailing.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S380",
+   "kind": "sentence",
+   "where": "body",
+   "line": 620,
+   "text": "Fire-rated walls may require multiple board layers, rated joints, firestopping, and inspection coordination.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S381",
+   "kind": "sentence",
+   "where": "body",
+   "line": 622,
+   "text": "Estimate these assemblies separately from standard partitions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S382",
+   "kind": "heading",
+   "where": "body",
+   "line": 624,
+   "text": "## Step 15: Check Scope Gaps Before Finalizing the Bid",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S383",
+   "kind": "sentence",
+   "where": "body",
+   "line": 626,
+   "text": "Before submitting the estimate, review the drywall and framing scope for missed conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S384",
+   "kind": "sentence",
+   "where": "body",
+   "line": 628,
+   "text": "Common missed items include:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S385",
+   "kind": "list-item",
+   "where": "body",
+   "line": 630,
+   "text": "- Walls above ceiling",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S386",
+   "kind": "list-item",
+   "where": "body",
+   "line": 631,
+   "text": "- Full-height rated partitions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S387",
+   "kind": "list-item",
+   "where": "body",
+   "line": 632,
+   "text": "- Shaft walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S388",
+   "kind": "list-item",
+   "where": "body",
+   "line": 633,
+   "text": "- Soffits",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S389",
+   "kind": "list-item",
+   "where": "body",
+   "line": 634,
+   "text": "- Bulkheads",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S390",
+   "kind": "list-item",
+   "where": "body",
+   "line": 635,
+   "text": "- Furred walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S391",
+   "kind": "list-item",
+   "where": "body",
+   "line": 636,
+   "text": "- Restroom moisture-resistant board",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S392",
+   "kind": "list-item",
+   "where": "body",
+   "line": 637,
+   "text": "- Tile backer board",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S393",
+   "kind": "list-item",
+   "where": "body",
+   "line": 638,
+   "text": "- Abuse-resistant board",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S394",
+   "kind": "list-item",
+   "where": "body",
+   "line": 639,
+   "text": "- Access panels",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S395",
+   "kind": "list-item",
+   "where": "body",
+   "line": 640,
+   "text": "- Firestopping",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S396",
+   "kind": "list-item",
+   "where": "body",
+   "line": 641,
+   "text": "- Backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S397",
+   "kind": "list-item",
+   "where": "body",
+   "line": 642,
+   "text": "- Control joints",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S398",
+   "kind": "list-item",
+   "where": "body",
+   "line": 643,
+   "text": "- Level 5 finish",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S399",
+   "kind": "list-item",
+   "where": "body",
+   "line": 644,
+   "text": "- High wall equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S400",
+   "kind": "list-item",
+   "where": "body",
+   "line": 645,
+   "text": "- Stair and elevator core walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S401",
+   "kind": "list-item",
+   "where": "body",
+   "line": 646,
+   "text": "- Addenda changes",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S402",
+   "kind": "list-item",
+   "where": "body",
+   "line": 647,
+   "text": "- Alternates",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S403",
+   "kind": "list-item",
+   "where": "body",
+   "line": 648,
+   "text": "- Phasing requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S404",
+   "kind": "list-item",
+   "where": "body",
+   "line": 649,
+   "text": "- Temporary protection",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S405",
+   "kind": "list-item",
+   "where": "body",
+   "line": 650,
+   "text": "- Stocking and material handling",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S406",
+   "kind": "sentence",
+   "where": "body",
+   "line": 652,
+   "text": "This is also where AI-assisted drawing review can help.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S407",
+   "kind": "sentence",
+   "where": "body",
+   "line": 652,
+   "text": "Quotr.ai’s article on how AI construction estimating works explains how AI can help estimators find scope, quantities, and drawing information faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S408",
+   "kind": "heading",
+   "where": "body",
+   "line": 656,
+   "text": "## Example: Drywall and Framing Estimate From a Commercial Floor Plan",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S409",
+   "kind": "sentence",
+   "where": "body",
+   "line": 658,
+   "text": "Assume a tenant improvement project includes:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S410",
+   "kind": "list-item",
+   "where": "body",
+   "line": 660,
+   "text": "- 500 LF of standard partitions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S411",
+   "kind": "list-item",
+   "where": "body",
+   "line": 661,
+   "text": "- 10 FT wall height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S412",
+   "kind": "list-item",
+   "where": "body",
+   "line": 662,
+   "text": "- Drywall on both sides",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S413",
+   "kind": "list-item",
+   "where": "body",
+   "line": 663,
+   "text": "- One layer each side",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S414",
+   "kind": "list-item",
+   "where": "body",
+   "line": 664,
+   "text": "- 3-5/8 inch metal studs at 16 inches on center",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S415",
+   "kind": "list-item",
+   "where": "body",
+   "line": 665,
+   "text": "- 4 FT × 12 FT drywall sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S416",
+   "kind": "list-item",
+   "where": "body",
+   "line": 666,
+   "text": "- 10% drywall waste",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S417",
+   "kind": "sentence",
+   "where": "body",
+   "line": 668,
+   "text": "Drywall area:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S418",
+   "kind": "sentence",
+   "where": "body",
+   "line": 670,
+   "text": "500 LF × 10 FT × 2 sides = 10,000 SF",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S419",
+   "kind": "sentence",
+   "where": "body",
+   "line": 672,
+   "text": "Sheet count:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S420",
+   "kind": "sentence",
+   "where": "body",
+   "line": 674,
+   "text": "10,000 SF ÷ 48 SF per sheet = 208.3 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S421",
+   "kind": "sentence",
+   "where": "body",
+   "line": 676,
+   "text": "Add 10% waste:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S422",
+   "kind": "sentence",
+   "where": "body",
+   "line": 678,
+   "text": "208.3 × 1.10 = 229.1 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S423",
+   "kind": "sentence",
+   "where": "body",
+   "line": 680,
+   "text": "Estimated drywall order:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S424",
+   "kind": "sentence",
+   "where": "body",
+   "line": 682,
+   "text": "230 sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S425",
+   "kind": "sentence",
+   "where": "body",
+   "line": 684,
+   "text": "Stud count:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S426",
+   "kind": "sentence",
+   "where": "body",
+   "line": 686,
+   "text": "500 LF × 12 = 6,000 inches",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S427",
+   "kind": "sentence",
+   "where": "body",
+   "line": 688,
+   "text": "6,000 ÷ 16 = 375 studs",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S428",
+   "kind": "sentence",
+   "where": "body",
+   "line": 690,
+   "text": "Add end studs, corners, openings, and waste.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S429",
+   "kind": "sentence",
+   "where": "body",
+   "line": 692,
+   "text": "Estimated stud count:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S430",
+   "kind": "sentence",
+   "where": "body",
+   "line": 694,
+   "text": "400 to 430 studs, depending on layout and door count.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S431",
+   "kind": "sentence",
+   "where": "body",
+   "line": 696,
+   "text": "Track:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S432",
+   "kind": "sentence",
+   "where": "body",
+   "line": 698,
+   "text": "500 LF × 2 = 1,000 LF of top and bottom track",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S433",
+   "kind": "sentence",
+   "where": "body",
+   "line": 700,
+   "text": "Add track for openings, headers, and waste.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S434",
+   "kind": "sentence",
+   "where": "body",
+   "line": 702,
+   "text": "Estimated track:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S435",
+   "kind": "sentence",
+   "where": "body",
+   "line": 704,
+   "text": "1,050 to 1,150 LF, depending on opening count and details.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S436",
+   "kind": "sentence",
+   "where": "body",
+   "line": 706,
+   "text": "This is a simplified example.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S437",
+   "kind": "sentence",
+   "where": "body",
+   "line": 706,
+   "text": "A real commercial drywall estimate should separate quantities by wall type, height, rating, board layer, and area.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S438",
+   "kind": "heading",
+   "where": "body",
+   "line": 710,
+   "text": "## Manual Takeoff vs AI-Assisted Drywall and Framing Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S439",
+   "kind": "sentence",
+   "where": "body",
+   "line": 712,
+   "text": "Traditional drywall estimating requires the estimator to manually trace walls, identify wall types, count openings, calculate board area, and transfer quantities into a spreadsheet or estimating platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S440",
+   "kind": "sentence",
+   "where": "body",
+   "line": 714,
+   "text": "That process works, but it can be slow and error-prone when drawings change.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S441",
+   "kind": "sentence",
+   "where": "body",
+   "line": 716,
+   "text": "AI-assisted estimating helps by reading the drawing set, extracting quantities, organizing wall segments, and letting estimators ask questions about the plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S442",
+   "kind": "sentence",
+   "where": "body",
+   "line": 718,
+   "text": "With Quotr.ai, teams can ask questions like:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S443",
+   "kind": "list-item",
+   "where": "body",
+   "line": 720,
+   "text": "- “How many linear feet of P1 partitions are on Level 2?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S444",
+   "kind": "list-item",
+   "where": "body",
+   "line": 721,
+   "text": "- “Which walls are fire-rated?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S445",
+   "kind": "list-item",
+   "where": "body",
+   "line": 722,
+   "text": "- “Which partitions go to deck?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S446",
+   "kind": "list-item",
+   "where": "body",
+   "line": 723,
+   "text": "- “Which wall types require insulation?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S447",
+   "kind": "list-item",
+   "where": "body",
+   "line": 724,
+   "text": "- “How many doors interrupt the drywall scope?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S448",
+   "kind": "list-item",
+   "where": "body",
+   "line": 725,
+   "text": "- “What changed between the old drawing set and the addendum?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S449",
+   "kind": "list-item",
+   "where": "body",
+   "line": 726,
+   "text": "- “Which sheet defines the wall assemblies?”",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S450",
+   "kind": "sentence",
+   "where": "body",
+   "line": 728,
+   "text": "That is the difference between a basic digital ruler and an AI preconstruction workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S451",
+   "kind": "sentence",
+   "where": "body",
+   "line": 730,
+   "text": "For related workflows, see:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S452",
+   "kind": "list-item",
+   "where": "body",
+   "line": 732,
+   "text": "- AI construction estimating software buyer’s guide",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S453",
+   "kind": "list-item",
+   "where": "body",
+   "line": 733,
+   "text": "- Best AI construction estimating software in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S454",
+   "kind": "list-item",
+   "where": "body",
+   "line": 734,
+   "text": "- AI construction estimating software that turns plans into prices in minutes",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S455",
+   "kind": "list-item",
+   "where": "body",
+   "line": 735,
+   "text": "- Blueprint to priced estimate workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S456",
+   "kind": "heading",
+   "where": "body",
+   "line": 739,
+   "text": "## How Quotr.ai Helps Estimate Drywall and Framing Faster",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S457",
+   "kind": "sentence",
+   "where": "body",
+   "line": 741,
+   "text": "Quotr.ai is built for contractors and developers who need to estimate construction work from real drawing sets, not clean textbook examples.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S458",
+   "kind": "sentence",
+   "where": "body",
+   "line": 743,
+   "text": "For drywall and framing, Quotr.ai helps teams:",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S459",
+   "kind": "list-item",
+   "where": "body",
+   "line": 745,
+   "text": "- Read commercial plan sets",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S460",
+   "kind": "list-item",
+   "where": "body",
+   "line": 746,
+   "text": "- Identify wall and partition information",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S461",
+   "kind": "list-item",
+   "where": "body",
+   "line": 747,
+   "text": "- Extract quantities from drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S462",
+   "kind": "list-item",
+   "where": "body",
+   "line": 748,
+   "text": "- Ask questions about blueprints in plain English",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S463",
+   "kind": "list-item",
+   "where": "body",
+   "line": 749,
+   "text": "- Compare drawing revisions",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S464",
+   "kind": "list-item",
+   "where": "body",
+   "line": 750,
+   "text": "- Organize takeoff data by scope",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S465",
+   "kind": "list-item",
+   "where": "body",
+   "line": 751,
+   "text": "- Reduce manual counting and tracing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S466",
+   "kind": "list-item",
+   "where": "body",
+   "line": 752,
+   "text": "- Move from drawings to estimate faster",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S467",
+   "kind": "list-item",
+   "where": "body",
+   "line": 753,
+   "text": "- Support procurement and bid workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S468",
+   "kind": "sentence",
+   "where": "body",
+   "line": 755,
+   "text": "If your team is still estimating from spreadsheets, see Quotr.ai vs Excel and Quotr.ai vs traditional estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S469",
+   "kind": "heading",
+   "where": "body",
+   "line": 759,
+   "text": "## Drywall and Framing Estimating Checklist",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S470",
+   "kind": "heading",
+   "where": "body",
+   "line": 761,
+   "text": "### Drawing Review",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S471",
+   "kind": "list-item",
+   "where": "body",
+   "line": 763,
+   "text": "- Floor plans reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S472",
+   "kind": "list-item",
+   "where": "body",
+   "line": 764,
+   "text": "- Wall type schedule reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S473",
+   "kind": "list-item",
+   "where": "body",
+   "line": 765,
+   "text": "- Reflected ceiling plans reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S474",
+   "kind": "list-item",
+   "where": "body",
+   "line": 766,
+   "text": "- Door schedule reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S475",
+   "kind": "list-item",
+   "where": "body",
+   "line": 767,
+   "text": "- Window schedule reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S476",
+   "kind": "list-item",
+   "where": "body",
+   "line": 768,
+   "text": "- Interior elevations reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S477",
+   "kind": "list-item",
+   "where": "body",
+   "line": 769,
+   "text": "- Building sections reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S478",
+   "kind": "list-item",
+   "where": "body",
+   "line": 770,
+   "text": "- Life safety plans reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S479",
+   "kind": "list-item",
+   "where": "body",
+   "line": 771,
+   "text": "- Specifications reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S480",
+   "kind": "list-item",
+   "where": "body",
+   "line": 772,
+   "text": "- Addenda reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S481",
+   "kind": "heading",
+   "where": "body",
+   "line": 774,
+   "text": "### Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S482",
+   "kind": "list-item",
+   "where": "body",
+   "line": 776,
+   "text": "- Wall types separated",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S483",
+   "kind": "list-item",
+   "where": "body",
+   "line": 777,
+   "text": "- Wall heights confirmed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S484",
+   "kind": "list-item",
+   "where": "body",
+   "line": 778,
+   "text": "- Linear footage measured",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S485",
+   "kind": "list-item",
+   "where": "body",
+   "line": 779,
+   "text": "- Drywall area calculated",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S486",
+   "kind": "list-item",
+   "where": "body",
+   "line": 780,
+   "text": "- Board layers included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S487",
+   "kind": "list-item",
+   "where": "body",
+   "line": 781,
+   "text": "- Openings reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S488",
+   "kind": "list-item",
+   "where": "body",
+   "line": 782,
+   "text": "- Stud spacing confirmed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S489",
+   "kind": "list-item",
+   "where": "body",
+   "line": 783,
+   "text": "- Stud gauge confirmed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S490",
+   "kind": "list-item",
+   "where": "body",
+   "line": 784,
+   "text": "- Track calculated",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S491",
+   "kind": "list-item",
+   "where": "body",
+   "line": 785,
+   "text": "- Doors and windows framed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S492",
+   "kind": "list-item",
+   "where": "body",
+   "line": 786,
+   "text": "- Insulation included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S493",
+   "kind": "list-item",
+   "where": "body",
+   "line": 787,
+   "text": "- Fire-rated assemblies separated",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S494",
+   "kind": "list-item",
+   "where": "body",
+   "line": 788,
+   "text": "- Sound-rated assemblies separated",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S495",
+   "kind": "list-item",
+   "where": "body",
+   "line": 789,
+   "text": "- Soffits and bulkheads included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S496",
+   "kind": "list-item",
+   "where": "body",
+   "line": 790,
+   "text": "- Shaft walls included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S497",
+   "kind": "heading",
+   "where": "body",
+   "line": 792,
+   "text": "### Pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S498",
+   "kind": "list-item",
+   "where": "body",
+   "line": 794,
+   "text": "- Drywall board priced",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S499",
+   "kind": "list-item",
+   "where": "body",
+   "line": 795,
+   "text": "- Metal studs priced",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S500",
+   "kind": "list-item",
+   "where": "body",
+   "line": 796,
+   "text": "- Track priced",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S501",
+   "kind": "list-item",
+   "where": "body",
+   "line": 797,
+   "text": "- Screws and fasteners included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S502",
+   "kind": "list-item",
+   "where": "body",
+   "line": 798,
+   "text": "- Joint compound included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S503",
+   "kind": "list-item",
+   "where": "body",
+   "line": 799,
+   "text": "- Tape included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S504",
+   "kind": "list-item",
+   "where": "body",
+   "line": 800,
+   "text": "- Corner bead included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S505",
+   "kind": "list-item",
+   "where": "body",
+   "line": 801,
+   "text": "- Control joints included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S506",
+   "kind": "list-item",
+   "where": "body",
+   "line": 802,
+   "text": "- Backing included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S507",
+   "kind": "list-item",
+   "where": "body",
+   "line": 803,
+   "text": "- Waste included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S508",
+   "kind": "list-item",
+   "where": "body",
+   "line": 804,
+   "text": "- Labor production rates checked",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S509",
+   "kind": "list-item",
+   "where": "body",
+   "line": 805,
+   "text": "- Material handling included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S510",
+   "kind": "list-item",
+   "where": "body",
+   "line": 806,
+   "text": "- Equipment included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S511",
+   "kind": "list-item",
+   "where": "body",
+   "line": 807,
+   "text": "- Exclusions listed",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S512",
+   "kind": "list-item",
+   "where": "body",
+   "line": 808,
+   "text": "- Alternates included",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S513",
+   "kind": "heading",
+   "where": "body",
+   "line": 812,
+   "text": "## Common Mistakes When Estimating Drywall and Framing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S514",
+   "kind": "heading",
+   "where": "body",
+   "line": 814,
+   "text": "### Mistake 1: Measuring Walls Without Reading the Wall Schedule",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S515",
+   "kind": "sentence",
+   "where": "body",
+   "line": 816,
+   "text": "The floor plan shows wall locations.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S516",
+   "kind": "sentence",
+   "where": "body",
+   "line": 816,
+   "text": "The wall schedule defines the assembly.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S517",
+   "kind": "sentence",
+   "where": "body",
+   "line": 816,
+   "text": "Estimating from the plan alone can miss board layers, stud sizes, ratings, and insulation.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S518",
+   "kind": "heading",
+   "where": "body",
+   "line": 818,
+   "text": "### Mistake 2: Ignoring Wall Height",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S519",
+   "kind": "sentence",
+   "where": "body",
+   "line": 820,
+   "text": "A 10-foot wall and a deck-height wall should not be priced the same.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S520",
+   "kind": "sentence",
+   "where": "body",
+   "line": 820,
+   "text": "Always confirm height.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S521",
+   "kind": "heading",
+   "where": "body",
+   "line": 822,
+   "text": "### Mistake 3: Forgetting Above-Ceiling Walls",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S522",
+   "kind": "sentence",
+   "where": "body",
+   "line": 824,
+   "text": "Fire-rated, acoustic, demising, and corridor walls may continue above the ceiling.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S523",
+   "kind": "heading",
+   "where": "body",
+   "line": 826,
+   "text": "### Mistake 4: Treating All Drywall as Standard Board",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S524",
+   "kind": "sentence",
+   "where": "body",
+   "line": 828,
+   "text": "Commercial projects may require moisture-resistant, fire-rated, abuse-resistant, impact-resistant, shaft liner, tile backer, or specialty board.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S525",
+   "kind": "heading",
+   "where": "body",
+   "line": 830,
+   "text": "### Mistake 5: Missing Framing Around Openings",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S526",
+   "kind": "sentence",
+   "where": "body",
+   "line": 832,
+   "text": "Door and window openings require extra framing, not just drywall deductions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S527",
+   "kind": "heading",
+   "where": "body",
+   "line": 834,
+   "text": "### Mistake 6: Forgetting Backing",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S528",
+   "kind": "sentence",
+   "where": "body",
+   "line": 836,
+   "text": "Casework, toilet accessories, handrails, monitors, equipment, and wall-mounted fixtures often require backing.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S529",
+   "kind": "heading",
+   "where": "body",
+   "line": 838,
+   "text": "### Mistake 7: Missing Addenda",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S530",
+   "kind": "sentence",
+   "where": "body",
+   "line": 840,
+   "text": "Drywall and framing changes often appear in addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S531",
+   "kind": "sentence",
+   "where": "body",
+   "line": 840,
+   "text": "Always compare the latest drawing set before finalizing the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S532",
+   "kind": "sentence",
+   "where": "body",
+   "line": 842,
+   "text": "For more on avoiding estimating errors, see construction estimating mistakes to avoid.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S533",
+   "kind": "heading",
+   "where": "body",
+   "line": 846,
+   "text": "## FAQ: Estimating Drywall and Framing on Commercial Floor Plans",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S534",
+   "kind": "heading",
+   "where": "body",
+   "line": 848,
+   "text": "### How do you calculate drywall square footage from a floor plan?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S535",
+   "kind": "sentence",
+   "where": "body",
+   "line": 850,
+   "text": "Measure the linear footage of each wall type, multiply by wall height, then multiply by the number of drywall sides and board layers.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S536",
+   "kind": "sentence",
+   "where": "body",
+   "line": 850,
+   "text": "For example, a 100 LF wall that is 10 FT high with drywall on both sides equals 2,000 SF of drywall surface area.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S537",
+   "kind": "heading",
+   "where": "body",
+   "line": 852,
+   "text": "### How do you estimate metal studs for a commercial wall?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S538",
+   "kind": "sentence",
+   "where": "body",
+   "line": 854,
+   "text": "Convert wall length to inches, divide by stud spacing, and add one stud for the end of the wall.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S539",
+   "kind": "sentence",
+   "where": "body",
+   "line": 854,
+   "text": "Then add extra studs for corners, intersections, openings, backing, bracing, and waste.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S540",
+   "kind": "heading",
+   "where": "body",
+   "line": 856,
+   "text": "### Should you subtract doors from drywall takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S541",
+   "kind": "sentence",
+   "where": "body",
+   "line": 858,
+   "text": "It depends.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S542",
+   "kind": "sentence",
+   "where": "body",
+   "line": 858,
+   "text": "Large openings should usually be deducted, but small door openings may be offset by extra labor, corner bead, framing, waste, and finishing.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S543",
+   "kind": "sentence",
+   "where": "body",
+   "line": 858,
+   "text": "Many commercial estimators use consistent company rules for deductions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S544",
+   "kind": "heading",
+   "where": "body",
+   "line": 860,
+   "text": "### What is the biggest mistake in drywall estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S545",
+   "kind": "sentence",
+   "where": "body",
+   "line": 862,
+   "text": "The biggest mistake is measuring wall lengths without checking wall types, heights, ratings, board layers, and specifications.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S546",
+   "kind": "sentence",
+   "where": "body",
+   "line": 862,
+   "text": "Commercial drywall estimates must be organized by assembly, not just total square footage.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S547",
+   "kind": "heading",
+   "where": "body",
+   "line": 864,
+   "text": "### What drawings are needed for a drywall estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S548",
+   "kind": "sentence",
+   "where": "body",
+   "line": 866,
+   "text": "You should review architectural floor plans, wall type schedules, reflected ceiling plans, sections, elevations, door schedules, window schedules, life safety plans, specifications, and addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S549",
+   "kind": "heading",
+   "where": "body",
+   "line": 868,
+   "text": "### How much waste should be added to drywall?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S550",
+   "kind": "sentence",
+   "where": "body",
+   "line": 870,
+   "text": "Waste depends on board size, layout, openings, cuts, damage, and installation method.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S551",
+   "kind": "sentence",
+   "where": "body",
+   "line": 870,
+   "text": "Many estimates include a waste allowance, but it should be adjusted by project conditions rather than applied blindly.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S552",
+   "kind": "heading",
+   "where": "body",
+   "line": 872,
+   "text": "### Can AI estimate drywall and framing from blueprints?",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S553",
+   "kind": "sentence",
+   "where": "body",
+   "line": 874,
+   "text": "AI can help read plan sets, extract quantities, identify wall information, compare revisions, and answer drawing questions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S554",
+   "kind": "sentence",
+   "where": "body",
+   "line": 874,
+   "text": "Estimators should still review the output, confirm specs, and apply project-specific labor and pricing judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S555",
+   "kind": "heading",
+   "where": "body",
+   "line": 878,
+   "text": "## Final Thoughts",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S556",
+   "kind": "sentence",
+   "where": "body",
+   "line": 880,
+   "text": "Estimating drywall and framing on a commercial floor plan is not just a quantity exercise.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S557",
+   "kind": "sentence",
+   "where": "body",
+   "line": 880,
+   "text": "It is a drawing interpretation exercise.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S558",
+   "kind": "sentence",
+   "where": "body",
+   "line": 882,
+   "text": "The best estimators do not simply measure lines.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S559",
+   "kind": "sentence",
+   "where": "body",
+   "line": 882,
+   "text": "They connect wall tags to assemblies, assemblies to specs, specs to labor, and labor to real jobsite conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S560",
+   "kind": "sentence",
+   "where": "body",
+   "line": 884,
+   "text": "Quotr.ai helps preconstruction teams move faster by using AI to read construction drawings, answer blueprint questions, and turn plan sets into estimating workflows that are easier to review, update, and price.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S561",
+   "kind": "sentence",
+   "where": "body",
+   "line": 886,
+   "text": "For contractors bidding high volumes of commercial work, that speed matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S562",
+   "kind": "sentence",
+   "where": "body",
+   "line": 886,
+   "text": "The faster you understand the scope, the faster you can produce a cleaner bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-36-S563",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].name",
+   "line": null,
+   "text": "How do you calculate drywall square footage from a floor plan?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S564",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Measure the linear footage of each wall type, multiply by wall height, then multiply by the number of drywall sides and board layers.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S565",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "For example, a 100 linear foot wall that is 10 feet high with drywall on both sides equals 2,000 square feet of drywall surface area.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S566",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].name",
+   "line": null,
+   "text": "How do you estimate metal studs for a commercial wall?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S567",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Convert the wall length to inches, divide by the stud spacing, and add one stud for the end of the wall. Then add extra studs for corners, intersections, openings, backing, bracing, and waste.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S568",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].name",
+   "line": null,
+   "text": "Should you subtract doors from drywall takeoff?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S569",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "It depends on company estimating standards and project conditions.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S570",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Large openings should usually be deducted, but small door openings may be offset by extra labor, corner bead, framing, waste, and finishing.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S571",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].name",
+   "line": null,
+   "text": "What is the biggest mistake in drywall estimating?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S572",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "The biggest mistake is measuring wall lengths without checking wall types, heights, ratings, board layers, and specifications.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S573",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Commercial drywall estimates should be organized by assembly, not just total square footage.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S574",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].name",
+   "line": null,
+   "text": "What drawings are needed for a drywall estimate?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S575",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "A drywall estimate should review architectural floor plans, wall type schedules, reflected ceiling plans, sections, elevations, door schedules, window schedules, life safety plans, specifications, and addenda.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S576",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].name",
+   "line": null,
+   "text": "How much waste should be added to drywall?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S577",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Waste depends on board size, layout, openings, cuts, damage, and installation method.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S578",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Many estimates include a waste allowance, but it should be adjusted by project conditions rather than applied blindly.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S579",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].name",
+   "line": null,
+   "text": "Can AI estimate drywall and framing from blueprints?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S580",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "AI can help read plan sets, extract quantities, identify wall information, compare revisions, and answer drawing questions.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-36-S581",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimators should still review the output, confirm specifications, and apply project-specific labor and pricing judgment.",
+   "registry": [],
+   "supplement": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 type: log
-description: 'Sentence-by-sentence fact audit of the first 30 Quotr blog posts (BP-01 to BP-30): 5,699 units, 1,323 factual claims, 393 verified, 936 problems.'
+description: 'Sentence-by-sentence fact audit of the first 40 Quotr blog posts (BP-01 to BP-40): 8,646 units, 1,941 factual claims, 695 verified, 1,275 problems.'
 aliases:
 - Sentence audit
 last_verified: 2026-12-01
@@ -8,13 +8,13 @@ verify_every_days: 90
 cssclasses:
 - wide
 ---
-# Sentence audit, December 2026 (BP-01 to BP-30)
+# Sentence audit, December 2026 (BP-01 to BP-40)
 
 > [!abstract] What this page is for
-> The results of checking **every sentence** of Quotr's first 30 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
+> The results of checking **every sentence** of Quotr's first 40 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
 
 > [!info]- Sources and method
-> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 30 posts. Findings re-checked by hand against the primary source before publishing: round 1, ABC 349,000, the AGC gypsum, lumber, ready-mix, copper and rebar rows, and the markup maths; round 2, the drafting notes in the BP-16 source, Quotr's plan features (BP-15), and PlanSwift's published prices and founding year (BP-20); round 3, Beam AI's published prices (BP-24), the broken schema tag and "10x faster" in BP-30, and the IEEPA date and "Llama Capital" in BP-23. Raw data: `research_notes/sentence-audit-2026-12/`.
+> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 40 posts. In round 4 the extractor was fixed to read schema wrapped in a `<script>` tag; 145 schema strings in six posts (BP-09, BP-24, BP-29, BP-30, BP-35, BP-36) that had been recorded as one unparsed block were then audited, and those posts' figures below include them. Findings re-checked by hand against the primary source before publishing: round 1, ABC 349,000, the AGC gypsum, lumber, ready-mix, copper and rebar rows, and the markup maths; round 2, the drafting notes in the BP-16 source, Quotr's plan features (BP-15), and PlanSwift's published prices and founding year (BP-20); round 3, Beam AI's published prices (BP-24), the broken schema tag and "10x faster" in BP-30, and the IEEPA date and "Llama Capital" in BP-23; round 4, STACK's pricing page (BP-32, BP-34), the BP-40 labour-cost arithmetic, and the round-3 vendor facts reused. Raw data: `research_notes/sentence-audit-2026-12/`.
 
 ---
 
@@ -22,12 +22,53 @@ cssclasses:
 
 | Round | Posts | Units | Factual claims | Verified | Problems | High |
 |---|---|---|---|---|---|---|
-| 1 | BP-01 to BP-10 | 1,295 | 405 | 63 (16%) | 334 | 43 |
+| 1 | BP-01 to BP-10 | 1,309 | 408 | 63 (15%) | 336 | 43 |
 | 2 | BP-11 to BP-20 | 2,456 | 486 | 212 (44%) | 293 | 40 |
-| 3 | BP-21 to BP-30 | 1,948 | 432 | 118 (27%) | 309 | 44 |
-| **Total** | **30** | **5,699** | **1,323** | **393 (30%)** | **936** | **127** |
+| 3 | BP-21 to BP-30 | 2,036 | 464 | 134 (29%) | 327 | 45 |
+| 4 | BP-31 to BP-40 | 2,845 | 583 | 286 (49%) | 319 | 71 |
+| **Total** | **40** | **8,646** | **1,941** | **695 (36%)** | **1,275** | **199** |
 
 Round 2 posts verify far better because they lean on Quotr's own documented product (prices, features, the RL Electric quote) instead of market statistics. Their problems cluster in three posts: [[BP-20 sentence audit|BP-20]] (PlanSwift facts), [[BP-12 sentence audit|BP-12]] (accuracy figures) and [[BP-16 sentence audit|BP-16]] (drafting notes left in the post).
+
+## Round 4: BP-31 to BP-40
+
+| Post | Units | Factual claims | Verified | Problems | High | Medium | Low | Audit |
+|---|---|---|---|---|---|---|---|---|
+| [[BP-31 tariff aware estimating material escalation every bid\|BP-31]] Tariff-aware estimating | 460 | 92 | 45 | 52 | 27 | 6 | 19 | [[BP-31 sentence audit]] |
+| [[BP-32 best togal ai alternatives\|BP-32]] Best Togal.AI alternatives | 114 | 52 | 27 | 32 | 4 | 14 | 14 | [[BP-32 sentence audit]] |
+| [[BP-33 hvac estimating software 2026 buyers guide\|BP-33]] HVAC software buyer's guide | 132 | 20 | 4 | 14 | 3 | 5 | 6 | [[BP-33 sentence audit]] |
+| [[BP-34 quotr ai vs stack browser first takeoff procurement\|BP-34]] Quotr vs STACK | 165 | 80 | 32 | 50 | 11 | 14 | 25 | [[BP-34 sentence audit]] |
+| [[BP-35 construction cost index q1 2026 ppi rsmeans mortenson\|BP-35]] Cost index Q1 2026 | 401 | 71 | 49 | 22 | 0 | 1 | 21 | [[BP-35 sentence audit]] |
+| [[BP-36 how to estimate drywall framing commercial floor plan\|BP-36]] Drywall and framing estimating | 581 | 37 | 22 | 13 | 0 | 3 | 10 | [[BP-36 sentence audit]] |
+| [[BP-37 electrical estimating software buyers guide\|BP-37]] Electrical software buyer's guide | 197 | 45 | 14 | 31 | 4 | 15 | 12 | [[BP-37 sentence audit]] |
+| [[BP-38 takeoff to buyout construction estimating procurement platform\|BP-38]] Takeoff to buyout | 426 | 61 | 41 | 18 | 1 | 3 | 14 | [[BP-38 sentence audit]] |
+| [[BP-39 quotr ai vs beam ai takeoff estimating comparison\|BP-39]] Quotr vs Beam AI | 168 | 80 | 35 | 56 | 17 | 17 | 22 | [[BP-39 sentence audit]] |
+| [[BP-40 commercial signage takeoff sign schedule bid package\|BP-40]] Commercial signage takeoff | 201 | 45 | 17 | 31 | 4 | 6 | 21 | [[BP-40 sentence audit]] |
+| **Total** | **2,845** | **583** | **286** | **319** | **71** | **84** | **164** | |
+
+In BP-31 one sentence often spans several source lines, so a single false claim can count as 3–5 units; its high count overstates the number of distinct false claims.
+
+### Round 4: the 10 most serious problems
+
+| # | Post | Problem | Fix |
+|---|---|---|---|
+| 1 | BP-31 | **The headline feature doesn't exist.** "Quotr.ai bakes material escalation into every bid", an "AI bid-comparison parser" showing tariff inclusion and lead times, tariff-exposure flagging, buyout-timing links. No live Quotr page or registry claim shows any of it | Rewrite around the real features: takeoff, cost database or zip averages, side-by-side quote comparison, proposals |
+| 2 | BP-39 | **Beam AI misdescribed**: "pricing is quote-based" (Beam publishes $8K and $25K starting prices) and "Beam returns quantities you still have to price" (Beam delivers estimates and has bid management) ([[CLM-037 Beam AI done-for-you price\|CLM-037]]) | Use ibeam.ai/pricing; state Beam's strengths |
+| 3 | BP-34 | **STACK pricing wrong**: "$2,599–$2,999/yr, AI on the higher tier, team discounts". STACK's page: Premium $299/user/mo with AI Takeoffs, Pro $349, a free plan, 12-month terms. "In business since 2000" has no source | Quote stackct.com with the date |
+| 4 | BP-32 | **Four competitor prices wrong in one table**: Togal "not public" ($299/mo), PlanSwift ~$1,749 ($2,000/$3,000), STACK ~$2,988–3,588 (wrong tiers), Kreo ~$35/mo ($100; AI from $175) | Replace with each vendor's published price |
+| 5 | BP-34, BP-39 | **Drafting notes shown to readers**: "Re-check quarterly", "confirm on STACK's site", "Confirm with Beam what its product includes", "Confirm current before publishing" | Delete |
+| 6 | BP-33, BP-37 | **"Factory-direct pricing" for HVAC equipment and for wire and conduit**; procurement covers 5 non-MEP categories | Describe the cost database / zip averages |
+| 7 | BP-33, BP-37, BP-39, BP-40 | **Never-use speed claims**: "4–8 hours to a 20–30 minute review", "a full day to 20–30 minutes", "up to 80%", "10x faster" | RL Electric quote |
+| 8 | BP-40 | **Arithmetic error**: 8 minutes × 100 signs = 13.3 hours, about $1,000–2,000 at a burdened rate, not "a low-five-figure swing" | Correct the figure |
+| 9 | BP-36 | **A two-layer-per-side wall is called "one-hour rated"** (three places). That is the typical two-hour build; readers would double board and finishing on 1-hour walls | Call it two-hour rated |
+| 10 | BP-37 | **Event box still invites readers to NECA 2026** (Oct 4–7), which is over; the booth number is on no Quotr record | Remove or turn into a recap |
+
+Also found in round 4:
+- **BP-34 compares against the wrong plan.** Its "lower monthly price" puts Quotr Plus ($299.90) against STACK Premium ($299).
+- **BP-34's schema AggregateRating** uses STACK's G2 reviews.
+- **Author mismatch in BP-39:** the schema names Hanyang Liu while the byline is Xian Li.
+- **Unconfirmed in BP-24's schema:** it says `"operatingSystem": "Web"`, which is still to-confirm ([[CLM-056 Runs in a browser|CLM-056]]).
+- **Clean posts:** BP-35 (cost index) and BP-36 (drywall) are the best-sourced posts so far. BP-35's index values matched the government price data (FRED) on the day before publication; the government has since revised four months slightly.
 
 ## Round 3: BP-21 to BP-30
 
@@ -36,14 +77,14 @@ Round 2 posts verify far better because they lean on Quotr's own documented prod
 | [[BP-21 how to estimate electrical work from drawings conduit devices labor\|BP-21]] Estimating electrical work | 184 | 32 | 12 | 12 | 0 | 4 | 8 | [[BP-21 sentence audit]] |
 | [[BP-22 real estate pro forma software comparison\|BP-22]] Pro forma software vs Aprao | 90 | 29 | 6 | 30 | 9 | 15 | 6 | [[BP-22 sentence audit]] |
 | [[BP-23 tariff impact construction costs 2026 steel aluminum copper\|BP-23]] Tariff impact 2026 | 219 | 98 | 16 | 80 | 15 | 54 | 11 | [[BP-23 sentence audit]] |
-| [[BP-24 best ai construction estimating software 2026\|BP-24]] Best AI estimating software | 97 | 36 | 10 | 34 | 13 | 8 | 13 | [[BP-24 sentence audit]] |
+| [[BP-24 best ai construction estimating software 2026\|BP-24]] Best AI estimating software | 166 | 62 | 26 | 44 | 14 | 11 | 19 | [[BP-24 sentence audit]] |
 | [[BP-25 quotr developer desk underwriting grade estimates 72 hours\|BP-25]] Developer Desk, 72 hours | 363 | 90 | 37 | 46 | 0 | 10 | 36 | [[BP-25 sentence audit]] |
 | [[BP-26 quotr vs excel\|BP-26]] Quotr vs Excel | 193 | 30 | 8 | 22 | 2 | 10 | 10 | [[BP-26 sentence audit]] |
 | [[BP-27 state of ai in preconstruction 2026 adoption roi enr top 400 gcs\|BP-27]] State of AI in preconstruction | 319 | 25 | 17 | 26 | 1 | 11 | 14 | [[BP-27 sentence audit]] |
 | [[BP-28 how to bid commercial construction projects subcontractor estimating takeoff guide\|BP-28]] Bidding commercial work | 230 | 13 | 4 | 5 | 0 | 1 | 4 | [[BP-28 sentence audit]] |
-| [[BP-29 the proforma that never stops changing\|BP-29]] The pro forma that never stops changing | 74 | 32 | 1 | 13 | 3 | 4 | 6 | [[BP-29 sentence audit]] |
-| [[BP-30 commercial electrical takeoff drawings to proposal\|BP-30]] Commercial electrical takeoff | 179 | 47 | 7 | 41 | 1 | 14 | 26 | [[BP-30 sentence audit]] |
-| **Total** | **1,948** | **432** | **118** | **309** | **44** | **131** | **134** | |
+| [[BP-29 the proforma that never stops changing\|BP-29]] The pro forma that never stops changing | 79 | 33 | 1 | 16 | 3 | 5 | 8 | [[BP-29 sentence audit]] |
+| [[BP-30 commercial electrical takeoff drawings to proposal\|BP-30]] Commercial electrical takeoff | 193 | 52 | 7 | 46 | 1 | 19 | 26 | [[BP-30 sentence audit]] |
+| **Total** | **2,036** | **464** | **134** | **327** | **45** | **140** | **142** | |
 
 ### Round 3: the 10 most serious problems
 
@@ -130,9 +171,9 @@ Also worth fixing in round 2:
 | [[BP-06 quotr vs traditional estimating\|BP-06]] Quotr vs traditional estimating | 146 | 68 | 9 | 70 | 24 | 40 | 6 | [[BP-06 sentence audit]] |
 | [[BP-07 dallas build expo 2026 recap\|BP-07]] Dallas Build Expo recap | 124 | 37 | 11 | 26 | 0 | 5 | 21 | [[BP-07 sentence audit]] |
 | [[BP-08 ai construction proposals takeoff to proposal\|BP-08]] AI proposals | 121 | 40 | 12 | 29 | 0 | 2 | 27 | [[BP-08 sentence audit]] |
-| [[BP-09 re forge sf 2026 recap\|BP-09]] RE:Forge SF recap | 95 | 23 | 1 | 22 | 0 | 1 | 21 | [[BP-09 sentence audit]] |
+| [[BP-09 re forge sf 2026 recap\|BP-09]] RE:Forge SF recap | 109 | 26 | 1 | 24 | 0 | 1 | 23 | [[BP-09 sentence audit]] |
 | [[BP-10 construction estimating mistakes to avoid\|BP-10]] 12 estimating mistakes | 98 | 17 | 1 | 16 | 2 | 8 | 6 | [[BP-10 sentence audit]] |
-| **Total** | **1,295** | **405** | **63** | **334** | **43** | **163** | **128** | |
+| **Total** | **1,309** | **408** | **63** | **336** | **43** | **163** | **130** | |
 
 "Problems" can exceed "factual claims" because opinion, advice and headings can also be misleading (for example, a heading that promises more than the product does).
 
@@ -183,11 +224,12 @@ Also worth fixing:
 
 ## Next
 
+- **Round 4 adds one:** a Quotr feature named in a headline must exist on a live product page before the post ships (BP-31's escalation feature did not).
 - **Round 3 adds two:** never describe a Quotr capability that is not on a live Quotr page (live pro formas, cost-prediction models, procurement for metals); and check tariff and legal facts against the proclamation or court record on publish day.
 - **Round 2 adds three must-fix patterns:** remove AI drafting notes and `utm_source=chatgpt.com` links before publishing; fact-check every competitor fact on the competitor's own site on publish day; never put a speed figure in a headline without a measured method.
 
 - Fix the high-severity items first. Each audit note lists the exact sentence and a ready-to-paste fix. The blog lives in its own repository and a push to its `main` deploys to production, so fixes go through a pull request there.
-- Audit BP-31 to BP-96 with the same method, cost and comparison posts first.
+- Audit BP-41 to BP-96 with the same method, cost and comparison posts first.
 - After fixing, re-run `claim_sweep.py` so the [[Blog claim sweep]] reflects the corrected posts.
 
 ## Related

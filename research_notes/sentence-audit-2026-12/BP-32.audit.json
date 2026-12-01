@@ -1,0 +1,1093 @@
+{
+ "post": "BP-32",
+ "results": [
+  {
+   "id": "BP-32-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Description; Quotr picks judged in body units.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S002.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S010",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr ranked best for electrical with no stated criteria. \"Deepest trade\" is not on any Quotr page (needs Quotr). CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "For electrical, Quotr.ai is a strong Togal.AI alternative if you want one tool for takeoff, pricing and the proposal: the AI counts devices and fixtures on E-series sheets, and your estimator reviews and prices the counts in the same workspace."
+  },
+  {
+   "id": "BP-32-S011",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Takeoff-only is fair: https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\". \"Reported accuracy gaps on dense MEP drawings\" has no source in the post; individual G2/Trustpilot reviewer comments (found by search, G2 blocked to fetch) are presented as a general finding.",
+   "fix": "Togal is a takeoff tool: it measures and counts, then sends quantities to your estimating software, so test it on your own dense MEP sheets before you buy."
+  },
+  {
+   "id": "BP-32-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S013",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\". STACK also has AI takeoffs on Premium (see S060/S071).",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S014",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"$50M annual volume\" threshold has no source and no stated criteria. Procurement covers only windows, doors, cabinetry, flooring and bath (CLM-055), so \"through buyout\" overstates what a GC gets. STACK Premium also has AI takeoffs (https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\").",
+   "fix": "GCs who want takeoff, estimating and proposals in one tool, with optional factory-direct buying for windows, doors, cabinetry, flooring and bath, should trial Quotr.ai; GCs who rely on a large pre-built assembly library should also trial STACK."
+  },
+  {
+   "id": "BP-32-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S016",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" /service/ offers development cost estimates and pro formas.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S017",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled.",
+   "fix": "Share drawings and scope, and Quotr.ai's in-house estimators return a development cost estimate or a pro forma, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-32-S018",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). Togal sells only software plans (Growth, Business); no done-for-you estimating service is offered.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S020",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S021. https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S021",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S022",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-011 (in-review): takeoff, estimating, proposals.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S024",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Turns Quotr's own unverified internal figure (CLM-051, to-confirm, counts only) into a claim about all \"modern AI takeoff\" and adds \"areas\". No method page is linked.",
+   "fix": "AI takeoff is most reliable on clean vector PDFs and less reliable on scanned or hand-marked sheets, so an estimator should always check the flagged items."
+  },
+  {
+   "id": "BP-32-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S027",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S028",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Quotr is named the pick for every trade except GC-add-on and developers, with no criteria (rubric: Quotr ranked #1 with no criteria). STACK's AI takeoffs and Togal's strengths are not weighed.",
+   "fix": "If you want takeoff plus a priced bid in one tool, compare Quotr.ai and STACK on your own plans; if you only need fast quantities, Togal or STACK may be enough; developers who would rather not run takeoff can use Quotr.ai Service."
+  },
+  {
+   "id": "BP-32-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S034",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Internal link to /blog/best-togal-ai-alternatives-2026/ (slug exists).",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S036",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ (2026-12-01) — \"Our cloud-based platform automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S038",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S039",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S038. https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S040",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). Feature lists cover takeoff only; no procurement.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S041",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "high",
+   "evidence": "Togal publishes its price. https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review).",
+   "fix": "- **Price.** Togal Growth is $299 per user per month, billed yearly; teams of 4+ get custom Business pricing (checked December 1, 2026)."
+  },
+  {
+   "id": "BP-32-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S043",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S045",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "\"Deepest trade\" not on any Quotr page. CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "Electrical is a core trade for Quotr.ai: the AI counts devices and fixtures across E-series sheets, then you price those quantities and produce a proposal in the same workspace."
+  },
+  {
+   "id": "BP-32-S046",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review): RL Electric: \"Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours with Quotr.ai.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S047",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S011. Takeoff-only is fair: https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\". \"Reported accuracy gaps on dense MEP drawings\" has no source in the post; individual G2/Trustpilot reviewer comments (found by search, G2 blocked to fetch) are presented as a general finding.",
+   "fix": "Togal is a takeoff tool: it measures and counts, then sends quantities to your estimating software, so test it on your own dense MEP sheets before you buy."
+  },
+  {
+   "id": "BP-32-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S051",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-059"
+   ],
+   "severity": "low",
+   "evidence": "\"Built for any trade\" overstates: /software/ lists 23 trades (incl. plumbing, HVAC) and trade count is to-confirm (CLM-059). Equipment detection is not described on the site.",
+   "fix": "Quotr.ai is multi-trade, with plumbing and HVAC among its supported trades: you get takeoff, estimate and proposal in one workflow, priced with your own rates or Quotr's database."
+  },
+  {
+   "id": "BP-32-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S054",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) — trade list includes \"Concrete\", \"Drywall\" and \"Flooring\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S055",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic waste factors and assembly detection are not on Quotr's /software/ page (it lists symbol counts, lengths and areas, \"Every extracted quantity stays editable\").",
+   "fix": "The AI measures areas and lengths across the set and prices them against your rates, which suits repeat-scope work like multifamily and tenant improvements."
+  },
+  {
+   "id": "BP-32-S056",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ (2026-12-01) — \"Our cloud-based platform automatically detects, measures, counts, classifies and compares material quantities on construction documents\"; https://quotr.ai/software/ (snapshot 2026-12-01) — \"Turn any estimate into a polished proposal PDF in one click\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S059",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, proposals across trades.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S060",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"; procurement is not on the page (purchase orders only via a paid ERP connector).",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S061",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S014. Also \"more speed\" than STACK is unmeasured: STACK Premium includes AI Takeoffs. The \"$50M annual volume\" threshold has no source and no stated criteria. Procurement covers only windows, doors, cabinetry, flooring and bath (CLM-055), so \"through buyout\" overstates what a GC gets. STACK Premium also has AI takeoffs (https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\").",
+   "fix": "GCs who want takeoff, estimating and proposals in one tool, with optional factory-direct buying for windows, doors, cabinetry, flooring and bath, should trial Quotr.ai; GCs who rely on a large pre-built assembly library should also trial STACK."
+  },
+  {
+   "id": "BP-32-S062",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S064",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled.",
+   "fix": "Share drawings and scope, and Quotr.ai's in-house estimators return a development cost estimate or a pro forma, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-32-S065",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.kreo.net/pricing (snapshot 2026-12-01) — Kreo lists solutions \"for Quantity Surveyors\" and \"BIM Takeoff\"; Business plan adds \"IFC export for BIM\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S066",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S018. https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). Togal sells only software plans (Growth, Business); no done-for-you estimating service is offered.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S067",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S068",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not stated on the live /software/ or /faq/ pages. Also, Bluebeam Revu (\"Revu for Windows desktop\"), PlanSwift and On-Screen Takeoff are Windows desktop tools, so \"all run on Mac and PC in the browser\" is wrong for three of six rows.",
+   "fix": "The trade picks above draw from these tools; here is a quick profile of each (check platform support with each vendor):"
+  },
+  {
+   "id": "BP-32-S069",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S070",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058",
+    "CLM-013"
+   ],
+   "severity": "low",
+   "evidence": "Prices registry-ok (CLM-004, CLM-058). Procurement row OK (CLM-013), but \"buyout\" covers only windows, doors, cabinetry, flooring and bath. \"Confidence-scored\" is not on Quotr's site.",
+   "fix": "| **Quotr.ai** | Takeoff → estimate → proposal, with optional factory-direct buying | Yes | Yes | Yes (windows, doors, cabinetry, flooring, bath; DDP) | Lite from $79.90/seat/mo or $828/seat/yr |"
+  },
+  {
+   "id": "BP-32-S071",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Assembly-assisted\" AI takeoff and the price are wrong. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,988 is the old $249/mo tier; Premium is $3,588/yr and Pro $4,188/yr.",
+   "fix": "| **STACK** | Commercial GC takeoff + estimating | Yes (AI Takeoffs, STACK IQ on Premium) | Yes (Pro) | No | Free plan; Premium $299/user/mo, Pro $349/user/mo (12-month terms) |"
+  },
+  {
+   "id": "BP-32-S072",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.bluebeam.com/pricing/ (2026-12-01): Basics $260, Core $330, Complete $440, Max $590 (introductory) per user per year; Max is a plan (\"Everything in Complete, plus:\"), not an add-on, and includes AI drawing reviews and Magic Markups.",
+   "fix": "| **Bluebeam Revu** | PDF markup + manual takeoff | Partial (AI review tools in the Max plan) | Partial | No | $260–$590/user/yr |"
+  },
+  {
+   "id": "BP-32-S073",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-038"
+   ],
+   "severity": "high",
+   "evidence": "https://www.kreo.net/pricing (snapshot 2026-12-01) — Essential \"$100 per user per month billed annually\" (\"Professional takeoff and estimating — without AI\"); Pro \"$175\" per user per month with AI takeoff. CLM-038 ($35 Lite) is to-confirm and no longer on the page.",
+   "fix": "| **Kreo** | AI takeoff + BIM/QS | Yes (Pro and up) | Yes | No | Essential $100/user/mo; AI from $175/user/mo (billed annually) |"
+  },
+  {
+   "id": "BP-32-S074",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "Wrong price. CLM-036 (in-review), https://www.planswift.com/pricing (snapshot 2026-12-01) — \"PlanSwift Essential $2,000 / year · 1 seat $1,500 / year per seat for 2+ seats\"; Core $3,000/yr. Takeoff BOOST AI available to Core/Advanced Maintenance subscribers since May 2026.",
+   "fix": "| **PlanSwift** | Desktop takeoff + estimating with assemblies | Partial (Takeoff BOOST, Core) | Yes | No | Essential $2,000/yr; Core $3,000/yr (1 seat) |"
+  },
+  {
+   "id": "BP-32-S075",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 (snapshot 2026-12-01) — \"In 2023, ConstructConnect added Takeoff Boost™, an AI-assisted suite\"; no published On-Screen Takeoff price (G2 lists it as quote on request).",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S076",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Undated and hands checking to the reader; three of the table prices (STACK, Kreo, PlanSwift) are wrong today.",
+   "fix": "*Prices checked on each vendor's own pricing page on December 1, 2026."
+  },
+  {
+   "id": "BP-32-S077",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S080",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Cost database supported: https://quotr.ai/software/ (snapshot 2026-12-01) — \"Use your cost database or Quotr's average costs by US zip code\". Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "- **Quotr.ai Software**: the self-serve platform: AI takeoff, estimating against a built-in cost database (zip-code averages or your own rates), and client-ready proposals."
+  },
+  {
+   "id": "BP-32-S081",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "The Quotr AI Agent lives inside it: ask your plans anything in plain language and get counts, dimensions and spec answers."
+  },
+  {
+   "id": "BP-32-S082",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S083",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-047",
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "Factory-direct DDP is registry-ok (CLM-013). \"50+ verified factories\" is CLM-047 (to-confirm: 220+ vs 50+ vs 30+) and \"~40–55% below\" is CLM-048 (to-confirm).",
+   "fix": "- **Quotr.ai Procurement**: factory-direct windows, doors, cabinetry, flooring and bath from audited manufacturers in Guangdong, China, delivered door-to-door (DDP) at one all-in price."
+  },
+  {
+   "id": "BP-32-S084",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-059"
+   ],
+   "severity": "low",
+   "evidence": "\"Built for any trade\" overstates; /software/ lists 23 trades incl. structural steel and glazing; trade count is to-confirm (CLM-059).",
+   "fix": "Quotr.ai is multi-trade: one AI takeoff-to-bid workflow for electrical, mechanical, concrete, drywall, flooring, structural steel, glazing and more."
+  },
+  {
+   "id": "BP-32-S085",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S086",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S087",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S010. Quotr ranked best for electrical with no stated criteria. \"Deepest trade\" is not on any Quotr page (needs Quotr). CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "For electrical, Quotr.ai is a strong Togal.AI alternative if you want one tool for takeoff, pricing and the proposal: the AI counts devices and fixtures on E-series sheets, and your estimator reviews and prices the counts in the same workspace."
+  },
+  {
+   "id": "BP-32-S088",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S011. Takeoff-only is fair: https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\". \"Reported accuracy gaps on dense MEP drawings\" has no source in the post; individual G2/Trustpilot reviewer comments (found by search, G2 blocked to fetch) are presented as a general finding.",
+   "fix": "Togal is a takeoff tool: it measures and counts, then sends quantities to your estimating software, so test it on your own dense MEP sheets before you buy."
+  },
+  {
+   "id": "BP-32-S089",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S090",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S013. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S091",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S014. The \"$50M annual volume\" threshold has no source and no stated criteria. Procurement covers only windows, doors, cabinetry, flooring and bath (CLM-055), so \"through buyout\" overstates what a GC gets. STACK Premium also has AI takeoffs (https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\").",
+   "fix": "GCs who want takeoff, estimating and proposals in one tool, with optional factory-direct buying for windows, doors, cabinetry, flooring and bath, should trial Quotr.ai; GCs who rely on a large pre-built assembly library should also trial STACK."
+  },
+  {
+   "id": "BP-32-S092",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S093",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "Same as S016. CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S094",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S017. CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled.",
+   "fix": "Share drawings and scope, and Quotr.ai's in-house estimators return a development cost estimate or a pro forma, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-32-S095",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S018. https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). Togal sells only software plans (Growth, Business); no done-for-you estimating service is offered.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S097",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S021. https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S098",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S021. https://www.togal.ai/ (2026-12-01) — \"Send takeoff data straight to the estimating software you already use. Togal integrates with Ediphi, ServiceTitan, and Zebel, and every takeoff exports to Excel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S099",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "Same as S022. CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-011 (in-review): takeoff, estimating, proposals.",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S101",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S024. Turns Quotr's own unverified internal figure (CLM-051, to-confirm, counts only) into a claim about all \"modern AI takeoff\" and adds \"areas\". No method page is linked.",
+   "fix": "AI takeoff is most reliable on clean vector PDFs and less reliable on scanned or hand-marked sheets, so an estimator should always check the flagged items."
+  },
+  {
+   "id": "BP-32-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S107",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S108",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link target slug does not match the post source: the electrical guide's slug is \" best-electrical-estimating-software-2026\" (leading space) and the buyer's guide slug is \"AI-Construction-Estimating Software-Buyers-Guide\" (capitals, space). Check the link resolves.",
+   "fix": "Check the link resolves; fix the target post's slug or point the link at its live URL."
+  },
+  {
+   "id": "BP-32-S109",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link target slug does not match the post source: the electrical guide's slug is \" best-electrical-estimating-software-2026\" (leading space) and the buyer's guide slug is \"AI-Construction-Estimating Software-Buyers-Guide\" (capitals, space). Check the link resolves.",
+   "fix": "Check the link resolves; fix the target post's slug or point the link at its live URL."
+  },
+  {
+   "id": "BP-32-S110",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S111",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-011, CLM-013 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-32-S114",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI-powered construction takeoff, estimating and procurement platform.*"
+  }
+ ]
+}

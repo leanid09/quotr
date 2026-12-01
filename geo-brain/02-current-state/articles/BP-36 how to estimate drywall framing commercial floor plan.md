@@ -36,6 +36,8 @@ status: todo
 ---
 # BP-36. How to estimate drywall framing commercial floor plan
 
+> [!check] Sentence audit 2026-12-01: [[BP-36 sentence audit]] (13 problems, 0 high).
+
 > [!abstract] In one line
 > A commercial drywall and framing how-to. It is sound for its niche, but it is the mapped page for the tracked 'drywall for a house' prompt (T27), which it does not answer. Keep it commercial, tighten it, and let R-24 answer the house question.
 

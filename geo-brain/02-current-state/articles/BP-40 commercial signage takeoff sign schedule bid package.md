@@ -34,6 +34,8 @@ status: ok
 ---
 # BP-40. Commercial signage takeoff sign schedule bid package
 
+> [!check] Sentence audit 2026-12-01: [[BP-40 sentence audit]] (31 problems, 4 high).
+
 > [!abstract] In one line
 > A niche commercial signage takeoff how-to with no mapped prompt and no signage trade page. Keep it as it is. Spend on it only if Quotr says signage is a target trade.
 

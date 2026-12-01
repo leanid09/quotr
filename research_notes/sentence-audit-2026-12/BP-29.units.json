@@ -600,6 +600,51 @@
    "line": 92,
    "text": "Explore our master guide on [How AI Construction Takeoff Works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) to see how we help teams stabilize their numbers before committing capital.",
    "registry": []
+  },
+  {
+   "id": "BP-29-S075",
+   "kind": "schema",
+   "where": "schemaJsonLd.headline",
+   "line": null,
+   "text": "Developer Ground Truth #1: A GC’s Price Is Only a Snapshot—A conversation with a Bay Area multifamily developer on why the proforma never stops changing",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-29-S076",
+   "kind": "schema",
+   "where": "schemaJsonLd.description",
+   "line": null,
+   "text": "An interview with a Bay Area multifamily developer on why rigid spreadsheets fail and why real estate proforma software must adapt to rolling cost volatility.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-29-S077",
+   "kind": "schema",
+   "where": "schemaJsonLd.author.name",
+   "line": null,
+   "text": "Quotr.ai Preconstruction Desk",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-29-S078",
+   "kind": "schema",
+   "where": "schemaJsonLd.publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-29-S079",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntityOfPage",
+   "line": null,
+   "text": "https://quotr.ai/blog/the-proforma-that-never-stops-changing",
+   "registry": [],
+   "supplement": true
   }
  ]
 }

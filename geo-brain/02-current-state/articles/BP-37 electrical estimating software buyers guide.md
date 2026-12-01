@@ -35,6 +35,8 @@ status: todo
 ---
 # BP-37. Electrical estimating software buyers guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-37 sentence audit]] (31 problems, 4 high).
+
 > [!abstract] In one line
 > A near-duplicate of the electrical best-of list, with no prompt of its own, no AI use and no visibility data. Check its pricing in A2, then merge it into best-electrical-estimating-software-2026 once that page's rewrite is live.
 

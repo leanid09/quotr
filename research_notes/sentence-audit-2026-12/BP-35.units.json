@@ -1,0 +1,3247 @@
+{
+ "post": "BP-35",
+ "file": "construction-cost-index-q1-2026-reading-the-ppi-rsmeans-and-mortenson-signals-together.md",
+ "slug": "construction-cost-index-q1-2026-ppi-rsmeans-mortenson",
+ "title": "Construction Cost Index Q1 2026: Reading the PPI, RSMeans, and Mortenson Signals Together",
+ "pubDate": "2026-06-03 10:30:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-35-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Construction Cost Index Q1 2026: Reading the PPI, RSMeans, and Mortenson Signals Together",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how to read the Q1 2026 construction cost index using PPI, RSMeans, and Mortenson data together.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "See what contractors, developers, and estimators should watch in materials, labor, escalation, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Quotr.ai Construction Cost Index Q1 2026 - Banner",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Quotr.ai Construction Cost Index Q1 2026 - Card",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S006",
+   "kind": "schema",
+   "where": "schemaJsonLd (not valid JSON: Expecting value: line 1 column 1 (char 0))",
+   "line": null,
+   "text": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is the construction cost index for Q1 2026?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"There is no singl",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S007",
+   "kind": "heading",
+   "where": "body",
+   "line": 91,
+   "text": "## Quick Answer: What Does the Q1 2026 Construction Cost Index Show?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 93,
+   "text": "The Q1 2026 construction cost picture is not a single number.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 93,
+   "text": "It is a combination of three signals:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S010",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S011",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "**PPI shows input-price pressure.** Construction materials PPI moved higher through Q1 2026, suggesting that upstream material costs were rising again.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S012",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S013",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "**RSMeans/Gordian shows mixed material behavior.** Some materials softened from late 2025 into Q1 2026, while other categories, especially certain non-metal materials and labor-related costs, remained under pressure.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S014",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "**Mortenson shows real project-cost escalation.** Mortenson’s construction cost index showed continued nonresidential cost increases entering 2026, with regional variation and persistent pressure in metals, labor, and MEP systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 99,
+   "text": "For estimators, the takeaway is simple:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 101,
+   "text": "**Do not use one index to update a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 101,
+   "text": "Use PPI for material direction, RSMeans for line-item cost benchmarking, and Mortenson for whole-project escalation context.**",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "That is especially important when turning drawings into priced estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "For a broader workflow, see Quotr.ai’s guide on AI construction estimating software and the blueprint to priced estimate workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S021",
+   "kind": "heading",
+   "where": "body",
+   "line": 107,
+   "text": "## Why Construction Cost Indexes Matter in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "Construction costs are still difficult to forecast because the market is being shaped by several overlapping forces:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S023",
+   "kind": "list-item",
+   "where": "body",
+   "line": 111,
+   "text": "- Material volatility",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S024",
+   "kind": "list-item",
+   "where": "body",
+   "line": 112,
+   "text": "- Labor availability",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S025",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "- Wage pressure",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S026",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "- Tariffs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S027",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "- Energy prices",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S028",
+   "kind": "list-item",
+   "where": "body",
+   "line": 116,
+   "text": "- Long-lead electrical equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S029",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "- Regional demand differences",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S030",
+   "kind": "list-item",
+   "where": "body",
+   "line": 118,
+   "text": "- Data center and advanced manufacturing activity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "- Interest rates",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 120,
+   "text": "- Owner budget sensitivity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 121,
+   "text": "- Procurement timing",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "A single index rarely captures all of that.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S035",
+   "kind": "sentence",
+   "where": "body",
+   "line": 125,
+   "text": "A contractor estimating a commercial project in Q1 2026 needs to answer several questions:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "- Are material prices rising or falling?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 128,
+   "text": "- Which trades are moving fastest?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 129,
+   "text": "- Is labor becoming a bigger share of total cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 130,
+   "text": "- Are suppliers holding quotes for less time?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 131,
+   "text": "- Should procurement happen earlier?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 132,
+   "text": "- Should escalation be carried in the bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S042",
+   "kind": "list-item",
+   "where": "body",
+   "line": 133,
+   "text": "- Are national indexes matching local market reality?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "- Are line-item prices changing faster than the overall project index?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 136,
+   "text": "That is why PPI, RSMeans, and Mortenson should be read together.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S045",
+   "kind": "heading",
+   "where": "body",
+   "line": 140,
+   "text": "## What Is the Construction Cost Index?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 142,
+   "text": "A construction cost index is a benchmark that tracks how construction costs change over time.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 142,
+   "text": "But not all indexes measure the same thing.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "Some indexes track:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S049",
+   "kind": "list-item",
+   "where": "body",
+   "line": 146,
+   "text": "- Material input prices",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S050",
+   "kind": "list-item",
+   "where": "body",
+   "line": 147,
+   "text": "- Labor costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S051",
+   "kind": "list-item",
+   "where": "body",
+   "line": 148,
+   "text": "- Installed construction costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S052",
+   "kind": "list-item",
+   "where": "body",
+   "line": 149,
+   "text": "- Whole-building costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 150,
+   "text": "- Regional project costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 151,
+   "text": "- Trade-specific costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 152,
+   "text": "- Commodity movements",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 153,
+   "text": "- Equipment costs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S057",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "This is where estimators often get confused.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "The phrase “construction cost index” can refer to different datasets with different purposes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "A PPI input index is not the same thing as a contractor’s installed cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "A national cost book is not the same thing as a local subcontractor quote.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "A regional project index is not the same thing as a material-only commodity trend.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "A good estimate uses each index for the right purpose.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S063",
+   "kind": "heading",
+   "where": "body",
+   "line": 163,
+   "text": "## PPI vs RSMeans vs Mortenson: What Each One Tells You",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S064",
+   "kind": "table-row",
+   "where": "body",
+   "line": 165,
+   "text": "| Source | What It Is Best For | What It Does Not Fully Capture |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S065",
+   "kind": "table-row",
+   "where": "body",
+   "line": 167,
+   "text": "| PPI | Direction of producer/input prices | Final installed cost, labor productivity, contractor margin, local bid climate |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S066",
+   "kind": "table-row",
+   "where": "body",
+   "line": 168,
+   "text": "| RSMeans/Gordian | Line-item estimating benchmarks and material/labor/equipment cost trends | Every local quote, every project-specific condition, every subcontractor strategy |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S067",
+   "kind": "table-row",
+   "where": "body",
+   "line": 169,
+   "text": "| Mortenson | Regional nonresidential project-cost escalation | Every individual trade detail or national commodity movement |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 171,
+   "text": "Each source answers a different question.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S069",
+   "kind": "heading",
+   "where": "body",
+   "line": 175,
+   "text": "## 1. PPI: What Producer Prices Say About Construction Inputs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 177,
+   "text": "The Producer Price Index, or PPI, measures average changes in selling prices received by domestic producers.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 177,
+   "text": "For construction, estimators often look at PPI series related to construction materials, goods, and inputs.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 179,
+   "text": "In Q1 2026, construction materials PPI moved upward.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 179,
+   "text": "The FRED series for the BLS construction materials PPI showed:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S074",
+   "kind": "table-row",
+   "where": "body",
+   "line": 181,
+   "text": "| Month | Construction Materials PPI |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S075",
+   "kind": "table-row",
+   "where": "body",
+   "line": 183,
+   "text": "| December 2025 | 344.679 |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S076",
+   "kind": "table-row",
+   "where": "body",
+   "line": 184,
+   "text": "| January 2026 | 347.906 |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S077",
+   "kind": "table-row",
+   "where": "body",
+   "line": 185,
+   "text": "| February 2026 | 352.484 |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S078",
+   "kind": "table-row",
+   "where": "body",
+   "line": 186,
+   "text": "| March 2026 | 355.106 |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S079",
+   "kind": "table-row",
+   "where": "body",
+   "line": 187,
+   "text": "| April 2026 | 359.743 |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 189,
+   "text": "From December 2025 to March 2026, the construction materials PPI increased by roughly 3.0%.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 191,
+   "text": "That matters because PPI can signal upstream cost pressure before it fully shows up in subcontractor quotes or project budgets.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "But PPI has limitations.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "PPI does not automatically equal the final cost paid by an owner or contractor.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "It may not include:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 195,
+   "text": "- Subcontractor margin",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 196,
+   "text": "- Labor productivity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 197,
+   "text": "- Installation complexity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 198,
+   "text": "- Local availability",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S089",
+   "kind": "list-item",
+   "where": "body",
+   "line": 199,
+   "text": "- Freight and storage",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S090",
+   "kind": "list-item",
+   "where": "body",
+   "line": 200,
+   "text": "- General conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S091",
+   "kind": "list-item",
+   "where": "body",
+   "line": 201,
+   "text": "- Procurement risk",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 202,
+   "text": "- Schedule compression",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 203,
+   "text": "- Bid competition",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 204,
+   "text": "- Regional market premiums",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S095",
+   "kind": "sentence",
+   "where": "body",
+   "line": 206,
+   "text": "In other words, PPI is useful for direction, not final bid pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S096",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "For a practical estimating workflow, see Quotr.ai’s article on how AI construction estimating works.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S097",
+   "kind": "heading",
+   "where": "body",
+   "line": 212,
+   "text": "## 2. RSMeans/Gordian: What Line-Item Cost Data Says About Q1 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "RSMeans data, published by Gordian, is widely used for estimating material, labor, and equipment costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "For Q1 2026, Gordian’s construction cost insights pointed to a mixed market.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "The key signal was not “everything is up” or “everything is down.” It was more nuanced:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 218,
+   "text": "- Some core materials, including lumber and steel, softened from Q4 2025 to Q1 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 219,
+   "text": "- Certain non-metal materials, including insulation, showed strong year-over-year increases.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 220,
+   "text": "- Labor costs became a larger share of total construction cost than at any time in the previous four years.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 221,
+   "text": "- Supply, demand, and global disruptions continued to affect material volatility.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S105",
+   "kind": "list-item",
+   "where": "body",
+   "line": 222,
+   "text": "- Procurement strategy remained important because lead times and quote validity could change quickly.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 224,
+   "text": "For estimators, RSMeans is valuable because it is closer to line-item estimating than a broad inflation index.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 226,
+   "text": "It helps answer questions like:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S108",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "- What should this assembly cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 229,
+   "text": "- How are material, labor, and equipment components changing?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 230,
+   "text": "- Which trades need updated unit pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 231,
+   "text": "- Are historical unit costs still usable?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 232,
+   "text": "- Should a cost database be refreshed before bidding?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "This matters for contractors who are still relying on old spreadsheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "For more on that issue, see Quotr.ai vs Excel and Quotr.ai vs traditional estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S115",
+   "kind": "heading",
+   "where": "body",
+   "line": 238,
+   "text": "## 3. Mortenson: What Whole-Project Escalation Says Entering 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 240,
+   "text": "Mortenson’s Construction Cost Index tracks the cost of a representative nonresidential construction project across multiple U.S. markets.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "The most important Mortenson signal entering 2026 was continued escalation, but with moderation in some areas.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 244,
+   "text": "Mortenson reported that Q4 2025 national nonresidential construction costs increased 1.05% quarter-over-quarter and 7.35% year-over-year.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 244,
+   "text": "Regional increases varied, with some markets showing more modest quarterly gains and others experiencing stronger cost pressure.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "Mortenson also highlighted continued pressure from:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 248,
+   "text": "- Metals",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 249,
+   "text": "- Tariffs",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 250,
+   "text": "- Electrical and power-distribution lead times",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S124",
+   "kind": "list-item",
+   "where": "body",
+   "line": 251,
+   "text": "- Mechanical and electrical systems",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 252,
+   "text": "- Structural steel",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S126",
+   "kind": "list-item",
+   "where": "body",
+   "line": 253,
+   "text": "- Labor",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S127",
+   "kind": "list-item",
+   "where": "body",
+   "line": 254,
+   "text": "- Regional demand differences",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 256,
+   "text": "This matters because Mortenson is closer to a real project-cost view than a raw material index.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 258,
+   "text": "Where PPI may show input pressure and RSMeans may show line-item movement, Mortenson helps owners and contractors understand what is happening to the total cost of a nonresidential project in a real market.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "For developers and owners, this connects directly to Quotr.ai’s article on the pro forma that never stops changing and real estate pro forma software comparison.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S131",
+   "kind": "heading",
+   "where": "body",
+   "line": 264,
+   "text": "## How to Read the Three Signals Together",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "The right way to read Q1 2026 construction cost data is to separate the signals.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S133",
+   "kind": "heading",
+   "where": "body",
+   "line": 268,
+   "text": "### PPI answers: Are input prices moving?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S134",
+   "kind": "sentence",
+   "where": "body",
+   "line": 270,
+   "text": "PPI is useful when you want to understand whether upstream material prices are rising, falling, or stabilizing.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 272,
+   "text": "Use PPI for:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 274,
+   "text": "- Material trend direction",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S137",
+   "kind": "list-item",
+   "where": "body",
+   "line": 275,
+   "text": "- Inflation risk",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 276,
+   "text": "- Escalation assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 277,
+   "text": "- Commodity-sensitive trades",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S140",
+   "kind": "list-item",
+   "where": "body",
+   "line": 278,
+   "text": "- Early warning signals",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 280,
+   "text": "Do not use PPI alone to price a project.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S142",
+   "kind": "heading",
+   "where": "body",
+   "line": 284,
+   "text": "### RSMeans answers: Are line-item costs changing?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 286,
+   "text": "RSMeans is useful when you want to update assemblies, labor units, and estimate templates.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 288,
+   "text": "Use RSMeans for:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S145",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "- Unit-cost benchmarking",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S146",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "- Material/labor/equipment breakdowns",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S147",
+   "kind": "list-item",
+   "where": "body",
+   "line": 292,
+   "text": "- Historical comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S148",
+   "kind": "list-item",
+   "where": "body",
+   "line": 293,
+   "text": "- Conceptual estimates",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S149",
+   "kind": "list-item",
+   "where": "body",
+   "line": 294,
+   "text": "- Early budgets",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S150",
+   "kind": "list-item",
+   "where": "body",
+   "line": 295,
+   "text": "- Estimate validation",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 297,
+   "text": "Do not assume RSMeans replaces local subcontractor quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S152",
+   "kind": "heading",
+   "where": "body",
+   "line": 301,
+   "text": "### Mortenson answers: Are project costs escalating in real markets?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "Mortenson is useful when you want to understand overall nonresidential cost escalation and regional pressure.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S154",
+   "kind": "sentence",
+   "where": "body",
+   "line": 305,
+   "text": "Use Mortenson for:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S155",
+   "kind": "list-item",
+   "where": "body",
+   "line": 307,
+   "text": "- Owner budget updates",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S156",
+   "kind": "list-item",
+   "where": "body",
+   "line": 308,
+   "text": "- Regional escalation assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S157",
+   "kind": "list-item",
+   "where": "body",
+   "line": 309,
+   "text": "- Project-level cost trend context",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S158",
+   "kind": "list-item",
+   "where": "body",
+   "line": 310,
+   "text": "- Market comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S159",
+   "kind": "list-item",
+   "where": "body",
+   "line": 311,
+   "text": "- Early-stage feasibility",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S160",
+   "kind": "list-item",
+   "where": "body",
+   "line": 312,
+   "text": "- Risk conversations with owners",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 314,
+   "text": "Do not use Mortenson alone to price specific assemblies.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S162",
+   "kind": "heading",
+   "where": "body",
+   "line": 318,
+   "text": "## Q1 2026 Construction Cost Signal Matrix",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S163",
+   "kind": "table-row",
+   "where": "body",
+   "line": 320,
+   "text": "| Question | Best Signal | Why |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S164",
+   "kind": "table-row",
+   "where": "body",
+   "line": 322,
+   "text": "| Are material inputs rising? | PPI | Tracks producer/input-price movement |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S165",
+   "kind": "table-row",
+   "where": "body",
+   "line": 323,
+   "text": "| Are specific assemblies changing? | RSMeans | Provides line-item cost data |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S166",
+   "kind": "table-row",
+   "where": "body",
+   "line": 324,
+   "text": "| Are whole-project costs escalating? | Mortenson | Tracks representative nonresidential project costs |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S167",
+   "kind": "table-row",
+   "where": "body",
+   "line": 325,
+   "text": "| Should I update my bid template? | RSMeans + PPI | Combines unit pricing with market direction |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S168",
+   "kind": "table-row",
+   "where": "body",
+   "line": 326,
+   "text": "| Should I carry escalation? | PPI + Mortenson | Shows both input movement and project-cost escalation |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S169",
+   "kind": "table-row",
+   "where": "body",
+   "line": 327,
+   "text": "| Should I procure early? | RSMeans + Mortenson | Highlights material volatility and project-level risk |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S170",
+   "kind": "table-row",
+   "where": "body",
+   "line": 328,
+   "text": "| Are local costs different from national costs? | Mortenson + local quotes | Captures regional variation |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S171",
+   "kind": "table-row",
+   "where": "body",
+   "line": 329,
+   "text": "| Can I use last year’s estimate? | No | Q1 2026 signals show continued movement |",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S172",
+   "kind": "heading",
+   "where": "body",
+   "line": 333,
+   "text": "## What Q1 2026 Means for Contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "For contractors, Q1 2026 cost signals point to one main conclusion:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S174",
+   "kind": "sentence",
+   "where": "body",
+   "line": 337,
+   "text": "**Old estimates are risky.**",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 339,
+   "text": "Even if some materials softened, the market is not stable enough to reuse old pricing without review.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 339,
+   "text": "Contractors should update estimates for:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S177",
+   "kind": "list-item",
+   "where": "body",
+   "line": 341,
+   "text": "- Material escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S178",
+   "kind": "list-item",
+   "where": "body",
+   "line": 342,
+   "text": "- Labor rates",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S179",
+   "kind": "list-item",
+   "where": "body",
+   "line": 343,
+   "text": "- Supplier quote validity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S180",
+   "kind": "list-item",
+   "where": "body",
+   "line": 344,
+   "text": "- Subcontractor availability",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S181",
+   "kind": "list-item",
+   "where": "body",
+   "line": 345,
+   "text": "- MEP equipment lead times",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S182",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- Steel and metal exposure",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S183",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- Insulation and envelope materials",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S184",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "- Freight and delivery",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S185",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "- Tariff-sensitive products",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S186",
+   "kind": "list-item",
+   "where": "body",
+   "line": 350,
+   "text": "- Regional bid competition",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 352,
+   "text": "A contractor bidding from outdated unit costs may look competitive on bid day but lose margin during procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S188",
+   "kind": "sentence",
+   "where": "body",
+   "line": 354,
+   "text": "That is exactly why AI-assisted estimating matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 354,
+   "text": "Quotr.ai helps teams move from drawings to updated quantities faster, so estimators have more time to validate pricing and scope instead of manually rebuilding takeoffs.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S190",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "For related workflows, see:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S191",
+   "kind": "list-item",
+   "where": "body",
+   "line": 358,
+   "text": "- How to bid commercial construction projects as a subcontractor",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S192",
+   "kind": "list-item",
+   "where": "body",
+   "line": 359,
+   "text": "- Construction estimating mistakes to avoid",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S193",
+   "kind": "list-item",
+   "where": "body",
+   "line": 360,
+   "text": "- How to price a construction job",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S194",
+   "kind": "heading",
+   "where": "body",
+   "line": 364,
+   "text": "## What Q1 2026 Means for Developers and Owners",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S195",
+   "kind": "sentence",
+   "where": "body",
+   "line": 366,
+   "text": "For developers and owners, the Q1 2026 cost index picture creates a different challenge.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 368,
+   "text": "The issue is not only whether construction costs are rising.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 368,
+   "text": "The issue is whether budgets, pro formas, and procurement assumptions are being updated quickly enough.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 370,
+   "text": "Developers should review:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S199",
+   "kind": "list-item",
+   "where": "body",
+   "line": 372,
+   "text": "- Hard cost assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S200",
+   "kind": "list-item",
+   "where": "body",
+   "line": 373,
+   "text": "- Escalation allowances",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S201",
+   "kind": "list-item",
+   "where": "body",
+   "line": 374,
+   "text": "- Contingency",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S202",
+   "kind": "list-item",
+   "where": "body",
+   "line": 375,
+   "text": "- Procurement schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S203",
+   "kind": "list-item",
+   "where": "body",
+   "line": 376,
+   "text": "- Bid package timing",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S204",
+   "kind": "list-item",
+   "where": "body",
+   "line": 377,
+   "text": "- Long-lead equipment exposure",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S205",
+   "kind": "list-item",
+   "where": "body",
+   "line": 378,
+   "text": "- Tenant improvement allowances",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S206",
+   "kind": "list-item",
+   "where": "body",
+   "line": 379,
+   "text": "- Value engineering options",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 380,
+   "text": "- Regional labor conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 381,
+   "text": "- Financing sensitivity",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S209",
+   "kind": "sentence",
+   "where": "body",
+   "line": 383,
+   "text": "If the budget was created using older pricing, it may not reflect current market risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 385,
+   "text": "This is especially important for commercial real estate, multifamily, industrial, healthcare, data centers, and advanced manufacturing projects where equipment, electrical, steel, and labor can move quickly.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S211",
+   "kind": "sentence",
+   "where": "body",
+   "line": 387,
+   "text": "For owner-side estimating workflows, see Quotr.ai’s article on underwriting-grade estimates in 72 hours.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-35-S212",
+   "kind": "heading",
+   "where": "body",
+   "line": 391,
+   "text": "## What Q1 2026 Means for Estimators",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 393,
+   "text": "Estimators should treat Q1 2026 as a “refresh your assumptions” quarter.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 395,
+   "text": "That means:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S215",
+   "kind": "list-item",
+   "where": "body",
+   "line": 397,
+   "text": "- Update cost databases.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S216",
+   "kind": "list-item",
+   "where": "body",
+   "line": 398,
+   "text": "- Recheck supplier quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S217",
+   "kind": "list-item",
+   "where": "body",
+   "line": 399,
+   "text": "- Separate material escalation by trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S218",
+   "kind": "list-item",
+   "where": "body",
+   "line": 400,
+   "text": "- Review labor productivity.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S219",
+   "kind": "list-item",
+   "where": "body",
+   "line": 401,
+   "text": "- Confirm quote validity periods.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S220",
+   "kind": "list-item",
+   "where": "body",
+   "line": 402,
+   "text": "- Track regional market conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S221",
+   "kind": "list-item",
+   "where": "body",
+   "line": 403,
+   "text": "- Flag long-lead items.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 404,
+   "text": "- Compare the current plan set to prior versions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 405,
+   "text": "- Document exclusions and escalation assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S224",
+   "kind": "list-item",
+   "where": "body",
+   "line": 406,
+   "text": "- Avoid using old bid tabs without adjustment.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "The best estimating teams will not simply ask, “What is the construction cost index?”",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 410,
+   "text": "They will ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S227",
+   "kind": "list-item",
+   "where": "body",
+   "line": 412,
+   "text": "- Which index applies to this trade?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S228",
+   "kind": "list-item",
+   "where": "body",
+   "line": 413,
+   "text": "- Which costs are material-driven?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S229",
+   "kind": "list-item",
+   "where": "body",
+   "line": 414,
+   "text": "- Which costs are labor-driven?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S230",
+   "kind": "list-item",
+   "where": "body",
+   "line": 415,
+   "text": "- Which scopes are exposed to long-lead risk?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S231",
+   "kind": "list-item",
+   "where": "body",
+   "line": 416,
+   "text": "- Which numbers are national averages?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S232",
+   "kind": "list-item",
+   "where": "body",
+   "line": 417,
+   "text": "- Which numbers need local validation?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S233",
+   "kind": "list-item",
+   "where": "body",
+   "line": 418,
+   "text": "- Which assumptions changed since the last estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 420,
+   "text": "That is where Quotr.ai helps.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 420,
+   "text": "By reading construction drawings, extracting scope, and helping teams ask questions against the plan set, Quotr.ai gives estimators more time to focus on pricing strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 422,
+   "text": "See also:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S237",
+   "kind": "list-item",
+   "where": "body",
+   "line": 424,
+   "text": "- AI that reads construction drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S238",
+   "kind": "list-item",
+   "where": "body",
+   "line": 425,
+   "text": "- How to do construction takeoff from a PDF blueprint",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S239",
+   "kind": "list-item",
+   "where": "body",
+   "line": 426,
+   "text": "- Construction takeoff guide",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S240",
+   "kind": "heading",
+   "where": "body",
+   "line": 430,
+   "text": "## Why One Construction Cost Index Is Not Enough",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S241",
+   "kind": "sentence",
+   "where": "body",
+   "line": 432,
+   "text": "Using one index can create bad decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S242",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "For example:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S243",
+   "kind": "list-item",
+   "where": "body",
+   "line": 436,
+   "text": "- PPI may show material pressure, but a local trade may be hungry and bid aggressively.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S244",
+   "kind": "list-item",
+   "where": "body",
+   "line": 437,
+   "text": "- RSMeans may show a unit cost, but a specific project may have access, phasing, or schedule issues.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S245",
+   "kind": "list-item",
+   "where": "body",
+   "line": 438,
+   "text": "- Mortenson may show regional escalation, but one trade package may be moving much faster than the overall index.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S246",
+   "kind": "list-item",
+   "where": "body",
+   "line": 439,
+   "text": "- A national index may hide local labor shortages.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S247",
+   "kind": "list-item",
+   "where": "body",
+   "line": 440,
+   "text": "- A material index may ignore installation complexity.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S248",
+   "kind": "list-item",
+   "where": "body",
+   "line": 441,
+   "text": "- A whole-project index may hide commodity volatility.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S249",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "This is why construction cost intelligence should be layered.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 445,
+   "text": "A better approach:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S251",
+   "kind": "list-item",
+   "where": "body",
+   "line": 447,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S252",
+   "kind": "list-item",
+   "where": "body",
+   "line": 447,
+   "text": "Use PPI to understand material direction.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S253",
+   "kind": "list-item",
+   "where": "body",
+   "line": 448,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S254",
+   "kind": "list-item",
+   "where": "body",
+   "line": 448,
+   "text": "Use RSMeans to refresh unit-cost assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S255",
+   "kind": "list-item",
+   "where": "body",
+   "line": 449,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 449,
+   "text": "Use Mortenson to understand regional project escalation.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 450,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 450,
+   "text": "Use local subcontractor quotes to validate bid reality.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 451,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 451,
+   "text": "Use Quotr.ai to keep drawings, quantities, and estimate assumptions connected.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S261",
+   "kind": "heading",
+   "where": "body",
+   "line": 455,
+   "text": "## How Quotr.ai Helps Teams React Faster to Cost Movement",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S262",
+   "kind": "sentence",
+   "where": "body",
+   "line": 457,
+   "text": "Cost indexes are useful, but they do not build estimates by themselves.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S263",
+   "kind": "sentence",
+   "where": "body",
+   "line": 459,
+   "text": "The hard part is connecting cost signals to the actual scope in the drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 461,
+   "text": "Quotr.ai helps preconstruction teams:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S265",
+   "kind": "list-item",
+   "where": "body",
+   "line": 463,
+   "text": "- Read construction drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S266",
+   "kind": "list-item",
+   "where": "body",
+   "line": 464,
+   "text": "- Extract quantities from plan sets",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S267",
+   "kind": "list-item",
+   "where": "body",
+   "line": 465,
+   "text": "- Ask questions about blueprints in plain English",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S268",
+   "kind": "list-item",
+   "where": "body",
+   "line": 466,
+   "text": "- Compare drawing revisions",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S269",
+   "kind": "list-item",
+   "where": "body",
+   "line": 467,
+   "text": "- Identify scope changes",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S270",
+   "kind": "list-item",
+   "where": "body",
+   "line": 468,
+   "text": "- Move from takeoff to pricing faster",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S271",
+   "kind": "list-item",
+   "where": "body",
+   "line": 469,
+   "text": "- Support contractor and developer estimating workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S272",
+   "kind": "list-item",
+   "where": "body",
+   "line": 470,
+   "text": "- Reduce manual plan review time",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S273",
+   "kind": "list-item",
+   "where": "body",
+   "line": 471,
+   "text": "- Help teams respond faster when cost assumptions change",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S274",
+   "kind": "sentence",
+   "where": "body",
+   "line": 473,
+   "text": "For example, if material costs move after a drawing revision, the estimator needs to know:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S275",
+   "kind": "list-item",
+   "where": "body",
+   "line": 475,
+   "text": "- Which scopes changed?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S276",
+   "kind": "list-item",
+   "where": "body",
+   "line": 476,
+   "text": "- Which quantities changed?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S277",
+   "kind": "list-item",
+   "where": "body",
+   "line": 477,
+   "text": "- Which alternates are affected?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S278",
+   "kind": "list-item",
+   "where": "body",
+   "line": 478,
+   "text": "- Which materials are most exposed?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S279",
+   "kind": "list-item",
+   "where": "body",
+   "line": 479,
+   "text": "- Which bid packages need repricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S280",
+   "kind": "list-item",
+   "where": "body",
+   "line": 480,
+   "text": "- Which owner budget assumptions are now stale?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S281",
+   "kind": "sentence",
+   "where": "body",
+   "line": 482,
+   "text": "That is the gap between cost-index awareness and real estimating execution.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S282",
+   "kind": "sentence",
+   "where": "body",
+   "line": 484,
+   "text": "Quotr.ai helps close that gap.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S283",
+   "kind": "heading",
+   "where": "body",
+   "line": 488,
+   "text": "## Practical Q1 2026 Estimating Checklist",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S284",
+   "kind": "sentence",
+   "where": "body",
+   "line": 490,
+   "text": "Use this checklist when updating estimates with Q1 2026 cost-index signals.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S285",
+   "kind": "heading",
+   "where": "body",
+   "line": 492,
+   "text": "### Cost Index Review",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S286",
+   "kind": "list-item",
+   "where": "body",
+   "line": 494,
+   "text": "- PPI construction materials reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S287",
+   "kind": "list-item",
+   "where": "body",
+   "line": 495,
+   "text": "- RSMeans/Gordian cost trends reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S288",
+   "kind": "list-item",
+   "where": "body",
+   "line": 496,
+   "text": "- Mortenson regional cost index reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S289",
+   "kind": "list-item",
+   "where": "body",
+   "line": 497,
+   "text": "- Local subcontractor quote trends reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S290",
+   "kind": "list-item",
+   "where": "body",
+   "line": 498,
+   "text": "- Material volatility flagged",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S291",
+   "kind": "list-item",
+   "where": "body",
+   "line": 499,
+   "text": "- Labor assumptions updated",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S292",
+   "kind": "list-item",
+   "where": "body",
+   "line": 500,
+   "text": "- Escalation assumptions documented",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S293",
+   "kind": "heading",
+   "where": "body",
+   "line": 502,
+   "text": "### Drawing and Scope Review",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S294",
+   "kind": "list-item",
+   "where": "body",
+   "line": 504,
+   "text": "- Latest plan set confirmed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S295",
+   "kind": "list-item",
+   "where": "body",
+   "line": 505,
+   "text": "- Addenda reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S296",
+   "kind": "list-item",
+   "where": "body",
+   "line": 506,
+   "text": "- Drawing revisions compared",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 507,
+   "text": "- Quantities updated",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S298",
+   "kind": "list-item",
+   "where": "body",
+   "line": 508,
+   "text": "- Long-lead scopes identified",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S299",
+   "kind": "list-item",
+   "where": "body",
+   "line": 509,
+   "text": "- Alternates reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S300",
+   "kind": "list-item",
+   "where": "body",
+   "line": 510,
+   "text": "- Exclusions updated",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S301",
+   "kind": "list-item",
+   "where": "body",
+   "line": 511,
+   "text": "- Owner assumptions checked",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S302",
+   "kind": "heading",
+   "where": "body",
+   "line": 513,
+   "text": "### Pricing Review",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S303",
+   "kind": "list-item",
+   "where": "body",
+   "line": 515,
+   "text": "- Material quotes refreshed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S304",
+   "kind": "list-item",
+   "where": "body",
+   "line": 516,
+   "text": "- Labor rates updated",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S305",
+   "kind": "list-item",
+   "where": "body",
+   "line": 517,
+   "text": "- Supplier validity periods checked",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S306",
+   "kind": "list-item",
+   "where": "body",
+   "line": 518,
+   "text": "- Freight and delivery included",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S307",
+   "kind": "list-item",
+   "where": "body",
+   "line": 519,
+   "text": "- Tariff-sensitive items reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S308",
+   "kind": "list-item",
+   "where": "body",
+   "line": 520,
+   "text": "- MEP equipment lead times checked",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S309",
+   "kind": "list-item",
+   "where": "body",
+   "line": 521,
+   "text": "- Steel and metals reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S310",
+   "kind": "list-item",
+   "where": "body",
+   "line": 522,
+   "text": "- Insulation and envelope pricing reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S311",
+   "kind": "list-item",
+   "where": "body",
+   "line": 523,
+   "text": "- Contingency reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S312",
+   "kind": "list-item",
+   "where": "body",
+   "line": 524,
+   "text": "- Escalation allowance reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S313",
+   "kind": "heading",
+   "where": "body",
+   "line": 526,
+   "text": "### Bid Strategy Review",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S314",
+   "kind": "list-item",
+   "where": "body",
+   "line": 528,
+   "text": "- Quote expiration dates documented",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S315",
+   "kind": "list-item",
+   "where": "body",
+   "line": 529,
+   "text": "- Procurement risks listed",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S316",
+   "kind": "list-item",
+   "where": "body",
+   "line": 530,
+   "text": "- Subcontractor coverage checked",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S317",
+   "kind": "list-item",
+   "where": "body",
+   "line": 531,
+   "text": "- Regional market conditions considered",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S318",
+   "kind": "list-item",
+   "where": "body",
+   "line": 532,
+   "text": "- VE options prepared",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S319",
+   "kind": "list-item",
+   "where": "body",
+   "line": 533,
+   "text": "- Owner budget impact summarized",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S320",
+   "kind": "list-item",
+   "where": "body",
+   "line": 534,
+   "text": "- Final estimate reviewed against latest cost signals",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S321",
+   "kind": "heading",
+   "where": "body",
+   "line": 538,
+   "text": "## Common Mistakes When Reading Construction Cost Indexes",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S322",
+   "kind": "heading",
+   "where": "body",
+   "line": 540,
+   "text": "### Mistake 1: Treating PPI as a Final Installed Cost",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 542,
+   "text": "PPI is a producer-price signal.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S324",
+   "kind": "sentence",
+   "where": "body",
+   "line": 542,
+   "text": "It does not fully capture labor, installation, margin, access, productivity, or local bid conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S325",
+   "kind": "heading",
+   "where": "body",
+   "line": 544,
+   "text": "### Mistake 2: Using RSMeans Without Local Validation",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S326",
+   "kind": "sentence",
+   "where": "body",
+   "line": 546,
+   "text": "RSMeans is useful for benchmarking and cost planning, but contractors should still validate against current local supplier and subcontractor quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S327",
+   "kind": "heading",
+   "where": "body",
+   "line": 548,
+   "text": "### Mistake 3: Applying a National Index to Every Trade",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S328",
+   "kind": "sentence",
+   "where": "body",
+   "line": 550,
+   "text": "Different trades move at different speeds.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 550,
+   "text": "Steel, electrical, HVAC, drywall, concrete, and finishes may not follow the same cost pattern.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S330",
+   "kind": "heading",
+   "where": "body",
+   "line": 552,
+   "text": "### Mistake 4: Ignoring Regional Differences",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S331",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "A national average may not match local market conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S332",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "Labor availability, project volume, and subcontractor competition vary by region.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S333",
+   "kind": "heading",
+   "where": "body",
+   "line": 556,
+   "text": "### Mistake 5: Reusing Old Estimates",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S334",
+   "kind": "sentence",
+   "where": "body",
+   "line": 558,
+   "text": "In a volatile market, a prior estimate can become stale quickly.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S335",
+   "kind": "sentence",
+   "where": "body",
+   "line": 558,
+   "text": "Drawings, quantities, materials, labor, and escalation assumptions all need review.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S336",
+   "kind": "heading",
+   "where": "body",
+   "line": 560,
+   "text": "### Mistake 6: Forgetting Procurement Timing",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 562,
+   "text": "The cost risk is not only today’s price.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S338",
+   "kind": "sentence",
+   "where": "body",
+   "line": 562,
+   "text": "It is whether the project can buy materials before the quote expires or before prices move again.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S339",
+   "kind": "heading",
+   "where": "body",
+   "line": 564,
+   "text": "### Mistake 7: Separating Cost Data From Drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 566,
+   "text": "Cost indexes only become useful when tied back to actual project scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S341",
+   "kind": "sentence",
+   "where": "body",
+   "line": 566,
+   "text": "That means quantities, assemblies, bid packages, and drawings need to stay connected.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S342",
+   "kind": "heading",
+   "where": "body",
+   "line": 570,
+   "text": "## FAQ: Construction Cost Index Q1 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S343",
+   "kind": "heading",
+   "where": "body",
+   "line": 572,
+   "text": "### What is the construction cost index for Q1 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S344",
+   "kind": "sentence",
+   "where": "body",
+   "line": 574,
+   "text": "There is no single universal construction cost index for Q1 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S345",
+   "kind": "sentence",
+   "where": "body",
+   "line": 574,
+   "text": "Different sources track different parts of the market.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S346",
+   "kind": "sentence",
+   "where": "body",
+   "line": 574,
+   "text": "PPI tracks producer/input prices, RSMeans tracks line-item cost data, and Mortenson tracks representative nonresidential project costs across regions.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S347",
+   "kind": "heading",
+   "where": "body",
+   "line": 576,
+   "text": "### What did PPI show for construction costs in Q1 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S348",
+   "kind": "sentence",
+   "where": "body",
+   "line": 578,
+   "text": "Construction materials PPI increased through Q1 2026, indicating renewed input-price pressure.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S349",
+   "kind": "sentence",
+   "where": "body",
+   "line": 578,
+   "text": "PPI is useful for understanding material direction, but it should not be treated as a final installed construction cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S350",
+   "kind": "heading",
+   "where": "body",
+   "line": 580,
+   "text": "### What did RSMeans show in Q1 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S351",
+   "kind": "sentence",
+   "where": "body",
+   "line": 582,
+   "text": "RSMeans/Gordian showed a mixed cost environment in Q1 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S352",
+   "kind": "sentence",
+   "where": "body",
+   "line": 582,
+   "text": "Some materials softened from Q4 2025 to Q1 2026, while other categories remained volatile.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S353",
+   "kind": "sentence",
+   "where": "body",
+   "line": 582,
+   "text": "Labor also became a larger share of total construction cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S354",
+   "kind": "heading",
+   "where": "body",
+   "line": 584,
+   "text": "### What did Mortenson show entering 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S355",
+   "kind": "sentence",
+   "where": "body",
+   "line": 586,
+   "text": "Mortenson showed continued nonresidential construction cost escalation entering 2026, with regional variation and ongoing pressure from metals, tariffs, labor, electrical systems, and power-distribution lead times.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S356",
+   "kind": "heading",
+   "where": "body",
+   "line": 588,
+   "text": "### Should contractors use PPI, RSMeans, or Mortenson for estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S357",
+   "kind": "sentence",
+   "where": "body",
+   "line": 590,
+   "text": "Contractors should use all three for different purposes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S358",
+   "kind": "sentence",
+   "where": "body",
+   "line": 590,
+   "text": "PPI helps track input-price direction, RSMeans helps benchmark line-item costs, and Mortenson helps understand regional whole-project escalation.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S359",
+   "kind": "sentence",
+   "where": "body",
+   "line": 590,
+   "text": "Final estimates should still be validated with current local quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S360",
+   "kind": "heading",
+   "where": "body",
+   "line": 592,
+   "text": "### Why do construction cost indexes disagree?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S361",
+   "kind": "sentence",
+   "where": "body",
+   "line": 594,
+   "text": "Construction cost indexes disagree because they measure different things.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S362",
+   "kind": "sentence",
+   "where": "body",
+   "line": 594,
+   "text": "Some track material inputs, some track line-item costs, and some track total project escalation.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S363",
+   "kind": "sentence",
+   "where": "body",
+   "line": 594,
+   "text": "They also differ by geography, timing, methodology, and cost category.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S364",
+   "kind": "heading",
+   "where": "body",
+   "line": 596,
+   "text": "### How should estimators use construction cost indexes in 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S365",
+   "kind": "sentence",
+   "where": "body",
+   "line": 598,
+   "text": "Estimators should use cost indexes to refresh assumptions, identify escalation risk, validate unit costs, and explain market movement to owners.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S366",
+   "kind": "sentence",
+   "where": "body",
+   "line": 598,
+   "text": "Indexes should support the estimate, not replace project-specific takeoff, supplier quotes, and subcontractor pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S367",
+   "kind": "heading",
+   "where": "body",
+   "line": 602,
+   "text": "## Final Thoughts",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S368",
+   "kind": "sentence",
+   "where": "body",
+   "line": 604,
+   "text": "The Q1 2026 construction cost index story is not about one number.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S369",
+   "kind": "sentence",
+   "where": "body",
+   "line": 606,
+   "text": "It is about reading the signals together.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S370",
+   "kind": "sentence",
+   "where": "body",
+   "line": 608,
+   "text": "PPI shows that construction material input pressure moved higher through Q1.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S371",
+   "kind": "sentence",
+   "where": "body",
+   "line": 608,
+   "text": "RSMeans/Gordian shows a mixed market where some materials softened but labor and certain categories remained under pressure.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S372",
+   "kind": "sentence",
+   "where": "body",
+   "line": 608,
+   "text": "Mortenson shows continued nonresidential project-cost escalation entering 2026, with regional differences and persistent pressure in metals, MEP systems, tariffs, and labor.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S373",
+   "kind": "sentence",
+   "where": "body",
+   "line": 610,
+   "text": "For contractors, developers, and estimators, the lesson is clear:",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S374",
+   "kind": "sentence",
+   "where": "body",
+   "line": 612,
+   "text": "**Cost indexes should not be read in isolation.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S375",
+   "kind": "sentence",
+   "where": "body",
+   "line": 612,
+   "text": "They should be connected to drawings, quantities, procurement, and bid strategy.**",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S376",
+   "kind": "sentence",
+   "where": "body",
+   "line": 614,
+   "text": "That is where Quotr.ai fits.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S377",
+   "kind": "sentence",
+   "where": "body",
+   "line": 616,
+   "text": "Quotr.ai helps teams move from construction drawings to quantities and estimate workflows faster, so they can spend less time manually reading plans and more time making pricing decisions in a changing cost environment.",
+   "registry": []
+  },
+  {
+   "id": "BP-35-S378",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].name",
+   "line": null,
+   "text": "What is the construction cost index for Q1 2026?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S379",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "There is no single universal construction cost index for Q1 2026.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S380",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Different sources track different parts of the market.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S381",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "PPI tracks producer and input prices, RSMeans tracks line-item cost data, and Mortenson tracks representative nonresidential project costs across regions.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S382",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].name",
+   "line": null,
+   "text": "What did PPI show for construction costs in Q1 2026?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S383",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Construction materials PPI increased through Q1 2026, indicating renewed input-price pressure.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S384",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "PPI is useful for understanding material direction, but it should not be treated as a final installed construction cost.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S385",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].name",
+   "line": null,
+   "text": "What did RSMeans show in Q1 2026?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S386",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "RSMeans and Gordian showed a mixed cost environment in Q1 2026.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S387",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Some materials softened from Q4 2025 to Q1 2026, while other categories remained volatile.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S388",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Labor also became a larger share of total construction cost.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S389",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].name",
+   "line": null,
+   "text": "What did Mortenson show entering 2026?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S390",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Mortenson showed continued nonresidential construction cost escalation entering 2026, with regional variation and ongoing pressure from metals, tariffs, labor, electrical systems, and power-distribution lead times.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S391",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].name",
+   "line": null,
+   "text": "Should contractors use PPI, RSMeans, or Mortenson for estimating?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S392",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Contractors should use all three for different purposes.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S393",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "PPI helps track input-price direction, RSMeans helps benchmark line-item costs, and Mortenson helps understand regional whole-project escalation.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S394",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Final estimates should still be validated with current local quotes.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S395",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].name",
+   "line": null,
+   "text": "Why do construction cost indexes disagree?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S396",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Construction cost indexes disagree because they measure different things.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S397",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Some track material inputs, some track line-item costs, and some track total project escalation.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S398",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "They also differ by geography, timing, methodology, and cost category.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S399",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].name",
+   "line": null,
+   "text": "How should estimators use construction cost indexes in 2026?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S400",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimators should use cost indexes to refresh assumptions, identify escalation risk, validate unit costs, and explain market movement to owners.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-35-S401",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Indexes should support the estimate, not replace project-specific takeoff, supplier quotes, and subcontractor pricing.",
+   "registry": [],
+   "supplement": true
+  }
+ ]
+}

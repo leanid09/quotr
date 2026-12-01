@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-35. Construction cost index q1 2026 ppi rsmeans mortenson
 
+> [!check] Sentence audit 2026-12-01: [[BP-35 sentence audit]] (22 problems, 0 high).
+
 > [!abstract] In one line
 > A Q1 2026 roundup of outside cost indexes, now two quarters old. Move it to one living index tracker on a URL without year or quarter, and link Quotr's own price index when it launches.
 
