@@ -81,6 +81,21 @@
     "health": "text",
     "health_score": "number",
     "action": "text",
-    "merge_into": "text"
+    "merge_into": "text",
+    "claim": "text",
+    "entity": "text",
+    "confidence": "text",
+    "volatility": "text",
+    "source_url": "text",
+    "snapshot": "text",
+    "verbatim": "text",
+    "verbatim_checked": "date",
+    "live_check": "text",
+    "contradiction_group": "text",
+    "disclosure": "text",
+    "questions": "multitext",
+    "blog_posts": "number",
+    "blog_flags": "number",
+    "articles": "multitext"
   }
 }

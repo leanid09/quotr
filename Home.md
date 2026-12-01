@@ -13,7 +13,7 @@ cssclasses:
 >
 > New here? Read [[Start here]] first. It explains everything in plain words.
 
-**Go to:** [[Start here]] · [[Entity fact sheet|Fact sheet]] · [[Meeting brief]] · [[30-60-90 plan]] · [[Blog health audit|Blog health]] · [[Refresh plan Q4 2026|Refresh plan]] · [[Prompt library]] · [[Tracking set]] · [[Content roadmap]] · [[KPIs and dashboard|KPIs]] · [[AI context pack]]
+**Go to:** [[Start here]] · [[Entity fact sheet|Fact sheet]] · [[Claim registry|Claims]] · [[Meeting brief]] · [[30-60-90 plan]] · [[Blog health audit|Blog health]] · [[Refresh plan Q4 2026|Refresh plan]] · [[Prompt library]] · [[Tracking set]] · [[Content roadmap]] · [[KPIs and dashboard|KPIs]] · [[AI context pack]]
 
 ## Next up: tasks
 

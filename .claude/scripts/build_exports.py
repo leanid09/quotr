@@ -176,10 +176,27 @@ def export_articles():
         parts.append(f"### {fm['id']} {fm.get('quotr_url')}\n\n{todo}\n")
     return [('Blog articles (export).md', '\n'.join(parts))]
 
+def export_claims():
+    items = sorted(notes('geo-brain/00-quotr/claims', 'claim'), key=lambda x: x[0]['id'])
+    if not items:
+        return []
+    parts = [header('Claim registry (export)', 'geo-brain/00-quotr/claims', 'Claims.base and the Claim registry page')]
+    parts.append('Status: confirmed = signed off by Quotr · in-review = sourced, awaiting sign-off · changed = live source changed, fact sheet needs approval · '
+                 'to-confirm = do not publish as fact · never-use = rejected wording. "Exact source text" is an exact substring of the saved copy in research_notes/source-snapshots/.\n')
+    for status in ('never-use', 'to-confirm', 'changed', 'in-review', 'confirmed', 'dropped'):
+        rows = [x for x in items if x[0].get('status') == status]
+        if not rows:
+            continue
+        parts.append(f'## {status}\n')
+        parts.append(table(['ID', 'Claim', 'Category', 'Confidence', 'Live check', 'Source', 'Exact source text', 'Blog posts', 'Flagged sentences'],
+            [[fm['id'], fm.get('claim'), fm.get('category'), fm.get('confidence'), fm.get('live_check'), fm.get('source_url'),
+              fm.get('verbatim'), fm.get('blog_posts'), fm.get('blog_flags')] for fm, b in rows]) + '\n')
+    return [('Claim registry (export).md', '\n'.join(parts))]
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     changed = 0
-    for fn in (export_prompts, export_tests, export_roadmap, export_tasks, export_questions, export_articles):
+    for fn in (export_prompts, export_tests, export_roadmap, export_tasks, export_questions, export_articles, export_claims):
         for name, text in fn():
             changed += write(name, text)
     print(f'Exports in geo-brain/_exports: {changed} file{"s" if changed != 1 else ""} updated')

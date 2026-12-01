@@ -23,6 +23,7 @@ REQUIRED = {
     'task': ['id', 'task', 'phase', 'rank', 'status'],
     'question': ['id', 'question', 'topic', 'ask', 'status'],
     'article': ['id', 'title', 'quotr_url', 'published', 'cluster', 'health', 'action', 'priority', 'status'],
+    'claim': ['id', 'claim', 'category', 'status', 'confidence', 'live_check'],
 }
 PAGE_TYPES = {'overview', 'fact-sheet', 'guide', 'baseline', 'competitor', 'hub', 'plan', 'playbook',
               'page-template', 'reference', 'log'}
@@ -31,6 +32,7 @@ STATUS = {
     'roadmap-item': {'planned', 'writing', 'published', 'refreshed', 'dropped'},
     'question': {'open', 'answered'},
     'article': {'ok', 'todo', 'doing', 'done', 'dropped'},
+    'claim': {'confirmed', 'in-review', 'changed', 'to-confirm', 'never-use', 'dropped'},
 }
 problems = []
 

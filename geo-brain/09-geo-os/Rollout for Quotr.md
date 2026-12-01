@@ -122,7 +122,7 @@ The plan's tasks stay. The OS changes *how* some are done and adds four.
 
 | ID | Task | Owner | Done when |
 |---|---|---|---|
-| OS-1 | Convert the fact sheet into claim records (IDs, exact quotes, review dates) | Marketing + GEO consultant | Every High-confidence fact has an ID and a saved source |
+| OS-1 | Convert the fact sheet into claim records (IDs, exact quotes, review dates) | Marketing + GEO consultant | Every High-confidence fact has an ID and a saved source **Started 2026-12-01:** [[Claim registry]] (68 claims, 48 with an exact source sentence, blog dependencies mapped). Remaining: Quotr sign-off and 20 primary sources. |
 | OS-2 | Build and freeze `procurement@v1` (40–60 prompts) and baseline it on 4 engines × 3 runs | GEO consultant | Baseline stored per run, not averaged |
 | OS-3 | Set up the edit log and review surface for every new or refreshed page | Marketing | First 10 pages logged with stage of origin |
 | OS-4 | Turn on the `SITE_CONTRADICTION` trigger: any price, plan or company-fact change on quotr.ai creates a task to check every page that mentions it | Marketing + dev | Next pricing change produces a checked list of affected URLs |
