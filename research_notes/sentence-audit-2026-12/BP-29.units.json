@@ -1,0 +1,605 @@
+{
+ "post": "BP-29",
+ "file": "the-proforma-that-never-stops-changing-what-bay-area-developers-are-really-up-against.md",
+ "slug": "the-proforma-that-never-stops-changing",
+ "title": "Developer Ground Truth #1: A GC’s Price Is Only a Snapshot - A conversation with a Bay Area multifamily developer on why the proforma never stops changing",
+ "pubDate": "2026-05-27 20:29:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "tianyi-zong"
+ ],
+ "units": [
+  {
+   "id": "BP-29-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Developer Ground Truth #1: A GC’s Price Is Only a Snapshot - A conversation with a Bay Area multifamily developer on why the proforma never stops changing",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "A closer look at how Bay Area developers are constantly recalibrating proformas as capital tightens and construction costs shift—highlighting why short-term cost predictability is becoming essential to keeping deals viable.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai the-proforma-that-never-stops-changing card",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai the-proforma-that-never-stops-changing banner",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S005",
+   "kind": "schema",
+   "where": "schemaJsonLd (not valid JSON: Expecting value: line 1 column 1 (char 0))",
+   "line": null,
+   "text": "<script type=\"application/ld-json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Developer Ground Truth #1: A GC’s Price Is Only a Snapshot—A conversation with a Bay Area multifamily developer on why the proforma never stops changing\",\n  \"description\": \"An interview",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "Today we sit down with Sam (a pseudonym), an experienced multifamily developer based in the Bay Area with a portfolio spanning both affordable and market-rate housing.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "His background stretches across two continents, having worked on residential development in Asia before building his career in the U.S., giving him a rare comparative lens on how these two very different markets operate.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "Today, the majority of his work is concentrated in the Bay Area, where he navigates the full complexity of development from entitlement through stabilization.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "Real estate development runs on assumptions—about costs, capital, market timing, and demand.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "The challenge, as Sam laid out plainly in our conversation, is that almost every one of those assumptions has an expiration date.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "And in today's environment, that expiration date keeps getting shorter.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S012",
+   "kind": "heading",
+   "where": "body",
+   "line": 54,
+   "text": "### How would you describe the current financing environment for multifamily development, both on the affordable and market-rate side?",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "\"The capital is there, but only on the debt side.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "On market-rate deals, you can typically get 60-70% LTV from a major lender, and on affordable deals that can stretch to 80%.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "But the equity is difficult.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "And on the affordable side, finding gap financing is the real challenge.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "That is the public subsidy you need to cover the discounted rents for low-income households, and those funds are drying up fast.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "The federal government is cutting, the state is running a deficit, and it is a huge challenge to secure those funds these days.\"",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "The picture Sam paints is one where the traditional toolkit for developers is shrinking.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "With equity hard to find on the market-rate side and public subsidies under pressure on the affordable side, the 25-30% of the capital stack that sits above the bank loan has become the defining challenge of getting a deal across the line.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S021",
+   "kind": "heading",
+   "where": "body",
+   "line": 60,
+   "text": "### What makes a deal attractive enough to bring investors to the table in this environment?",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "\"It is all about timing.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "Real estate is cyclical.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "Two years ago, if I was building something in Oakland, I would not find any investors.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "There was a housing oversupply and the numbers just did not work.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "A good deal is one where the market justifies the rents you are underwriting.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "San Francisco right now is a good example.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "It had fallen out of the top ten markets after the pandemic, and now it is back in the top three because of the AI boom.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "Investors who would not touch it five years ago are suddenly interested.\"",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 64,
+   "text": "What Sam describes is a market where developer instinct and timing matter as much as the fundamentals.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S031",
+   "kind": "sentence",
+   "where": "body",
+   "line": 64,
+   "text": "Proformas are built on forward-looking assumptions, and those assumptions live or die depending on where a market is in its cycle.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 64,
+   "text": "Getting the numbers right means getting the timing right first.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S033",
+   "kind": "heading",
+   "where": "body",
+   "line": 66,
+   "text": "### How often do you update your proformas, and what drives those changes?",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "\"Almost everything on the proforma is dynamic except the land cost, which is locked in at close.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S035",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "Everything else keeps moving.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "Hard costs, permit fees, consultant pricing, interest rates.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "They all impact the construction loan sizing, the reserves, the total project cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "I update my proformas at least once every one to two months.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "I wish I could do it once and have it be the same for the next four years, but that is just not the case.\"",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "For a ground-up development that can take five to six years from acquisition to stabilization, the proforma is less a static document and more a living model that has to be constantly re-calibrated against a shifting reality.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "The discipline of maintaining it is, in itself, a core part of the developer's job.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S042",
+   "kind": "heading",
+   "where": "body",
+   "line": 72,
+   "text": "### 💡 Close the Takeoff-to-Transaction Gap",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "If you are underwriting multi-million dollar assets using static spreadsheets or disconnected templates, your project margins are exposed to silent erosion.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "Tie your financial proformas directly to drawing-verified physical quantities and factory-direct cost signals.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S045",
+   "kind": "sentence",
+   "where": "body",
+   "line": 76,
+   "text": "👉 [Explore Quotr.ai Service](https://quotr.ai/service) or [Book a 15-Minute Preconstruction Audit Live](https://quotr.ai/book-demo)",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S046",
+   "kind": "heading",
+   "where": "body",
+   "line": 78,
+   "text": "### How predictable are hard costs, and how do you manage that uncertainty?",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "\"We get pricing from our GCs every six months, and even then it is only good for six months.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "They cannot predict beyond that either.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Historically hard costs escalate at around 6-7% per year, but after the pandemic we saw years where it jumped by 10%, especially lumber.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "The last two years have actually been softer, closer to 3%, because there is not enough building happening and the subs are hungry.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "But you cannot count on that continuing.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Tariffs, supply shocks, policy changes.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "These things come out of nowhere and you simply cannot predict them a year out.\"",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "This is a gap that [Quotr.ai](https://quotr.ai/) is directly built to address.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S055",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Quotr.ai is a platform designed to help developers and contractors track, predict, and update hard costs throughout the lifecycle of a project, giving teams a more accurate and current picture of where costs are headed.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S056",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Hard cost prediction beyond a few months is genuinely difficult, and even experienced developers like Sam are navigating significant uncertainty.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S057",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Quotr.ai's model currently delivers reliable predictions in the three-to-four-month window, which aligns with how developers are actually making decisions: in rolling increments, updating assumptions as new data comes in.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S058",
+   "kind": "heading",
+   "where": "body",
+   "line": 84,
+   "text": "## What we take away from this conversation",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "Sam's insights point to something that anyone working in development already knows but rarely says out loud: a GC's pricing is a snapshot, not a guarantee.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "It is good for six months at best, and the moment market conditions shift, whether from a tariff announcement, a supply shock, or simply a change in how many projects are competing for the same subcontractors, that number becomes unreliable.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "And here lies a fundamental tension in development.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "A ground-up project takes years to complete, yet the most reliable cost prediction window anyone in the industry will commit to is six months.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "That means even if you knew exactly what costs looked like today, you would still need to reprice your project eight to ten times before you ever reach stabilization.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "Updating a proforma's hard costs is not just a matter of plugging in a new figure.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "It requires understanding why costs are moving, what underlying market conditions are driving them, and whether the trend is likely to hold.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "And beneath all of that sits an even bigger question.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S067",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "Developing in the Bay Area means developing inside a market cycle that is always moving.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "San Francisco fell out of the top ten after the pandemic and climbed back to the top three on the back of the AI boom.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "Oakland struggled with oversupply while other markets peaked and corrected.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "Timing, as Sam put it, is everything.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "But knowing where you are in the cycle, and what that means for costs, rents, and investor appetite two or three years from now, remains one of the hardest problems in development.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "How do you stay ahead of that?",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "That is a question Sam raised honestly, and one that we at Quotr.ai are working to help answer.",
+   "registry": []
+  },
+  {
+   "id": "BP-29-S074",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "Explore our master guide on [How AI Construction Takeoff Works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) to see how we help teams stabilize their numbers before committing capital.",
+   "registry": []
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "post": "BP-29",
+ "results": [
+  {
+   "id": "BP-29-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S005",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Schema tag is type=\"application/ld-json\" (should be application/ld+json), so search engines ignore it; schema author \"Quotr.ai Preconstruction Desk\" conflicts with frontmatter author tianyi-zong; description promises \"why rigid spreadsheets fail\", which the interview does not cover.",
+   "fix": "Change the tag to <script type=\"application/ld+json\">, set author to the named author, and describe the post as an interview with a Bay Area multifamily developer about why proformas keep changing."
+  },
+  {
+   "id": "BP-29-S006",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S013",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S014",
+   "class": "attributed-quote",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Pseudonymous interviewee (\"Sam\"); no interview date or record in the post or registry. Plausible but unverified: trade press puts bank construction leverage at about 55–65% of cost in 2026 (no single authoritative survey found).",
+   "fix": "Keep as the interviewee's view and record the interview date (e.g. \"as of May 2026\")."
+  },
+  {
+   "id": "BP-29-S015",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S016",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S017",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S018",
+   "class": "attributed-quote",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://lao.ca.gov/Publications/Report/5214 (LAO Fiscal Outlook, Nov 18, 2026) — \"there is a small deficit of $2 billion at the end of 2027‑28\"; \"future annual deficits exceeding $15 billion\". Federal cuts: interviewee view.",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S020",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Internal maths: Sam says 60–70% LTV on market-rate and up to 80% on affordable deals, so the slice above the bank loan is 30–40% (market-rate) or about 20% (affordable), not \"25–30%\".",
+   "fix": "With equity hard to find on the market-rate side and public subsidies under pressure on the affordable side, the 20–40% of the capital stack that sits above the bank loan has become the defining challenge of getting a deal across the line."
+  },
+  {
+   "id": "BP-29-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S022",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S023",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S024",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S025",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S026",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S027",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S028",
+   "class": "attributed-quote",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Interviewee's ranking claim with no named ranking. https://www.multifamilyexecutive.com/business-finance/where-real-estate-opportunities-are-emerging-2027 — \"San Francisco jumped from No. 45 to No. 5 for overall real estate prospects, boosted by the strength of AI.\" (ULI/PwC Emerging Trends in Real Estate 2027, Oct 2026). So at publication (May 2026) SF was No. 45 in this ranking, and today it is No. 5, not top three.",
+   "fix": "Keep the quote and add a source note: in ULI and PwC's Emerging Trends in Real Estate 2027, San Francisco jumped from No. 45 to No. 5, helped by AI."
+  },
+  {
+   "id": "BP-29-S029",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S034",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S035",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S036",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S037",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S038",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S039",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S040",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Five to six years from acquisition to stabilization\" is the author's figure with no source; the interviewee mentions four years (S039).",
+   "fix": "For a ground-up development that can take several years from acquisition to stabilization, the proforma is less a static document and more a living model that has to be re-calibrated constantly."
+  },
+  {
+   "id": "BP-29-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S045",
+   "class": "structural",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "quotr.ai/pricing/ (snapshot 2026-12-01): \"Live walkthrough Book a 30-minute demo\". No 15-minute \"Preconstruction Audit\" is offered on the site.",
+   "fix": "👉 [Explore Quotr.ai Service](https://quotr.ai/service) or [book a 30-minute demo](https://quotr.ai/book-demo)"
+  },
+  {
+   "id": "BP-29-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S047",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S048",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S049",
+   "class": "attributed-quote",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Pseudonymous interviewee (\"Sam\"); no interview date or record in the post or registry. \"Historically 6–7% per year\" could not be verified; San Francisco's own escalation estimate for 2027 is 4.7%. https://media.api.sf.gov/documents/Agenda_Item_4_-_2027_AICCIE_Presentation_Nov_2026.pdf (SF Office of Resilience and Capital Planning, Nov 2, 2026) — \"San Francisco construction cost indices have risen 2-3% in the past year\"; \"Costs rose dramatically starting in June, up to 10% as of September 2026\"; proposed 2027 escalation \"4.7%\".",
+   "fix": "Keep as the interviewee's view (\"in my experience, hard costs have escalated ...\"), or cite an index such as the ENR San Francisco Building Cost Index."
+  },
+  {
+   "id": "BP-29-S050",
+   "class": "attributed-quote",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Fit the data at the time (SF indices up 2–3% a year), but costs jumped after June 2026. https://media.api.sf.gov/documents/Agenda_Item_4_-_2027_AICCIE_Presentation_Nov_2026.pdf (SF Office of Resilience and Capital Planning, Nov 2, 2026) — \"San Francisco construction cost indices have risen 2-3% in the past year\"; \"Costs rose dramatically starting in June, up to 10% as of September 2026\"; proposed 2027 escalation \"4.7%\".",
+   "fix": "Keep the quote and add an editor's note: since June 2026, San Francisco construction costs have risen sharply, up to 10% by September 2026 (ENR data cited by the City of San Francisco)."
+  },
+  {
+   "id": "BP-29-S051",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S052",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S053",
+   "class": "attributed-quote",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S055",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Describes Quotr.ai as a hard-cost tracking and prediction platform. CLM-003/CLM-011 (in-review): Quotr's products are AI takeoff and estimating software, a done-for-you estimating service and procurement; no Quotr page describes cost forecasting.",
+   "fix": "Quotr.ai helps developers and contractors re-price hard costs quickly as drawings and markets change, with AI takeoff and estimating software and a done-for-you estimating service."
+  },
+  {
+   "id": "BP-29-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S057",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Quotr.ai's model currently delivers reliable predictions in the three-to-four-month window\" is a performance claim with no source, method or registry entry; no Quotr page describes a cost-prediction model.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-29-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S062",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Generalises one interviewee's six-month GC pricing to \"anyone in the industry\"; no source.",
+   "fix": "A ground-up project takes years to complete, yet the GC pricing Sam relies on is good for about six months."
+  },
+  {
+   "id": "BP-29-S063",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Arithmetic does not match the post: 4–6 years (S039, S040) at six-month repricing is 8–12 repricings, not \"eight to ten\".",
+   "fix": "That means even if you knew exactly what costs looked like today, you would still need to reprice your project many times, roughly every six months, before you reach stabilization."
+  },
+  {
+   "id": "BP-29-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S068",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Stated as fact by the author with no source. https://www.multifamilyexecutive.com/business-finance/where-real-estate-opportunities-are-emerging-2027 — \"San Francisco jumped from No. 45 to No. 5 for overall real estate prospects, boosted by the strength of AI.\" (ULI/PwC Emerging Trends in Real Estate 2027, Oct 2026). So at publication (May 2026) SF was No. 45 in this ranking, and today it is No. 5, not top three.",
+   "fix": "San Francisco fell down investor rankings after the pandemic and has jumped back on the AI boom: ULI and PwC's Emerging Trends in Real Estate 2027 moved it from No. 45 to No. 5."
+  },
+  {
+   "id": "BP-29-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

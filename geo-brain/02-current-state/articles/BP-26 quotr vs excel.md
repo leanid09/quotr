@@ -39,6 +39,8 @@ status: todo
 ---
 # BP-26. Quotr vs excel
 
+> [!check] Sentence audit 2026-12-01: [[BP-26 sentence audit]] (22 problems, 2 high).
+
 > [!abstract] In one line
 > The overlap map's keeper for 'Excel or estimating software?', owning D-033 and E-053. The web search tool did not return it in 5 searches, its content is unknown, and 'Quotr vs Excel' searches return the developer pro forma page instead.
 

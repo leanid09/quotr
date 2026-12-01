@@ -42,6 +42,8 @@ status: todo
 ---
 # BP-24. Best ai construction estimating software 2026
 
+> [!check] Sentence audit 2026-12-01: [[BP-24 sentence audit]] (34 problems, 13 high).
+
 > [!abstract] In one line
 > A page-1 roundup for two tracked category prompts, but likely self-ranked, stale-priced and ignored by Perplexity. Rebuild it as an honest 'by use case' guide and fold in the buyer's guide.
 

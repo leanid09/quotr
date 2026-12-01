@@ -35,6 +35,8 @@ status: todo
 ---
 # BP-29. The proforma that never stops changing
 
+> [!check] Sentence audit 2026-12-01: [[BP-29 sentence audit]] (13 problems, 3 high).
+
 > [!abstract] In one line
 > This is a developer opinion piece (inferred). It should become the how-to answer for High-priority prompt L-138 once construction-proforma-software is merged away under G08. Add an answer-first pro forma section and use the 'pro forma' spelling.
 

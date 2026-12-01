@@ -1,0 +1,826 @@
+{
+ "post": "BP-24",
+ "file": "the-best-ai-construction-estimating-software-in-2026-round-up.md",
+ "slug": "best-ai-construction-estimating-software-2026",
+ "title": "The Best AI Construction Estimating Software in 2026 ",
+ "pubDate": "2026-05-22 12:08:00-04:00",
+ "updatedDate": "2026-10-12 05:07:35.241000+00:00",
+ "authors": [
+  "xian-li"
+ ],
+ "units": [
+  {
+   "id": "BP-24-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "The Best AI Construction Estimating Software in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Compare the top AI construction estimating software in 2026 — top takeoff and estimating platforms reviewed, plus how Quotr.ai do faster takeoffs and save 40% on material procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr. ai best-ai-construction-estimating-software-2026 card",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr. ai best-ai-construction-estimating-software-2026 banner",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S005",
+   "kind": "schema",
+   "where": "schemaJsonLd (not valid JSON: Expecting value: line 1 column 1 (char 0))",
+   "line": null,
+   "text": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"BlogPosting\",\n      \"@id\": \"https://quotr.ai/blog/best-ai-construction-estimating-software-2026/#article\",\n      \"headline\": \"Best AI Construction Estimating Software in 2026\",\n      \"descri",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 228,
+   "text": "**The best AI construction estimating software in 2026 is Quotr.ai, for contractors who want AI takeoff, estimating, and procurement in one tool.** It measures quantities straight from drawings and turns them into a priced estimate in minutes, not days, starting at $79.90 per seat per month (or $828 per seat per year on Lite).",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 228,
+   "text": "For pure takeoff on commercial plans, Togal.ai is the strongest alternative; PlanSwift fits teams that want a one-time desktop license; and STACK is the pick for cloud-based takeoff across a large crew.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "Below: a side-by-side comparison, how each tool actually performs, and how to choose based on what you build and how you bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S009",
+   "kind": "heading",
+   "where": "body",
+   "line": 232,
+   "text": "## At a glance",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S010",
+   "kind": "table-row",
+   "where": "body",
+   "line": 234,
+   "text": "| Tool      | Best for                                 | AI auto-takeoff                                      | Pricing (2026)                                                                                    | Watch-out                                                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S011",
+   "kind": "table-row",
+   "where": "body",
+   "line": 236,
+   "text": "| **Quotr.ai** | Takeoff, estimating & procurement in one | Yes, measures quantities from drawings               | Lite **$79.90/seat/mo** or **$828/seat/yr**; Plus **$299.90/seat/mo** or **$2,999/seat/yr**; Enterprise custom; 7-day free trial               | Good to know: cloud, per-seat (no one-time perpetual license) |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S012",
+   "kind": "table-row",
+   "where": "body",
+   "line": 237,
+   "text": "| Togal.ai  | AI takeoff on commercial plans           | Yes, auto-detects spaces/areas                       | ~$299/user/mo (Growth, billed annually) — [confirm](https://www.g2.com/products/togal-ai/pricing) | Takeoff-focused; leans commercial                             |",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S013",
+   "kind": "table-row",
+   "where": "body",
+   "line": 238,
+   "text": "| PlanSwift | Teams wanting a desktop license          | No, manual point-and-click                           | [~$2,000/yr, one plan](https://www.capterra.com/p/70808/PlanSwift/pricing/) (trade packs extra)   | Windows desktop; dated interface; updates/add-ons cost extra  |",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S014",
+   "kind": "table-row",
+   "where": "body",
+   "line": 239,
+   "text": "| STACK     | Cloud takeoff across a larger crew       | Partial, OCR + assemblies + AI takeoffs on paid tier | [From $299/user/mo; free tier](https://www.stackct.com/takeoff-and-estimate-pricing/)             | Estimating lighter than its takeoff                           |",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S015",
+   "kind": "table-row",
+   "where": "body",
+   "line": 240,
+   "text": "| Beam AI   | AI takeoff for general contractors       | Yes                                                  | Quote-based                                                                                       | Early-stage; narrower feature set                             |",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "Pricing checked Oct 11, 2026 (Capterra, G2, STACK).",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "Prices shift and some vendors change tiers often, so confirm before publishing.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "Note: unlike the September update, Togal.ai now publishes pricing (~$299/mo), so it is no longer \"quote-only.\"",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S019",
+   "kind": "heading",
+   "where": "body",
+   "line": 244,
+   "text": "## How we evaluated these tools",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "We judged each platform on the work that eats an estimator's week: how fast it turns a drawing set into a quantified takeoff, how accurate those quantities are, how well it handles pricing and bid assembly, and what it costs to run.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "The ratings reflect hands-on evaluation by Xian Li, a cost estimator at Quotr.ai, scored against the daily reality of estimating work rather than a feature checklist.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "For the AI takeoff tools that meant putting real plan sets in front of them and judging the output the way an estimator would: are the quantities usable, how much cleanup do they need, and how fast do they come back.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "Pricing is publicly verified where possible (checked October 2026), and we note where a tool is quote-based or where a capability is marketing rather than shipping.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "We flag trade-offs for every tool, including our own, Quotr.ai, which we build.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S025",
+   "kind": "heading",
+   "where": "body",
+   "line": 248,
+   "text": "## Quotr.ai — Best Natively Unified Takeoff, Estimating, and Procurement Platform",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "Quotr.ai is not simply a digital ruler; it is a full preconstruction operating system engineered specifically for high-volatility markets.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "Built explicitly for contractors and developers who need to quote high volumes of work without expanding back-office headcount, the system bridges the gap between architectural plans and buyable material orders.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "Quotr.ai comes in three parts, so teams can either run the work themselves or hand it off:",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S029",
+   "kind": "list-item",
+   "where": "body",
+   "line": 254,
+   "text": "* **Quotr.ai Software** — the self-serve AI takeoff, estimating, and bidding platform your team drives.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S030",
+   "kind": "list-item",
+   "where": "body",
+   "line": 254,
+   "text": "The estimator uploads a PDF blueprint; Quotr.ai's computer vision engine maps measurements at 95–99% accuracy on clean vector PDFs (Quotr.ai internal benchmarking), instantly populating a living cost matrix.",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-24-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 254,
+   "text": "The Quotr.ai Agent lives inside Quotr.ai Software — ask your plans anything (symbol counts, room dimensions, openings) and get direct answers cited to the sheet, without hunting through the drawings yourself.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 255,
+   "text": "* **Quotr.ai Service** — the done-for-you option.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 255,
+   "text": "If you'd rather not run the takeoff in-house, Quotr.ai's in-house cost estimator delivers a development cost estimate in 3–4 business days or a deal-level pro forma in 2–3 business days, priced per project and scoped before work begins.",
+   "registry": [
+    "CLM-049:review"
+   ]
+  },
+  {
+   "id": "BP-24-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 255,
+   "text": "It's how developers and busy subs get a decision-ready number without buying a seat or staffing a preconstruction desk.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 255,
+   "text": "(See [Construction Estimating Services: What They Do and When to Use One](https://quotr.ai/blog/construction-estimating-services/).)",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 256,
+   "text": "* **Quotr.ai Procurement** — the sourcing layer.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 256,
+   "text": "Instead of leaving the estimator to hunt down local supplier quotes, Quotr.ai links quantities to a network of 50+ verified factories across Foshan and Guangdong, China, delivering US-certified materials door-to-door (DDP) at prices roughly 40–55% below standard distributor markups — one number covering factory cost, freight, duties, and final-mile delivery.",
+   "registry": [
+    "CLM-013:ok",
+    "CLM-047:blocked",
+    "CLM-048:blocked"
+   ]
+  },
+  {
+   "id": "BP-24-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "**Best fit:** commercial subcontractors (electrical, drywall, HVAC, plumbing) and developers looking for fast, ironclad cost validation, whether they run it themselves in Quotr.ai Software or hand it to Quotr.ai Service.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 259,
+   "text": "**The proof:**",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 261,
+   "text": "* **Takeoff speed:** contractors using Quotr.ai cut takeoff time by up to **80%**, from roughly **20 hours to one or two** on a typical set.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 262,
+   "text": "* **Scale:** estimates supported by Quotr.ai now represent over **$1.2 billion in cumulative construction value**, across residential, multifamily, and commercial work.",
+   "registry": [
+    "CLM-053:blocked"
+   ]
+  },
+  {
+   "id": "BP-24-S042",
+   "kind": "list-item",
+   "where": "body",
+   "line": 263,
+   "text": "* **Bid volume:** customers report submitting about **40% more bids per month**.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 264,
+   "text": "* **Named customer:** [RL Electric](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/), an electrical subcontractor, replaced manual PDF symbol-counting with Quotr.ai's AI takeoff so estimators spend their time on bid strategy instead of symbol-by-symbol tracking.",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S044",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 266,
+   "text": "quotr-takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S045",
+   "kind": "sentence",
+   "where": "body",
+   "line": 268,
+   "text": "a labelled shot of Quotr.ai doing a real takeoff (and the AI Agent reading a plan).",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S046",
+   "kind": "heading",
+   "where": "body",
+   "line": 270,
+   "text": "## The alternatives, honestly",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S047",
+   "kind": "heading",
+   "where": "body",
+   "line": 272,
+   "text": "### Togal.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "The strongest pure-AI takeoff tool for commercial plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "It auto-detects spaces and areas from drawings and is built to collapse the measure step.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "Trade-off: it's focused on takeoff rather than the full path to a priced bid and procurement, it leans commercial, and at [~$299/user per month billed annually](https://www.g2.com/products/togal-ai/pricing) it costs more than Quotr.ai's entry plan while doing less of the downstream workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "Pick it if takeoff speed on commercial sets is your single biggest bottleneck.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S052",
+   "kind": "heading",
+   "where": "body",
+   "line": 276,
+   "text": "### PlanSwift",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 278,
+   "text": "The long-standing desktop takeoff tool for teams that want a familiar point-and-click workflow and tight Excel integration.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 278,
+   "text": "At [~$2,000/year](https://www.capterra.com/p/70808/PlanSwift/pricing/) for its Professional plan it's predictable, but it's manual (no AI auto-takeoff), Windows-only, the interface is dated, and trade packs and updates can cost extra.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S055",
+   "kind": "sentence",
+   "where": "body",
+   "line": 278,
+   "text": "Best for crews comfortable doing takeoff by hand who want a mature, proven tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S056",
+   "kind": "heading",
+   "where": "body",
+   "line": 280,
+   "text": "### STACK",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S057",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "A cloud takeoff-and-estimate platform that scales across a crew, with OCR, assemblies, and (on the paid tier) AI takeoffs.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "There's a [free plan, and paid runs from $299/user per month billed annually](https://www.stackct.com/takeoff-and-estimate-pricing/).",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "The takeoff is strong and collaborative; estimating is lighter.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "Best for teams that want browser-based takeoff multiple people can work in, with a genuine free tier to start.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S061",
+   "kind": "heading",
+   "where": "body",
+   "line": 284,
+   "text": "### Beam AI",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 286,
+   "text": "A newer AI-takeoff entrant aimed at general contractors.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 286,
+   "text": "It automates measurement in the same spirit as Togal, but is earlier-stage with a narrower feature set and quote-based pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 286,
+   "text": "Worth a look if you're shortlisting AI-takeoff options head-to-head.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S065",
+   "kind": "heading",
+   "where": "body",
+   "line": 288,
+   "text": "## How to choose",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S066",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "* **General contractor bidding varied work:** you want one tool from drawing to priced bid, so you're not re-keying quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "Start with **Quotr.ai**; look at **STACK** if several estimators need to work in the same browser-based projects.",
+   "registry": [
+    "CLM-056:review"
+   ]
+  },
+  {
+   "id": "BP-24-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "* **Subcontractor or trade (electrical, concrete, demo, etc.):** you need accurate quantities fast for your scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "**Quotr.ai** or **Togal.ai** for AI speed; **PlanSwift** if you prefer manual control and already live in Excel.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 292,
+   "text": "* **Developer or owner running feasibility:** you want a priced estimate early, without a full estimating team.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 292,
+   "text": "**Quotr.ai**, because estimating and procurement are built in rather than bolted on.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 293,
+   "text": "* **High-volume bidder where takeoff is the bottleneck:** measurement speed is everything.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 293,
+   "text": "**Quotr.ai** or **Togal.ai** for auto-takeoff; avoid manual-only tools that cap how many bids you can turn around.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 294,
+   "text": "* **Tightest budget:** **STACK's** free tier or **Quotr.ai Lite at $79.90/seat/mo** (or $828/seat/yr) are the lowest-cost ways into real AI takeoff.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S075",
+   "kind": "heading",
+   "where": "body",
+   "line": 296,
+   "text": "## Frequently asked questions",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 298,
+   "text": "**What is AI construction estimating software?** It's software that uses AI to measure quantities directly from drawings (takeoff) and turn them into a priced estimate, replacing manual measuring and spreadsheet entry.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 298,
+   "text": "The best tools also carry the estimate through to bidding and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 300,
+   "text": "**How accurate is AI takeoff?** Modern AI takeoff gets quantities close to a careful manual count on clean, standard drawings, and far faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 300,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to check.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-24-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 300,
+   "text": "Estimators still review edge cases (overlapping scopes, non-standard symbols, poor scans), so treat it as a fast first pass you verify, not a black box.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "**Is AI estimating better than traditional estimating?** For speed and consistency, yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "It removes hours of manual measuring and cuts transcription errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "Experienced judgment still matters for pricing, scope, and risk, so the win is pairing AI quantities with an estimator's review rather than replacing them.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 304,
+   "text": "**How much does AI construction estimating software cost?** It ranges widely.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 304,
+   "text": "Quotr.ai Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, 7-day free trial, no setup fee; STACK is free to start and $299/user per month paid; Togal.ai is about $299/user per month; PlanSwift runs ~$2,000/year for a desktop license; Beam AI is quote-based.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-036:conflict",
+    "CLM-036:review",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 306,
+   "text": "**Can AI handle trade-specific estimating (HVAC, electrical, concrete)?** Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 306,
+   "text": "AI takeoff measures the quantities any trade needs (lengths, areas, counts), and trade-specific line items and assemblies turn those into a priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 306,
+   "text": "Quotr.ai is multi-trade by design and is used across electrical, concrete, drywall, flooring, and HVAC, among others.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 308,
+   "text": "**Is there free AI construction estimating software?** Fully free AI estimating is rare, but several tools offer a free tier or trial.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 308,
+   "text": "STACK has a free plan, and Quotr.ai offers a 7-day free trial (monthly or annual billing) so you can test it on your own drawings before paying.",
+   "registry": [
+    "CLM-007:ok"
+   ]
+  },
+  {
+   "id": "BP-24-S091",
+   "kind": "heading",
+   "where": "body",
+   "line": 310,
+   "text": "## About the author",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 312,
+   "text": "**By Xian Li, Cost Estimator at Quotr.ai.** Xian estimates real construction projects on the platform day to day, which is the lens this comparison is written through: not which tool has the longest feature list, but which one an estimator can actually bid faster with.",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 314,
+   "text": "**Sources**",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 316,
+   "text": "* PlanSwift pricing, [Capterra](https://www.capterra.com/p/70808/PlanSwift/pricing/) (checked Oct 2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 317,
+   "text": "* STACK pricing, [STACK official](https://www.stackct.com/takeoff-and-estimate-pricing/) (checked Oct 2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 318,
+   "text": "* Togal.ai pricing, [G2](https://www.g2.com/products/togal-ai/pricing) (checked Oct 2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-24-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 319,
+   "text": "* Quotr.ai figures, Quotr.ai seed-round announcement + internal benchmarking + [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/)",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  }
+ ]
+}

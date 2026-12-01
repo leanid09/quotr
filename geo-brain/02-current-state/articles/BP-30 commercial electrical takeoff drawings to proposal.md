@@ -35,6 +35,8 @@ status: ok
 ---
 # BP-30. Commercial electrical takeoff drawings to proposal
 
+> [!check] Sentence audit 2026-12-01: [[BP-30 sentence audit]] (41 problems, 1 high).
+
 > [!abstract] In one line
 > A commercial electrical workflow post (drawings to proposal) mapped to one untested High-priority prompt (L-096). No problem is known, so keep it, test L-096, and include it only in the site-wide sweeps.
 

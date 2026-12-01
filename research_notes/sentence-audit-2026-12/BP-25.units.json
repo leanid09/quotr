@@ -1,0 +1,2929 @@
+{
+ "post": "BP-25",
+ "file": "the-quotr-ai-developer-desk-how-vps-of-construction-get-underwriting-grade-estimates-in-72-hours.md",
+ "slug": "quotr-developer-desk-underwriting-grade-estimates-72-hours",
+ "title": "The Quotr.ai Developer Desk: How VPs of Construction Get Underwriting-Grade Estimates in 72 Hours",
+ "pubDate": "2026-05-25 14:13:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-25-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "The Quotr.ai Developer Desk: How VPs of Construction Get Underwriting-Grade Estimates in 72 Hours",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Quotr.ai Developer Desk helps VPs of Construction, developers, owner-builders, and capital allocators get underwriting-grade construction estimates in 72 hours from drawings, scopes, and early project documents.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "/quotr-developer-desk-underwriting-grade-estimates-72-hours - card",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "/quotr-developer-desk-underwriting-grade-estimates-72-hours - banner",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S005",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "The **Quotr.ai Developer Desk** is an AI-assisted construction estimating workflow for real estate developers, VPs of Construction, owner-builders, and capital allocators who need **underwriting-grade construction estimates in 72 hours**.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "It helps development teams turn drawings, scope documents, project assumptions, and early design information into a structured cost estimate that can support:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S007",
+   "kind": "list-item",
+   "where": "body",
+   "line": 30,
+   "text": "- Site acquisition decisions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S008",
+   "kind": "list-item",
+   "where": "body",
+   "line": 31,
+   "text": "- Pro forma validation",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S009",
+   "kind": "list-item",
+   "where": "body",
+   "line": 32,
+   "text": "- Investment committee review",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S010",
+   "kind": "list-item",
+   "where": "body",
+   "line": 33,
+   "text": "- GC bid comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S011",
+   "kind": "list-item",
+   "where": "body",
+   "line": 34,
+   "text": "- Value engineering",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S012",
+   "kind": "list-item",
+   "where": "body",
+   "line": 35,
+   "text": "- Procurement planning",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S013",
+   "kind": "list-item",
+   "where": "body",
+   "line": 36,
+   "text": "- Construction cost risk review",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "The Developer Desk is built by [Quotr.ai](https://quotr.ai/), an AI construction estimating and procurement platform that helps teams move from drawings to priced estimates faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "Unlike a generic AI chatbot, the Quotr.ai Developer Desk is designed for construction-specific work: plan review, quantity extraction, trade-level cost structure, assumption tracking, and procurement-aware estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S016",
+   "kind": "heading",
+   "where": "body",
+   "line": 42,
+   "text": "## Why This Matters for Developers",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "For developers, the most expensive construction mistake often happens before construction begins.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "It happens in underwriting.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "A project looks viable on paper.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The acquisition team likes the site.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The capital stack is forming.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The architect has early drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The pro forma assumes a certain hard cost per square foot.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The team is moving toward investment committee.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "Then the GC pricing comes back.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "It is 15% higher than expected.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "Or 25% higher.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "Or the estimate takes too long to arrive, and the deal window closes before the team has enough construction cost confidence to move.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "That is the problem the [Quotr.ai Service](https://quotr.ai/service/) is built to solve.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 60,
+   "text": "It gives developers a faster way to get a usable construction cost estimate before formal buyout, final GMP, or full subcontractor pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S031",
+   "kind": "heading",
+   "where": "body",
+   "line": 62,
+   "text": "## What Is an Underwriting-Grade Construction Estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 64,
+   "text": "An **underwriting-grade construction estimate** is a structured cost estimate that is reliable enough to support early development decisions, pro forma review, lender conversations, investment committee materials, and GC bid validation.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 66,
+   "text": "It is not the same as:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 68,
+   "text": "- A final GMP",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 69,
+   "text": "- A fully bought-out construction budget",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 70,
+   "text": "- A subcontractor bid package",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 71,
+   "text": "- A stamped cost consultant report",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 72,
+   "text": "- A replacement for a GC estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "Instead, it is an early cost intelligence layer that helps a development team answer:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 76,
+   "text": "- Does this project still pencil?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 77,
+   "text": "- Are our hard cost assumptions realistic?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S042",
+   "kind": "list-item",
+   "where": "body",
+   "line": 78,
+   "text": "- Which scopes are driving the budget?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 79,
+   "text": "- Which assumptions are weak?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 80,
+   "text": "- What should we ask the GC or architect next?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 81,
+   "text": "- Which materials or trades may create cost risk?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 82,
+   "text": "- Where could value engineering improve the deal?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 83,
+   "text": "- Is procurement strategy part of the cost solution?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 85,
+   "text": "A good underwriting-grade estimate should separate what is known, what is assumed, and what still needs validation.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S049",
+   "kind": "heading",
+   "where": "body",
+   "line": 87,
+   "text": "## Why 72 Hours Matters in Development",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 89,
+   "text": "Development decisions move faster than traditional estimating workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "A seller may need an answer this week.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "A capital partner may need cost backup before approving the next stage.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "A lender may ask for stronger construction cost support.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "A managing principal may need to know whether a project still clears the required return.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S055",
+   "kind": "sentence",
+   "where": "body",
+   "line": 93,
+   "text": "Waiting two or three weeks for better cost clarity can change the entire deal.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S056",
+   "kind": "sentence",
+   "where": "body",
+   "line": 95,
+   "text": "A 72-hour estimate gives the team an earlier signal.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S057",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "It does not replace final pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "It does not eliminate GC collaboration.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "It does not remove the need for subcontractor buyout.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 99,
+   "text": "But it helps developers avoid flying blind during the highest-leverage part of the project: before the capital is committed.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S061",
+   "kind": "heading",
+   "where": "body",
+   "line": 101,
+   "text": "## Who Uses the Quotr.ai Developer Desk?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "The Quotr.ai Developer Desk is built for developer-side construction and investment teams that need faster cost visibility before construction starts.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S063",
+   "kind": "heading",
+   "where": "body",
+   "line": 105,
+   "text": "## VPs of Construction",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "A VP of Construction uses Quotr.ai Developer Desk to validate budgets, review GC estimates, identify risk, support investment committee discussions, and pressure-test project assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "For this role, the biggest value is speed plus clarity.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "The VP does not just need a number.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S067",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "They need a defensible view of what is included, what is assumed, and what could change.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S068",
+   "kind": "heading",
+   "where": "body",
+   "line": 113,
+   "text": "## Directors of Development",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "A Director of Development uses Quotr.ai Developer Desk to understand whether a project still works financially.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 117,
+   "text": "They need enough construction cost clarity to decide whether to advance, pause, redesign, renegotiate, or reprice the deal.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S071",
+   "kind": "heading",
+   "where": "body",
+   "line": 119,
+   "text": "## Owner’s Representatives",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "An owner’s rep uses Quotr.ai Developer Desk to create an independent cost perspective before going back to the GC, architect, or construction manager.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "This helps the owner’s rep ask more specific questions and protect the developer’s interests.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S074",
+   "kind": "heading",
+   "where": "body",
+   "line": 125,
+   "text": "## Acquisitions Teams",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S075",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "An acquisitions team uses Quotr.ai Developer Desk to screen development opportunities faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 129,
+   "text": "Instead of relying only on high-level cost-per-square-foot assumptions, the team can get a more structured view of construction cost risk before committing more time and capital.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S077",
+   "kind": "heading",
+   "where": "body",
+   "line": 131,
+   "text": "## Capital Allocators and Family Offices",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 133,
+   "text": "A capital allocator uses Quotr.ai Developer Desk to validate construction-heavy investments.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "For private capital, family offices, and real estate investment teams, independent construction cost intelligence can reduce underwriting risk before capital is deployed.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S080",
+   "kind": "heading",
+   "where": "body",
+   "line": 137,
+   "text": "## What Types of Projects Can Use the Quotr.ai Developer Desk?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "The Developer Desk is most useful for project types where early construction cost clarity has a direct impact on underwriting.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "Common use cases include:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 143,
+   "text": "- Multifamily developments",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 144,
+   "text": "- Build-to-rent communities",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 145,
+   "text": "- Mixed-use projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 146,
+   "text": "- Student housing",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 147,
+   "text": "- Light industrial projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 148,
+   "text": "- Data center-adjacent projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S089",
+   "kind": "list-item",
+   "where": "body",
+   "line": 149,
+   "text": "- Retail buildouts",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S090",
+   "kind": "list-item",
+   "where": "body",
+   "line": 150,
+   "text": "- Hospitality projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S091",
+   "kind": "list-item",
+   "where": "body",
+   "line": 151,
+   "text": "- Owner-builder projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 152,
+   "text": "- Portfolio renovation programs",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 153,
+   "text": "- Ground-up commercial construction",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 154,
+   "text": "- Adaptive reuse projects",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S095",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "The best fit is any development project where the team has enough drawings, scope notes, or assumptions to begin building a structured cost view.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S096",
+   "kind": "heading",
+   "where": "body",
+   "line": 158,
+   "text": "## What Documents Can Developers Send?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "Developers can send the kinds of documents they already use during early preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "Quotr.ai Developer Desk can work from:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 164,
+   "text": "- Concept drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 165,
+   "text": "- Schematic drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 166,
+   "text": "- Design development drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 167,
+   "text": "- PDF plan sets",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 168,
+   "text": "- Site plans",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 169,
+   "text": "- Civil drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S105",
+   "kind": "list-item",
+   "where": "body",
+   "line": 170,
+   "text": "- MEP narratives",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S106",
+   "kind": "list-item",
+   "where": "body",
+   "line": 171,
+   "text": "- Scope narratives",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S107",
+   "kind": "list-item",
+   "where": "body",
+   "line": 172,
+   "text": "- Unit mix assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S108",
+   "kind": "list-item",
+   "where": "body",
+   "line": 173,
+   "text": "- Area schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 174,
+   "text": "- Finish assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 175,
+   "text": "- Previous estimates",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 176,
+   "text": "- GC budget proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 177,
+   "text": "- Value engineering notes",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S113",
+   "kind": "list-item",
+   "where": "body",
+   "line": 178,
+   "text": "- Procurement assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S114",
+   "kind": "list-item",
+   "where": "body",
+   "line": 179,
+   "text": "- Bid packages",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S115",
+   "kind": "list-item",
+   "where": "body",
+   "line": 180,
+   "text": "- Addenda",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S116",
+   "kind": "list-item",
+   "where": "body",
+   "line": 181,
+   "text": "- Architect notes",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S117",
+   "kind": "list-item",
+   "where": "body",
+   "line": 182,
+   "text": "- Owner requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "The project does not need to be fully designed.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "In early underwriting, the point is not to pretend every detail is known.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "The point is to make the best available information usable.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S121",
+   "kind": "heading",
+   "where": "body",
+   "line": 188,
+   "text": "## What Does the Developer Get Back?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "A useful developer-side estimate should not be a black-box number.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 192,
+   "text": "The Quotr.ai Developer Desk can return a structured package that helps the team understand the basis of the cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 194,
+   "text": "A typical deliverable may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 196,
+   "text": "- High-level construction cost estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S126",
+   "kind": "list-item",
+   "where": "body",
+   "line": 197,
+   "text": "- Trade-level cost breakdown",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S127",
+   "kind": "list-item",
+   "where": "body",
+   "line": 198,
+   "text": "- Quantity-driven assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S128",
+   "kind": "list-item",
+   "where": "body",
+   "line": 199,
+   "text": "- Scope clarifications",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S129",
+   "kind": "list-item",
+   "where": "body",
+   "line": 200,
+   "text": "- Risk flags",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S130",
+   "kind": "list-item",
+   "where": "body",
+   "line": 201,
+   "text": "- Missing information checklist",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S131",
+   "kind": "list-item",
+   "where": "body",
+   "line": 202,
+   "text": "- Value engineering opportunities",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S132",
+   "kind": "list-item",
+   "where": "body",
+   "line": 203,
+   "text": "- Procurement-sensitive categories",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 204,
+   "text": "- Comparison against previous assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 205,
+   "text": "- Questions to ask the GC, architect, or subcontractors",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 206,
+   "text": "- Internal summary for investment committee or executive review",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "The goal is not just to produce a number.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "The goal is to help the VP of Construction make better decisions faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S138",
+   "kind": "heading",
+   "where": "body",
+   "line": 212,
+   "text": "## How the Quotr.ai Developer Desk Works",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "A typical Developer Desk workflow follows five steps.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S140",
+   "kind": "heading",
+   "where": "body",
+   "line": 216,
+   "text": "## Step 1: Upload Project Documents",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "The developer sends available project materials: drawings, scope documents, prior estimates, unit mix assumptions, area schedules, or other relevant files.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S142",
+   "kind": "sentence",
+   "where": "body",
+   "line": 220,
+   "text": "The earlier the project, the more important the assumptions become.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 222,
+   "text": "Quotr.ai helps organize those assumptions into a clearer cost framework.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S144",
+   "kind": "heading",
+   "where": "body",
+   "line": 224,
+   "text": "## Step 2: Quotr.ai Reviews the Scope",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 226,
+   "text": "Quotr.ai reviews the project information and identifies what can be estimated, what needs assumptions, and what may require clarification.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 228,
+   "text": "This creates a cleaner foundation for the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S147",
+   "kind": "heading",
+   "where": "body",
+   "line": 230,
+   "text": "## Step 3: AI-Assisted Takeoff and Estimate Structuring",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S148",
+   "kind": "sentence",
+   "where": "body",
+   "line": 232,
+   "text": "Quotr.ai uses AI-assisted workflows to help review plans, extract quantities, organize scope, and structure the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "This connects to Quotr.ai’s broader work in [AI construction takeoff](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) and [construction takeoff from PDF blueprints](https://quotr.ai/blog/how-to-do-construction-takeoff-pdf-blueprint/).",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S150",
+   "kind": "heading",
+   "where": "body",
+   "line": 236,
+   "text": "## Step 4: Human Review and Assumption Layer",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 238,
+   "text": "The estimate is reviewed with construction logic.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S152",
+   "kind": "sentence",
+   "where": "body",
+   "line": 240,
+   "text": "This step matters because AI alone is not enough for development cost decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "The deliverable needs visible assumptions, exclusions, clarifications, and risk areas.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S154",
+   "kind": "heading",
+   "where": "body",
+   "line": 244,
+   "text": "## Step 5: Delivery in 72 Hours",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 246,
+   "text": "The developer receives a structured estimate and decision-ready summary that can support underwriting, investment committee, GC conversations, value engineering, or procurement strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S156",
+   "kind": "heading",
+   "where": "body",
+   "line": 248,
+   "text": "## Why Developers Should Not Rely on Generic AI for Construction Estimates",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "Generic AI tools can summarize documents, explain construction terms, and help draft memos.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "But construction estimating requires more than summarization.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "A developer-side estimate needs:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S160",
+   "kind": "list-item",
+   "where": "body",
+   "line": 256,
+   "text": "- Plan understanding",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S161",
+   "kind": "list-item",
+   "where": "body",
+   "line": 257,
+   "text": "- Quantity logic",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S162",
+   "kind": "list-item",
+   "where": "body",
+   "line": 258,
+   "text": "- Trade structure",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S163",
+   "kind": "list-item",
+   "where": "body",
+   "line": 259,
+   "text": "- Scope interpretation",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S164",
+   "kind": "list-item",
+   "where": "body",
+   "line": 260,
+   "text": "- Pricing assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S165",
+   "kind": "list-item",
+   "where": "body",
+   "line": 261,
+   "text": "- Procurement awareness",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S166",
+   "kind": "list-item",
+   "where": "body",
+   "line": 262,
+   "text": "- Construction judgment",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S167",
+   "kind": "list-item",
+   "where": "body",
+   "line": 263,
+   "text": "- Human review",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S168",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "A generic AI model may help answer questions about a drawing, but it is not a reliable replacement for a construction-specific estimating workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 267,
+   "text": "That is why Quotr.ai’s Developer Desk is designed around construction cost decisions, not just document Q&A.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S170",
+   "kind": "sentence",
+   "where": "body",
+   "line": 269,
+   "text": "For more on the difference between generic AI and construction-specific plan intelligence, see [AI that reads construction drawings](https://quotr.ai/blog/ai-that-reads-construction-drawings-chat-with-blueprints/).",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S171",
+   "kind": "heading",
+   "where": "body",
+   "line": 271,
+   "text": "## Quotr.ai Developer Desk vs. Traditional Cost Estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S172",
+   "kind": "table-row",
+   "where": "body",
+   "line": 273,
+   "text": "| Category | Traditional Cost Estimating | Quotr.ai Developer Desk |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S173",
+   "kind": "table-row",
+   "where": "body",
+   "line": 275,
+   "text": "| Typical speed | Days to weeks | 72-hour workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S174",
+   "kind": "table-row",
+   "where": "body",
+   "line": 276,
+   "text": "| Best use case | Formal budgets, GC estimates, cost consultant reports | Early underwriting, feasibility, GC validation, investment committee support |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S175",
+   "kind": "table-row",
+   "where": "body",
+   "line": 277,
+   "text": "| Input documents | Usually more complete drawing sets | Early drawings, scopes, assumptions, PDFs, prior estimates |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S176",
+   "kind": "table-row",
+   "where": "body",
+   "line": 278,
+   "text": "| Output | Estimate or budget | Estimate plus assumptions, risk flags, missing info, and decision support |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S177",
+   "kind": "table-row",
+   "where": "body",
+   "line": 279,
+   "text": "| AI assistance | Usually limited or none | AI-assisted plan review, takeoff, and estimate structuring |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S178",
+   "kind": "table-row",
+   "where": "body",
+   "line": 280,
+   "text": "| Procurement connection | Often separate from estimate | Procurement-aware cost review |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S179",
+   "kind": "table-row",
+   "where": "body",
+   "line": 281,
+   "text": "| Best buyer | GC, owner, developer | VP of Construction, developer, owner-builder, capital allocator |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S180",
+   "kind": "heading",
+   "where": "body",
+   "line": 283,
+   "text": "## Quotr.ai Developer Desk vs. Generic AI Chatbots",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S181",
+   "kind": "table-row",
+   "where": "body",
+   "line": 285,
+   "text": "| Category | Generic AI Chatbot | Quotr.ai Developer Desk |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S182",
+   "kind": "table-row",
+   "where": "body",
+   "line": 287,
+   "text": "| Understands general text | Yes | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S183",
+   "kind": "table-row",
+   "where": "body",
+   "line": 288,
+   "text": "| Reads construction drawings | Limited and unreliable | Built for construction document workflows |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S184",
+   "kind": "table-row",
+   "where": "body",
+   "line": 289,
+   "text": "| Produces structured estimate | Not reliably | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S185",
+   "kind": "table-row",
+   "where": "body",
+   "line": 290,
+   "text": "| Tracks assumptions | Not by default | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S186",
+   "kind": "table-row",
+   "where": "body",
+   "line": 291,
+   "text": "| Supports underwriting | Not specifically | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S187",
+   "kind": "table-row",
+   "where": "body",
+   "line": 292,
+   "text": "| Connects to procurement | No | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S188",
+   "kind": "table-row",
+   "where": "body",
+   "line": 293,
+   "text": "| Designed for VPs of Construction | No | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S189",
+   "kind": "table-row",
+   "where": "body",
+   "line": 294,
+   "text": "| Useful for pro forma validation | Limited | Yes |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S190",
+   "kind": "heading",
+   "where": "body",
+   "line": 296,
+   "text": "## Quotr.ai Developer Desk vs. GC Estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S191",
+   "kind": "table-row",
+   "where": "body",
+   "line": 298,
+   "text": "| Category | GC Estimate | Quotr.ai Developer Desk |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S192",
+   "kind": "table-row",
+   "where": "body",
+   "line": 300,
+   "text": "| Primary purpose | Contractor pricing and project delivery planning | Developer-side cost validation and underwriting support |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S193",
+   "kind": "table-row",
+   "where": "body",
+   "line": 301,
+   "text": "| Timing | Often later in preconstruction | Earlier in underwriting or feasibility |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S194",
+   "kind": "table-row",
+   "where": "body",
+   "line": 302,
+   "text": "| Perspective | Contractor-side | Developer-side |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S195",
+   "kind": "table-row",
+   "where": "body",
+   "line": 303,
+   "text": "| Level of detail | Can be highly detailed depending on phase | Structured for decision support |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S196",
+   "kind": "table-row",
+   "where": "body",
+   "line": 304,
+   "text": "| Replaces final buyout? | No, it informs it | No, it supports earlier decisions |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S197",
+   "kind": "table-row",
+   "where": "body",
+   "line": 305,
+   "text": "| Best use | Formal pricing, GMP, construction planning | Feasibility, independent check, investment committee, value engineering |",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S198",
+   "kind": "heading",
+   "where": "body",
+   "line": 307,
+   "text": "## Common Use Cases",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S199",
+   "kind": "heading",
+   "where": "body",
+   "line": 309,
+   "text": "## Use Case 1: Pre-Acquisition Feasibility",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "A developer is evaluating a site in Dallas, Phoenix, Atlanta, Tampa, Charlotte, Austin, Miami, Nashville, or another high-growth market.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 313,
+   "text": "The pro forma assumes a construction cost per square foot based on recent comps.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 313,
+   "text": "The architect has provided an early concept package.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 313,
+   "text": "The acquisitions team wants to know whether the deal is worth advancing.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S204",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "The problem: the team does not have time to wait weeks for detailed pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 317,
+   "text": "With the Quotr.ai Developer Desk, the developer can send early project materials and receive a structured estimate in 72 hours.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S206",
+   "kind": "sentence",
+   "where": "body",
+   "line": 319,
+   "text": "That estimate can help answer:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 321,
+   "text": "- Is the assumed hard cost realistic?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 322,
+   "text": "- Which categories need more diligence?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S209",
+   "kind": "list-item",
+   "where": "body",
+   "line": 323,
+   "text": "- Is the project overdesigned for the target return?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S210",
+   "kind": "list-item",
+   "where": "body",
+   "line": 324,
+   "text": "- Does the team need a different procurement strategy?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S211",
+   "kind": "list-item",
+   "where": "body",
+   "line": 325,
+   "text": "- Should the project advance to the next stage?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 327,
+   "text": "This helps developers avoid spending time on a deal that does not work.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S213",
+   "kind": "heading",
+   "where": "body",
+   "line": 329,
+   "text": "## Use Case 2: GC Bid Validation",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "A developer receives a GC estimate that comes in 20% above the pro forma.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S215",
+   "kind": "sentence",
+   "where": "body",
+   "line": 333,
+   "text": "The project team now has a problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Is the GC number inflated?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S217",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Did the original budget miss scope?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Did material pricing move?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Did the drawings change?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Is the contingency too high?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S221",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Is the project still financeable?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S222",
+   "kind": "sentence",
+   "where": "body",
+   "line": 337,
+   "text": "Quotr.ai can help create an independent cost view.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S223",
+   "kind": "sentence",
+   "where": "body",
+   "line": 339,
+   "text": "The Developer Desk can review available drawings, scope, and assumptions to help the developer understand where the cost delta may be coming from.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 341,
+   "text": "This gives the VP of Construction a stronger position before going back to the GC.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 343,
+   "text": "Instead of asking, “Why is this so high?” the team can ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S226",
+   "kind": "list-item",
+   "where": "body",
+   "line": 345,
+   "text": "- Which trades are driving the increase?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S227",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- Which quantities changed?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S228",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- Which assumptions need support?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S229",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "- Which scopes should be rebid?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S230",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "- Which materials may be overexposed?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S231",
+   "kind": "list-item",
+   "where": "body",
+   "line": 350,
+   "text": "- Which alternates should be considered?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 352,
+   "text": "Better questions create better negotiations.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S233",
+   "kind": "heading",
+   "where": "body",
+   "line": 354,
+   "text": "## Use Case 3: Value Engineering",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "Value engineering often happens too late.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 358,
+   "text": "By the time a project is over budget, teams may start cutting scope reactively.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 358,
+   "text": "That can damage design quality, tenant experience, long-term operating performance, or market positioning.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 360,
+   "text": "A better approach is to identify cost drivers earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S238",
+   "kind": "sentence",
+   "where": "body",
+   "line": 362,
+   "text": "The Quotr.ai Developer Desk can help developers see which scopes are creating budget pressure and where alternatives may exist.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S239",
+   "kind": "sentence",
+   "where": "body",
+   "line": 364,
+   "text": "For example:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S240",
+   "kind": "list-item",
+   "where": "body",
+   "line": 366,
+   "text": "- Can finish assumptions be adjusted without hurting the project?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S241",
+   "kind": "list-item",
+   "where": "body",
+   "line": 367,
+   "text": "- Are there material categories where procurement can improve pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S242",
+   "kind": "list-item",
+   "where": "body",
+   "line": 368,
+   "text": "- Are there design details that add cost without adding value?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S243",
+   "kind": "list-item",
+   "where": "body",
+   "line": 369,
+   "text": "- Are there scope packages that should be separated?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S244",
+   "kind": "list-item",
+   "where": "body",
+   "line": 370,
+   "text": "- Are there systems where a different basis of design may work?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S245",
+   "kind": "sentence",
+   "where": "body",
+   "line": 372,
+   "text": "The goal is not cheapness.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S246",
+   "kind": "sentence",
+   "where": "body",
+   "line": 374,
+   "text": "The goal is better cost-value alignment.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S247",
+   "kind": "heading",
+   "where": "body",
+   "line": 376,
+   "text": "## Use Case 4: Procurement Strategy Before Buyout",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S248",
+   "kind": "sentence",
+   "where": "body",
+   "line": 378,
+   "text": "Many developers treat procurement as something that happens after the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S249",
+   "kind": "sentence",
+   "where": "body",
+   "line": 380,
+   "text": "That is a mistake.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 382,
+   "text": "Procurement strategy should begin during preconstruction because material decisions can change project economics.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S251",
+   "kind": "sentence",
+   "where": "body",
+   "line": 384,
+   "text": "This is one of Quotr.ai’s clearest advantages.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S252",
+   "kind": "sentence",
+   "where": "body",
+   "line": 386,
+   "text": "Quotr.ai is not only focused on takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S253",
+   "kind": "sentence",
+   "where": "body",
+   "line": 386,
+   "text": "It is also focused on the gap between estimating and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S254",
+   "kind": "sentence",
+   "where": "body",
+   "line": 388,
+   "text": "That gap is explained in Quotr.ai’s article on [the takeoff-to-transaction gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/).",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S255",
+   "kind": "sentence",
+   "where": "body",
+   "line": 390,
+   "text": "For developers, this matters because procurement can influence:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 392,
+   "text": "- Material cost",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 393,
+   "text": "- Lead times",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 394,
+   "text": "- Supplier selection",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 395,
+   "text": "- Package strategy",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 396,
+   "text": "- Buyout timing",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S261",
+   "kind": "list-item",
+   "where": "body",
+   "line": 397,
+   "text": "- Escalation exposure",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S262",
+   "kind": "list-item",
+   "where": "body",
+   "line": 398,
+   "text": "- Portfolio-level purchasing leverage",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S263",
+   "kind": "sentence",
+   "where": "body",
+   "line": 400,
+   "text": "A developer building multiple projects may have repeated material needs across communities, buildings, units, kitchens, bathrooms, fixtures, doors, windows, flooring, MEP components, or other categories.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 402,
+   "text": "If those quantities can be identified earlier, procurement can become a strategic advantage instead of a late-stage scramble.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S265",
+   "kind": "heading",
+   "where": "body",
+   "line": 404,
+   "text": "## Use Case 5: Investment Committee Support",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 406,
+   "text": "Investment committee materials often need a clear construction cost story.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S267",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "Executives and capital partners do not want vague estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S268",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "They want to know the basis of the number.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 410,
+   "text": "A Developer Desk estimate can help the VP of Construction communicate:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S270",
+   "kind": "list-item",
+   "where": "body",
+   "line": 412,
+   "text": "- What documents were reviewed",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S271",
+   "kind": "list-item",
+   "where": "body",
+   "line": 413,
+   "text": "- What assumptions were used",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S272",
+   "kind": "list-item",
+   "where": "body",
+   "line": 414,
+   "text": "- What cost categories were included",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S273",
+   "kind": "list-item",
+   "where": "body",
+   "line": 415,
+   "text": "- What remains uncertain",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S274",
+   "kind": "list-item",
+   "where": "body",
+   "line": 416,
+   "text": "- What risks require additional diligence",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S275",
+   "kind": "list-item",
+   "where": "body",
+   "line": 417,
+   "text": "- What decisions are needed before the next stage",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S276",
+   "kind": "sentence",
+   "where": "body",
+   "line": 419,
+   "text": "That makes the construction number easier to defend.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S277",
+   "kind": "sentence",
+   "where": "body",
+   "line": 421,
+   "text": "It also helps the development team avoid overconfidence.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S278",
+   "kind": "sentence",
+   "where": "body",
+   "line": 423,
+   "text": "A good estimate does not pretend everything is known.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S279",
+   "kind": "sentence",
+   "where": "body",
+   "line": 423,
+   "text": "It clearly separates what is known, what is assumed, and what needs validation.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S280",
+   "kind": "heading",
+   "where": "body",
+   "line": 425,
+   "text": "## Why Procurement-Aware Estimating Matters for Developers",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S281",
+   "kind": "sentence",
+   "where": "body",
+   "line": 427,
+   "text": "Most estimating tools stop at quantities and costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S282",
+   "kind": "sentence",
+   "where": "body",
+   "line": 429,
+   "text": "Developers need more than that.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S283",
+   "kind": "sentence",
+   "where": "body",
+   "line": 431,
+   "text": "They need to understand whether the estimate can become a better purchasing strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S284",
+   "kind": "sentence",
+   "where": "body",
+   "line": 433,
+   "text": "Procurement-aware estimating helps developers ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S285",
+   "kind": "list-item",
+   "where": "body",
+   "line": 435,
+   "text": "- Which materials are driving the budget?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S286",
+   "kind": "list-item",
+   "where": "body",
+   "line": 436,
+   "text": "- Which quantities can be aggregated across projects?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S287",
+   "kind": "list-item",
+   "where": "body",
+   "line": 437,
+   "text": "- Which categories should be sourced earlier?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S288",
+   "kind": "list-item",
+   "where": "body",
+   "line": 438,
+   "text": "- Which materials have lead-time risk?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S289",
+   "kind": "list-item",
+   "where": "body",
+   "line": 439,
+   "text": "- Which categories may benefit from factory-direct pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S290",
+   "kind": "list-item",
+   "where": "body",
+   "line": 440,
+   "text": "- Which cost items should be negotiated before buyout?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S291",
+   "kind": "list-item",
+   "where": "body",
+   "line": 441,
+   "text": "- Which procurement decisions affect the pro forma?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S292",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "This is especially important for multifamily, build-to-rent, mixed-use, and portfolio developers who may repeat similar material packages across multiple projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S293",
+   "kind": "sentence",
+   "where": "body",
+   "line": 445,
+   "text": "Quotr.ai’s broader platform is designed around this connection between takeoff, estimating, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S294",
+   "kind": "heading",
+   "where": "body",
+   "line": 447,
+   "text": "## Where This Fits in the Quotr.ai Platform",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S295",
+   "kind": "sentence",
+   "where": "body",
+   "line": 449,
+   "text": "The Developer Desk connects to the broader Quotr.ai workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S296",
+   "kind": "sentence",
+   "where": "body",
+   "line": 451,
+   "text": "Quotr.ai helps construction teams move across the full preconstruction process:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 453,
+   "text": "- [Construction takeoff](https://quotr.ai/blog/construction-takeoff-guide/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S298",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "- [AI construction estimating](https://quotr.ai/blog/ai-construction-estimating-software-buyers-guide/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S299",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "- [Blueprint to priced estimate workflows](https://quotr.ai/blog/blueprint-to-priced-estimate-workflow/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S300",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "- [AI construction proposals](https://quotr.ai/blog/ai-construction-proposals-takeoff-to-proposal/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S301",
+   "kind": "list-item",
+   "where": "body",
+   "line": 457,
+   "text": "- [Bid management](https://quotr.ai/tutorials/how-to-manage-bids-in-quotr-ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S302",
+   "kind": "list-item",
+   "where": "body",
+   "line": 458,
+   "text": "- [Proposal exports](https://quotr.ai/tutorials/how-to-export-a-proposal-in-quotr-ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S303",
+   "kind": "list-item",
+   "where": "body",
+   "line": 459,
+   "text": "- [Procurement-aware estimating](https://quotr.ai/blog/the-takeoff-to-transaction-gap/)",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S304",
+   "kind": "sentence",
+   "where": "body",
+   "line": 461,
+   "text": "For contractors, Quotr.ai helps teams estimate and bid faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S305",
+   "kind": "sentence",
+   "where": "body",
+   "line": 463,
+   "text": "For developers, the Developer Desk helps teams validate project economics earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S306",
+   "kind": "sentence",
+   "where": "body",
+   "line": 465,
+   "text": "Both workflows are connected by the same idea: construction decisions improve when drawings, quantities, pricing, and procurement are connected.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S307",
+   "kind": "heading",
+   "where": "body",
+   "line": 467,
+   "text": "## When Should a Developer Use the Quotr.ai Developer Desk?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S308",
+   "kind": "sentence",
+   "where": "body",
+   "line": 469,
+   "text": "A developer should use the Quotr.ai Developer Desk when construction cost clarity is needed before the project is fully priced.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S309",
+   "kind": "sentence",
+   "where": "body",
+   "line": 471,
+   "text": "The strongest moments include:",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S310",
+   "kind": "list-item",
+   "where": "body",
+   "line": 473,
+   "text": "- Before acquiring a site",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S311",
+   "kind": "list-item",
+   "where": "body",
+   "line": 474,
+   "text": "- Before investment committee",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S312",
+   "kind": "list-item",
+   "where": "body",
+   "line": 475,
+   "text": "- Before lender review",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S313",
+   "kind": "list-item",
+   "where": "body",
+   "line": 476,
+   "text": "- After receiving a GC estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S314",
+   "kind": "list-item",
+   "where": "body",
+   "line": 477,
+   "text": "- After a major design change",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S315",
+   "kind": "list-item",
+   "where": "body",
+   "line": 478,
+   "text": "- Before value engineering",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S316",
+   "kind": "list-item",
+   "where": "body",
+   "line": 479,
+   "text": "- Before procurement strategy is set",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S317",
+   "kind": "list-item",
+   "where": "body",
+   "line": 480,
+   "text": "- Before deciding whether to advance or pause a project",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 482,
+   "text": "The Developer Desk is most useful when the cost question is urgent and the available information is imperfect.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S319",
+   "kind": "sentence",
+   "where": "body",
+   "line": 484,
+   "text": "That is the reality of development underwriting.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S320",
+   "kind": "heading",
+   "where": "body",
+   "line": 488,
+   "text": "## Questions VPs of Construction Ask",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S321",
+   "kind": "heading",
+   "where": "body",
+   "line": 490,
+   "text": "## Can I get a construction estimate before drawings are complete?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 492,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 492,
+   "text": "A developer can get an early underwriting-grade estimate from concept drawings, schematic drawings, scope narratives, area schedules, unit mix assumptions, and other available project information.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S324",
+   "kind": "sentence",
+   "where": "body",
+   "line": 494,
+   "text": "The estimate should clearly identify assumptions and missing information.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S325",
+   "kind": "heading",
+   "where": "body",
+   "line": 496,
+   "text": "## Can AI estimate construction costs from a PDF?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S326",
+   "kind": "sentence",
+   "where": "body",
+   "line": 498,
+   "text": "AI can assist with plan review, quantity extraction, and estimate structuring from PDF drawings, but generic AI should not be used alone for construction cost decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S327",
+   "kind": "sentence",
+   "where": "body",
+   "line": 500,
+   "text": "A construction-specific workflow like Quotr.ai Developer Desk combines AI assistance with estimating structure and human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S328",
+   "kind": "heading",
+   "where": "body",
+   "line": 502,
+   "text": "## What is the fastest way to validate a GC estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 504,
+   "text": "The fastest way to validate a GC estimate is to compare the GC number against an independent estimate that reviews drawings, scope, quantities, assumptions, and trade-level cost drivers.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S330",
+   "kind": "sentence",
+   "where": "body",
+   "line": 506,
+   "text": "Quotr.ai Developer Desk helps developers create that independent cost view in 72 hours.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S331",
+   "kind": "heading",
+   "where": "body",
+   "line": 508,
+   "text": "## What is the difference between a feasibility estimate and an underwriting-grade estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S332",
+   "kind": "sentence",
+   "where": "body",
+   "line": 510,
+   "text": "A feasibility estimate is often a high-level cost view used to decide whether a project is worth exploring.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S333",
+   "kind": "sentence",
+   "where": "body",
+   "line": 512,
+   "text": "An underwriting-grade estimate is more structured and decision-ready.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S334",
+   "kind": "sentence",
+   "where": "body",
+   "line": 512,
+   "text": "It should support pro forma assumptions, investment committee review, GC conversations, and risk analysis.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S335",
+   "kind": "heading",
+   "where": "body",
+   "line": 514,
+   "text": "## Is the Quotr.ai Developer Desk a cost consultant?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S336",
+   "kind": "sentence",
+   "where": "body",
+   "line": 516,
+   "text": "Quotr.ai Developer Desk is an AI-assisted estimating and preconstruction workflow, not a traditional cost consultant.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 518,
+   "text": "It is designed to give developers faster cost intelligence from project documents, drawings, and assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S338",
+   "kind": "heading",
+   "where": "body",
+   "line": 520,
+   "text": "## Is the Developer Desk only for developers?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S339",
+   "kind": "sentence",
+   "where": "body",
+   "line": 522,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 522,
+   "text": "It is most useful for developers, owner-builders, VPs of Construction, owner’s reps, capital allocators, and real estate investment teams.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S341",
+   "kind": "sentence",
+   "where": "body",
+   "line": 524,
+   "text": "Contractors can also use Quotr.ai’s broader platform for takeoff, estimating, bidding, and proposal workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S342",
+   "kind": "heading",
+   "where": "body",
+   "line": 526,
+   "text": "## Does Quotr.ai replace a GC?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S343",
+   "kind": "sentence",
+   "where": "body",
+   "line": 528,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S344",
+   "kind": "sentence",
+   "where": "body",
+   "line": 528,
+   "text": "Quotr.ai does not replace a general contractor.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S345",
+   "kind": "sentence",
+   "where": "body",
+   "line": 530,
+   "text": "The Developer Desk gives the owner or developer a faster independent cost view before or alongside GC pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S346",
+   "kind": "heading",
+   "where": "body",
+   "line": 532,
+   "text": "## Does Quotr.ai replace final subcontractor buyout?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S347",
+   "kind": "sentence",
+   "where": "body",
+   "line": 534,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S348",
+   "kind": "sentence",
+   "where": "body",
+   "line": 534,
+   "text": "Final buyout still requires subcontractor pricing, supplier quotes, scope review, and project-specific procurement decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S349",
+   "kind": "sentence",
+   "where": "body",
+   "line": 536,
+   "text": "Quotr.ai helps developers reach that stage with better information.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S350",
+   "kind": "heading",
+   "where": "body",
+   "line": 538,
+   "text": "## Can Quotr.ai help with value engineering?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S351",
+   "kind": "sentence",
+   "where": "body",
+   "line": 540,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S352",
+   "kind": "sentence",
+   "where": "body",
+   "line": 540,
+   "text": "Quotr.ai can help identify cost drivers, risk areas, missing information, and potential areas for value engineering before the project is too far along.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S353",
+   "kind": "heading",
+   "where": "body",
+   "line": 542,
+   "text": "## Can Quotr.ai help with procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S354",
+   "kind": "sentence",
+   "where": "body",
+   "line": 544,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S355",
+   "kind": "sentence",
+   "where": "body",
+   "line": 544,
+   "text": "Quotr.ai’s platform is built around the connection between estimating and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S356",
+   "kind": "sentence",
+   "where": "body",
+   "line": 544,
+   "text": "The Developer Desk can help flag procurement-sensitive categories earlier in the preconstruction process.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S357",
+   "kind": "heading",
+   "where": "body",
+   "line": 546,
+   "text": "## Final Takeaway",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S358",
+   "kind": "sentence",
+   "where": "body",
+   "line": 548,
+   "text": "For developers, construction cost uncertainty is not just an estimating problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S359",
+   "kind": "sentence",
+   "where": "body",
+   "line": 550,
+   "text": "It is an underwriting problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S360",
+   "kind": "sentence",
+   "where": "body",
+   "line": 552,
+   "text": "If the estimate is late, vague, or disconnected from real project assumptions, the entire deal can move forward with hidden risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S361",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "The Quotr.ai Developer Desk gives VPs of Construction and development teams a faster way to turn drawings, assumptions, and project documents into underwriting-grade estimates in 72 hours.",
+   "registry": [
+    "CLM-049:blocked"
+   ]
+  },
+  {
+   "id": "BP-25-S362",
+   "kind": "sentence",
+   "where": "body",
+   "line": 556,
+   "text": "That means better feasibility decisions, stronger GC conversations, earlier value engineering, clearer investment committee support, and smarter procurement planning.",
+   "registry": []
+  },
+  {
+   "id": "BP-25-S363",
+   "kind": "sentence",
+   "where": "body",
+   "line": 558,
+   "text": "For developers who need to move faster without flying blind, [Quotr.ai](https://quotr.ai/) turns preconstruction cost intelligence into a competitive advantage.",
+   "registry": []
+  }
+ ]
+}

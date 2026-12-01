@@ -34,6 +34,8 @@ status: todo
 ---
 # BP-22. Real Estate Pro Forma Software Comparison: Quotr.ai vs. Aprao vs. Excel Spreadsheets
 
+> [!check] Sentence audit 2026-12-01: [[BP-22 sentence audit]] (30 problems, 9 high).
+
 > [!abstract] In one line
 > Developer-focused 'Quotr.ai vs Aprao vs Excel' page, the only Quotr pro forma page recorded in web search and the keeper for its overlap group. It compares a done-for-you Quotr service with self-serve tools without saying so, and it uses strong claims with no source.
 

@@ -1,0 +1,1646 @@
+{
+ "post": "BP-30",
+ "results": [
+  {
+   "id": "BP-30-S001",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S003",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "\"Eliminates\" overstates it. Quotr ties takeoff, pricing and proposals together (CLM-011), but for electrical materials buying still runs through your own suppliers via RFQs. Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055, CLM-013, in-review), not electrical materials. /software/: \"Use your cost database or Quotr's average costs by US zip code\" and \"RFQs and bid comparison when you need them\".",
+   "fix": "Learn how AI takeoff tied to your pricing and proposals narrows the takeoff-to-transaction gap for estimators."
+  },
+  {
+   "id": "BP-30-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S006",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-041"
+   ],
+   "severity": "medium",
+   "evidence": "FAQ schema uses type=\"application/ld-json\" (invalid; must be application/ld+json), so parsers ignore it; the units file also could not parse it. CLM-041 (in-review): Google removed FAQ rich results. Answers repeat S169/S171/S179 problems (\"vector pixel matching\", \"up to 5x\", \"live cost databases\").",
+   "fix": "Change the tag to <script type=\"application/ld+json\"> and copy the corrected FAQ answers from the body (drop \"up to 5x\" and \"live cost databases\")."
+  },
+  {
+   "id": "BP-30-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S014",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced statistic (100–250 sheets, 200–400-page spec book). No industry source found.",
+   "fix": "**A commercial bid package often runs to hundreds of sheets across all trades, a thick spec book, and one or more addenda issued during the bid window.** An electrical scope rarely lives on a single sheet series."
+  },
+  {
+   "id": "BP-30-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S016",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S017",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S018",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "In the U.S. National CAD Standard, \"S\" is the Structural discipline designator (https://uh.edu/facilities-planning-construction/vendor-resources/cad-standards/appendix-a-discipline-designators.pdf — \"S Structural\"; \"T Telecommunications\"; \"F Fire Protection\"). Pointing estimators to \"S\" sheets for security invites confusion.",
+   "fix": "Site electrical may be on ES or other E-prefixed sheets; fire alarm scope on FA or F sheets; mechanical equipment connections in the M-series equipment schedule; telecommunications and security on T or LV sheets (or the project's own prefix, so check the sheet index)."
+  },
+  {
+   "id": "BP-30-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S026",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S027",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) confirms the AI Agent answers questions about the drawings; \"prior classification of the package\" by system is not in the registry or on /software/ (\"Quotr.ai organizes every sheet\").",
+   "fix": "**Figure 1:** Asked where the fixture schedule and fixture details live, the Quotr AI Agent points to sheets E4.0 and E6.0."
+  },
+  {
+   "id": "BP-30-S028",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.wbdg.org/tools/specsintact/Help/SIGeneral/CSIMasterFormat.htm — 2004 table: Division 26 \"Electrical\", 27 \"Communications\", 28 \"Electronic Safety and Security\"; Division 16 \"Electrical\" in the 1995 edition.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S036",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S039",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Uses obsolete voltage names. NEC 220.5(A) (2023) nominal voltages: \"120, 120/240, 208Y/120, 240, 347, 480Y/277, 480, 600Y/347, and 600 volts\" (calculation rules moved to new Art. 120 in the 2026 NEC). Receptacles are 125 V / 250 V rated (NEMA 5- and 6-).",
+   "fix": "**The most common symbol confusion is in the receptacle family.** A circle with two lines might be a 120V duplex, a 208/240V receptacle, a GFCI, a weatherproof, an isolated ground, a USB-integrated, or a floor box on a dedicated 20A circuit."
+  },
+  {
+   "id": "BP-30-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S041",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced multiple (\"5x or more per device\"); no cost source given or found. S162 calls costs illustrative but this is stated as fact.",
+   "fix": "The installed cost of a floor box on a dedicated circuit is several times that of a standard duplex receptacle."
+  },
+  {
+   "id": "BP-30-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S044",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S056",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Logic error: counting legend, schedule and detail appearances adds only those few extra hits, not a factor of two. A 2x overcount happens only when a tag has few real instances.",
+   "fix": "A takeoff that counts every appearance of A1 as an installable instance will overcount, and on fixture types with few real instances the error can be large."
+  },
+  {
+   "id": "BP-30-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S060",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S065",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "\"Links quantities straight to buyable materials\" implies electrical materials can be bought in-app. Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055, CLM-013, in-review), not electrical materials. /software/: \"Use your cost database or Quotr's average costs by US zip code\" and \"RFQs and bid comparison when you need them\". Sheet classification and legend cross-checks are not in the registry.",
+   "fix": "Discover how **[Quotr.ai's](https://quotr.ai/)** platform organizes every sheet, runs AI takeoff against your drawings, prices it from your cost database, and sends RFQs to your own suppliers."
+  },
+  {
+   "id": "BP-30-S066",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Book a 30-minute demo\". The link goes to /book-demo; calling it a \"Preconstruction Audit\" promises a service Quotr does not list.",
+   "fix": "👉 **[Book a 30-minute demo with Quotr.ai](https://quotr.ai/book-demo)**"
+  },
+  {
+   "id": "BP-30-S067",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S072",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced cost magnitude (600 A, 30-circuit panelboard = five figures delivered). Plausible but S162 says costs are illustrative; no price source given.",
+   "fix": "A six-hundred-amp panelboard with thirty branch circuits is one of the most expensive single items on the job."
+  },
+  {
+   "id": "BP-30-S073",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced \"six-figure miss\"; no cost source.",
+   "fix": "On larger commercial projects, missing one can be a very large miss once labor, feeder termination and downstream branch wiring are included."
+  },
+  {
+   "id": "BP-30-S074",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced; transformer cost depends mainly on kVA and voltage, not just pad-mount vs dry-type. No source found for an order-of-magnitude gap by type alone.",
+   "fix": "**Transformers, distribution panels, and feeders are defined on the one-line and the riser.** Transformer cost varies widely with type, kVA rating and voltage."
+  },
+  {
+   "id": "BP-30-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S077",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced cost magnitude. Also uses \"MCM\": the NEC has used \"kcmil\" since the 1990 edition. (Four 500 kcmil THHN plus ground do fit a 4\" EMT within the 40% fill limit of NEC Ch. 9 Table 1.)",
+   "fix": "A four-inch conduit feeder with 500 kcmil copper conductors is a major cost item on every long run."
+  },
+  {
+   "id": "BP-30-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S088",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "In the U.S. National CAD Standard \"S\" is Structural (https://uh.edu/facilities-planning-construction/vendor-resources/cad-standards/appendix-a-discipline-designators.pdf — \"S Structural\"). Security and access control usually sit on T/LV or project-specific sheets.",
+   "fix": "Security and access control usually live on T or LV sheets, or on a project-specific series listed in the sheet index."
+  },
+  {
+   "id": "BP-30-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical illustration; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S094",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical illustration; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical illustration; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S110",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced percentage (burden 30–50% of base wage). No source given; could not verify a primary range.",
+   "fix": "Burden adds a large share on top of base wage, depending on local market and benefit structure; use your own payroll data."
+  },
+  {
+   "id": "BP-30-S111",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced productivity rates (0.45 vs 0.65 h/device). Arithmetic is correct (800 × 0.20 = 160 h) but rates are not from NECA or a cited source.",
+   "fix": "**The production rate is the single variable that moves bids the most.** On an eight-hundred-device rough-in package, a difference of 0.20 hours per device between two contractors is 160 labor hours on this assembly alone (example rates, not industry figures)."
+  },
+  {
+   "id": "BP-30-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic: 160 h × any burdened wage above $62.50/h is five figures.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S113",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced \"well into six figures\" spread.",
+   "fix": "Across the five or six major assemblies on a typical commercial job, those differences add up to a large bid spread on an identical material scope."
+  },
+  {
+   "id": "BP-30-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S115",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced productivity percentage (30–50% slower). NECA columns differ by about 25% each (https://www.ecmweb.com/construction/estimating/article/20903843/understanding-labor — \"the labor increases from one column to the next is approximately 25%\").",
+   "fix": "Finished-space remodel with occupied floors above runs noticeably slower; NECA's Difficult and Very Difficult columns reflect that."
+  },
+  {
+   "id": "BP-30-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Factors are reasonable; the 14-foot threshold is unsourced but presented as an example.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S118",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ecmweb.com/construction/estimating/article/20903843/understanding-labor — three columns by installation condition: \"the labor increases from one column to the next is approximately 25%.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S119",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced percentage (\"20 to 30 percent of margin\"). No source found.",
+   "fix": "Most serious electrical contractors treat MLU as a starting point and adjust against their own historicals; a single national-average rate can leave margin on the table or underbid the job."
+  },
+  {
+   "id": "BP-30-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S123",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S124",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "medium",
+   "evidence": "Byline is Junzhe Shi (Quotr CTO, CLM-014) and Xian Li; a first-person \"I ran the bid\" case by the vendor is not disclosed as such and is not in the registry. Link text \"Quotr.ai.a…i\" is a broken typo.",
+   "fix": "Recently, our team ran the takeoff and estimate for a customer's commercial electrical bid in [Quotr.ai](https://quotr.ai)."
+  },
+  {
+   "id": "BP-30-S125",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Project details of an unnamed bid; not in the registry. Quotr must confirm the project and customer consent.",
+   "fix": "[NEEDS DATA] Confirm the project details with the customer before reuse; otherwise label the example as illustrative."
+  },
+  {
+   "id": "BP-30-S126",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Project details of an unnamed bid; not in the registry. Quotr must confirm the project and customer consent.",
+   "fix": "[NEEDS DATA] Confirm the project details with the customer before reuse; otherwise label the example as illustrative."
+  },
+  {
+   "id": "BP-30-S127",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Project details of an unnamed bid; not in the registry. Quotr must confirm the project and customer consent.",
+   "fix": "[NEEDS DATA] Confirm the project details with the customer before reuse; otherwise label the example as illustrative."
+  },
+  {
+   "id": "BP-30-S128",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S129",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\"; AI Agent \"reads your plans directly\" (/software/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S130",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Classifying sheets by system, locating one-line/riser and coverage tracking go beyond CLM-011 (\"organizes every sheet\") and are not on /software/.",
+   "fix": "Quotr.ai organized every sheet, and the AI Agent helped locate the schedules, the one-line and the riser, and pointed to the FA-series and the M-series equipment schedules."
+  },
+  {
+   "id": "BP-30-S131",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unsourced time estimate (\"better part of a day\"); a single anecdote.",
+   "fix": "Done by hand, the same step takes hours on a 180-sheet package: paging through the sheet index, hunting for schedules, cross-checking riser diagrams and reconciling system boundaries."
+  },
+  {
+   "id": "BP-30-S132",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"Nx faster\" speed multiples. \"Close to 10x faster\" is unsourced; \"dropped meaningfully\" is unmeasured. Use the RL Electric quote (CLM-018) instead.",
+   "fix": "With Quotr.ai, this drawing-reading step went much faster. For comparison, RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-30-S133",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Legend-based matching is not in the registry; /software/ says \"The AI detects trade-specific symbols\".",
+   "fix": "During the takeoff itself, Quotr.ai detected the electrical symbols on the plans, and the estimator checked them against the project's legend."
+  },
+  {
+   "id": "BP-30-S134",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Receptacle-variant classification from labels is not in the registry or on /software/.",
+   "fix": "[NEEDS DATA] Confirm with Quotr that the AI separates receptacle variants by legend and label before reuse."
+  },
+  {
+   "id": "BP-30-S135",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Tag-to-schedule linking is not in the registry or on /software/.",
+   "fix": "[NEEDS DATA] Confirm with Quotr that fixture tags link to schedule rows before reuse."
+  },
+  {
+   "id": "BP-30-S136",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Line items link to editable markups on the drawing\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S137",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S138",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Edit part supported (https://quotr.ai/software/ (saved 2026-12-01) — \"Every extracted quantity stays editable\"); low-confidence flagging is not in the registry or on /software/.",
+   "fix": "Every detected item could be edited, deleted or added directly on the drawing, so the estimator reviewed and corrected the takeoff in place."
+  },
+  {
+   "id": "BP-30-S139",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S140",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic extraction of item names, specs and prices from uploaded supplier quotes is not in the registry or on /software/ (\"Layer in your own pricing and supplier costs\").",
+   "fix": "The database held my own supplier pricing, loaded ahead of time."
+  },
+  {
+   "id": "BP-30-S141",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "/software/: \"Material, labor & assembly rates maintained by region\"; unclear whether the author's own wage and productivity rates were preloaded.",
+   "fix": "My wage rates and productivity rates were already set up in Quotr.ai."
+  },
+  {
+   "id": "BP-30-S142",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Author's project-specific production rates (0.6 vs 0.45 h/device); unverifiable anecdote.",
+   "fix": "[NEEDS DATA] Confirm the project rates with the customer, or label them as an example."
+  },
+  {
+   "id": "BP-30-S143",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S144",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "Pre-tag CLM-057 overridden: the sentence claims no export format. https://quotr.ai/software/ (saved 2026-12-01) — \"Quantities & pricing stay in sync\"; \"One workspace — costs stay synced everywhere\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S145",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Unverifiable outcome of the unnamed bid; also switches from \"my\" database to \"the contractor's\", so the reader cannot tell who ran the bid.",
+   "fix": "By submission, the bid was built from the contractor's own material database and production rates, and every device was traceable to its location on the drawings."
+  },
+  {
+   "id": "BP-30-S146",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S147",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S148",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S150",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S151",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S152",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S153",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S154",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S155",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Correct in scope: NEC covers branch circuits (Art. 210), feeders (215), grounding (250), panelboards (408).",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S157",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S158",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "NFPA 72 \"covers the application, installation, location, performance, inspection, testing, and maintenance of fire alarm systems\" (https://en.wikipedia.org/wiki/NFPA_72); it does not define contract \"scope of packages\". \"Most commonly missed\" is unsourced.",
+   "fix": "Covers the application, installation, performance, inspection, testing and maintenance of fire alarm and signaling systems.*"
+  },
+  {
+   "id": "BP-30-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S160",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S161",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and AI Agent.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S162",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S163",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Customer consent and project source for screenshots not in the registry.",
+   "fix": "The takeoff screenshots in Figures 1, 2 and 3 are from Quotr.ai projects, with project and customer information removed.*"
+  },
+  {
+   "id": "BP-30-S164",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S165",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S167",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S168",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S169",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unfair framing of unnamed competitors; \"vector pixel matching\" is contradictory. Several tools now use AI symbol detection (e.g., PlanSwift Takeoff BOOST, May 2026; Togal.AI), and manual tools rely on the estimator's reading of the legend.",
+   "fix": "Shape-matching count tools find look-alike symbols but do not read the legend or labels that tell them apart."
+  },
+  {
+   "id": "BP-30-S170",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S171",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S041: unsourced \"up to 5x per device\".",
+   "fix": "Without cross-referencing text labels and legend keys on every sheet, automated counters can assign the wrong assembly to a device, and the cost gap between look-alike devices can be several times."
+  },
+  {
+   "id": "BP-30-S172",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S173",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S174",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S175",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S176",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S177",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Quotr's own term.",
+   "fix": ""
+  },
+  {
+   "id": "BP-30-S178",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unfair framing: many takeoff tools include estimating (e.g., PlanSwift \"Takeoff and estimating in one\", planswift.com); re-keying into Excel/Word is not universal.",
+   "fix": "Many takeoff tools stop at quantities or a separate estimate, so estimators still move data by hand between takeoff, pricing and purchasing."
+  },
+  {
+   "id": "BP-30-S179",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "\"Live cost databases\" and \"supplier purchasing channels\" overstate it. Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055, CLM-013, in-review), not electrical materials. /software/: \"Use your cost database or Quotr's average costs by US zip code\" and \"RFQs and bid comparison when you need them\".",
+   "fix": "Closing this loop ties takeoff quantities to your cost database, regional rates and supplier quotes in one place."
+  }
+ ]
+}

@@ -38,6 +38,8 @@ updated_shown: 2026-05-28 (from one search summary; matches the sitemap date)
 ---
 # BP-28. How to Bid Commercial Construction Projects as a Subcontractor: Step-by-Step Estimating, Takeoff, and Bid-Win Guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-28 sentence audit]] (5 problems, 0 high).
+
 > [!abstract] In one line
 > This is a solid, indexed step-by-step bidding guide and the agreed G13 keeper. Search already returns it for the margin post's queries. Its 115-character title is too long, and it has no Quotr data or downloadable checklist.
 

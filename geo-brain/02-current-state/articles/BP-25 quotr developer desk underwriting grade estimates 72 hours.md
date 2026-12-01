@@ -37,6 +37,8 @@ status: todo
 ---
 # BP-25. Quotr developer desk underwriting grade estimates 72 hours
 
+> [!check] Sentence audit 2026-12-01: [[BP-25 sentence audit]] (46 problems, 0 high).
+
 > [!abstract] In one line
 > A branded 'Developer Desk' offer post whose URL promises a 72-hour turnaround that conflicts with other Quotr pages. Fix the number first, then rewrite it as the method answer for L-136.
 

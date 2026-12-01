@@ -72,3 +72,13 @@ Several claims in one unit: judge the WORST one, list them all in evidence.
 - Speed multiples/percentages for Quotr ("90% faster", "up to 80%", "10x", "70–80%") → `never-use`, high. Use RL Electric's quote (20 hours → 1–2 hours, CLM-018) as the fix.
 - A "representative example" that names a real customer with invented metrics → `misleading`, high.
 - Markup vs margin: margin m needs markup m/(1−m).
+
+## Reuse from round 2 (BP-11 to BP-20)
+- PlanSwift (planswift.com, saved at /home/user/quotr/research_notes/source-snapshots/2026-12-01/planswift-pricing.txt and planswift-about.txt): Essential $2,000/yr for 1 seat ($1,500/seat for 2+), Core $3,000/yr ($2,500/seat for 2+); "Founded in 2007"; joined ConstructConnect in 2018; "Takeoff and estimating in one"; Takeoff BOOST AI available May 2026 to Core/Advanced Maintenance subscribers; PlanSwift 12 is 64-bit. "$1,749", "pricing not published", "launched 2005", "takeoff only" → `wrong`, high.
+- Togal.AI: Growth "$299 / mo per user, billed yearly", Business custom (4+ users); demo-led, no free trial; launched 2022; integrations Ediphi, ServiceTitan, Zebel; peer-reviewed University of Kansas study (~70% time savings, within 5% of On-Screen Takeoff).
+- Bluebeam Max launched May 19, 2026 with Magic Markups (automated markups) → calling Bluebeam purely manual is `outdated`.
+- Quotr plans (pricing page): Lite = unlimited takeoffs, basic AI agent, on-screen takeoff tools, AI symbol detection, custom database. Plus = everything in Lite + advanced AI, AI area/symbol/wall detection, full Quotr database, 2h onboarding, project sharing, 10% off materials via Procurement. Procurement has no subscription. Bidding is not listed as Plus-only. Demo is 30 minutes.
+- Quotr Service turnaround (pricing page): development cost estimates in 3–4 business days, pro formas 2–3 business days; homepage says "as fast as 24 hours, depending on scope" — still to-confirm (CLM-049) → state as settled = `blocked`; "72 hours" = `blocked`.
+- Leftover AI/editor drafting notes ("One important correction", "should be positioned as", headline options, "Confirm current before publishing", SEO keyword lists shown to readers) → `misleading`, high. Links with `?utm_source=chatgpt.com` → `misleading`, low (fix: strip the parameter).
+- ABC: 439,000 (2025) and 499,000 (2026) were from the Jan 2025 release; 349,000 (2026) and 456,000 (2027) from the Jan 15, 2026 release. AGC–NCCER 2026 survey: 72% report difficulty filling estimating positions; 67% expect AI to matter most in estimating/bidding.
+- ABC "12.6%" = annualized all-inputs rate Jan–Feb 2026 (YoY 3.1%); AGC inputs to construction +12.4% Oct 2025→Oct 2026.

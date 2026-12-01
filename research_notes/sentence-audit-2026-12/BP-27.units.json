@@ -1,0 +1,2565 @@
+{
+ "post": "BP-27",
+ "file": "the-state-of-ai-in-preconstruction-2026-adoption-roi-and-what-top-gcs-are-learning.md",
+ "slug": "state-of-ai-in-preconstruction-2026-adoption-roi-enr-top-400-gcs",
+ "title": "The State of AI in Preconstruction 2026: Adoption, ROI, and What Top GCs Are Learning",
+ "pubDate": "2026-05-27 09:41:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-27-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "The State of AI in Preconstruction 2026: Adoption, ROI, and What Top GCs Are Learning",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "AI in preconstruction is moving from experimentation to measurable workflow impact.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "See what 2026 adoption, ROI, and ENR Top 400 contractors reveal about takeoff, estimating, procurement, and bid strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr. ai The State of AI in Preconstruction 2026 banner",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr. ai The State of AI in Preconstruction 2026 card",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 25,
+   "text": "AI in preconstruction has moved past the “interesting demo” phase.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 27,
+   "text": "In 2026, the question for contractors is no longer whether AI can read drawings, summarize specs, or accelerate takeoffs.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 27,
+   "text": "The real question is whether AI can help preconstruction teams bid faster, protect margins, reduce rework, and make better decisions before work ever reaches the field.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "That shift matters because preconstruction is where project risk becomes financial reality.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 31,
+   "text": "A missed scope item, outdated drawing, bad assumption, incomplete subcontractor quote, or slow estimate review can turn into margin erosion months later.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 33,
+   "text": "For general contractors, specialty contractors, developers, and preconstruction teams, AI is becoming most useful when it sits inside the actual workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S012",
+   "kind": "list-item",
+   "where": "body",
+   "line": 35,
+   "text": "- Drawing review",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S013",
+   "kind": "list-item",
+   "where": "body",
+   "line": 36,
+   "text": "- Quantity takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S014",
+   "kind": "list-item",
+   "where": "body",
+   "line": 37,
+   "text": "- Scope comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 38,
+   "text": "- Estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S016",
+   "kind": "list-item",
+   "where": "body",
+   "line": 39,
+   "text": "- Pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S017",
+   "kind": "list-item",
+   "where": "body",
+   "line": 40,
+   "text": "- Procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S018",
+   "kind": "list-item",
+   "where": "body",
+   "line": 41,
+   "text": "- Proposal generation",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "- Bid management",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "That is where platforms like [Quotr.ai](https://quotr.ai/) are positioned: not as generic AI chatbots, but as construction-specific software that helps teams move from drawings to priced estimates with less manual friction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S021",
+   "kind": "heading",
+   "where": "body",
+   "line": 46,
+   "text": "## Why AI in Preconstruction Is Accelerating in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "The broader construction market is under pressure from labor constraints, cost volatility, data center demand, housing demand, tariff exposure, and compressed schedules.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "Deloitte’s 2026 engineering and construction outlook highlights how AI, cloud demand, and data center growth are reshaping capital projects, especially as infrastructure needs expand around power and advanced facilities.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "([deloitte.com](https://www.deloitte.com/us/en/insights/industry/engineering-and-construction/engineering-and-construction-industry-outlook.html?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "At the same time, ENR’s contractor rankings show how large contractors are scaling in an environment where speed and coordination matter.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "ENR’s 2025 Top 400 preview listed Turner, Bechtel, and Kiewit as the top three contractors by 2024 revenue, while 2026 reporting based on ENR data showed Turner, Bechtel, STO Building Group, Kiewit, Whiting-Turner, MasTec, DPR, HITT, Fluor, and Mortenson among the top commercial contractors by 2025 revenue.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "([enr.com](https://www.enr.com/toplists/2025-Top-400-Contractors-1-preview?utm_source=chatgpt.com)) ([constructiondive.com](https://www.constructiondive.com/news/top-commercial-contractors-revenue-2026-enr/820930/?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "The lesson is simple: the largest contractors are not adopting AI because it sounds futuristic.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 56,
+   "text": "They are adopting AI because the volume, complexity, and speed of modern preconstruction work are outgrowing manual workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "Preconstruction teams are being asked to answer questions like:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 60,
+   "text": "- How fast can we turn a new drawing set into a reliable quantity takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 61,
+   "text": "- Which scope gaps could become change orders later?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "- Which materials are exposed to pricing volatility?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 63,
+   "text": "- Which assumptions are buried inside the estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "- Can we compare drawing revisions without starting over?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "- Can we move from takeoff to proposal faster without losing estimator control?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 66,
+   "text": "- Can our estimate connect to procurement before buyout risk appears?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "AI becomes valuable when it helps answer those questions earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S039",
+   "kind": "heading",
+   "where": "body",
+   "line": 70,
+   "text": "## The 2026 Adoption Pattern: From AI Experiments to Workflow AI",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 72,
+   "text": "In 2023 and 2024, many construction companies tested AI through pilots: internal chatbots, document summarization, safety assistants, or basic automation.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "By 2026, adoption is becoming more practical.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 76,
+   "text": "Contractors are learning that AI produces value when it is tied to a specific workflow, not when it is treated as a general productivity toy.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 78,
+   "text": "That is especially true in preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Generic AI can summarize text.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S045",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Construction AI needs to understand plans, assemblies, specs, bid packages, alternates, exclusions, units, quantities, labor assumptions, vendor quotes, and pricing logic.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "This is why AI adoption in preconstruction is separating into three categories.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S047",
+   "kind": "heading",
+   "where": "body",
+   "line": 84,
+   "text": "## 1. Document Intelligence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "AI helps teams search, summarize, and compare specifications, addenda, RFIs, bid documents, exclusions, and proposal requirements.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "This matters because a preconstruction team is rarely working from one clean file.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "They are working across drawings, specifications, revisions, addenda, subcontractor quotes, supplier updates, and owner requirements.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S051",
+   "kind": "heading",
+   "where": "body",
+   "line": 90,
+   "text": "## 2. Drawing Intelligence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "AI assists with plan reading, measurement, object recognition, quantity extraction, drawing revision review, and plan-based Q&A.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 94,
+   "text": "This is the area most people think of first when they ask about AI construction takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 96,
+   "text": "For example, a contractor may ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "- Can AI count fixtures?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "- Can AI measure areas?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "- Can AI identify symbols?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "- Can AI compare drawing versions?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 102,
+   "text": "- Can AI help me ask questions about a blueprint?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 104,
+   "text": "Quotr.ai already addresses this workflow in guides like [how AI construction takeoff works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) and [AI that reads construction drawings](https://quotr.ai/blog/ai-that-reads-construction-drawings-chat-with-blueprints/).",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S061",
+   "kind": "heading",
+   "where": "body",
+   "line": 106,
+   "text": "## 3. Estimate Intelligence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 108,
+   "text": "AI helps connect quantities to pricing, labor, assemblies, proposal language, procurement, and risk review.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 110,
+   "text": "This is where the highest ROI begins.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 112,
+   "text": "A contractor does not just need an AI tool that “reads a blueprint.” They need a workflow that helps them understand what changed, what needs to be counted, what needs to be priced, what needs to be excluded, and what needs to be purchased.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 114,
+   "text": "That is why the future of AI in preconstruction is not just AI takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "It is AI-assisted estimating connected to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S067",
+   "kind": "heading",
+   "where": "body",
+   "line": 118,
+   "text": "## Where AI Creates ROI in Preconstruction",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 120,
+   "text": "AI ROI in preconstruction is not only about saving time.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "Time savings matter, but the bigger value is decision quality.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "A faster takeoff is useful.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "A faster takeoff that still needs to be manually checked from scratch is less useful.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "A faster takeoff that helps estimators validate assumptions, compare scope, generate cleaner proposals, and connect material quantities to procurement is much more valuable.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 126,
+   "text": "In 2026, the ROI case for AI in preconstruction usually falls into five buckets.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S074",
+   "kind": "heading",
+   "where": "body",
+   "line": 128,
+   "text": "## 1. Faster Quantity Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S075",
+   "kind": "sentence",
+   "where": "body",
+   "line": 130,
+   "text": "Manual takeoff is still one of the most time-consuming steps in preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 132,
+   "text": "Estimators spend hours measuring linear footage, counting devices, calculating areas, reviewing sheets, and checking whether drawings align with the scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 134,
+   "text": "AI-assisted takeoff can reduce repetitive measurement work and help teams move faster from plans to quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 136,
+   "text": "This does not mean estimators disappear.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "It means estimators spend less time clicking every object and more time reviewing whether the quantity, scope, and assumptions make sense.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "For specialty contractors, this can be especially powerful.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "Electrical, mechanical, plumbing, drywall, concrete, roofing, framing, and other trades all depend on fast, accurate quantity extraction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 142,
+   "text": "For a deeper workflow breakdown, see Quotr.ai’s guide on [construction takeoff](https://quotr.ai/blog/construction-takeoff-guide/) and [AI construction estimating software](https://quotr.ai/blog/ai-construction-estimating-software-buyers-guide/).",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S083",
+   "kind": "heading",
+   "where": "body",
+   "line": 144,
+   "text": "## 2. Better Estimate Review",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 146,
+   "text": "The most expensive mistakes in preconstruction are often not obvious measurement errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "They are missing assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "An estimator might count devices correctly but miss an addendum.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "A team might price conduit but overlook access constraints.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "A bid may include the base scope but fail to flag an alternate, exclusion, allowance, or long-lead material risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 152,
+   "text": "AI can help by reviewing documents against the estimate and surfacing gaps for human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 154,
+   "text": "The point is not to let AI approve the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "The point is to create another layer of review before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 158,
+   "text": "This is where construction-specific AI matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 158,
+   "text": "A generic chatbot may summarize a spec section.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S094",
+   "kind": "sentence",
+   "where": "body",
+   "line": 158,
+   "text": "A preconstruction AI workflow should help connect that spec section to the bid package, estimate structure, and proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S095",
+   "kind": "heading",
+   "where": "body",
+   "line": 160,
+   "text": "## 3. Drawing Revision Comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S096",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "Preconstruction teams often receive multiple drawing versions before bid day.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Every revision creates risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "What changed?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Which sheets were updated?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Did the change affect quantities?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Did it affect pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Did the team already account for it?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Is the subcontractor pricing based on the latest drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "AI can help compare versions and identify what deserves review.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "This is one of the biggest hidden ROI areas because revision tracking consumes estimator time and creates downstream risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "If a drawing change is missed, the cost may not show up until construction is underway.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S107",
+   "kind": "heading",
+   "where": "body",
+   "line": 174,
+   "text": "## 4. Faster Proposal Generation",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 176,
+   "text": "Many contractors still separate estimating from proposal writing.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S109",
+   "kind": "sentence",
+   "where": "body",
+   "line": 178,
+   "text": "The estimator builds the estimate, then someone else turns it into a client-facing proposal with scope, exclusions, alternates, clarifications, pricing, and schedule notes.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S110",
+   "kind": "sentence",
+   "where": "body",
+   "line": 180,
+   "text": "That handoff creates delay and inconsistency.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 182,
+   "text": "AI can help convert structured estimate data into proposal language faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 182,
+   "text": "Quotr.ai already addresses this workflow in [AI construction proposals: from takeoff to proposal](https://quotr.ai/blog/ai-construction-proposals-takeoff-to-proposal/).",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "The future is not a black-box proposal writer.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "The future is a workflow where the estimate, assumptions, exclusions, and proposal are connected.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S115",
+   "kind": "heading",
+   "where": "body",
+   "line": 188,
+   "text": "## 5. Procurement and Pricing Intelligence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "Preconstruction is increasingly connected to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 192,
+   "text": "A quantity takeoff is not the end of the workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 194,
+   "text": "It is the beginning of pricing, sourcing, quote comparison, vendor management, material planning, and risk management.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "This is why Quotr.ai’s positioning around the “takeoff-to-transaction gap” matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "Contractors do not only need quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "They need a path from quantities to pricing decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "See Quotr.ai’s article on [the takeoff-to-transaction gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/).",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 198,
+   "text": "In 2026, AI ROI will increasingly come from connecting preconstruction data to procurement actions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "That is one of Quotr.ai’s strongest wedges: helping teams move from plans to estimates to purchasing decisions faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S125",
+   "kind": "heading",
+   "where": "body",
+   "line": 202,
+   "text": "## What 5 ENR Top 400 GCs Are Learning",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 204,
+   "text": "The most important lesson from major contractors is that AI adoption is not one-size-fits-all.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 206,
+   "text": "Each company applies AI through its own operating model, project mix, risk tolerance, delivery methods, technology stack, and preconstruction process.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "Below are five patterns visible from public signals across ENR Top 400-level contractors.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S129",
+   "kind": "heading",
+   "where": "body",
+   "line": 210,
+   "text": "## 1. Turner Construction: Scale Requires Standardized Intelligence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 212,
+   "text": "Turner remains one of the largest contractors in the United States.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 212,
+   "text": "ENR’s 2025 preview ranked Turner No. 1, and 2026 reporting based on ENR data again showed Turner at the top with $28.3 billion in 2025 revenue.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 212,
+   "text": "([enr.com](https://www.enr.com/toplists/2025-Top-400-Contractors-1-preview?utm_source=chatgpt.com)) ([constructiondive.com](https://www.constructiondive.com/news/top-commercial-contractors-revenue-2026-enr/820930/?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "The lesson for preconstruction teams is that scale creates a data problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S134",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "Large contractors operate across regions, project types, teams, owners, delivery methods, and subcontractor networks.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "At that scale, AI is not just about making one estimator faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "It is about standardizing how teams review information, capture assumptions, and reduce variability.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "For preconstruction, this means AI tools need to support repeatable workflows:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 220,
+   "text": "- Standard takeoff procedures",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 221,
+   "text": "- Consistent estimate review",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S140",
+   "kind": "list-item",
+   "where": "body",
+   "line": 222,
+   "text": "- Structured scope comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S141",
+   "kind": "list-item",
+   "where": "body",
+   "line": 223,
+   "text": "- Repeatable proposal language",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S142",
+   "kind": "list-item",
+   "where": "body",
+   "line": 224,
+   "text": "- Better knowledge transfer across teams",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S143",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "- More reliable bid-day decision-making",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 227,
+   "text": "For smaller contractors, the lesson is still relevant.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 229,
+   "text": "Even if your company is not operating at Turner’s scale, your estimating process still needs consistency.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 231,
+   "text": "A one-person estimating shop has a scale problem too: the owner, estimator, and proposal writer are often the same person.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S147",
+   "kind": "heading",
+   "where": "body",
+   "line": 233,
+   "text": "## 2. Bechtel: Complex Projects Need Better Risk Visibility",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S148",
+   "kind": "sentence",
+   "where": "body",
+   "line": 235,
+   "text": "Bechtel ranked No. 2 in ENR’s 2025 Top 400 preview and was also listed No. 2 in 2026 commercial contractor reporting based on ENR data.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 235,
+   "text": "([enr.com](https://www.enr.com/toplists/2025-Top-400-Contractors-1-preview?utm_source=chatgpt.com)) ([constructiondive.com](https://www.constructiondive.com/news/top-commercial-contractors-revenue-2026-enr/820930/?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 237,
+   "text": "Bechtel’s project environment is highly complex: infrastructure, energy, industrial, and large capital projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 239,
+   "text": "In that context, AI’s value is not just speed.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S152",
+   "kind": "sentence",
+   "where": "body",
+   "line": 241,
+   "text": "It is risk visibility.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 243,
+   "text": "For preconstruction, this matters because complex projects often involve:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S154",
+   "kind": "list-item",
+   "where": "body",
+   "line": 245,
+   "text": "- Large document sets",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S155",
+   "kind": "list-item",
+   "where": "body",
+   "line": 246,
+   "text": "- Multiple disciplines",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S156",
+   "kind": "list-item",
+   "where": "body",
+   "line": 247,
+   "text": "- Long procurement timelines",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S157",
+   "kind": "list-item",
+   "where": "body",
+   "line": 248,
+   "text": "- Interdependent scopes",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S158",
+   "kind": "list-item",
+   "where": "body",
+   "line": 249,
+   "text": "- High consequences for missing assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S159",
+   "kind": "list-item",
+   "where": "body",
+   "line": 250,
+   "text": "- Heavy coordination between engineering, estimating, procurement, and construction teams",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "AI can help teams identify inconsistencies, summarize large document sets, and review scope more systematically.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "But the estimator and project team still need to control judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 256,
+   "text": "The practical lesson: AI should reduce blind spots, not replace accountability.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S163",
+   "kind": "heading",
+   "where": "body",
+   "line": 258,
+   "text": "## 3. Kiewit: AI Must Fit Engineering-Heavy Workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "Kiewit was listed as one of the top contractors in ENR’s 2025 preview and remained in the top five in 2026 reporting based on ENR data.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "([enr.com](https://www.enr.com/toplists/2025-Top-400-Contractors-1-preview?utm_source=chatgpt.com)) ([constructiondive.com](https://www.constructiondive.com/news/top-commercial-contractors-revenue-2026-enr/820930/?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 262,
+   "text": "For engineering-heavy builders, AI has to work inside technical workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S167",
+   "kind": "sentence",
+   "where": "body",
+   "line": 264,
+   "text": "It cannot be limited to generic summaries or simple chat interfaces.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S168",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "Preconstruction teams working on infrastructure, power, transportation, industrial, or heavy civil projects need tools that respect how estimates are built:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S169",
+   "kind": "list-item",
+   "where": "body",
+   "line": 268,
+   "text": "- Units",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S170",
+   "kind": "list-item",
+   "where": "body",
+   "line": 269,
+   "text": "- Assemblies",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S171",
+   "kind": "list-item",
+   "where": "body",
+   "line": 270,
+   "text": "- Crews",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S172",
+   "kind": "list-item",
+   "where": "body",
+   "line": 271,
+   "text": "- Production rates",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S173",
+   "kind": "list-item",
+   "where": "body",
+   "line": 272,
+   "text": "- Equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S174",
+   "kind": "list-item",
+   "where": "body",
+   "line": 273,
+   "text": "- Sequencing",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S175",
+   "kind": "list-item",
+   "where": "body",
+   "line": 274,
+   "text": "- Constructability",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S176",
+   "kind": "list-item",
+   "where": "body",
+   "line": 275,
+   "text": "- Risk assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 277,
+   "text": "The lesson for Quotr.ai’s audience is clear: AI should not flatten construction knowledge.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 279,
+   "text": "It should enhance it.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S179",
+   "kind": "sentence",
+   "where": "body",
+   "line": 281,
+   "text": "A strong AI estimating workflow should let the estimator keep control while using automation to accelerate repetitive work.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S180",
+   "kind": "heading",
+   "where": "body",
+   "line": 283,
+   "text": "## 4. DPR Construction: Technical Projects Reward Integrated Preconstruction",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S181",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "DPR was listed in ENR-related reporting as a top contractor, and public DPR materials emphasize complex technical projects, advanced technology, data centers, supply chain coordination, prefabrication, and early planning.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S182",
+   "kind": "sentence",
+   "where": "body",
+   "line": 287,
+   "text": "DPR’s Q1 2026 market conditions report specifically discusses speed to market, data center demand, market volatility, and the importance of supply chain performance.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S183",
+   "kind": "sentence",
+   "where": "body",
+   "line": 287,
+   "text": "([chubb.com](https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/surety/enr-top-400.pdf?utm_source=chatgpt.com)) ([dpr.com](https://www.dpr.com/view/q1-2026-market-conditions-report?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S184",
+   "kind": "sentence",
+   "where": "body",
+   "line": 289,
+   "text": "This is one of the clearest signals for preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S185",
+   "kind": "sentence",
+   "where": "body",
+   "line": 291,
+   "text": "On complex technical projects, early decisions matter more.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S186",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "The cost of slow coordination is high.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "The cost of poor quantity visibility is high.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S188",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "The cost of late procurement is high.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 295,
+   "text": "AI becomes valuable when it connects:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S190",
+   "kind": "list-item",
+   "where": "body",
+   "line": 297,
+   "text": "- Drawing review",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S191",
+   "kind": "list-item",
+   "where": "body",
+   "line": 298,
+   "text": "- Quantity takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S192",
+   "kind": "list-item",
+   "where": "body",
+   "line": 299,
+   "text": "- Scope validation",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S193",
+   "kind": "list-item",
+   "where": "body",
+   "line": 300,
+   "text": "- Procurement planning",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S194",
+   "kind": "list-item",
+   "where": "body",
+   "line": 301,
+   "text": "- Schedule risk",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S195",
+   "kind": "list-item",
+   "where": "body",
+   "line": 302,
+   "text": "- Proposal clarity",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 304,
+   "text": "For contractors working in data centers, life sciences, manufacturing, healthcare, multifamily, or advanced facilities, AI should not be treated as a standalone estimating feature.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 306,
+   "text": "It should support integrated preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S198",
+   "kind": "heading",
+   "where": "body",
+   "line": 308,
+   "text": "## 5. Skanska: AI Adoption Works Best When It Starts with Practical Use Cases",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S199",
+   "kind": "sentence",
+   "where": "body",
+   "line": 310,
+   "text": "Skanska has publicly discussed AI through practical construction use cases, including internal AI tools, safety knowledge access, reality capture, drones, photogrammetry, LiDAR, and AI-enabled field intelligence.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 312,
+   "text": "Skanska has also emphasized pragmatic implementation of AI to improve productivity, reduce costs, and improve access to knowledge.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 312,
+   "text": "([usa.skanska.com](https://www.usa.skanska.com/who-we-are/media/constructive-thinking/tapping-into-the-possibilities-of-construction-technology/?utm_source=chatgpt.com)) ([usa.skanska.com](https://www.usa.skanska.com/who-we-are/media/constructive-thinking/how-ai-is-revolutionizing-productivity-efficiency-and-knowledge-sharing/?utm_source=chatgpt.com))",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 314,
+   "text": "The lesson is important: successful AI adoption often starts with a narrow, useful workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 316,
+   "text": "For preconstruction teams, that might mean:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S204",
+   "kind": "list-item",
+   "where": "body",
+   "line": 318,
+   "text": "- Automating fixture counts",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S205",
+   "kind": "list-item",
+   "where": "body",
+   "line": 319,
+   "text": "- Summarizing drawing notes",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S206",
+   "kind": "list-item",
+   "where": "body",
+   "line": 320,
+   "text": "- Reviewing spec sections",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 321,
+   "text": "- Comparing drawing revisions",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 322,
+   "text": "- Generating proposal drafts",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S209",
+   "kind": "list-item",
+   "where": "body",
+   "line": 323,
+   "text": "- Checking scope gaps",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S210",
+   "kind": "list-item",
+   "where": "body",
+   "line": 324,
+   "text": "- Flagging missing assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S211",
+   "kind": "sentence",
+   "where": "body",
+   "line": 326,
+   "text": "AI adoption does not need to start with a company-wide transformation.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 328,
+   "text": "It can start with one workflow where the pain is obvious and the ROI is measurable.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S213",
+   "kind": "heading",
+   "where": "body",
+   "line": 330,
+   "text": "## What This Means for Mid-Market Contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "The ENR Top 400 contractors have large teams, large data sets, and major technology budgets.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S215",
+   "kind": "sentence",
+   "where": "body",
+   "line": 334,
+   "text": "But their lessons apply to smaller and mid-market contractors too.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 336,
+   "text": "In fact, mid-market contractors may benefit even faster because their teams often have fewer estimators, less admin support, and tighter bid deadlines.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S217",
+   "kind": "sentence",
+   "where": "body",
+   "line": 338,
+   "text": "For a smaller contractor, AI in preconstruction can mean:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S218",
+   "kind": "list-item",
+   "where": "body",
+   "line": 340,
+   "text": "- Bidding more jobs without hiring more estimators",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S219",
+   "kind": "list-item",
+   "where": "body",
+   "line": 341,
+   "text": "- Reducing late nights before bid day",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S220",
+   "kind": "list-item",
+   "where": "body",
+   "line": 342,
+   "text": "- Reviewing drawings faster",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S221",
+   "kind": "list-item",
+   "where": "body",
+   "line": 343,
+   "text": "- Producing cleaner proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 344,
+   "text": "- Reducing missed scope",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 345,
+   "text": "- Improving client confidence",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S224",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- Turning estimates around faster than competitors",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S225",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- Connecting takeoff quantities to pricing and procurement earlier",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 349,
+   "text": "This is where Quotr.ai’s value becomes practical.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S227",
+   "kind": "sentence",
+   "where": "body",
+   "line": 351,
+   "text": "A contractor does not need an enterprise innovation lab to use AI in preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S228",
+   "kind": "sentence",
+   "where": "body",
+   "line": 353,
+   "text": "They need a workflow that helps them move from plan review to takeoff to estimate to proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S229",
+   "kind": "sentence",
+   "where": "body",
+   "line": 355,
+   "text": "Start with [Quotr.ai’s AI software demo](https://quotr.ai/tutorials/quotr-ai-software-demo/) or explore how [Quotr.ai Software](https://quotr.ai/software/) helps the estimating workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S230",
+   "kind": "heading",
+   "where": "body",
+   "line": 357,
+   "text": "## The Biggest Mistake: Treating AI as a Replacement for Estimators",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 359,
+   "text": "The wrong way to think about AI is:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 361,
+   "text": "“Can AI replace my estimator?”",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S233",
+   "kind": "sentence",
+   "where": "body",
+   "line": 363,
+   "text": "The better question is:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 365,
+   "text": "“Can AI help my estimator produce better work faster?”",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 367,
+   "text": "Estimators are not just measurement operators.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 369,
+   "text": "They understand risk, constructability, labor conditions, vendor behavior, project history, market pricing, and client expectations.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 371,
+   "text": "AI can help with the repetitive and review-heavy parts of the workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S238",
+   "kind": "list-item",
+   "where": "body",
+   "line": 373,
+   "text": "- Counting",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S239",
+   "kind": "list-item",
+   "where": "body",
+   "line": 374,
+   "text": "- Measuring",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S240",
+   "kind": "list-item",
+   "where": "body",
+   "line": 375,
+   "text": "- Searching",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S241",
+   "kind": "list-item",
+   "where": "body",
+   "line": 376,
+   "text": "- Summarizing",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S242",
+   "kind": "list-item",
+   "where": "body",
+   "line": 377,
+   "text": "- Comparing",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S243",
+   "kind": "list-item",
+   "where": "body",
+   "line": 378,
+   "text": "- Drafting",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S244",
+   "kind": "list-item",
+   "where": "body",
+   "line": 379,
+   "text": "- Flagging",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S245",
+   "kind": "list-item",
+   "where": "body",
+   "line": 380,
+   "text": "- Organizing",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S246",
+   "kind": "sentence",
+   "where": "body",
+   "line": 382,
+   "text": "But humans still need to decide:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S247",
+   "kind": "list-item",
+   "where": "body",
+   "line": 384,
+   "text": "- Whether the quantity makes sense",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S248",
+   "kind": "list-item",
+   "where": "body",
+   "line": 385,
+   "text": "- Whether the scope is complete",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S249",
+   "kind": "list-item",
+   "where": "body",
+   "line": 386,
+   "text": "- Whether the labor assumption is realistic",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S250",
+   "kind": "list-item",
+   "where": "body",
+   "line": 387,
+   "text": "- Whether the bid is too risky",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S251",
+   "kind": "list-item",
+   "where": "body",
+   "line": 388,
+   "text": "- Whether the proposal protects the contractor",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S252",
+   "kind": "list-item",
+   "where": "body",
+   "line": 389,
+   "text": "- Whether the price can win without destroying margin",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S253",
+   "kind": "sentence",
+   "where": "body",
+   "line": 391,
+   "text": "The winning model is estimator-led AI.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S254",
+   "kind": "heading",
+   "where": "body",
+   "line": 393,
+   "text": "## How to Evaluate AI Preconstruction Software in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S255",
+   "kind": "sentence",
+   "where": "body",
+   "line": 395,
+   "text": "When comparing AI estimating or takeoff tools, contractors should avoid being distracted by generic AI language.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S256",
+   "kind": "sentence",
+   "where": "body",
+   "line": 397,
+   "text": "The best question is not:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S257",
+   "kind": "sentence",
+   "where": "body",
+   "line": 399,
+   "text": "“Does it use AI?”",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S258",
+   "kind": "sentence",
+   "where": "body",
+   "line": 401,
+   "text": "The better question is:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S259",
+   "kind": "sentence",
+   "where": "body",
+   "line": 403,
+   "text": "“Where does it improve the workflow?”",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S260",
+   "kind": "sentence",
+   "where": "body",
+   "line": 405,
+   "text": "Use this checklist.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S261",
+   "kind": "heading",
+   "where": "body",
+   "line": 407,
+   "text": "## 1. Can it read the kinds of drawings you actually bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S262",
+   "kind": "sentence",
+   "where": "body",
+   "line": 409,
+   "text": "A tool that works on clean demo drawings may struggle with real project documents.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S263",
+   "kind": "sentence",
+   "where": "body",
+   "line": 411,
+   "text": "Test it with your own PDFs, addenda, plan sets, and messy drawing packages.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S264",
+   "kind": "heading",
+   "where": "body",
+   "line": 413,
+   "text": "## 2. Does it support estimator review?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S265",
+   "kind": "sentence",
+   "where": "body",
+   "line": 415,
+   "text": "AI output should be easy to inspect, correct, and validate.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 417,
+   "text": "If the estimator cannot trust or verify the output, the workflow breaks.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S267",
+   "kind": "heading",
+   "where": "body",
+   "line": 419,
+   "text": "## 3. Does it connect takeoff to pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S268",
+   "kind": "sentence",
+   "where": "body",
+   "line": 421,
+   "text": "Quantities are useful, but priced estimates are what win work.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 423,
+   "text": "Look for workflows that help connect quantities to cost items, assemblies, labor, and proposal outputs.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S270",
+   "kind": "heading",
+   "where": "body",
+   "line": 425,
+   "text": "## 4. Does it reduce rework when drawings change?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S271",
+   "kind": "sentence",
+   "where": "body",
+   "line": 427,
+   "text": "Revision comparison is one of the biggest sources of preconstruction friction.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S272",
+   "kind": "sentence",
+   "where": "body",
+   "line": 429,
+   "text": "AI should help identify what changed and what needs review.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S273",
+   "kind": "heading",
+   "where": "body",
+   "line": 431,
+   "text": "## 5. Does it help produce client-ready outputs?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S274",
+   "kind": "sentence",
+   "where": "body",
+   "line": 433,
+   "text": "The best preconstruction AI does not stop at measurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S275",
+   "kind": "sentence",
+   "where": "body",
+   "line": 435,
+   "text": "It helps teams create estimates, proposals, clarifications, and bid packages faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S276",
+   "kind": "heading",
+   "where": "body",
+   "line": 437,
+   "text": "## 6. Does it connect estimating to procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S277",
+   "kind": "sentence",
+   "where": "body",
+   "line": 439,
+   "text": "This is where many estimating tools stop too early.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S278",
+   "kind": "sentence",
+   "where": "body",
+   "line": 441,
+   "text": "A modern AI preconstruction platform should help contractors move from quantity extraction to material pricing, quote comparison, and procurement decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S279",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "That is the gap Quotr.ai is built to close.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S280",
+   "kind": "sentence",
+   "where": "body",
+   "line": 445,
+   "text": "For more detail, see Quotr.ai’s [AI construction estimating software buyer’s guide](https://quotr.ai/blog/ai-construction-estimating-software-buyers-guide/) and [Quotr.ai vs. traditional estimating](https://quotr.ai/blog/quotr-vs-traditional-estimating/).",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S281",
+   "kind": "heading",
+   "where": "body",
+   "line": 447,
+   "text": "## The 2026 Preconstruction AI Maturity Model",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S282",
+   "kind": "sentence",
+   "where": "body",
+   "line": 449,
+   "text": "Contractors are moving through four levels of AI maturity.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S283",
+   "kind": "heading",
+   "where": "body",
+   "line": 451,
+   "text": "## Level 1: Manual Workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S284",
+   "kind": "sentence",
+   "where": "body",
+   "line": 453,
+   "text": "The team uses PDFs, spreadsheets, legacy takeoff tools, email, and manual proposal writing.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S285",
+   "kind": "sentence",
+   "where": "body",
+   "line": 455,
+   "text": "Work gets done, but speed and consistency depend heavily on individual estimator bandwidth.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S286",
+   "kind": "heading",
+   "where": "body",
+   "line": 457,
+   "text": "## Level 2: Point Automation",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S287",
+   "kind": "sentence",
+   "where": "body",
+   "line": 459,
+   "text": "The team uses AI for isolated tasks: a drawing count here, a document summary there, a proposal draft somewhere else.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S288",
+   "kind": "sentence",
+   "where": "body",
+   "line": 461,
+   "text": "This saves time but does not fully connect the workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S289",
+   "kind": "heading",
+   "where": "body",
+   "line": 463,
+   "text": "## Level 3: Connected Preconstruction Workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S290",
+   "kind": "sentence",
+   "where": "body",
+   "line": 465,
+   "text": "Takeoff, estimating, proposal creation, and bid management begin to connect.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S291",
+   "kind": "sentence",
+   "where": "body",
+   "line": 467,
+   "text": "AI supports the estimator across the full workflow instead of acting as a separate tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S292",
+   "kind": "heading",
+   "where": "body",
+   "line": 469,
+   "text": "## Level 4: Preconstruction Intelligence Layer",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S293",
+   "kind": "sentence",
+   "where": "body",
+   "line": 471,
+   "text": "The company builds a structured system where historical estimates, drawing data, pricing, procurement, proposals, and project outcomes inform future bids.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S294",
+   "kind": "sentence",
+   "where": "body",
+   "line": 473,
+   "text": "Most contractors in 2026 are somewhere between Level 1 and Level 3.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S295",
+   "kind": "sentence",
+   "where": "body",
+   "line": 475,
+   "text": "The opportunity is to move from disconnected automation to connected workflow intelligence.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S296",
+   "kind": "heading",
+   "where": "body",
+   "line": 477,
+   "text": "## Why Quotr.ai Fits the 2026 AI Preconstruction Shift",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S297",
+   "kind": "sentence",
+   "where": "body",
+   "line": 479,
+   "text": "Quotr.ai is built around a practical preconstruction problem: contractors need to move from drawings to estimates and proposals faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S298",
+   "kind": "sentence",
+   "where": "body",
+   "line": 481,
+   "text": "That is different from generic AI.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S299",
+   "kind": "sentence",
+   "where": "body",
+   "line": 483,
+   "text": "A generic AI assistant can answer questions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S300",
+   "kind": "sentence",
+   "where": "body",
+   "line": 483,
+   "text": "Quotr.ai is designed for construction workflows where the output needs to become part of a bid, estimate, proposal, or procurement decision.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S301",
+   "kind": "sentence",
+   "where": "body",
+   "line": 485,
+   "text": "Quotr.ai’s content library already covers the core workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S302",
+   "kind": "list-item",
+   "where": "body",
+   "line": 487,
+   "text": "- [How AI construction estimating works](https://quotr.ai/blog/how-ai-construction-estimating-works/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S303",
+   "kind": "list-item",
+   "where": "body",
+   "line": 488,
+   "text": "- [How AI construction takeoff works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S304",
+   "kind": "list-item",
+   "where": "body",
+   "line": 489,
+   "text": "- [AI that reads construction drawings](https://quotr.ai/blog/ai-that-reads-construction-drawings-chat-with-blueprints/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S305",
+   "kind": "list-item",
+   "where": "body",
+   "line": 490,
+   "text": "- [Blueprint to priced estimate workflow](https://quotr.ai/blog/blueprint-to-priced-estimate-workflow/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S306",
+   "kind": "list-item",
+   "where": "body",
+   "line": 491,
+   "text": "- [How to manage bids in Quotr.ai](https://quotr.ai/tutorials/how-to-manage-bids-in-quotr-ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S307",
+   "kind": "list-item",
+   "where": "body",
+   "line": 492,
+   "text": "- [How to export a proposal in Quotr.ai](https://quotr.ai/tutorials/how-to-export-a-proposal-in-quotr-ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S308",
+   "kind": "sentence",
+   "where": "body",
+   "line": 494,
+   "text": "That internal link structure matters for both readers and AI search.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S309",
+   "kind": "sentence",
+   "where": "body",
+   "line": 496,
+   "text": "It shows that Quotr.ai is not writing about AI construction in the abstract.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S310",
+   "kind": "sentence",
+   "where": "body",
+   "line": 498,
+   "text": "It is building an ecosystem around the actual preconstruction workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S311",
+   "kind": "heading",
+   "where": "body",
+   "line": 500,
+   "text": "## Final Takeaway",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S312",
+   "kind": "sentence",
+   "where": "body",
+   "line": 502,
+   "text": "The state of AI in preconstruction in 2026 is not hype-free, but it is becoming more practical.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S313",
+   "kind": "sentence",
+   "where": "body",
+   "line": 504,
+   "text": "The biggest contractors are learning that AI only works when it is tied to specific workflows, trusted data, estimator review, and measurable ROI.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S314",
+   "kind": "sentence",
+   "where": "body",
+   "line": 506,
+   "text": "The same lesson applies to every contractor.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S315",
+   "kind": "sentence",
+   "where": "body",
+   "line": 508,
+   "text": "AI will not replace preconstruction judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S316",
+   "kind": "sentence",
+   "where": "body",
+   "line": 510,
+   "text": "It will make strong preconstruction teams faster, more consistent, and better prepared.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S317",
+   "kind": "sentence",
+   "where": "body",
+   "line": 512,
+   "text": "The contractors that win will not be the ones that use AI for the sake of using AI.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 514,
+   "text": "They will be the ones that use AI to improve the path from drawings to decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-27-S319",
+   "kind": "sentence",
+   "where": "body",
+   "line": 516,
+   "text": "For teams ready to modernize that workflow, [Quotr.ai](https://quotr.ai/) helps contractors turn construction drawings into faster takeoffs, clearer estimates, stronger proposals, and better procurement decisions.",
+   "registry": []
+  }
+ ]
+}
