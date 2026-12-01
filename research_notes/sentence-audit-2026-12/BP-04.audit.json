@@ -1,0 +1,2219 @@
+{
+ "post": "BP-04",
+ "results": [
+  {
+   "id": "BP-04-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S004",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Promises \"2026 material price benchmarks for all major trades\", but the table covers six materials, has no source, and five of its six YoY figures conflict with BLS PPI data (see S046–S051).",
+   "fix": "Plus: material price ranges to check against your own supplier quotes."
+  },
+  {
+   "id": "BP-04-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S008",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Overstates typical results. https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\". A 10–20% net target sits at or above the top quarter of all contractors.",
+   "fix": "Specialty contractors averaged about 7.7% net margin before tax in CFMA's 2025 benchmark, and the top quarter of contractors earned about 12%, so set your target by trade and risk."
+  },
+  {
+   "id": "BP-04-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: 5% × $200,000 = $10,000.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S013",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S014",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S019",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://en.wikipedia.org/wiki/Takeoff_(construction) — \"Takeoff is a term used in construction to refer to generating a detailed list of materials and quantities required to\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S025",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise impact range (3–8% underestimate for missing secondary materials) with no source; searched estimating references and found no study giving these figures.",
+   "fix": "Replace the number with \"[NEEDS DATA]\" or add a source; e.g. \"| Missing secondary materials (fasteners, tape, adhesive) | Underestimated material cost |\"."
+  },
+  {
+   "id": "BP-04-S026",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise impact range (5–12% shortfall for waste factors) with no source; searched estimating references and found no study giving these figures.",
+   "fix": "Replace the number with \"[NEEDS DATA]\" or add a source; e.g. \"| Missing secondary materials (fasteners, tape, adhesive) | Underestimated material cost |\"."
+  },
+  {
+   "id": "BP-04-S027",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise impact range (2–10% variance from field conditions) with no source; searched estimating references and found no study giving these figures.",
+   "fix": "Replace the number with \"[NEEDS DATA]\" or add a source; e.g. \"| Missing secondary materials (fasteners, tape, adhesive) | Underestimated material cost |\"."
+  },
+  {
+   "id": "BP-04-S028",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise impact range (5–15% total exposure from manual measurement error) with no source; searched estimating references and found no study giving these figures.",
+   "fix": "Replace the number with \"[NEEDS DATA]\" or add a source; e.g. \"| Missing secondary materials (fasteners, tape, adhesive) | Underestimated material cost |\"."
+  },
+  {
+   "id": "BP-04-S029",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Calls the table \"standard industry allowances\" with no source. No standards body publishes these allowances; secondary guides differ (BuildVision glossary gives ~5% for flat drywall, ~10% tile, ~10% shingles).",
+   "fix": "**Typical waste factors by trade (check against your own job history):**"
+  },
+  {
+   "id": "BP-04-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S031",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Drywall 10–15%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S032",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Lumber framing 10–15%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S033",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Ceramic tile 10–20%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S034",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Roofing shingles 10–15%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S035",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Concrete slab 5–10%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S036",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Electrical wire 10–20% \"pull factor\": no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S037",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "PVC conduit 5–10%: no source in post; searched for a primary estimating standard and found none; secondary glossaries give different figures (e.g. BuildVision: flat drywall ~5%, rectangular tile ~10%, shingles ~10%). Rule-of-thumb only.",
+   "fix": "Add a source (e.g. your estimating handbook) or label the table \"typical rule-of-thumb allowances; use your own job history\"."
+  },
+  {
+   "id": "BP-04-S038",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-051",
+    "CLM-011",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"85–90%\"/\"90% faster\" speed multiples are rejected wording. Also: \"industry average 5–15%\" manual error has no source; \"under 3%\" error conflicts with CLM-051 (to-confirm, 95–99% on clean vector PDFs, internal benchmarking); \"including secondary materials\" not on any Quotr page (CLM-011).",
+   "fix": "AI-powered takeoff tools like [Quotr.ai](https://quotr.ai) read uploaded PDF or image plan sets, count symbols, and measure lengths and areas automatically; Quotr customer RL Electric says takeoffs that used to take 20 hours now take 1–2 hours."
+  },
+  {
+   "id": "BP-04-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S044",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Table is labelled \"2026 national averages\" but cites no source; the YoY figures conflict with BLS PPI data (see S046–S051).",
+   "fix": "**Material price ranges (illustrative; verify with current supplier quotes):**"
+  },
+  {
+   "id": "BP-04-S045",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S046",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Lumber and plywood ... 8.6\" (2025 annual avg 3.4). Post says +12%. NAHB also reported Q1 2026 softwood lumber 3.8% lower YoY. Price range unsourced.",
+   "fix": "| Dimensional lumber (2×4 stud) | per board foot | [NEEDS DATA] | +8.6% (lumber and plywood PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S047",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Gypsum building materials ... -1.1\". Post says +7%. Sheet price range unsourced.",
+   "fix": "| Drywall (1/2\" 4×8 sheet) | per sheet | [NEEDS DATA] | −1.1% (gypsum building materials PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S048",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Ready-mixed concrete ... 2.4\" (2025 annual 0.8). Post says +5%. Price range unsourced.",
+   "fix": "| Ready-mix concrete | per cubic yard | [NEEDS DATA] | +2.4% (ready-mixed concrete PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S049",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Copper and brass mill shapes ... 23.9\". Post says +18%. $420–$480/1,000 ft not verified: Home Depot/Zoro listings for 12 AWG solid THHN 1,000 ft show ~$190–$350 (undated).",
+   "fix": "| Copper wire (THHN 12 AWG) | per 1,000 ft | [NEEDS DATA] | +23.9% (copper and brass mill shapes PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S050",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Fabricated structural metal bar joists & rebar ... 34.1\"; \"Steel mill products ... 32.9\". Post says +9%. Price roughly in line with SteelOrbis domestic rebar ~$44–45/cwt (~$880–900/short ton).",
+   "fix": "| Steel rebar (#4) | per ton | [NEEDS DATA] | +34.1% (bar joists and rebar PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S051",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf — AGC PPI tables (BLS data, updated 11/13/2026), column \"since 10/2025\": \"Prepared asphalt & tar roofing & siding products ... 2.3\". Post says +8%. Price range unsourced.",
+   "fix": "| Roofing shingles (30-yr arch) | per square | [NEEDS DATA] | +2.3% (asphalt roofing products PPI, Oct 2025–Oct 2026) |"
+  },
+  {
+   "id": "BP-04-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S063",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Standard definition of loaded labor cost; consistent with the burden components listed.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S066",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.irs.gov/taxtopics/tc751 — \"The current tax rate for Social Security is 6.2% for the employer\" and \"The current rate for Medicare is 1.45% for the employer\" (6.2+1.45 = 7.65%).",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S067",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.irs.gov/taxtopics/tc759 — \"If you're entitled to the maximum 5.4% credit, the FUTA tax rate after credit is 0.6%\" but \"The tax applies to the first $7,000 you paid to each employee\". As a % of full base wage it is far below 0.6%; higher in credit-reduction states.",
+   "fix": "| Federal unemployment (FUTA) | 0.6% of the first $7,000 per employee (higher in credit-reduction states) |"
+  },
+  {
+   "id": "BP-04-S068",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "SUTA 1.5–5%: no source; state rates and wage bases vary widely by state and employer history. Could not find a national range source.",
+   "fix": "| State unemployment (SUTA) | Varies by state and employer history; check your state notice |"
+  },
+  {
+   "id": "BP-04-S069",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC 3–15% conflicts with the same post's roofing rate of $18–$28 per $100 payroll (S080) and FAQ \"3–28%\" (S214). No source.",
+   "fix": "| Workers' compensation insurance | Varies widely by trade and state; get your rate from your carrier |"
+  },
+  {
+   "id": "BP-04-S070",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "General liability 1–3% of base wage: no source in post; could not find a primary source for this range. Depends on firm and state.",
+   "fix": "Add a source, or label as \"illustrative; calculate your own from payroll records\" [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S071",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Health insurance 5–15% of base wage: no source in post; could not find a primary source for this range. Depends on firm and state.",
+   "fix": "Add a source, or label as \"illustrative; calculate your own from payroll records\" [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S072",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "PTO 4–8% of base wage: no source in post; could not find a primary source for this range. Depends on firm and state.",
+   "fix": "Add a source, or label as \"illustrative; calculate your own from payroll records\" [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S073",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Total burden 25–50% of base wage: no source in post; could not find a primary source for this range. Depends on firm and state.",
+   "fix": "Add a source, or label as \"illustrative; calculate your own from payroll records\" [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S074",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"2026 national averages\" for WC rates: no source; WC rates are set by state (NCCI or state bureaus) and carrier, and no national average by trade was found.",
+   "fix": "**Workers' compensation rates by trade (illustrative; your rate depends on your state and carrier):**"
+  },
+  {
+   "id": "BP-04-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S076",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S077",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S078",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S079",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S080",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S081",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S082",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "WC rate range per $100 payroll with no source; rates are set by state class codes and carrier experience mods. No national-average source found.",
+   "fix": "Replace with [NEEDS DATA] or cite your state rating bureau's current rate for the class code."
+  },
+  {
+   "id": "BP-04-S083",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: $32 × 0.38 = $12.16.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: $32 + $12.16 = $44.16.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: 500 × $12.16 = $6,080.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S094",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S106",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S107",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S108",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S109",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S110",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S111",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S112",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Monthly cost range for a \"small sub\" given with no source; illustrative only.",
+   "fix": "Label the table \"illustrative ranges; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S115",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Percent-of-revenue range with no source; illustrative only.",
+   "fix": "Replace with \"Varies; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S116",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Percent-of-revenue range with no source; illustrative only.",
+   "fix": "Replace with \"Varies; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S117",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Percent-of-revenue range with no source; illustrative only.",
+   "fix": "Replace with \"Varies; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S118",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Percent-of-revenue range with no source; illustrative only.",
+   "fix": "Replace with \"Varies; use your own actuals\" or add a source."
+  },
+  {
+   "id": "BP-04-S119",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S122",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S124",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: $480,000 ÷ $3,200,000 = 15%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S128",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S129",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S132",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S133",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://accountingtools.com/articles/what-is-the-difference-between-margin-and-markup.html — \"Markup is the amount by which the cost of a product is increased in order to derive the selling price.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S134",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://accountingtools.com/articles/what-is-the-difference-between-margin-and-markup.html — \"Margin (also known as gross margin) is sales minus the cost of goods sold.\" Formulas consistent.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S135",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: $20K/$120K = 16.7%; $100K/0.80 = $125K, $25K/$125K = 20%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S136",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S137",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Correct: 20/120 = 16.7%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S138",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Mixed bases. $16,500 ≈ 3.3 points × $500K revenue, but for the same costs the gap is larger: on $400K cost, 20% markup = $480K vs 20% margin = $500K, a $20,000 difference.",
+   "fix": "On a job with $400,000 in costs, a 20% markup gives a $480,000 bid while a 20% margin gives $500,000: **$20,000 in unrealized profit**."
+  },
+  {
+   "id": "BP-04-S139",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S140",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Formula correct.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S141",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Net margin benchmarks by trade (2026)\" with no source. CFMA data: https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "**Illustrative net margin targets by trade (specialty contractors averaged about 7.7% in CFMA's 2025 benchmark):**"
+  },
+  {
+   "id": "BP-04-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S143",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Trade margin range with no source; could not find trade-level 2026 data. For context, https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S144",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Trade margin range with no source; could not find trade-level 2026 data. For context, https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S145",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Trade margin range with no source; could not find trade-level 2026 data. For context, https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S146",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source, and \"typical range\" up to 18–20% net exceeds the top quarter of all contractors. https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S147",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Trade margin range with no source; could not find trade-level 2026 data. For context, https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S148",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source, and \"typical range\" up to 18–20% net exceeds the top quarter of all contractors. https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S149",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Trade margin range with no source; could not find trade-level 2026 data. For context, https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Replace with [NEEDS DATA] or cite a trade-level benchmark (e.g. CFMA Construction Financial Benchmarker)."
+  },
+  {
+   "id": "BP-04-S150",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S151",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S152",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S154",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S155",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S156",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S157",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S161",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S162",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S163",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.rsmeans.com/ — \"Brought to you by Gordian, RSMeans Data Online offers accurate and up-to-date construction estimating cost data.\" NAHB publishes its Cost of Constructing a Home survey (residential only).",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S164",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S165",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"2026 national average ranges\" with no traceable source (see S173).",
+   "fix": "**Illustrative installed-cost ranges (verify with current RSMeans data for your city):**"
+  },
+  {
+   "id": "BP-04-S166",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S167",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S168",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S169",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S170",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S171",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S172",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Installed cost range attributed (S173) to RSMeans 2026 but no line item, edition or city index given; RSMeans data is paywalled and could not be verified.",
+   "fix": "Replace with [NEEDS DATA] or cite the exact RSMeans line item and edition."
+  },
+  {
+   "id": "BP-04-S173",
+   "class": "attributed-quote",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Attributes the whole table to \"RSMeans 2026 Building Construction Cost Data\" with city indexes applied, but no line numbers or city; ranges mix units (per SF, per fixture) and could not be verified. rsmeans.com lists only \"2026 Cost Data Books\". Risk of false attribution.",
+   "fix": "*Illustrative ranges only; check current RSMeans data for your city before relying on them.*"
+  },
+  {
+   "id": "BP-04-S174",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S175",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S176",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S178",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S180",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S181",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does AI takeoff from PDF and image plans.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S182",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-012"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr Procurement covers windows, doors, cabinetry, flooring and bath only (CLM-055, in-review), not lumber, drywall, wire or rebar. The software lets users \"send quote requests to your own suppliers and compare bids side by side\" (quotr.ai/software snapshot).",
+   "fix": "| 2 | Current material pricing, 2+ quotes | Supplier quotes (e.g., Quotr.ai side-by-side bid comparison) |"
+  },
+  {
+   "id": "BP-04-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S184",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S185",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S187",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Step 3 in this post is loaded labor cost (wage + burden). No Quotr page says it calculates labor burden; S235 quietly redefines Step 3 as \"initial cost estimation\".",
+   "fix": "## Where Quotr.ai Fits: Takeoff, Material Pricing and the First Estimate"
+  },
+  {
+   "id": "BP-04-S188",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S189",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S190",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Consumes 70% of your pricing time\": no source in post or on any Quotr page; not in registry. Fabricated-looking statistic.",
+   "fix": "**Quotr.ai, the AI-powered construction estimation and procurement platform, automates the most repetitive parts of pricing:**"
+  },
+  {
+   "id": "BP-04-S191",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers AI symbol counts, lengths and areas. \"Including secondary materials\" (fasteners, tape) is not stated on any Quotr page or in the registry.",
+   "fix": "* **AI takeoff** reads your uploaded PDF or image plan set, counts symbols, and measures lengths and areas without manual measurement"
+  },
+  {
+   "id": "BP-04-S192",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-013",
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Factory-direct pricing applies to Quotr Procurement categories only (windows, doors, cabinetry, flooring, bath; CLM-055), not the lumber, drywall, wire and rebar this post prices. Software uses your cost database or zip-code averages (CLM-011); \"real-time\" not on any Quotr page.",
+   "fix": "* **Supplier price comparison** lets you send quote requests to your own suppliers and compare bids side by side; Quotr Procurement adds factory-direct, door-to-door pricing on windows, doors, cabinetry, flooring and bath"
+  },
+  {
+   "id": "BP-04-S193",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Estimating capability is CLM-011 (in-review). \"In minutes instead of hours\" matches live /software/ wording (\"Minutes from plan to priced estimate\") but is not a registered claim.",
+   "fix": "* **Cost estimation** applies your cost database or Quotr's average costs by US zip code to the takeoff to produce a priced material list"
+  },
+  {
+   "id": "BP-04-S194",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-048",
+    "CLM-051",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "\"90% faster\" is CLM-064 (never-use). \"40–50% below retail\" is CLM-048 (to-confirm). \"Under 3% error\" conflicts with CLM-051 (to-confirm). Procurement does not cover these trades' materials (CLM-055).",
+   "fix": "Quotr.ai customer RL Electric says takeoffs that used to take 20 hours now take 1–2 hours."
+  },
+  {
+   "id": "BP-04-S195",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-007",
+    "CLM-068"
+   ],
+   "severity": "low",
+   "evidence": "CTA says \"Start your first project free\" but links to /book-demo (a demo booking). Free trial exists on /pricing/ (CLM-007, CLM-068 in-review).",
+   "fix": "**[Book a demo →](https://quotr.ai/book-demo)**"
+  },
+  {
+   "id": "BP-04-S196",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S197",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S198",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Standard markup 10% to 50%\": no source; searched, no credible benchmark for a standard subcontractor markup range.",
+   "fix": "Subcontractor markup varies widely by trade, project type, and market conditions."
+  },
+  {
+   "id": "BP-04-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S200",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Correct: 0.20/1.20 = 16.7%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S201",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Math error: a 10% margin needs an 11.1% markup (0.10/0.90), not 12.5% (12.5% markup = 11.1% margin). 20% margin = 25% markup is correct. \"10–20% net\" target also overstated: https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Many subcontractors set net margin targets by trade and risk; a 10% margin requires an 11.1% markup and a 20% margin requires a 25% markup."
+  },
+  {
+   "id": "BP-04-S202",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S203",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://accountingtools.com/articles/what-is-the-difference-between-margin-and-markup.html — \"Markup is the amount by which the cost of a product is increased in order to derive the selling price.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S204",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://accountingtools.com/articles/what-is-the-difference-between-margin-and-markup.html — \"Margin (also known as gross margin) is sales minus the cost of goods sold.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S205",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct: $25K/$125K = 20%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S206",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Formula correct; same as S140.",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S207",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S208",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Overhead rate range 10–25% with no source; could not find a benchmark source.",
+   "fix": "Overhead rates vary widely by firm size and setup; calculate yours from last year's actuals."
+  },
+  {
+   "id": "BP-04-S209",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Overhead rate range 8–12% with no source; could not find a benchmark source.",
+   "fix": "Overhead rates vary widely by firm size and setup; calculate yours from last year's actuals."
+  },
+  {
+   "id": "BP-04-S210",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Overhead rate range 15–25% with no source; could not find a benchmark source.",
+   "fix": "Overhead rates vary widely by firm size and setup; calculate yours from last year's actuals."
+  },
+  {
+   "id": "BP-04-S211",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S212",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S213",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S214",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "FICA 7.65% is correct (IRS Topic 751). But FUTA 0.6% applies only to the first $7,000 (IRS Topic 759); \"2–6%\" unemployment and \"3–28%\" WC have no source and WC conflicts with the 3–15% table row (S069).",
+   "fix": "Burden includes FICA (7.65%), federal unemployment (0.6% on the first $7,000 of each employee's wages after the full state credit), state unemployment (varies by state), workers' compensation insurance (varies widely by trade and state), health insurance, and paid time off."
+  },
+  {
+   "id": "BP-04-S215",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S073: 25–50% total burden has no source.",
+   "fix": "Total burden varies by trade, state and benefits; calculate yours from payroll records."
+  },
+  {
+   "id": "BP-04-S216",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Consistent with the post's own 25–50% burden assumption ($37.50–$45).",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S217",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S218",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S219",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S220",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S221",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S222",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same issue as S008. https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\". 10–15% net is above the specialty-trade average and near the top quarter.",
+   "fix": "Specialty contractors averaged about 7.7% net margin before tax in CFMA's 2025 benchmark; the top quarter of contractors earned about 12%."
+  },
+  {
+   "id": "BP-04-S223",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source; 15–20% net for roofing/HVAC exceeds the top quarter of all contractors (12.0%). https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\".",
+   "fix": "Roofing and mechanical (HVAC) work often carries more risk, so many firms price for a higher margin than lower-risk trades [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S224",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "6–12% for drywall/concrete: no source; no trade-level data found.",
+   "fix": "Drywall and concrete work in competitive markets often runs on thinner margins [NEEDS DATA]."
+  },
+  {
+   "id": "BP-04-S225",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "CFMA specialty-trade average net margin is 7.7% (https://gobridgit.com/blog/profit-margin-in-construction/ (citing CFMA 2025 Construction Financial Benchmarker, FY2024) — \"specialty trades 7.7%, heavy civil contractors 8.3%, and the top quarter of all contractors 12.0%\"), so \"below 8%\" describes the average firm; the 8% threshold has no source.",
+   "fix": "Thin net margins leave little buffer to absorb change orders, rework, or slow payment cycles."
+  },
+  {
+   "id": "BP-04-S226",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S227",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S228",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S229",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S230",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S231",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S232",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S233",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S234",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S235",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Step 3 in this post is loaded labor cost, not \"initial cost estimation\". \"Live supplier costs\" is not on any Quotr page: pricing uses your cost database or zip-code averages and side-by-side supplier quotes (CLM-011, software page).",
+   "fix": "AI-powered construction estimation platforms like Quotr.ai automate the quantity takeoff (Step 1) and help with material pricing (Step 2) by applying your cost database or zip-code average costs and comparing supplier quotes side by side."
+  },
+  {
+   "id": "BP-04-S236",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-051",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "Same as S038: \"85–90%\" speed figure is CLM-064 (never-use); \"under 3%\" error conflicts with CLM-051 (to-confirm).",
+   "fix": "Quotr.ai customer RL Electric says takeoffs that used to take 20 hours now take 1–2 hours."
+  },
+  {
+   "id": "BP-04-S237",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S238",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S239",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S240",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Overclaim: a process cannot guarantee to \"eliminate\" all causes of underbidding.",
+   "fix": "A systematic six-step pricing process addresses all five causes."
+  },
+  {
+   "id": "BP-04-S241",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-04-S242",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ conflicts — San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-04. How to price construction job
 
+> [!check] Sentence audit 2026-12-01: [[BP-04 sentence audit]] (88 problems, 10 high).
+
 > [!abstract] In one line
 > This is one of the oldest posts, and search did not return it. The how-to-bid post takes its queries, and eight rivals hold the unbranded query. Its slug says 'price', while its prompt L-001 asks how to 'estimate step by step'. The map keeps it separate, so it needs its own angle.
 

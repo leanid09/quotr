@@ -37,6 +37,8 @@ status: todo
 ---
 # BP-06. Quotr vs traditional estimating
 
+> [!check] Sentence audit 2026-12-01: [[BP-06 sentence audit]] (70 problems, 24 high).
+
 > [!abstract] In one line
 > The oldest head-to-head (2026-04-23). It serves no library prompt, the web search tool did not return it, and it overlaps quotr-vs-excel. Merge it there.
 

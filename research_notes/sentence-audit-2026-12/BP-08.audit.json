@@ -1,0 +1,1124 @@
+{
+ "post": "BP-08",
+ "results": [
+  {
+   "id": "BP-08-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S003",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposals exist (CLM-011), but \"reuse bid templates\" and \"build an AI cost database from Excel or PDF\" are not on /software/ or /pricing/ or in the registry.",
+   "fix": "Turn takeoffs into proposals, reuse bid templates, and build your cost database from existing files. [confirm template and Excel/PDF import features with Quotr]"
+  },
+  {
+   "id": "BP-08-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S006",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S009",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"One platform from takeoff to purchase order\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S013",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Describes an April 2026 \"release\"; release contents/timing not in registry or on /software/.",
+   "fix": "This update focuses on two areas of Quotr.ai's estimating software: [confirm release scope with Quotr]"
+  },
+  {
+   "id": "BP-08-S014",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Proposals ... Auto-generated from your live estimate\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S015",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm.",
+   "fix": "* **AI-powered data upload: bring cost data from past bids and files into your database** [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S016",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S024",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"no rebuilding deliverables by hand\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S026",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm. \"Any past bid\" is also an absolute claim.",
+   "fix": "Quotr.ai can turn a past bid or proposal into a reusable proposal template. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S027",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm.",
+   "fix": "### Upload a previous proposal or bid PDF [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S029",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm.",
+   "fix": "### Quotr.ai analyzes the structure of your proposal [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S031",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S032",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm. \"Instantly\" is an unverified speed claim.",
+   "fix": "### A reusable proposal template is created"
+  },
+  {
+   "id": "BP-08-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S034",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Turn a finished estimate into a polished, brand-aligned proposal PDF in one click\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S037",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm.",
+   "fix": "* Each takeoff feeds into the template you choose [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S038",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Auto-generated from your live estimate\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S039",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"no rebuilding deliverables by hand\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S040",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Overstates automation: /software/ says Quotr turns \"a finished estimate into a polished ... proposal PDF in one click\" — pricing, scope and exclusions still need an estimator. \"Already finished\" when the takeoff ends implies no estimate/review step.",
+   "fix": "When your estimate is complete, your proposal is one click away."
+  },
+  {
+   "id": "BP-08-S041",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "PDF proposal export is on /software/ (\"proposal PDF in one click\"); \"autosave keeping everything up to date\" is not on /software/, /pricing/ or in the registry.",
+   "fix": "You can export a polished, ready-to-send proposal PDF for each project. [confirm autosave with Quotr]"
+  },
+  {
+   "id": "BP-08-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S044",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal-template creation from an uploaded past bid/proposal PDF is not described on /software/, /pricing/ or in the registry (/faq/ nav only mentions \"proposal templates\"). Quotr must confirm. A multi-template library per account is not shown.",
+   "fix": "Quotr.ai lets you keep several proposal templates, such as: [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S048",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S044: template library/choice not shown on /software/ or registry.",
+   "fix": "For each project, choose the right template and export. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S051",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm.",
+   "fix": "Quotr.ai can bring those files into a live construction cost database. [confirm AI import with Quotr]"
+  },
+  {
+   "id": "BP-08-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S053",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm.",
+   "fix": "### Upload your Excel or PDF cost files [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S055",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm.",
+   "fix": "### Quotr.ai scans the file, finds items, and matches them to costs [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S057",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm. \"No manual formatting\" is absolute.",
+   "fix": "* The items are added to your database, ready for review"
+  },
+  {
+   "id": "BP-08-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S059",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S057 (depends on unconfirmed AI import).",
+   "fix": "* build item lists line by line [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S060",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S057 (depends on unconfirmed AI import).",
+   "fix": "* reformat columns and headers [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S061",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S057 (depends on unconfirmed AI import).",
+   "fix": "* re-enter the same materials and assemblies on every project [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S062",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Use your cost database or Quotr's average costs by US zip code. Line items link to editable markups on the drawing\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S069",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S070",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"One platform from takeoff to purchase order\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S071",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"One workspace — costs stay synced everywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S072",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Quantities & pricing stay in sync\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S073",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link text promises a \"full construction estimating workflow guide\" but points to the blog index (https://quotr.ai/blog/), not a guide.",
+   "fix": "For a deeper dive into the broader process, see the [Quotr.ai blog](https://quotr.ai/blog/). (or link a specific workflow guide post)"
+  },
+  {
+   "id": "BP-08-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S079",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S083",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal automation is CLM-011; the \"AI-driven cost database\" part depends on the unconfirmed AI import (see S051). Speed/consistency benefit is unquantified.",
+   "fix": "By connecting proposals to your takeoff, estimate and cost database, Quotr.ai reduces rework in the estimating process."
+  },
+  {
+   "id": "BP-08-S084",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S085",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S092",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S095",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S097",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"Proposals ... Auto-generated from your live estimate\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S099",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S026/S029: template creation from an uploaded PDF is not confirmed. \"No extra formatting work\" is absolute.",
+   "fix": "You upload a previous bid or proposal PDF, Quotr.ai saves its structure as a reusable template, and each new project can export a proposal in that format. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S101",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Answer word; judged in S102.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S102",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S026: template conversion not confirmed.",
+   "fix": "An old proposal can be uploaded, converted into a template, and reused across projects. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S104",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S055/S057.",
+   "fix": "You upload Excel or PDF cost documents, Quotr.ai matches items to costs, and those items are added to your cost database for review. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Answer word; judged in S107.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S107",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "AI import of Excel/PDF cost files into the database is not on /software/, /pricing/ or in the registry (/software/ only says \"Layer in your own pricing and supplier costs\"; Lite lists \"Custom database\"). Quotr must confirm. \"No cleaning needed\" is an absolute promise about messy real-world files.",
+   "fix": "Quotr.ai is designed to work with real-world contractor spreadsheets and PDFs; review the mapped items after import. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S109",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, bid management and proposals. /software/: \"One platform from takeoff to purchase order\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S110",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S111",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S114",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Proposal PDF download is on /software/; autosave is not confirmed (same as S041).",
+   "fix": "Once the takeoff and estimate are complete, you can download a proposal PDF for each project. [confirm autosave with Quotr]"
+  },
+  {
+   "id": "BP-08-S115",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S116",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S117",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S044.",
+   "fix": "Teams can keep several proposal templates — such as electrical, carpentry, or general contracting — and choose one for each project. [confirm with Quotr]"
+  },
+  {
+   "id": "BP-08-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S119",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "Free trial is CLM-007/CLM-068 (in-review); \"upload an existing bid to see how proposal automation and the AI cost database work\" depends on unconfirmed features (S026, S051).",
+   "fix": "Teams can explore the platform, review pricing, and start a free trial to try proposals and the cost database with their own data."
+  },
+  {
+   "id": "BP-08-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-08-S121",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ city conflicts — /terms says San Francisco, /disambiguation/ says Berkeley. \"Do not publish as fact\" until Quotr decides (Q-01).",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

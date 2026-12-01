@@ -1,0 +1,1103 @@
+{
+ "post": "BP-05",
+ "file": "what-is-takeoff-in-construction-from-manual-rulers-to-ai-powered-procurement-1.md",
+ "slug": "construction-takeoff-guide",
+ "title": "What Is a Construction Takeoff? (2026 Guide to Accurate Estimating)",
+ "pubDate": "2026-04-21 17:02:00-05:00",
+ "updatedDate": "2026-07-24 19:43:42.220000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-05-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "What Is a Construction Takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S002",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "(2026 Guide to Accurate Estimating)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn what a construction takeoff is, how it impacts estimating accuracy, and how AI-assisted workflows help contractors reduce errors and bid faster in 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Banner headline asking what a construction takeoff is over a blurred color-coded floor plan with measurement labels.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Quotr.ai UI with color-coded residential plan, quantities sidebar, and Add materials panel showing flooring results.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "A **construction takeoff**—also known as a **material takeoff (MTO)** or **quantity takeoff (QTO)**—is the process of measuring and quantifying every material, labor component, and assembly required to complete a construction project.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "Before a contractor submits a bid, they must determine:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S008",
+   "kind": "list-item",
+   "where": "body",
+   "line": 32,
+   "text": "* Material quantities",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S009",
+   "kind": "list-item",
+   "where": "body",
+   "line": 33,
+   "text": "* Labor requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S010",
+   "kind": "list-item",
+   "where": "body",
+   "line": 34,
+   "text": "* Project scope",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "That process starts with the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "Get it right, and your margin holds.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "Get it wrong, and the error compounds across your entire estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S014",
+   "kind": "heading",
+   "where": "body",
+   "line": 40,
+   "text": "## Why Construction Takeoff Accuracy Matters More in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "Construction estimating is becoming increasingly complex due to market volatility and workforce constraints.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "Material prices continue to fluctuate across key categories.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "According to the Associated General Contractors of America (AGC), construction input costs have seen measurable increases, with materials such as aluminum, steel, and copper experiencing double-digit price changes in recent years.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "At the same time, labor shortages are putting pressure on project timelines.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "According to the 2025 Workforce Survey by AGC, **92% of construction firms report difficulty filling open positions**, and workforce shortages remain a leading cause of project delays.\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 49,
+   "text": "Industry analysis also shows that **material costs have increased faster than bid prices**, compressing contractor margins and increasing financial risk in fixed-price contracts.\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "In this environment, even small takeoff inaccuracies can lead to significant financial impact.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "For example, a 5% variance on a $2M project represents a $100,000 difference in cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S023",
+   "kind": "heading",
+   "where": "body",
+   "line": 54,
+   "text": "## The 4 Types of Construction Takeoff Methods",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S024",
+   "kind": "heading",
+   "where": "body",
+   "line": 56,
+   "text": "### 1. Manual Takeoff (Paper-Based)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "The traditional approach using printed plans and manual measurement tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 60,
+   "text": "**Limitations:**",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S027",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "* Time-intensive",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S028",
+   "kind": "list-item",
+   "where": "body",
+   "line": 63,
+   "text": "* Prone to human error",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S029",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "* Difficult to standardize",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S030",
+   "kind": "heading",
+   "where": "body",
+   "line": 66,
+   "text": "### 2. Digital Takeoff (PDF-Based)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S031",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "Estimators measure directly on digital drawings using software.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "**Limitations:**",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 72,
+   "text": "* Still manual",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "* Dependent on user input",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 74,
+   "text": "* Limited automation",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S036",
+   "kind": "heading",
+   "where": "body",
+   "line": 76,
+   "text": "### 3. AI-Assisted Takeoff (Modern Workflow)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 78,
+   "text": "AI-assisted systems analyze construction drawings using:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 80,
+   "text": "* Computer vision",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 81,
+   "text": "* Pattern recognition",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 82,
+   "text": "* Automated quantity extraction",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "Instead of manually counting, estimators validate and review outputs.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "AI-assisted workflows are designed to **reduce human error and improve consistency**, particularly in large or complex plan sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "Industry case studies consistently show improvements in speed, repeatability, and estimator productivity compared to fully manual workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "Explore how this works with [Quotr.ai](https://quotr.ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S045",
+   "kind": "heading",
+   "where": "body",
+   "line": 90,
+   "text": "### 4. BIM-Based Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "Extracting quantities directly from 3D models.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 94,
+   "text": "**Limitations:**",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S048",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "* Requires BIM adoption",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S049",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "* Not applicable to all projects",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S050",
+   "kind": "heading",
+   "where": "body",
+   "line": 99,
+   "text": "## The Construction Estimating Process",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 101,
+   "text": "A takeoff is one step in a larger estimating workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S052",
+   "kind": "list-item",
+   "where": "body",
+   "line": 103,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 103,
+   "text": "Scope review",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "Quantity takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "Pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "Bid assembly",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "Submission",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "Takeoff often consumes the majority of estimating time, making it the highest-leverage point for improving efficiency.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S063",
+   "kind": "heading",
+   "where": "body",
+   "line": 111,
+   "text": "## The Gap Between Takeoff and Pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "In traditional workflows, takeoff and pricing are separate processes.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "Estimators:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S066",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "* Complete quantities",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 118,
+   "text": "* Contact suppliers",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "* Wait for quotes",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "This introduces delays and pricing uncertainty.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "Modern platforms like Quotr.ai integrate takeoff with pricing workflows, helping reduce delays and improve decision-making speed.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 125,
+   "text": "Learn more:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "* [Quotr.ai Software](https://quotr.ai/software)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 128,
+   "text": "* [Quotr.ai Service](https://quotr.ai/service)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S074",
+   "kind": "heading",
+   "where": "body",
+   "line": 130,
+   "text": "## Manual vs AI-Assisted Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S075",
+   "kind": "table-row",
+   "where": "body",
+   "line": 132,
+   "text": "| Metric             | Manual   | AI-Assisted             |",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S076",
+   "kind": "table-row",
+   "where": "body",
+   "line": 134,
+   "text": "| Time               | Hours    | Significantly reduced   |",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S077",
+   "kind": "table-row",
+   "where": "body",
+   "line": 135,
+   "text": "| Error risk         | Higher   | Reduced with validation |",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S078",
+   "kind": "table-row",
+   "where": "body",
+   "line": 136,
+   "text": "| Output consistency | Variable | More standardized       |",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "AI does not replace estimators—it enhances their ability to make decisions faster and more accurately.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S080",
+   "kind": "heading",
+   "where": "body",
+   "line": 140,
+   "text": "## How AI Construction Takeoff Works",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 142,
+   "text": "When plans are uploaded:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S082",
+   "kind": "list-item",
+   "where": "body",
+   "line": 144,
+   "text": "* Object detection identifies components",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 145,
+   "text": "* Measurements are calculated automatically",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 146,
+   "text": "* Quantities are mapped to materials",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 147,
+   "text": "* Confidence scores flag uncertainties",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 149,
+   "text": "The estimator validates rather than builds from scratch.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S087",
+   "kind": "heading",
+   "where": "body",
+   "line": 151,
+   "text": "## Beyond Accuracy: Procurement and Cost Efficiency",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "Modern estimating platforms are increasingly integrating procurement capabilities.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "Some platforms report **potential cost savings in specific material categories**, particularly where traditional supply chains involve multiple distribution layers.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "These outcomes vary depending on project type, supplier relationships, and sourcing strategy, but reflect a broader shift toward integrated estimating and procurement workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "Learn how pricing works:\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "[Quotr.ai Pricing ](https://quotr.ai/pricing)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S093",
+   "kind": "heading",
+   "where": "body",
+   "line": 162,
+   "text": "## Who Benefits from AI-Assisted Takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S094",
+   "kind": "heading",
+   "where": "body",
+   "line": 164,
+   "text": "### Contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 166,
+   "text": "* Faster bid turnaround",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 167,
+   "text": "* Increased bidding capacity",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 168,
+   "text": "* Improved consistency",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "Explore: [Quotr.ai Software](https://quotr.ai/software)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S099",
+   "kind": "heading",
+   "where": "body",
+   "line": 172,
+   "text": "### Developers",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 174,
+   "text": "* Better cost forecasting",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 175,
+   "text": "* Reduced risk exposure",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 176,
+   "text": "* Improved planning",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 178,
+   "text": "Explore: [Quotr.ai Service](https://quotr.ai/service)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S104",
+   "kind": "heading",
+   "where": "body",
+   "line": 182,
+   "text": "## Frequently Asked Questions (FAQ)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S105",
+   "kind": "heading",
+   "where": "body",
+   "line": 184,
+   "text": "### What is the difference between MTO and QTO?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "A material takeoff (MTO) focuses on materials, while a quantity takeoff (QTO) includes labor and equipment.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S107",
+   "kind": "heading",
+   "where": "body",
+   "line": 188,
+   "text": "### How long does a takeoff take?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "Manual processes can take several hours, while AI-assisted workflows significantly reduce this time.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S109",
+   "kind": "heading",
+   "where": "body",
+   "line": 192,
+   "text": "### Is AI takeoff reliable?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S110",
+   "kind": "sentence",
+   "where": "body",
+   "line": 194,
+   "text": "AI improves consistency, especially when paired with estimator validation.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S111",
+   "kind": "heading",
+   "where": "body",
+   "line": 196,
+   "text": "### Do I need BIM?",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 198,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 198,
+   "text": "AI takeoff works with standard 2D drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "More resources:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S115",
+   "kind": "list-item",
+   "where": "body",
+   "line": 202,
+   "text": "* [FAQ ](https://quotr.ai/faq)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S116",
+   "kind": "list-item",
+   "where": "body",
+   "line": 203,
+   "text": "* [Tutorials](https://quotr.ai/tutorials)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S117",
+   "kind": "list-item",
+   "where": "body",
+   "line": 204,
+   "text": "* [Blogs](https://quotr.ai/blog/)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S118",
+   "kind": "heading",
+   "where": "body",
+   "line": 208,
+   "text": "## Start Faster, Bid Smarter",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "If your workflow still relies on manual processes, you’re limiting your speed and scalability.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 212,
+   "text": "Modern estimating requires:",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 214,
+   "text": "* Faster turnaround",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 215,
+   "text": "* Greater accuracy",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 216,
+   "text": "* Integrated pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "Start here: [Quotr.ai](https://quotr.ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 220,
+   "text": "Or book a demo: [Click here to book a demo](https://quotr.ai/book-demo)",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S126",
+   "kind": "heading",
+   "where": "body",
+   "line": 224,
+   "text": "## Sources",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S127",
+   "kind": "list-item",
+   "where": "body",
+   "line": 226,
+   "text": "* Associated General Contractors of America (AGC)\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 227,
+   "text": "https://www.agc.org",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S129",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "* AGC Workforce Data (2025)\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 229,
+   "text": "https://www.agc.org/news/2025/08/28/construction-workforce-shortages-are-leading-cause-project-delays-immigration-enforcement-affects",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S131",
+   "kind": "list-item",
+   "where": "body",
+   "line": 230,
+   "text": "* Engineering News-Record\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 231,
+   "text": "https://www.enr.com/articles/62557-report-92-percent-of-construction-firms-struggling-to-hire-workers",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 232,
+   "text": "* ConstructConnect Industry Analysis\\",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S134",
+   "kind": "sentence",
+   "where": "body",
+   "line": 233,
+   "text": "https://www.constructconnect.com/blog/how-contractors-can-beat-high-costs-and-labor-shortages-in-2026",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 235,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-05-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 235,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}

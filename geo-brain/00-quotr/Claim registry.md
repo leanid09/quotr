@@ -43,7 +43,7 @@ cssclasses:
 | 9 | **Three seed amounts** ($3.5M, $4M, $200K) and a **"Lava Ventures" typo** | [[CLM-046 Funding amount\|CLM-046]], [[CLM-016 Investors\|CLM-016]] | 12 | 5 |
 | 10 | "Runs in the browser on Mac or PC, no install" | [[CLM-056 Runs in a browser\|CLM-056]] | 6 | 7 |
 
-Full post-by-post fix queue: [[Blog claim sweep]].
+Full post-by-post fix queue: [[Blog claim sweep]]. Every sentence of BP-01 to BP-10 was also checked by hand: [[Sentence audit 2026-12]].
 
 > [!warning] Two decisions remove two thirds of the flags
 > Headquarters (Q-01), savings % (Q-10) and factory count (Q-09) account for 117 of the 208 flagged sentences. Once Quotr picks one value for each, update the fact sheet and the claim note, change the claim's pattern in the sweep script, and most of those sentences turn from "blocked" into "ok" or a one-word fix.

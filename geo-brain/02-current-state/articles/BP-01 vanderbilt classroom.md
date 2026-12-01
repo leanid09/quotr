@@ -34,6 +34,8 @@ status: todo
 ---
 # BP-01. Vanderbilt classroom
 
+> [!check] Sentence audit 2026-12-01: [[BP-01 sentence audit]] (19 problems, 1 high).
+
 > [!abstract] In one line
 > The oldest post (Dec 2025): Quotr's only education story, about a Vanderbilt instructor using Quotr.ai. It is unique proof, but it has a keyword-less slug, no outside source, and permission to name the instructor is not yet confirmed.
 

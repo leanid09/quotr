@@ -40,6 +40,8 @@ status: todo
 ---
 # BP-03. Construction cost trends 2026
 
+> [!check] Sentence audit 2026-12-01: [[BP-03 sentence audit]] (29 problems, 6 high).
+
 > [!abstract] In one line
 > This is the G07 keeper for 'why did construction costs go up so much in 2026'. It has the earliest known date in the cost cluster (2026-04-02), so it probably rests on forecasts (inferred). Rewrite it with 2026 actual figures and fold the '12.6%' post into it.
 

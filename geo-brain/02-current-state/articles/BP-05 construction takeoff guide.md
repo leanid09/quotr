@@ -39,6 +39,8 @@ status: todo
 ---
 # BP-05. Construction takeoff guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-05 sentence audit]] (6 problems, 0 high).
+
 > [!abstract] In one line
 > This is a third Quotr page answering 'what is a takeoff'. Search did not return it, and its own query returned the PDF-blueprint post instead. The agreed G12 map folds it into that post.
 

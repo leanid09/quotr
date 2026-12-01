@@ -25,6 +25,19 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-01 — Sentence audit of BP-01 to BP-10
+
+**Type:** New pages / Evidence
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** coverage script (one verdict per unit, every problem has a severity and a fix, every "supported" has a URL); five findings re-checked against the primary source (ABC, AGC/BLS table rows, markup maths); the vault check script
+
+**What happened**
+- Audited every sentence, heading, list item, table row, frontmatter text and schema string of the first 10 blog posts: 1,295 units, 405 factual claims, 63 verified, 334 problems (43 high, 163 medium, 128 low).
+- Added [[Sentence audit 2026-12]] (summary) and 10 notes in `02-current-state/sentence-audits/`, one per post, with every unit, its verdict, evidence and a ready-to-paste fix. Each BP note links to its audit.
+- Raw data, rubric and scripts in `research_notes/sentence-audit-2026-12/`, with the AGC producer price table (Oct 2026) used for the price checks.
+
+**Not changed:** no blog post was edited (the blog is a separate repository), and no Quotr fact changed.
+
 ### 2026-12-01 — Claim registry (OS-1) built from the live site and the blog
 
 **Type:** New pages / Structure / Facts
