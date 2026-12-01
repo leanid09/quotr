@@ -14,7 +14,7 @@ This folder holds everything we know about making **Quotr.ai** show up in AI ans
 
 Quotr.ai (formerly Quotr.io) is AI construction takeoff, estimating and bid software from FLOZ Inc., with a done-for-you estimating service and factory-direct material procurement.
 
-The brain has 68 Markdown pages: three at the top level (this page, the AI context pack and the source list), 63 in nine numbered topic folders, and two in `_meta` (QA log and changelog). It covers who Quotr is, how AI search works, where Quotr stands today, competitors, the questions buyers ask, what to publish, step-by-step playbooks and templates, how to measure progress, and a 90-day plan. It was built from a September 2026 research audit and two independent fact-checks (see [sources.md](sources.md)).
+The brain has 69 Markdown pages: three at the top level (this page, the AI context pack and the source list), 64 in nine numbered topic folders, and two in `_meta` (QA log and changelog). It covers who Quotr is, how AI search works, where Quotr stands today, competitors, the questions buyers ask, what to publish, step-by-step playbooks and templates, how to measure progress, and a 90-day plan. It was built from a September 2026 research audit and two independent fact-checks (see [sources.md](sources.md)).
 
 **Who it is for:**
 - **The GEO consultant** advising Quotr (meeting prep, planning, monthly reviews).
@@ -206,6 +206,7 @@ The 90-day plan and the meeting brief.
 |---|---|---|
 | [meeting-brief.md](08-action-plan/meeting-brief.md) | The consultant's brief for the strategy meeting: answers to the three questions, findings, questions and agenda. | 5,600 |
 | [30-60-90-plan.md](08-action-plan/30-60-90-plan.md) | Task-by-task plan for days 1–90 and January–March 2027, with owners, effort, "done when" tests. | 11,600 |
+| [icp-trends-to-geo.md](08-action-plan/icp-trends-to-geo.md) | December 2026 billing read (which trials convert and stay, by email type, trade and plan) and what it means for GEO targeting, pricing facts, proof and measurement. | 1,750 |
 
 ### _meta: about the brain itself
 

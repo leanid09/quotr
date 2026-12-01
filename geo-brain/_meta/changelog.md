@@ -20,6 +20,30 @@
 
 ## Entries
 
+### 2026-12-01 — Added ICP trends → GEO page
+
+**Type:** Added
+**Changed by:** GEO consultant
+**Checked by:** not yet reviewed by Quotr
+
+**What happened**
+- Added [../08-action-plan/icp-trends-to-geo.md](../08-action-plan/icp-trends-to-geo.md): the 2026-12-01 billing "ICP trends" read (trials since 2026-06-01) and what it means for GEO.
+- Key findings:
+  - Company-email trials end up as retained customers about 3x as often as free-email trials (16% vs 5% of trials).
+  - Only 20 of 56 paying accounts (36%) that have had 30 days are still active.
+  - Plus Monthly keeps 17%; Plus Yearly brings in the most cash per trial.
+  - The trade split is too small to act on.
+- GEO changes recommended:
+  - Weight prompts and content toward firm-level buying questions.
+  - Make annual the headline price in machine-readable spots.
+  - Add a "who Quotr is for" page.
+  - Source reviews from retained company-email customers.
+  - Judge GEO on retained company-email trials from AI referrals.
+- Added README map row; page count 68 → 69.
+
+**Facts touched**
+- Billing confirms a Plus Yearly plan exists (fact sheet open question 7). The annual prices ($828 Lite, $2,999 Plus per seat per year) come from Quotr blog copy and remain **TO CONFIRM**. The fact sheet is not changed yet.
+
 ### 2026-09-25 — Brain created (v1.0)
 
 **Type:** Created
