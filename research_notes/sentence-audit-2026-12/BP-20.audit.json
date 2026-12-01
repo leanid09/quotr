@@ -1,0 +1,2322 @@
+{
+ "post": "BP-20",
+ "results": [
+  {
+   "id": "BP-20-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S003",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "low",
+   "evidence": "Lists \"material price locking\" as a Quotr feature. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "See how AI takeoff, cloud collaboration, priced estimates, supplier quote comparison and factory-direct procurement differ from desktop takeoff workflows."
+  },
+  {
+   "id": "BP-20-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S012",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "\"Works on any device\": CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. \"Faster\" has no source or test.",
+   "fix": "For most contractors in 2026, Quotr.ai covers more of the bid workflow, from AI takeoff to estimate, bid and optional factory-direct procurement."
+  },
+  {
+   "id": "BP-20-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S014",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/blog/finish-takeoffs-faster-with-planswift-ai-2/ (May 13, 2026) — \"Takeoff BOOST™ is a suite of AI-powered tools available May 2026 to existing PlanSwift users with an Advanced Maintenance or PlanSwift Core (formerly named Professional) subscription.\" Not 2024. https://hub.planswift.com/construction-takeoff-software-b — Auto Takeoff \"runs a full-page takeoff ... in about 30 seconds\".",
+   "fix": "Yes. In May 2026 PlanSwift added Takeoff BOOST, a set of AI tools (Auto Takeoff, Auto Count, Auto Scale and Auto Bookmark) for Core and Advanced Maintenance customers; PlanSwift says Auto Takeoff fills a full page in about 30 seconds."
+  },
+  {
+   "id": "BP-20-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S017",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004, CLM-005, CLM-006, CLM-007, CLM-058 (in-review): Lite $79.90/mo or $828/yr, Plus $299.90/mo or $2,999/yr, Enterprise custom, 7-day trial; pricing page: \"Per seat, no setup fee.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S018",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm). \"Plus a separate estimating tool\" is also wrong: https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "PlanSwift publishes its prices: Essential costs $2,000 a year for one seat ($1,500 per seat for 2+ seats) and Core costs $3,000 a year ($2,500 per seat for 2+), as of December 2026. Estimating is built in."
+  },
+  {
+   "id": "BP-20-S019",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Self-serving cost claim with no criteria. List prices: Quotr Plus $2,999/seat/yr vs PlanSwift Essential $2,000/yr (https://www.planswift.com/pricing/); Quotr Lite ($828/yr) is cheaper. Procurement is quoted per job, not included in the seat price.",
+   "fix": "Quotr.ai Lite ($828 per seat per year) costs less than PlanSwift Essential ($2,000 a year), while Quotr.ai Plus ($2,999) costs more; compare the plans against the tools you would replace."
+  },
+  {
+   "id": "BP-20-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S022",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison and proposals; CLM-013 (in-review): factory-direct, door-to-door procurement. \"Two or three tools\" is framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S025",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-009",
+    "CLM-010"
+   ],
+   "severity": "",
+   "evidence": "CLM-009 / CLM-010 (in-review): $0.25/sq ft under 50,000 sq ft; $0.10/sq ft for 50,000 sq ft and up.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S026",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "PlanSwift itself is software only, although its owner ConstructConnect sells a per-project Takeoff as a Service that returns quantities, not priced estimates."
+  },
+  {
+   "id": "BP-20-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S028",
+   "class": "competitor-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "PlanSwift part is correct: https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\" Quotr part: CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "No. PlanSwift is Windows-only; Mac users need Boot Camp or Parallels."
+  },
+  {
+   "id": "BP-20-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S031",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Exports to Excel and stops there\" hides PlanSwift's built-in estimating. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional. Procurement is indeed not part of PlanSwift.",
+   "fix": "PlanSwift does takeoff and estimating, with assemblies and Excel links, but it does not buy or source materials."
+  },
+  {
+   "id": "BP-20-S032",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "Procurement is an optional, quote-based service, not part of the takeoff session. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai Procurement sits in the same platform as the takeoff and quotes factory-direct windows, doors, cabinetry, flooring and bath within days."
+  },
+  {
+   "id": "BP-20-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S035",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% is labelled \"(Quotr.ai internal benchmarking)\" but no method page is linked (rubric: misleading, low). \"Per-item confidence scores\" are not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "In Quotr.ai's internal benchmarking on clean vector PDFs, AI takeoff reached 95–99% accuracy on counts and areas [link to method page]; the estimator reviews every result before the bid goes out."
+  },
+  {
+   "id": "BP-20-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S037",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S038",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — aluminum \"soared 30.5 percent from December 2024 to last December\": a 2025 figure presented as the 2026 environment. Latest: AGC PPI tables, Oct 2025 to Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): aluminum mill shapes +23.3%, steel mill products +32.9%, copper and brass mill shapes +23.9%.",
+   "fix": "In stable markets it's an inefficiency; in 2026, with aluminum mill shapes up 23.3% and steel mill products up 32.9% in the year to October (AGC), it's a margin risk."
+  },
+  {
+   "id": "BP-20-S039",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"Closes it in-session\" overstates it. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai shortens that gap: your takeoff, estimate and supplier quotes sit in one platform, and Quotr.ai Procurement can quote factory-direct windows, doors, cabinetry, flooring and bath within days."
+  },
+  {
+   "id": "BP-20-S040",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S041",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "\"Nothing to install\" = CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. \"Days, not weeks\" has no source.",
+   "fix": "Switching usually takes days: upload a plan set and run your first AI takeoff."
+  },
+  {
+   "id": "BP-20-S042",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "PlanSwift profile: \"TO CONFIRM with Quotr: whether Quotr can import PlanSwift assemblies or Excel templates\". Rebuilding assemblies quickly is not confirmed.",
+   "fix": "Start fresh and let the AI populate quantities from day one; Quotr.ai can confirm how to bring over your existing assemblies."
+  },
+  {
+   "id": "BP-20-S043",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same-day first AI takeoff is an onboarding claim not in the registry. Plus includes \"2 hours guided onboarding\" (pricing page).",
+   "fix": "Plus includes two hours of guided onboarding to get your estimators running AI takeoff."
+  },
+  {
+   "id": "BP-20-S044",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S045",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "Yes. Every software plan has a 7-day free trial (30 days until January 15, 2027)."
+  },
+  {
+   "id": "BP-20-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S047",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-032"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/about/ — \"Founded in 2007, PlanSwift was created to make digital takeoff and estimating more accessible\"; \"After joining ConstructConnect in 2018\". Not 2005. Owner ConstructConnect is correct (CLM-032, in-review). Windows desktop: https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": "PlanSwift is a Windows desktop takeoff and estimating application, founded in 2007 and owned by ConstructConnect since 2018."
+  },
+  {
+   "id": "BP-20-S048",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Implies pricing happens only in Excel. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "It digitizes point-and-click measurement of areas, lengths and counts from PDF plans, prices them with drag-and-drop assemblies, and links to Excel."
+  },
+  {
+   "id": "BP-20-S049",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm). The 2025 move away from perpetual licenses is reported by users (Capterra reviews), not announced; \"a wave of estimators\" has no source.",
+   "fix": "PlanSwift is now sold as an annual subscription ($2,000 a year for one Essential seat, $3,000 for Core, as of December 2026), and some long-time users report being moved off perpetual licenses in 2025."
+  },
+  {
+   "id": "BP-20-S050",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "Takeoff and estimate = CLM-011 (in-review); \"cloud-based\" matches CLM-016 source text. \"Connects directly to factory-direct procurement in the same session\" overstates it: No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai is an AI-native, cloud-based platform that reads PDF blueprints, generates quantity takeoffs, builds priced estimates and, when you want it, connects to factory-direct procurement."
+  },
+  {
+   "id": "BP-20-S051",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (three product lines), CLM-011 (AI takeoff, estimating, bidding, AI Agent), CLM-013 (factory-direct, door-to-door). /service/: \"Development cost estimates and pro forma modeling\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S054",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "\"Without the click\" contradicts Quotr's own /software/: \"AI detects rooms, counts & openings — you review and adjust\". Procurement is a separate, quote-based step (3–5 days).",
+   "fix": "Quotr.ai turns a PDF blueprint into a priced estimate you review, with factory-direct procurement available in the same platform."
+  },
+  {
+   "id": "BP-20-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S060",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-045"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/about/ — \"Founded in 2007, PlanSwift was created to make digital takeoff and estimating more accessible\"; \"After joining ConstructConnect in 2018\". Not 2005. Owner ConstructConnect is correct (CLM-032, in-review). Quotr \"2024\" is also unsettled: CLM-045 (to-confirm) founding year 2023 vs 2024.",
+   "fix": "| **Founded** | [TO CONFIRM] | 2007 |"
+  },
+  {
+   "id": "BP-20-S061",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. PlanSwift side is correct: https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": "| **Architecture** | Cloud-based platform | Windows desktop application |"
+  },
+  {
+   "id": "BP-20-S062",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/blog/finish-takeoffs-faster-with-planswift-ai-2/ (May 13, 2026) — \"Takeoff BOOST™ is a suite of AI-powered tools available May 2026 to existing PlanSwift users with an Advanced Maintenance or PlanSwift Core (formerly named Professional) subscription.\" Not 2024. https://hub.planswift.com/construction-takeoff-software-b — Auto Takeoff \"runs a full-page takeoff ... in about 30 seconds\".",
+   "fix": "| **AI takeoff** | Native — AI reads plans and auto-identifies items | Takeoff BOOST AI tools (added May 2026) inside the desktop app |"
+  },
+  {
+   "id": "BP-20-S063",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "| **Engagement model** | Self-serve software **or** done-for-you per-project service | Self-run software; owner sells a separate per-project Takeoff as a Service (quantities only) |"
+  },
+  {
+   "id": "BP-20-S064",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-036",
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side registry-ok (CLM-004, CLM-005, CLM-006, CLM-007, CLM-058 (in-review): Lite $79.90/mo or $828/yr, Plus $299.90/mo or $2,999/yr, Enterprise custom, 7-day trial; pricing page: \"Per seat, no setup fee.\"). PlanSwift side wrong: https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm).",
+   "fix": "| **Pricing** | Per seat: Lite $79.90/mo or $828/yr; Plus $299.90/mo or $2,999/yr; Enterprise custom ([see pricing](https://quotr.ai/pricing/)) | Essential $2,000/yr, Core $3,000/yr for one seat; less per seat for 2+ ([PlanSwift pricing](https://www.planswift.com/pricing/), Dec 2026) |"
+  },
+  {
+   "id": "BP-20-S065",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Quotr \"real-time multi-user collaboration\" is not in the registry; Plus lists \"Project sharing\" (pricing page). PlanSwift side is fair: ConstructConnect help says it \"does not recommend or support cloud storage for working copies of jobs\" (search summary of help.constructconnect.com/topic/show?tid=1758).",
+   "fix": "| **Collaboration** | Project sharing on Plus | Shared network drives; one user per job at a time |"
+  },
+  {
+   "id": "BP-20-S066",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. PlanSwift side: https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": "| **Mac / iPad / mobile** | [TO CONFIRM] | No — Windows only (Mac needs Boot Camp or Parallels) |"
+  },
+  {
+   "id": "BP-20-S067",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Cloud rendering, no local memory ceiling\" is not in the registry. PlanSwift side: some reviewers report crashes; vendor help ties \"Out of Memory\" errors mostly to images loaded at high DPI.",
+   "fix": "| **Stability on large plan sets** | Processing runs on Quotr.ai's servers [TO CONFIRM] | Some users report freezes and memory errors on very large sets |"
+  },
+  {
+   "id": "BP-20-S068",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"In-session\" overstates it: No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\" DDP pricing = /procurement FAQ \"one DDP price\".",
+   "fix": "| **Procurement** | Core differentiator — factory-direct, door-to-door (DDP) quotes within days | Not in scope |"
+  },
+  {
+   "id": "BP-20-S069",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "| **Material pricing** | Your cost database, zip-code averages, supplier quotes, or factory-direct quotes | Your own assemblies and Excel |"
+  },
+  {
+   "id": "BP-20-S070",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"AI detects plan changes\" is not in the registry or on /software/. \"Revision / addendum updates\" appears only on /service/ (done-for-you).",
+   "fix": "| **Revision handling** | [TO CONFIRM how revisions are handled] | Manual re-measurement |"
+  },
+  {
+   "id": "BP-20-S071",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "PlanSwift side correct: https://www.planswift.com/pricing/ — \"Try every feature free for 14 days with no credit card required.\" Quotr side: Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "| **Free trial** | 7 days (30 days until Jan 15, 2027) | 14 days, no credit card |"
+  },
+  {
+   "id": "BP-20-S072",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S075",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-032"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/about/ — \"Founded in 2007, PlanSwift was created to make digital takeoff and estimating more accessible\"; \"After joining ConstructConnect in 2018\". Not 2005. Owner ConstructConnect is correct (CLM-032, in-review).",
+   "fix": "Founded in 2007 and part of ConstructConnect since 2018, PlanSwift replaced paper plans and measuring wheels with a Windows desktop application that lets an estimator draw lines, areas and counts directly onto a PDF or image of a blueprint."
+  },
+  {
+   "id": "BP-20-S076",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Installed base supported: https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"PlanSwift has a large installed base across residential and commercial contractors\". The \"old reliable\" nickname has no source.",
+   "fix": "It has a large installed base across residential and commercial contractors."
+  },
+  {
+   "id": "BP-20-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S078",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift menu entry \"Point-and-click takeoff & estimating\"; \"Auto Scale — analyzes plans and applies the Page scale automatically\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S079",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"known for its drag-and-drop assembly library and Excel® integration\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S080",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Strong Excel® integration, integrated takeoff and estimating in one application\". (Excel is one route; estimating is also built in.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S081",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/blog/finish-takeoffs-faster-with-planswift-ai-2/ (May 13, 2026) — \"Takeoff BOOST™ is a suite of AI-powered tools available May 2026 to existing PlanSwift users with an Advanced Maintenance or PlanSwift Core (formerly named Professional) subscription.\" Not 2024. https://hub.planswift.com/construction-takeoff-software-b — Auto Takeoff \"runs a full-page takeoff ... in about 30 seconds\". Feature list (Auto Takeoff, Auto Count, Auto Scale, Auto Bookmark) is correct.",
+   "fix": "In May 2026, PlanSwift added Takeoff BOOST™, a set of AI tools: Auto Takeoff (a full page in about 30 seconds, per PlanSwift), Auto Count, Auto Scale and Auto Bookmark."
+  },
+  {
+   "id": "BP-20-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S085",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Windows-only is correct (https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"). The 32-bit point is outdated: PlanSwift 12 is 64-bit only. \"Huge\" learning curve has no traceable source; reviews are mixed (Capterra summary lists ease of use as a key benefit; some cite a steep curve, per search of Capterra and SelectHub). Crash reports exist but are not universal.",
+   "fix": "**Where PlanSwift struggles:** it is Windows-only (no Mac, iPad or browser); some reviewers find the learning curve steep; some report freezes on very large plan sets; and collaboration relies on shared drives."
+  },
+  {
+   "id": "BP-20-S086",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S087",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011",
+    "CLM-013",
+    "CLM-016"
+   ],
+   "severity": "",
+   "evidence": "CLM-003/011/013 (in-review): takeoff, estimating, bidding and factory-direct procurement; CLM-016 source text: \"Quotr is a cloud-based construction estimating and takeoff platform\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S089",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"AI counts symbols, measures lengths, and calculates areas across the full set.\" /software/: \"AI detects rooms, counts & openings — you review and adjust\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S090",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review); /software/: \"You stay in full control to review and refine before exporting.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S091",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% is labelled \"(Quotr.ai internal benchmarking)\" but no method page is linked (rubric: misleading, low). \"Per-item confidence scores\" are not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "In Quotr.ai's internal benchmarking on clean vector PDFs, AI takeoff reached 95–99% accuracy on counts and areas [link to method page]; the estimator reviews every result before the bid goes out."
+  },
+  {
+   "id": "BP-20-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S094",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — aluminum \"soared 30.5 percent from December 2024 to last December\"; steel \"jumped 17 percent in 2025\"; copper \"climbed 11.8 percent last year\". https://www.agc.org/news/2026/02/27/extreme-increases-aluminum-steel-and-copper-costs-drive-prices-construction-materials-january — aluminum and steel \"rocketed up by 33.0 percent and 20.7 percent\" in the year to January 2026.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S095",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S097",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "PlanSwift itself is software only; its owner sells a separate per-project takeoff service that returns quantities, not priced estimates."
+  },
+  {
+   "id": "BP-20-S098",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S099",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S101",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Features = CLM-011 (in-review). \"In the browser, on any device\": CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "- **Quotr.ai Software (self-serve).** Your team runs the platform like any SaaS tool: AI takeoff, priced estimates, bidding and bid comparison."
+  },
+  {
+   "id": "BP-20-S102",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S103",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-009",
+    "CLM-010"
+   ],
+   "severity": "",
+   "evidence": "CLM-009 / CLM-010 (in-review): $0.25/sq ft under 50,000 sq ft; $0.10/sq ft for 50,000 sq ft and up.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S106",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-009"
+   ],
+   "severity": "low",
+   "evidence": "40,000 sq ft x $0.25 = $10,000 matches CLM-009 (pricing page: \"Quote confirmed after we review your plans\"). \"A fraction of a typical outsourced estimating engagement\" has no source.",
+   "fix": "For those who only occasionally take on a large project, the per-project Service avoids hiring an outside estimating firm or adding headcount: a 40,000 sq ft project is quoted at about $10,000 ($0.25 per sq ft), confirmed after review of the plans."
+  },
+  {
+   "id": "BP-20-S107",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "Few takeoff tools pair the software with a done-for-you priced estimate."
+  },
+  {
+   "id": "BP-20-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S109",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No user-review set, peer comparison or analyst report is cited for an \"exodus\"; searched Capterra, G2 and the ConstructConnect guide. Some Capterra reviewers complain about the 2025 licensing change.",
+   "fix": "Some long-time users say they started looking at alternatives after PlanSwift's 2025 licensing change."
+  },
+  {
+   "id": "BP-20-S110",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S111",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Third-party listings (G2, downtobid, per search) describe a historic one-time license (~$1,595); no primary PlanSwift source found. Today https://www.planswift.com/pricing/ says \"Essential and Core are annual plans.\"",
+   "fix": "PlanSwift was long sold as a one-time license; today its pricing page lists only annual plans."
+  },
+  {
+   "id": "BP-20-S112",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm).",
+   "fix": "Some long-time users report that in 2025 they were moved onto an annual subscription; PlanSwift now lists Essential at $2,000 a year for one seat (December 2026)."
+  },
+  {
+   "id": "BP-20-S113",
+   "class": "attributed-quote",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-067"
+   ],
+   "severity": "low",
+   "evidence": "The review exists (Capterra PlanSwift reviews, per search of capterra.com/p/70808/PlanSwift/reviews/): \"I paid thousands of dollars back in 2017 to buy perpetual licenses for the software.\" / \"In 2025, they told me that they no longer support perpetual licenses and that we would have to pay an annual subscription fee to 'support' our license.\" The post drops words inside the quote. CLM-067 tag is a false positive (not about Quotr).",
+   "fix": "One Capterra reviewer wrote: *\"I paid thousands of dollars back in 2017 to buy perpetual licenses for the software… In 2025, they told me that they no longer support perpetual licenses and that we would have to pay an annual subscription fee to 'support' our license.\"*"
+  },
+  {
+   "id": "BP-20-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S115",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Some Capterra reviewers report \"frequent crashes and lockups\" (search summary); \"data loss\" was not found. ConstructConnect help ties \"Out of Memory\" errors mainly to images loaded at too high DPI.",
+   "fix": "Some users report freezes and memory errors on very large plan sets."
+  },
+  {
+   "id": "BP-20-S116",
+   "class": "attributed-quote",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Searched the exact phrase \"Constantly running out of memory\" with PlanSwift: no review found on Capterra, G2 or elsewhere. Unnamed \"senior estimator review\" with no link.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-20-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S119",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S120",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No PlanSwift source for \"cloud storage for files (up to 30 days)\" found (searched planswift.com and ConstructConnect help). Help pages say ConstructConnect does not recommend or support cloud storage for working copies of jobs. Note: Takeoff BOOST uploads plans to cloud servers for AI processing.",
+   "fix": "PlanSwift stores jobs on local or network drives, so team collaboration depends on shared drives rather than native multi-user workflows."
+  },
+  {
+   "id": "BP-20-S121",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S123",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift: \"integrated takeoff and estimating in one application\"; no procurement or material sourcing is listed for PlanSwift or ConstructConnect.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S124",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/02/27/extreme-increases-aluminum-steel-and-copper-costs-drive-prices-construction-materials-january — aluminum mill shapes and steel mill products \"rocketed up by 33.0 percent and 20.7 percent, respectively from January 2025 to last month\" (January 2026).",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S125",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S128",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — AGC release on producer price indexes for construction materials (Jan 30, 2026).",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S129",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"The producer price index for aluminum mill shapes soared 30.5 percent from December 2024 to last December\"; \"the largest year-over-year increase since the supply-chain disruptions of early 2022\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S130",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"The index for steel mill products, which are also subject to a 50 percent tariff, jumped 17 percent in 2025\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S131",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"The index for copper and brass mill shapes climbed 11.8 percent last year\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S132",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.agc.org/news/2026/02/27/extreme-increases-aluminum-steel-and-copper-costs-drive-prices-construction-materials-january — \"rocketed up by 33.0 percent and 20.7 percent, respectively from January 2025 to last month\": January data, published Feb 27. Newer: AGC PPI tables, Oct 2025 to Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): aluminum mill shapes +23.3%, steel mill products +32.9%, copper and brass mill shapes +23.9%.",
+   "fix": "In the year to October 2026, aluminum mill shapes rose 23.3% and steel mill products 32.9% (AGC analysis of BLS data)."
+  },
+  {
+   "id": "BP-20-S133",
+   "class": "attributed-quote",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — Simonson: \"it is clear that the steep tariffs on imported metals and products are enabling U.S. sellers to push up costs for construction materials and equipment\"; \"Construction costs are sure to rise further in 2026 as long as the current tariffs remain in place.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S134",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S135",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S136",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S137",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"Closes that gap in the same session\" overstates it, and the post's examples (steel, aluminum, copper) are not Procurement categories. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai shortens that gap: your takeoff, estimate and supplier quotes sit in one platform, and Quotr.ai Procurement can quote factory-direct windows, doors, cabinetry, flooring and bath within days."
+  },
+  {
+   "id": "BP-20-S138",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S139",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link text states \"Construction Costs Surged 12.6% in 2026\". 12.6% is ABC's annualized rate for all construction inputs over Jan–Feb 2026; year-on-year was 3.1% (https://www.abc.org/News-Media/News-Releases/construction-input-prices-surge-in-february-says-abc — \"Overall construction input prices are 3.1% higher than one year ago\"), per round 1.",
+   "fix": "For deeper analysis, see [Construction Cost Trends 2026](https://quotr.ai/blog/construction-cost-trends-2026/) and [how AI estimating helps with rising construction costs](https://quotr.ai/blog/construction-costs-surged-12-6-in-2026-how-ai-estimation-helps/)."
+  },
+  {
+   "id": "BP-20-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S141",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S142",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "\"No install\" = CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "| **Upload PDF plans** | Upload to the Quotr.ai platform | Local file open, desktop install |"
+  },
+  {
+   "id": "BP-20-S143",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review); /software/: \"Upload PDF or image plans, detect quantities in minutes\". PlanSwift \"add-on\" is fair: Takeoff BOOST is limited to Core / Advanced Maintenance subscribers.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S144",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/pricing/ (snapshot 2026-12-01) — Lite includes \"On-screen takeoff tools\"; https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift \"Point-and-click takeoff & estimating\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S145",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Manual via Excel\" hides PlanSwift's built-in assembly pricing. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "| **Priced estimate** | Native, with your cost database or zip-code averages | Assemblies in the app, plus Excel links |"
+  },
+  {
+   "id": "BP-20-S146",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Quotr side = CLM-011 (bid management, supplier price comparison). PlanSwift sits in ConstructConnect's ecosystem with bid management (SmartBid) and Quick Bid; https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"locate projects, download plans, complete takeoffs, and generate estimates, all within the same ecosystem\".",
+   "fix": "| **Bid prep & comparison** | Native | Through other ConstructConnect products or external tools |"
+  },
+  {
+   "id": "BP-20-S147",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-013 (in-review): one door-to-door price covering factory cost, freight, customs and jobsite delivery; /procurement FAQ: \"one DDP price\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S148",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "| **Material pricing** | Cost database, supplier quotes or factory-direct quotes | Your own assemblies and Excel |"
+  },
+  {
+   "id": "BP-20-S149",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S070. \"AI detects plan changes\" is not in the registry or on /software/. \"Revision / addendum updates\" appears only on /service/ (done-for-you).",
+   "fix": "| **Revisions/addenda** | [TO CONFIRM] | Manual re-measurement |"
+  },
+  {
+   "id": "BP-20-S150",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S065. Quotr \"real-time multi-user collaboration\" is not in the registry; Plus lists \"Project sharing\" (pricing page). PlanSwift side is fair: ConstructConnect help says it \"does not recommend or support cloud storage for working copies of jobs\" (search summary of help.constructconnect.com/topic/show?tid=1758).",
+   "fix": "| **Collaboration** | Project sharing (Plus) | Shared drives |"
+  },
+  {
+   "id": "BP-20-S151",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. PlanSwift side correct: https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": "| **Devices** | [TO CONFIRM] | Windows desktop only |"
+  },
+  {
+   "id": "BP-20-S152",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% is labelled \"(Quotr.ai internal benchmarking)\" but no method page is linked (rubric: misleading, low). \"Per-item confidence scores\" are not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "| **Accuracy** | 95–99% on clean vector PDFs in Quotr.ai internal benchmarking ([method](link)) | As accurate as the estimator |"
+  },
+  {
+   "id": "BP-20-S153",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Hours vs weeks\" has no source. Reviews of PlanSwift are mixed: Capterra's summary says most reviewers describe ease of use as a key benefit; some call the curve steep (Capterra, SelectHub, per search).",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-20-S154",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S155",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S156",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S157",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S158",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-036",
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side registry-ok (CLM-004, CLM-058). PlanSwift side: https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm).",
+   "fix": "| **Entry (per seat)** | Lite $79.90/seat/mo or $828/seat/yr | Essential $2,000/yr (one seat); $1,500/seat for 2+ |"
+  },
+  {
+   "id": "BP-20-S159",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side registry-ok. PlanSwift is not quote-based: https://www.planswift.com/pricing/ — Core \"$3,000 / year · 1 seat\", \"$2,500 / year per seat for 2+ seats\".",
+   "fix": "| **Plus / Core (per seat)** | Plus $299.90/seat/mo or $2,999/seat/yr | Core $3,000/yr (one seat); $2,500/seat for 2+ |"
+  },
+  {
+   "id": "BP-20-S160",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "low",
+   "evidence": "Quotr Enterprise custom = CLM-006 (in-review). https://www.planswift.com/pricing/ lists only Essential and Core; no PlanSwift enterprise tier or quote process found.",
+   "fix": "| **Enterprise** | Custom | Not listed |"
+  },
+  {
+   "id": "BP-20-S161",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-009",
+    "CLM-010"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr side = CLM-009 / CLM-010 (in-review): $0.25/sq ft under 50,000 sq ft; $0.10/sq ft for 50,000 sq ft and up. PlanSwift \"No\": https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "| **Per-project service** | Yes — $0.10–$0.25 per sq ft (priced estimate) | Owner sells Takeoff as a Service, per project and trade (quantities only) |"
+  },
+  {
+   "id": "BP-20-S162",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm).",
+   "fix": "| **Price transparency** | Published on the website | Published on the website |"
+  },
+  {
+   "id": "BP-20-S163",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "Same as S071. PlanSwift side correct: https://www.planswift.com/pricing/ — \"Try every feature free for 14 days with no credit card required.\" Quotr side: Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "| **Free trial** | 7 days (30 days until Jan 15, 2027) | 14 days, no credit card |"
+  },
+  {
+   "id": "BP-20-S164",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side = CLM-011 (in-review). PlanSwift is not \"takeoff only\": https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "| **Included** | Takeoff, priced estimates, bidding manager, bid comparison, assemblies | Takeoff, estimating, assemblies, Excel links (Takeoff BOOST AI on Core) |"
+  },
+  {
+   "id": "BP-20-S165",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"License plus Excel for estimating\" is wrong framing: https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "The PlanSwift license isn't the whole cost: you still need separate tools for procurement and sourcing, and time to move data between systems."
+  },
+  {
+   "id": "BP-20-S166",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Procurement is not in the subscription price: quotr.ai/pricing (snapshot 2026-12-01) — \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job — no subscription.\" Plus gets \"10% off materials\".",
+   "fix": "Quotr.ai's subscription bundles takeoff, estimating and bidding; procurement is quoted per job (10% off materials on Plus), and the per-project Service lets you scale without a permanent commitment."
+  },
+  {
+   "id": "BP-20-S167",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S168",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S169",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S170",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S171",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S172",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S173",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S175",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S176",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Implies Quotr runs on Mac and iPad: CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "- Your team works across locations and wants one shared platform"
+  },
+  {
+   "id": "BP-20-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S178",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr does not lock steel, aluminum, copper or lumber prices during takeoff. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "- You want current pricing tied to your takeoff, and factory-direct quotes for windows, doors, cabinetry, flooring and bath"
+  },
+  {
+   "id": "BP-20-S179",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S180",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S181",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S183",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S184",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-007 (in-review): 7-day free trial on every plan.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S185",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-007",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"Takeoff → estimate → procurement in one session\" overstates it: procurement quotes take \"3–5 days\" (/procurement). \"No card\": Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "> **Make the switch to Quotr.ai.** Start your free trial, bring your hardest plan set and run a real takeoff and estimate."
+  },
+  {
+   "id": "BP-20-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S187",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to RL Electric case study (CLM-018, in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S188",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S190",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S191",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S012. \"Works on any device\": CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. \"Faster\" has no source or test.",
+   "fix": "For most contractors in 2026, Quotr.ai covers more of the bid workflow, from AI takeoff to estimate, bid and optional factory-direct procurement."
+  },
+  {
+   "id": "BP-20-S192",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S193",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Same as S014. https://www.planswift.com/blog/finish-takeoffs-faster-with-planswift-ai-2/ (May 13, 2026) — \"Takeoff BOOST™ is a suite of AI-powered tools available May 2026 to existing PlanSwift users with an Advanced Maintenance or PlanSwift Core (formerly named Professional) subscription.\" Not 2024. https://hub.planswift.com/construction-takeoff-software-b — Auto Takeoff \"runs a full-page takeoff ... in about 30 seconds\".",
+   "fix": "Yes. In May 2026 PlanSwift added Takeoff BOOST, a set of AI tools (Auto Takeoff, Auto Count, Auto Scale and Auto Bookmark) for Core and Advanced Maintenance customers; PlanSwift says Auto Takeoff fills a full page in about 30 seconds."
+  },
+  {
+   "id": "BP-20-S194",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S195",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S196",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "Same as S017. CLM-004, CLM-005, CLM-006, CLM-007, CLM-058 (in-review): Lite $79.90/mo or $828/yr, Plus $299.90/mo or $2,999/yr, Enterprise custom, 7-day trial; pricing page: \"Per seat, no setup fee.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S197",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "Same as S018. https://www.planswift.com/pricing/ (2026-12-01) — Essential \"$2,000 / year · 1 seat\" or \"$1,500 / year per seat for 2+ seats\"; Core \"$3,000 / year · 1 seat\"; \"Essential and Core are annual plans.\" Prices are published, not quote-based. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"Annual subscriptions start at $2000 for the first seat\". $1,749 matches no current source (CLM-036 to-confirm). \"Plus a separate estimating tool\" is also wrong: https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional.",
+   "fix": "PlanSwift publishes its prices: Essential costs $2,000 a year for one seat ($1,500 per seat for 2+ seats) and Core costs $3,000 a year ($2,500 per seat for 2+), as of December 2026. Estimating is built in."
+  },
+  {
+   "id": "BP-20-S198",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S019. Self-serving cost claim with no criteria. List prices: Quotr Plus $2,999/seat/yr vs PlanSwift Essential $2,000/yr (https://www.planswift.com/pricing/); Quotr Lite ($828/yr) is cheaper. Procurement is quoted per job, not included in the seat price.",
+   "fix": "Quotr.ai Lite ($828 per seat per year) costs less than PlanSwift Essential ($2,000 a year), while Quotr.ai Plus ($2,999) costs more; compare the plans against the tools you would replace."
+  },
+  {
+   "id": "BP-20-S199",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S200",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S201",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "Same as S022. CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison and proposals; CLM-013 (in-review): factory-direct, door-to-door procurement. \"Two or three tools\" is framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S202",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S203",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S204",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-009",
+    "CLM-010"
+   ],
+   "severity": "",
+   "evidence": "Same as S025. CLM-009 / CLM-010 (in-review): $0.25/sq ft under 50,000 sq ft; $0.10/sq ft for 50,000 sq ft and up.",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S205",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S026. https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — \"You pay per project, per trade.\"; \"We build On-Screen Takeoff and PlanSwift®\"; it returns \"Finished material quantities, straight from the plans\" (labor, pricing and assemblies not included). PlanSwift's owner sells a done-for-you takeoff, though not a priced estimate.",
+   "fix": "PlanSwift itself is software only, although its owner ConstructConnect sells a per-project Takeoff as a Service that returns quantities, not priced estimates."
+  },
+  {
+   "id": "BP-20-S206",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S207",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S208",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://help.constructconnect.com/getting-started-with-planswift-117/planswift-system-requirements-1649 — \"PlanSwift cannot be installed directly on a MAC.\" (Boot Camp or Parallels needed); \"PlanSwift 12 does not run on 32-bit computers.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S209",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "Quotr.ai is a cloud-based platform [TO CONFIRM supported browsers and devices]."
+  },
+  {
+   "id": "BP-20-S210",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S211",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S212",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S031. \"Exports to Excel and stops there\" hides PlanSwift's built-in estimating. https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — PlanSwift differentiators: \"integrated takeoff and estimating in one application with a large template and assembly library\"; \"known for its drag-and-drop assembly library and Excel® integration\". PlanSwift prices takeoff items with assemblies inside the app; Excel is optional. Procurement is indeed not part of PlanSwift.",
+   "fix": "PlanSwift does takeoff and estimating, with assemblies and Excel links, but it does not buy or source materials."
+  },
+  {
+   "id": "BP-20-S213",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S032. Procurement is an optional, quote-based service, not part of the takeoff session. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai Procurement sits in the same platform as the takeoff and quotes factory-direct windows, doors, cabinetry, flooring and bath within days."
+  },
+  {
+   "id": "BP-20-S214",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S215",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S216",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "Same as S035. CLM-051 (to-confirm): 95–99% is labelled \"(Quotr.ai internal benchmarking)\" but no method page is linked (rubric: misleading, low). \"Per-item confidence scores\" are not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "In Quotr.ai's internal benchmarking on clean vector PDFs, AI takeoff reached 95–99% accuracy on counts and areas [link to method page]; the estimator reviews every result before the bid goes out."
+  },
+  {
+   "id": "BP-20-S217",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S218",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S219",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S220",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S038. https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — aluminum \"soared 30.5 percent from December 2024 to last December\": a 2025 figure presented as the 2026 environment. Latest: AGC PPI tables, Oct 2025 to Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): aluminum mill shapes +23.3%, steel mill products +32.9%, copper and brass mill shapes +23.9%.",
+   "fix": "In stable markets it's an inefficiency; in 2026, with aluminum mill shapes up 23.3% and steel mill products up 32.9% in the year to October (AGC), it's a margin risk."
+  },
+  {
+   "id": "BP-20-S221",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S039. \"Closes it in-session\" overstates it. No Quotr page offers in-session price locking. quotr.ai/procurement (snapshot 2026-12-01): \"Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\" (CLM-055); procurement is optional (CLM-012). /software/: \"Use your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai shortens that gap: your takeoff, estimate and supplier quotes sit in one platform, and Quotr.ai Procurement can quote factory-direct windows, doors, cabinetry, flooring and bath within days."
+  },
+  {
+   "id": "BP-20-S222",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S223",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S224",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S041. \"Nothing to install\" = CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact. \"Days, not weeks\" has no source.",
+   "fix": "Switching usually takes days: upload a plan set and run your first AI takeoff."
+  },
+  {
+   "id": "BP-20-S225",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S042. PlanSwift profile: \"TO CONFIRM with Quotr: whether Quotr can import PlanSwift assemblies or Excel templates\". Rebuilding assemblies quickly is not confirmed.",
+   "fix": "Start fresh and let the AI populate quantities from day one; Quotr.ai can confirm how to bring over your existing assemblies."
+  },
+  {
+   "id": "BP-20-S226",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S043. Same-day first AI takeoff is an onboarding claim not in the registry. Plus includes \"2 hours guided onboarding\" (pricing page).",
+   "fix": "Plus includes two hours of guided onboarding to get your estimators running AI takeoff."
+  },
+  {
+   "id": "BP-20-S227",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S228",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "Same as S045. Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "Yes. Every software plan has a 7-day free trial (30 days until January 15, 2027)."
+  },
+  {
+   "id": "BP-20-S229",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S230",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S231",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.planswift.com/pricing/ — \"Essential and Core are annual plans.\"; https://www.planswift.com/ — \"Takeoff BOOST is a suite of AI tools built right into PlanSwift.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S232",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S233",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056",
+    "CLM-003"
+   ],
+   "severity": "medium",
+   "evidence": "Product lines = CLM-003 (in-review). \"Browser-based platform\": CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not confirmed; browser, Mac, iPad and mobile support must not be stated as fact.",
+   "fix": "Quotr.ai is built for 2026's market: AI-native takeoff, priced estimates, bidding and factory-direct procurement in one cloud platform, plus a done-for-you Service for the bids you'd rather hand off."
+  },
+  {
+   "id": "BP-20-S234",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — steel \"jumped 17 percent in 2025\": a 2025 figure. Current: AGC PPI tables, Oct 2025 to Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): aluminum mill shapes +23.3%, steel mill products +32.9%, copper and brass mill shapes +23.9%. \"Your team needs Mac and mobile\" also implies Quotr support (CLM-056 to-confirm).",
+   "fix": "When steel mill products are up 32.9% in the year to October 2026 (AGC) and tariffs reshape every bid, the gap between a desktop-only workflow and your business keeps widening."
+  },
+  {
+   "id": "BP-20-S235",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "low",
+   "evidence": "Free trial = CLM-007 (in-review, 7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "If you're not locked in by an existing license, start with Quotr.ai's 7-day free trial (30 days until January 15, 2027)."
+  },
+  {
+   "id": "BP-20-S236",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S237",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-20-S238",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ is San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase). Do not state as fact.",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

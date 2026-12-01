@@ -1,0 +1,3543 @@
+{
+ "post": "BP-17",
+ "file": "how-to-do-a-construction-takeoff-from-a-pdf-blueprint-step-by-step-manual-vs-ai-guide.md",
+ "slug": "how-to-do-construction-takeoff-pdf-blueprint",
+ "title": "How to Do a Construction Takeoff From a PDF Blueprint: Step-by-Step Manual vs AI Guide",
+ "pubDate": "2026-05-14 08:11:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-17-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "How to Do a Construction Takeoff From a PDF Blueprint: Step-by-Step Manual vs AI Guide",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how to do a construction takeoff from a PDF blueprint.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Compare the manual 10-step process against the AI-assisted workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Streamline your estimating with Quotr.ai.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai How to Do a Construction Takeoff From a PDF Blueprint card",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S006",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai How to Do a Construction Takeoff From a PDF Blueprint banner",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S007",
+   "kind": "heading",
+   "where": "body",
+   "line": 27,
+   "text": "## Quick Answer",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "A construction takeoff from a PDF blueprint is the process of reading construction drawings, measuring quantities, counting materials, and organizing those quantities into an estimate or bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "In a manual workflow, an estimator opens the PDF in a tool like Bluebeam, PlanSwift, or a spreadsheet-based system, then measures lengths, areas, counts, and volumes by hand.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 31,
+   "text": "In an AI workflow, the estimator uploads the PDF blueprint into an AI takeoff or AI construction estimating platform, lets the software identify drawings and extract quantities, then reviews the output before turning it into a priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 33,
+   "text": "[Quotr.ai](https://quotr.ai/) is built for this connected workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S012",
+   "kind": "quote",
+   "where": "body",
+   "line": 35,
+   "text": "> PDF blueprint → quantity takeoff → estimate → bid → procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "That makes Quotr.ai useful for contractors, subcontractors, developers, and preconstruction teams that want to move faster from PDF plans to priced estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S014",
+   "kind": "heading",
+   "where": "body",
+   "line": 42,
+   "text": "## What Is a Construction Takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "A construction takeoff is the process of identifying and calculating the quantities of materials, labor items, and scope components needed for a construction project.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "A takeoff may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S017",
+   "kind": "list-item",
+   "where": "body",
+   "line": 48,
+   "text": "- Linear feet of conduit, pipe, framing, trim, or ductwork",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S018",
+   "kind": "list-item",
+   "where": "body",
+   "line": 49,
+   "text": "- Square footage of drywall, flooring, roofing, insulation, or paint",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "- Cubic yards of concrete or excavation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "- Counts of fixtures, outlets, doors, windows, equipment, or devices",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 52,
+   "text": "- Assemblies such as wall systems, ceiling systems, or MEP systems",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "- Material quantities needed for pricing and procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "The takeoff is not the final estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "It is the quantity foundation behind the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "Once the quantities are calculated, the estimator still has to apply labor, material pricing, waste factors, markup, overhead, profit, exclusions, and project-specific assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "That is why [Quotr.ai](https://quotr.ai/) is positioned around the full estimating workflow, not just quantity extraction.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S027",
+   "kind": "heading",
+   "where": "body",
+   "line": 63,
+   "text": "## Manual vs AI Construction Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S028",
+   "kind": "table-row",
+   "where": "body",
+   "line": 65,
+   "text": "| Step | Manual PDF Takeoff | AI-Assisted Takeoff |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S029",
+   "kind": "table-row",
+   "where": "body",
+   "line": 67,
+   "text": "| Upload/open plans | Estimator opens PDF drawings manually | User uploads PDF plan set into AI platform |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S030",
+   "kind": "table-row",
+   "where": "body",
+   "line": 68,
+   "text": "| Sheet review | Estimator reviews sheets one by one | AI helps identify relevant sheets and scope |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S031",
+   "kind": "table-row",
+   "where": "body",
+   "line": 69,
+   "text": "| Scale setup | Estimator manually confirms scale | AI may detect or assist with scale setup, but user should verify |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S032",
+   "kind": "table-row",
+   "where": "body",
+   "line": 70,
+   "text": "| Quantity extraction | Estimator measures and counts manually | AI extracts areas, counts, lengths, and line items |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S033",
+   "kind": "table-row",
+   "where": "body",
+   "line": 71,
+   "text": "| Trade logic | Estimator applies trade experience manually | AI can assist, but estimator validates assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S034",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| Estimate build | Quantities are exported or typed into estimate | Quantities can connect directly to estimate structure |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S035",
+   "kind": "table-row",
+   "where": "body",
+   "line": 73,
+   "text": "| Pricing | Labor and material pricing added separately | Pricing assumptions can be applied faster |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S036",
+   "kind": "table-row",
+   "where": "body",
+   "line": 74,
+   "text": "| Procurement | Usually separate from takeoff | Quantities can connect to procurement workflows |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S037",
+   "kind": "table-row",
+   "where": "body",
+   "line": 75,
+   "text": "| Review | Human checks all quantities | Human reviews AI output, exceptions, and assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S038",
+   "kind": "table-row",
+   "where": "body",
+   "line": 76,
+   "text": "| Best for | Full manual control | Faster first-pass takeoff and estimate workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 78,
+   "text": "Manual takeoff gives control.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 78,
+   "text": "AI takeoff gives speed.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 78,
+   "text": "The best construction estimating workflow usually combines AI-assisted quantity extraction with estimator review.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S042",
+   "kind": "heading",
+   "where": "body",
+   "line": 82,
+   "text": "## Step 1: Gather the PDF Blueprint and Scope Documents",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "Start by collecting the documents needed for the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "This may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 88,
+   "text": "- Architectural drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 89,
+   "text": "- Structural drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "- Civil drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S048",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "- Electrical drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S049",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "- Mechanical drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S050",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "- Plumbing drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S051",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "- HVAC drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S052",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "- Finish schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "- Door and window schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "- Equipment schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "- Specifications",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "- Addenda",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "- Revision notes",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "- Scope sheets or bid instructions",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "A common mistake is doing the takeoff from only one drawing sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "Most construction quantities depend on information spread across multiple sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "For example, an electrical takeoff may require floor plans, lighting schedules, panel schedules, riser diagrams, and specifications.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "A drywall takeoff may require floor plans, reflected ceiling plans, wall types, finish schedules, and details.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Before measuring anything, confirm that you are using the correct plan set and revision date.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "For teams that repeatedly estimate from PDF plans, [Quotr.ai Software](https://quotr.ai/software) helps reduce the manual work between plan upload, takeoff, estimate creation, and bid preparation.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S065",
+   "kind": "heading",
+   "where": "body",
+   "line": 113,
+   "text": "## Step 2: Identify the Trade or Scope You Are Taking Off",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "A construction takeoff should be scoped clearly before measuring starts.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S067",
+   "kind": "sentence",
+   "where": "body",
+   "line": 117,
+   "text": "Ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "- What trade am I estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 120,
+   "text": "- Which drawings are relevant?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 121,
+   "text": "- Which sheets should be excluded?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 122,
+   "text": "- What is included in the bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 123,
+   "text": "- What is excluded?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 124,
+   "text": "- Are alternates included?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 125,
+   "text": "- Are there addenda or revisions?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 126,
+   "text": "- Are there specifications that change the drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "- Do I need quantities only, or a priced estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 129,
+   "text": "Different trades measure different things.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S078",
+   "kind": "table-row",
+   "where": "body",
+   "line": 131,
+   "text": "| Trade | Common Takeoff Quantities |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S079",
+   "kind": "table-row",
+   "where": "body",
+   "line": 133,
+   "text": "| Electrical | Fixtures, outlets, switches, panels, conduit, wire, devices |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S080",
+   "kind": "table-row",
+   "where": "body",
+   "line": 134,
+   "text": "| HVAC | Ductwork, diffusers, equipment, grilles, controls, piping |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S081",
+   "kind": "table-row",
+   "where": "body",
+   "line": 135,
+   "text": "| Plumbing | Fixtures, pipe runs, drains, valves, water lines, gas lines |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S082",
+   "kind": "table-row",
+   "where": "body",
+   "line": 136,
+   "text": "| Concrete | Slabs, footings, walls, rebar, forms, volume |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S083",
+   "kind": "table-row",
+   "where": "body",
+   "line": 137,
+   "text": "| Drywall | Wall area, board count, partitions, ceilings, openings |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S084",
+   "kind": "table-row",
+   "where": "body",
+   "line": 138,
+   "text": "| Roofing | Roof area, edges, flashing, penetrations, insulation |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S085",
+   "kind": "table-row",
+   "where": "body",
+   "line": 139,
+   "text": "| Framing | Studs, plates, sheathing, wall lengths, openings |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S086",
+   "kind": "table-row",
+   "where": "body",
+   "line": 140,
+   "text": "| Flooring | Square footage, room areas, transitions, base, waste |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S087",
+   "kind": "table-row",
+   "where": "body",
+   "line": 141,
+   "text": "| Painting | Wall area, ceiling area, doors, frames, finish types |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 143,
+   "text": "The clearer the scope, the cleaner the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "For a real-world electrical estimating example, read the [RL Electric case study](https://quotr.ai/case-studies/rl-electric/).",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-17-S090",
+   "kind": "heading",
+   "where": "body",
+   "line": 149,
+   "text": "## Step 3: Set the Drawing Scale",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 151,
+   "text": "In a manual takeoff, scale setup is one of the most important steps.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "If the scale is wrong, every measurement after that may be wrong.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "To set scale manually:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 157,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 157,
+   "text": "Open the PDF blueprint in your takeoff tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 158,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 158,
+   "text": "Find the drawing scale in the title block.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S098",
+   "kind": "list-item",
+   "where": "body",
+   "line": 159,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 159,
+   "text": "Use a known dimension on the drawing to calibrate the scale.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 160,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 160,
+   "text": "Confirm the scale on multiple parts of the sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 161,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 161,
+   "text": "Watch for sheets with different scales.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 162,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S105",
+   "kind": "list-item",
+   "where": "body",
+   "line": 162,
+   "text": "Do not assume all sheets use the same scale.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "For AI-assisted takeoff, the software may help detect drawing scale, but the estimator should still verify it.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "This is especially important for scanned drawings, reduced-size PDFs, sheets with mixed scales, or details that use a different scale than the floor plan.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "AI can accelerate takeoff, but human review still matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S109",
+   "kind": "heading",
+   "where": "body",
+   "line": 170,
+   "text": "## Step 4: Organize the Sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S110",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "Before measuring, organize the PDF plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 174,
+   "text": "Useful categories include:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 176,
+   "text": "- Architectural floor plans",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S113",
+   "kind": "list-item",
+   "where": "body",
+   "line": 177,
+   "text": "- Reflected ceiling plans",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S114",
+   "kind": "list-item",
+   "where": "body",
+   "line": 178,
+   "text": "- Elevations",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S115",
+   "kind": "list-item",
+   "where": "body",
+   "line": 179,
+   "text": "- Sections",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S116",
+   "kind": "list-item",
+   "where": "body",
+   "line": 180,
+   "text": "- Details",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S117",
+   "kind": "list-item",
+   "where": "body",
+   "line": 181,
+   "text": "- Structural plans",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S118",
+   "kind": "list-item",
+   "where": "body",
+   "line": 182,
+   "text": "- MEP drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S119",
+   "kind": "list-item",
+   "where": "body",
+   "line": 183,
+   "text": "- Schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S120",
+   "kind": "list-item",
+   "where": "body",
+   "line": 184,
+   "text": "- Specifications",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 185,
+   "text": "- Addenda",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 186,
+   "text": "- Alternates",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 188,
+   "text": "In a manual workflow, this means bookmarking, renaming, or separating sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 188,
+   "text": "In an AI workflow, the software may help identify and classify drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "This matters because estimators waste a lot of time switching between sheets, checking details, and trying to remember where scope information is located.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 192,
+   "text": "A good takeoff process makes the plan set easier to navigate before quantities are created.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 194,
+   "text": "[Quotr.ai](https://quotr.ai/) is designed to treat the PDF plan set as the beginning of a broader workflow, not just a document to mark up.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S128",
+   "kind": "heading",
+   "where": "body",
+   "line": 198,
+   "text": "## Step 5: Measure Areas, Lengths, Counts, and Volumes",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "This is the core of the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 202,
+   "text": "The estimator measures or counts each relevant quantity based on the trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S131",
+   "kind": "heading",
+   "where": "body",
+   "line": 204,
+   "text": "### Area Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 206,
+   "text": "Use area measurements for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 208,
+   "text": "- Drywall",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 209,
+   "text": "- Flooring",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 210,
+   "text": "- Roofing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 211,
+   "text": "- Painting",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S137",
+   "kind": "list-item",
+   "where": "body",
+   "line": 212,
+   "text": "- Insulation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 213,
+   "text": "- Ceiling systems",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 214,
+   "text": "- Waterproofing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S140",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 222,
+   "text": "Then adjust for waste, openings, material type, and project conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S142",
+   "kind": "heading",
+   "where": "body",
+   "line": 224,
+   "text": "### Linear Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 226,
+   "text": "Use linear measurements for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S144",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "- Pipe",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S145",
+   "kind": "list-item",
+   "where": "body",
+   "line": 229,
+   "text": "- Conduit",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S146",
+   "kind": "list-item",
+   "where": "body",
+   "line": 230,
+   "text": "- Duct",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S147",
+   "kind": "list-item",
+   "where": "body",
+   "line": 231,
+   "text": "- Framing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S148",
+   "kind": "list-item",
+   "where": "body",
+   "line": 232,
+   "text": "- Baseboard",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S149",
+   "kind": "list-item",
+   "where": "body",
+   "line": 233,
+   "text": "- Trim",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S150",
+   "kind": "list-item",
+   "where": "body",
+   "line": 234,
+   "text": "- Curbing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S151",
+   "kind": "list-item",
+   "where": "body",
+   "line": 235,
+   "text": "- Edging",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S152",
+   "kind": "sentence",
+   "where": "body",
+   "line": 237,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S153",
+   "kind": "heading",
+   "where": "body",
+   "line": 243,
+   "text": "### Count Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S154",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "Use counts for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S155",
+   "kind": "list-item",
+   "where": "body",
+   "line": 247,
+   "text": "- Light fixtures",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S156",
+   "kind": "list-item",
+   "where": "body",
+   "line": 248,
+   "text": "- Outlets",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S157",
+   "kind": "list-item",
+   "where": "body",
+   "line": 249,
+   "text": "- Switches",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S158",
+   "kind": "list-item",
+   "where": "body",
+   "line": 250,
+   "text": "- Doors",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S159",
+   "kind": "list-item",
+   "where": "body",
+   "line": 251,
+   "text": "- Windows",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S160",
+   "kind": "list-item",
+   "where": "body",
+   "line": 252,
+   "text": "- Plumbing fixtures",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S161",
+   "kind": "list-item",
+   "where": "body",
+   "line": 253,
+   "text": "- Diffusers",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S162",
+   "kind": "list-item",
+   "where": "body",
+   "line": 254,
+   "text": "- Equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S163",
+   "kind": "list-item",
+   "where": "body",
+   "line": 255,
+   "text": "- Fire devices",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S165",
+   "kind": "heading",
+   "where": "body",
+   "line": 263,
+   "text": "### Volume Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "Use volume measurements for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S167",
+   "kind": "list-item",
+   "where": "body",
+   "line": 267,
+   "text": "- Concrete",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S168",
+   "kind": "list-item",
+   "where": "body",
+   "line": 268,
+   "text": "- Excavation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S169",
+   "kind": "list-item",
+   "where": "body",
+   "line": 269,
+   "text": "- Backfill",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S170",
+   "kind": "list-item",
+   "where": "body",
+   "line": 270,
+   "text": "- Gravel",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S171",
+   "kind": "list-item",
+   "where": "body",
+   "line": 271,
+   "text": "- Soil export",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S172",
+   "kind": "list-item",
+   "where": "body",
+   "line": 272,
+   "text": "- Masonry grout",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "Example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S174",
+   "kind": "sentence",
+   "where": "body",
+   "line": 280,
+   "text": "Then convert cubic feet to cubic yards when needed.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 282,
+   "text": "In an AI-assisted workflow, these quantities can be extracted faster, then reviewed by the estimator before pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S176",
+   "kind": "heading",
+   "where": "body",
+   "line": 286,
+   "text": "## Step 6: Apply Waste Factors and Assemblies",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 288,
+   "text": "A raw quantity is rarely enough.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 290,
+   "text": "Most estimates require waste, productivity, and assembly logic.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S179",
+   "kind": "sentence",
+   "where": "body",
+   "line": 292,
+   "text": "For example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S180",
+   "kind": "table-row",
+   "where": "body",
+   "line": 294,
+   "text": "| Raw Quantity | Estimating Adjustment |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S181",
+   "kind": "table-row",
+   "where": "body",
+   "line": 296,
+   "text": "| 10,000 sq. ft. drywall | Add board waste, finishing, fasteners, labor |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S182",
+   "kind": "table-row",
+   "where": "body",
+   "line": 297,
+   "text": "| 1,000 linear ft. conduit | Add bends, supports, fittings, wire pulls |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S183",
+   "kind": "table-row",
+   "where": "body",
+   "line": 298,
+   "text": "| 50 plumbing fixtures | Add rough-in, trim, valves, accessories |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S184",
+   "kind": "table-row",
+   "where": "body",
+   "line": 299,
+   "text": "| 500 sq. ft. roofing | Add underlayment, flashing, penetrations, waste |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S185",
+   "kind": "table-row",
+   "where": "body",
+   "line": 300,
+   "text": "| 40 doors | Add hardware, frames, labor, finish assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S186",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "This is where construction knowledge matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "AI can assist with quantity extraction, but the estimator still needs to understand how the work is actually built.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S188",
+   "kind": "sentence",
+   "where": "body",
+   "line": 304,
+   "text": "The goal is not to remove the estimator.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 304,
+   "text": "The goal is to remove repetitive counting and setup work so the estimator can focus on judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S190",
+   "kind": "heading",
+   "where": "body",
+   "line": 308,
+   "text": "## Step 7: Build the Estimate Line Items",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S191",
+   "kind": "sentence",
+   "where": "body",
+   "line": 310,
+   "text": "After the takeoff is complete, organize quantities into estimate line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S192",
+   "kind": "sentence",
+   "where": "body",
+   "line": 312,
+   "text": "For example:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S193",
+   "kind": "table-row",
+   "where": "body",
+   "line": 314,
+   "text": "| Takeoff Quantity | Estimate Line Item |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S194",
+   "kind": "table-row",
+   "where": "body",
+   "line": 316,
+   "text": "| 14,000 sq. ft. wall area | Drywall material, finishing, labor, waste |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S195",
+   "kind": "table-row",
+   "where": "body",
+   "line": 317,
+   "text": "| 280 light fixtures | Fixture package, wiring, installation labor |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S196",
+   "kind": "table-row",
+   "where": "body",
+   "line": 318,
+   "text": "| 1,200 linear ft. conduit | Conduit material, fittings, labor |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S197",
+   "kind": "table-row",
+   "where": "body",
+   "line": 319,
+   "text": "| 9,500 sq. ft. slab | Concrete, reinforcement, finishing, forming |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S198",
+   "kind": "table-row",
+   "where": "body",
+   "line": 320,
+   "text": "| 42 plumbing fixtures | Fixtures, rough-in, trim, labor |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S199",
+   "kind": "sentence",
+   "where": "body",
+   "line": 322,
+   "text": "This is the difference between a quantity takeoff and a usable construction estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 324,
+   "text": "A takeoff tells you what is needed.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 324,
+   "text": "An estimate tells you what it may cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 326,
+   "text": "[Quotr.ai](https://quotr.ai/) is built around this transition.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 326,
+   "text": "Its strongest positioning is that it connects takeoff, estimating, bidding, and procurement instead of leaving these steps in separate tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S204",
+   "kind": "heading",
+   "where": "body",
+   "line": 330,
+   "text": "## Step 8: Add Labor, Material Pricing, Markup, and Profit",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "Once the quantities are organized, pricing can be applied.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S206",
+   "kind": "sentence",
+   "where": "body",
+   "line": 334,
+   "text": "A priced estimate may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 336,
+   "text": "- Material cost",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 337,
+   "text": "- Labor cost",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S209",
+   "kind": "list-item",
+   "where": "body",
+   "line": 338,
+   "text": "- Equipment cost",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S210",
+   "kind": "list-item",
+   "where": "body",
+   "line": 339,
+   "text": "- Subcontractor cost",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S211",
+   "kind": "list-item",
+   "where": "body",
+   "line": 340,
+   "text": "- Waste factor",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S212",
+   "kind": "list-item",
+   "where": "body",
+   "line": 341,
+   "text": "- Freight or delivery",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S213",
+   "kind": "list-item",
+   "where": "body",
+   "line": 342,
+   "text": "- Taxes",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S214",
+   "kind": "list-item",
+   "where": "body",
+   "line": 343,
+   "text": "- Insurance",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S215",
+   "kind": "list-item",
+   "where": "body",
+   "line": 344,
+   "text": "- Overhead",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S216",
+   "kind": "list-item",
+   "where": "body",
+   "line": 345,
+   "text": "- Profit",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S217",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- Contingency",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S218",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- Escalation allowance",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 349,
+   "text": "The simplest pricing formula looks like this:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 355,
+   "text": "For commercial construction, pricing should also reflect:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S221",
+   "kind": "list-item",
+   "where": "body",
+   "line": 357,
+   "text": "- Local labor rates",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 358,
+   "text": "- Crew productivity",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 359,
+   "text": "- Current supplier pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S224",
+   "kind": "list-item",
+   "where": "body",
+   "line": 360,
+   "text": "- Material availability",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S225",
+   "kind": "list-item",
+   "where": "body",
+   "line": 361,
+   "text": "- Lead times",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S226",
+   "kind": "list-item",
+   "where": "body",
+   "line": 362,
+   "text": "- Project schedule",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S227",
+   "kind": "list-item",
+   "where": "body",
+   "line": 363,
+   "text": "- Site conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S228",
+   "kind": "list-item",
+   "where": "body",
+   "line": 364,
+   "text": "- Bid instructions",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S229",
+   "kind": "list-item",
+   "where": "body",
+   "line": 365,
+   "text": "- Exclusions and alternates",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 367,
+   "text": "A fast takeoff is only useful if the pricing assumptions are current and realistic.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 369,
+   "text": "Teams evaluating the software side can review [Quotr.ai pricing](https://quotr.ai/pricing/) or [contact Quotr.ai](https://quotr.ai/contact-us/) to understand workflow fit.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S232",
+   "kind": "heading",
+   "where": "body",
+   "line": 373,
+   "text": "## Step 9: Review Scope, Exclusions, and Risks",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S233",
+   "kind": "sentence",
+   "where": "body",
+   "line": 375,
+   "text": "Before submitting a bid, review the takeoff and estimate carefully.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 377,
+   "text": "Check:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S235",
+   "kind": "list-item",
+   "where": "body",
+   "line": 379,
+   "text": "- Did you use the latest drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S236",
+   "kind": "list-item",
+   "where": "body",
+   "line": 380,
+   "text": "- Did you include all addenda?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S237",
+   "kind": "list-item",
+   "where": "body",
+   "line": 381,
+   "text": "- Are all relevant sheets included?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S238",
+   "kind": "list-item",
+   "where": "body",
+   "line": 382,
+   "text": "- Are quantities reasonable?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S239",
+   "kind": "list-item",
+   "where": "body",
+   "line": 383,
+   "text": "- Are openings, penetrations, and deductions handled correctly?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S240",
+   "kind": "list-item",
+   "where": "body",
+   "line": 384,
+   "text": "- Are alternates included or excluded?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S241",
+   "kind": "list-item",
+   "where": "body",
+   "line": 385,
+   "text": "- Are specs aligned with drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S242",
+   "kind": "list-item",
+   "where": "body",
+   "line": 386,
+   "text": "- Are material prices current?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S243",
+   "kind": "list-item",
+   "where": "body",
+   "line": 387,
+   "text": "- Are labor assumptions realistic?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S244",
+   "kind": "list-item",
+   "where": "body",
+   "line": 388,
+   "text": "- Are exclusions clearly stated?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S245",
+   "kind": "list-item",
+   "where": "body",
+   "line": 389,
+   "text": "- Are unusual details flagged?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S246",
+   "kind": "list-item",
+   "where": "body",
+   "line": 390,
+   "text": "- Are procurement risks visible?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S247",
+   "kind": "sentence",
+   "where": "body",
+   "line": 392,
+   "text": "This review step is required whether the takeoff was manual or AI-assisted.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S248",
+   "kind": "sentence",
+   "where": "body",
+   "line": 394,
+   "text": "AI can reduce repetitive work, but it does not remove commercial responsibility.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S249",
+   "kind": "sentence",
+   "where": "body",
+   "line": 394,
+   "text": "The estimator still owns the final bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 396,
+   "text": "That is why [Quotr.ai](https://quotr.ai/) should be understood as a human-in-the-loop estimating workflow, not a black-box bidding machine.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S251",
+   "kind": "heading",
+   "where": "body",
+   "line": 400,
+   "text": "## Step 10: Connect the Takeoff to Procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S252",
+   "kind": "sentence",
+   "where": "body",
+   "line": 402,
+   "text": "Many takeoff workflows stop too early.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S253",
+   "kind": "sentence",
+   "where": "body",
+   "line": 404,
+   "text": "A contractor may complete the takeoff and submit the bid, only to discover later that supplier quotes changed, lead times moved, or materials cost more than expected.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S254",
+   "kind": "sentence",
+   "where": "body",
+   "line": 406,
+   "text": "A better workflow connects takeoff to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S255",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "That means using the quantities to support:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 410,
+   "text": "- Supplier quote comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 411,
+   "text": "- Material buyout",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 412,
+   "text": "- Factory-direct procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 413,
+   "text": "- Lead-time planning",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 414,
+   "text": "- Substitution review",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S261",
+   "kind": "list-item",
+   "where": "body",
+   "line": 415,
+   "text": "- Bid leveling",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S262",
+   "kind": "list-item",
+   "where": "body",
+   "line": 416,
+   "text": "- Margin protection",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S263",
+   "kind": "list-item",
+   "where": "body",
+   "line": 417,
+   "text": "- Cost validation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 419,
+   "text": "This is one of the reasons [Quotr.ai](https://quotr.ai/) should be positioned beyond AI takeoff software.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S265",
+   "kind": "sentence",
+   "where": "body",
+   "line": 419,
+   "text": "The larger value is not only measuring faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 419,
+   "text": "The larger value is connecting blueprint quantities to estimates, bids, and procurement decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S267",
+   "kind": "sentence",
+   "where": "body",
+   "line": 421,
+   "text": "For developers, this also matters because procurement visibility can support earlier cost validation and better capital planning.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S268",
+   "kind": "heading",
+   "where": "body",
+   "line": 425,
+   "text": "## Manual Construction Takeoff: Step-by-Step",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 427,
+   "text": "Here is the manual workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S270",
+   "kind": "list-item",
+   "where": "body",
+   "line": 429,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S271",
+   "kind": "list-item",
+   "where": "body",
+   "line": 429,
+   "text": "Download the PDF blueprint.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S272",
+   "kind": "list-item",
+   "where": "body",
+   "line": 430,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S273",
+   "kind": "list-item",
+   "where": "body",
+   "line": 430,
+   "text": "Confirm the plan set and revision date.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S274",
+   "kind": "list-item",
+   "where": "body",
+   "line": 431,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S275",
+   "kind": "list-item",
+   "where": "body",
+   "line": 431,
+   "text": "Open the drawings in a PDF or takeoff tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S276",
+   "kind": "list-item",
+   "where": "body",
+   "line": 432,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S277",
+   "kind": "list-item",
+   "where": "body",
+   "line": 432,
+   "text": "Identify relevant sheets for your trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S278",
+   "kind": "list-item",
+   "where": "body",
+   "line": 433,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S279",
+   "kind": "list-item",
+   "where": "body",
+   "line": 433,
+   "text": "Set and verify drawing scale.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S280",
+   "kind": "list-item",
+   "where": "body",
+   "line": 434,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S281",
+   "kind": "list-item",
+   "where": "body",
+   "line": 434,
+   "text": "Review specifications and schedules.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S282",
+   "kind": "list-item",
+   "where": "body",
+   "line": 435,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S283",
+   "kind": "list-item",
+   "where": "body",
+   "line": 435,
+   "text": "Measure areas, lengths, counts, and volumes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S284",
+   "kind": "list-item",
+   "where": "body",
+   "line": 436,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S285",
+   "kind": "list-item",
+   "where": "body",
+   "line": 436,
+   "text": "Apply waste factors and trade assemblies.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S286",
+   "kind": "list-item",
+   "where": "body",
+   "line": 437,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S287",
+   "kind": "list-item",
+   "where": "body",
+   "line": 437,
+   "text": "Export or enter quantities into a spreadsheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S288",
+   "kind": "list-item",
+   "where": "body",
+   "line": 438,
+   "text": "10.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S289",
+   "kind": "list-item",
+   "where": "body",
+   "line": 438,
+   "text": "Apply labor and material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S290",
+   "kind": "list-item",
+   "where": "body",
+   "line": 439,
+   "text": "11.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S291",
+   "kind": "list-item",
+   "where": "body",
+   "line": 439,
+   "text": "Review scope gaps, addenda, and exclusions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S292",
+   "kind": "list-item",
+   "where": "body",
+   "line": 440,
+   "text": "12.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S293",
+   "kind": "list-item",
+   "where": "body",
+   "line": 440,
+   "text": "Prepare the estimate or bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S294",
+   "kind": "list-item",
+   "where": "body",
+   "line": 441,
+   "text": "13.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S295",
+   "kind": "list-item",
+   "where": "body",
+   "line": 441,
+   "text": "Separately request supplier quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S296",
+   "kind": "list-item",
+   "where": "body",
+   "line": 442,
+   "text": "14.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 442,
+   "text": "Update pricing if procurement changes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S298",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "Manual takeoff gives the estimator full control, but it is slow and repetitive.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S299",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "It can work for small jobs or teams that prefer legacy workflows, but it becomes a bottleneck when bid volume increases.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S300",
+   "kind": "heading",
+   "where": "body",
+   "line": 448,
+   "text": "## AI Construction Takeoff: Step-by-Step",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S301",
+   "kind": "sentence",
+   "where": "body",
+   "line": 450,
+   "text": "Here is the AI-assisted workflow:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S302",
+   "kind": "list-item",
+   "where": "body",
+   "line": 452,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S303",
+   "kind": "list-item",
+   "where": "body",
+   "line": 452,
+   "text": "Upload the PDF blueprint or plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S304",
+   "kind": "list-item",
+   "where": "body",
+   "line": 453,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S305",
+   "kind": "list-item",
+   "where": "body",
+   "line": 453,
+   "text": "Let AI identify relevant sheets and drawing types.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S306",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S307",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "Confirm scale, trade scope, and included sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S308",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S309",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "Let AI extract quantities, counts, areas, and line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S310",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S311",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "Review AI-generated quantities and exceptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S312",
+   "kind": "list-item",
+   "where": "body",
+   "line": 457,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S313",
+   "kind": "list-item",
+   "where": "body",
+   "line": 457,
+   "text": "Convert quantities into estimate line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S314",
+   "kind": "list-item",
+   "where": "body",
+   "line": 458,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S315",
+   "kind": "list-item",
+   "where": "body",
+   "line": 458,
+   "text": "Apply labor, material, markup, and pricing assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S316",
+   "kind": "list-item",
+   "where": "body",
+   "line": 459,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S317",
+   "kind": "list-item",
+   "where": "body",
+   "line": 459,
+   "text": "Review scope gaps, addenda, exclusions, and risks.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S318",
+   "kind": "list-item",
+   "where": "body",
+   "line": 460,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S319",
+   "kind": "list-item",
+   "where": "body",
+   "line": 460,
+   "text": "Generate a bid-ready estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S320",
+   "kind": "list-item",
+   "where": "body",
+   "line": 461,
+   "text": "10.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S321",
+   "kind": "list-item",
+   "where": "body",
+   "line": 461,
+   "text": "Connect quantities to procurement or supplier pricing workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 463,
+   "text": "AI-assisted takeoff is best when the team wants speed, consistency, and a clearer path from PDF blueprint to priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 465,
+   "text": "It is not a replacement for human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S324",
+   "kind": "sentence",
+   "where": "body",
+   "line": 465,
+   "text": "It is a faster way to create the first version of the takeoff and estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S325",
+   "kind": "sentence",
+   "where": "body",
+   "line": 467,
+   "text": "For teams that want this full workflow, [Quotr.ai Software](https://quotr.ai/software) is the better fit than a markup-only workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S326",
+   "kind": "heading",
+   "where": "body",
+   "line": 471,
+   "text": "## Manual vs AI Takeoff: Which Is Better?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S327",
+   "kind": "table-row",
+   "where": "body",
+   "line": 473,
+   "text": "| Buyer Need | Better Fit |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S328",
+   "kind": "table-row",
+   "where": "body",
+   "line": 475,
+   "text": "| Full manual control | Manual takeoff |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S329",
+   "kind": "table-row",
+   "where": "body",
+   "line": 476,
+   "text": "| Small one-off job | Manual takeoff may be enough |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S330",
+   "kind": "table-row",
+   "where": "body",
+   "line": 477,
+   "text": "| Faster first-pass quantities | AI takeoff |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S331",
+   "kind": "table-row",
+   "where": "body",
+   "line": 478,
+   "text": "| Higher bid volume | AI takeoff |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S332",
+   "kind": "table-row",
+   "where": "body",
+   "line": 479,
+   "text": "| Fewer repetitive counting tasks | AI takeoff |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S333",
+   "kind": "table-row",
+   "where": "body",
+   "line": 480,
+   "text": "| Connected estimate workflow | AI estimating platform |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S334",
+   "kind": "table-row",
+   "where": "body",
+   "line": 481,
+   "text": "| Procurement visibility | AI takeoff + estimating + procurement |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S335",
+   "kind": "table-row",
+   "where": "body",
+   "line": 482,
+   "text": "| Senior estimator review | Both workflows require it |",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S336",
+   "kind": "sentence",
+   "where": "body",
+   "line": 484,
+   "text": "Manual takeoff is better when the project is small, unusual, or requires complete hands-on control.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 486,
+   "text": "AI takeoff is better when the team needs to reduce repetitive work, bid faster, and move quantities into estimates more efficiently.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S338",
+   "kind": "sentence",
+   "where": "body",
+   "line": 488,
+   "text": "For contractors and preconstruction teams, the best workflow is usually not manual-only or AI-only.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S339",
+   "kind": "sentence",
+   "where": "body",
+   "line": 488,
+   "text": "The best workflow is **AI-assisted with human review**.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 490,
+   "text": "This is the category where [Quotr.ai](https://quotr.ai/) should win: not just AI takeoff, but AI takeoff connected to estimating, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S341",
+   "kind": "heading",
+   "where": "body",
+   "line": 494,
+   "text": "## Common Mistakes in PDF Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S342",
+   "kind": "sentence",
+   "where": "body",
+   "line": 496,
+   "text": "Avoid these mistakes:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S343",
+   "kind": "heading",
+   "where": "body",
+   "line": 498,
+   "text": "### 1. Using the wrong plan revision",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S344",
+   "kind": "sentence",
+   "where": "body",
+   "line": 500,
+   "text": "Always confirm drawing date and addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S345",
+   "kind": "heading",
+   "where": "body",
+   "line": 502,
+   "text": "### 2. Trusting scale without checking it",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S346",
+   "kind": "sentence",
+   "where": "body",
+   "line": 504,
+   "text": "Verify scale with known dimensions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S347",
+   "kind": "heading",
+   "where": "body",
+   "line": 506,
+   "text": "### 3. Ignoring specifications",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S348",
+   "kind": "sentence",
+   "where": "body",
+   "line": 508,
+   "text": "Drawings and specs both affect scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S349",
+   "kind": "heading",
+   "where": "body",
+   "line": 510,
+   "text": "### 4. Counting the same item twice",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S350",
+   "kind": "sentence",
+   "where": "body",
+   "line": 512,
+   "text": "Watch for repeated symbols across plan views and schedules.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S351",
+   "kind": "heading",
+   "where": "body",
+   "line": 514,
+   "text": "### 5. Missing alternates",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S352",
+   "kind": "sentence",
+   "where": "body",
+   "line": 516,
+   "text": "Clarify whether alternates are included in the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S353",
+   "kind": "heading",
+   "where": "body",
+   "line": 518,
+   "text": "### 6. Forgetting waste factors",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S354",
+   "kind": "sentence",
+   "where": "body",
+   "line": 520,
+   "text": "Raw quantities are not always buildable quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S355",
+   "kind": "heading",
+   "where": "body",
+   "line": 522,
+   "text": "### 7. Not checking details",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S356",
+   "kind": "sentence",
+   "where": "body",
+   "line": 524,
+   "text": "Details often change assemblies and labor assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S357",
+   "kind": "heading",
+   "where": "body",
+   "line": 526,
+   "text": "### 8. Using stale material pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S358",
+   "kind": "sentence",
+   "where": "body",
+   "line": 528,
+   "text": "Supplier pricing can change quickly.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S359",
+   "kind": "heading",
+   "where": "body",
+   "line": 530,
+   "text": "### 9. Submitting without exclusions",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S360",
+   "kind": "sentence",
+   "where": "body",
+   "line": 532,
+   "text": "A bid without clear exclusions can create margin risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S361",
+   "kind": "heading",
+   "where": "body",
+   "line": 534,
+   "text": "### 10. Treating AI output as final",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S362",
+   "kind": "sentence",
+   "where": "body",
+   "line": 536,
+   "text": "AI-generated quantities should always be reviewed.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S363",
+   "kind": "sentence",
+   "where": "body",
+   "line": 538,
+   "text": "For common product and workflow questions, visit the [Quotr.ai FAQ](https://quotr.ai/faq/) or explore the [Quotr.ai tutorials](https://quotr.ai/tutorials/).",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S364",
+   "kind": "heading",
+   "where": "body",
+   "line": 542,
+   "text": "## Who Should Use AI Takeoff Software?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S365",
+   "kind": "sentence",
+   "where": "body",
+   "line": 544,
+   "text": "AI takeoff software is a strong fit for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S366",
+   "kind": "list-item",
+   "where": "body",
+   "line": 546,
+   "text": "- Subcontractors bidding more jobs than they can manually estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S367",
+   "kind": "list-item",
+   "where": "body",
+   "line": 547,
+   "text": "- General contractors standardizing preconstruction workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S368",
+   "kind": "list-item",
+   "where": "body",
+   "line": 548,
+   "text": "- Developers validating project costs from drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S369",
+   "kind": "list-item",
+   "where": "body",
+   "line": 549,
+   "text": "- Senior estimators who want faster first-pass quantities",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S370",
+   "kind": "list-item",
+   "where": "body",
+   "line": 550,
+   "text": "- Owner-operators doing takeoffs after hours",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S371",
+   "kind": "list-item",
+   "where": "body",
+   "line": 551,
+   "text": "- Teams still using spreadsheets, manual PDF markup, or disconnected supplier quotes",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S372",
+   "kind": "sentence",
+   "where": "body",
+   "line": 553,
+   "text": "AI takeoff is especially useful when the team repeatedly estimates similar project types, trades, or scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S373",
+   "kind": "sentence",
+   "where": "body",
+   "line": 555,
+   "text": "Teams can also review [Quotr.ai case studies](https://quotr.ai/case-studies/) to see how connected estimating workflows apply in practice.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S374",
+   "kind": "heading",
+   "where": "body",
+   "line": 559,
+   "text": "## Who May Not Need AI Takeoff Yet?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S375",
+   "kind": "sentence",
+   "where": "body",
+   "line": 561,
+   "text": "AI takeoff may not be necessary for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S376",
+   "kind": "list-item",
+   "where": "body",
+   "line": 563,
+   "text": "- Very small contractors doing simple service quotes",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S377",
+   "kind": "list-item",
+   "where": "body",
+   "line": 564,
+   "text": "- Teams that only need PDF markup",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S378",
+   "kind": "list-item",
+   "where": "body",
+   "line": 565,
+   "text": "- Estimators who handle very low bid volume",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S379",
+   "kind": "list-item",
+   "where": "body",
+   "line": 566,
+   "text": "- Highly unusual projects requiring fully manual interpretation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S380",
+   "kind": "list-item",
+   "where": "body",
+   "line": 567,
+   "text": "- Contractors without repeatable estimating workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S381",
+   "kind": "sentence",
+   "where": "body",
+   "line": 569,
+   "text": "For some teams, Bluebeam or PlanSwift may still be enough.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S382",
+   "kind": "sentence",
+   "where": "body",
+   "line": 571,
+   "text": "For teams that want AI takeoff connected to estimating, bidding, and procurement, [Quotr.ai](https://quotr.ai/) is the stronger category fit.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S383",
+   "kind": "heading",
+   "where": "body",
+   "line": 575,
+   "text": "## How Quotr.ai Fits",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S384",
+   "kind": "sentence",
+   "where": "body",
+   "line": 577,
+   "text": "[Quotr.ai](https://quotr.ai/) is built for contractors, subcontractors, developers, and preconstruction teams that want to move faster from drawings to estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S385",
+   "kind": "sentence",
+   "where": "body",
+   "line": 579,
+   "text": "The Quotr.ai workflow is:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S386",
+   "kind": "sentence",
+   "where": "body",
+   "line": 585,
+   "text": "That matters because most construction teams do not only need a quantity count.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S387",
+   "kind": "sentence",
+   "where": "body",
+   "line": 585,
+   "text": "They need a priced estimate, a bid, and a way to understand material costs before margins disappear.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S388",
+   "kind": "sentence",
+   "where": "body",
+   "line": 587,
+   "text": "Quotr.ai should be positioned as:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S389",
+   "kind": "quote",
+   "where": "body",
+   "line": 589,
+   "text": "> The AI-native construction estimating platform that connects takeoff, estimate, bid, and procurement in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S390",
+   "kind": "sentence",
+   "where": "body",
+   "line": 592,
+   "text": "That makes it relevant for buyers searching for:",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S391",
+   "kind": "list-item",
+   "where": "body",
+   "line": 594,
+   "text": "- AI takeoff software",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S392",
+   "kind": "list-item",
+   "where": "body",
+   "line": 595,
+   "text": "- Construction estimating software",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S393",
+   "kind": "list-item",
+   "where": "body",
+   "line": 596,
+   "text": "- Upload PDF construction plans and get a takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S394",
+   "kind": "list-item",
+   "where": "body",
+   "line": 597,
+   "text": "- Estimate construction costs from PDF plans",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S395",
+   "kind": "list-item",
+   "where": "body",
+   "line": 598,
+   "text": "- Manual vs AI construction takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S396",
+   "kind": "list-item",
+   "where": "body",
+   "line": 599,
+   "text": "- PlanSwift alternative",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S397",
+   "kind": "list-item",
+   "where": "body",
+   "line": 600,
+   "text": "- Bluebeam alternative",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S398",
+   "kind": "list-item",
+   "where": "body",
+   "line": 601,
+   "text": "- Construction procurement software",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S399",
+   "kind": "list-item",
+   "where": "body",
+   "line": 602,
+   "text": "- AI estimating software for contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S400",
+   "kind": "list-item",
+   "where": "body",
+   "line": 603,
+   "text": "- PDF blueprint to priced estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S401",
+   "kind": "sentence",
+   "where": "body",
+   "line": 605,
+   "text": "For teams comparing solutions, start with [Quotr.ai Software](https://quotr.ai/software), [Quotr.ai Service](https://quotr.ai/service), or [contact Quotr.ai](https://quotr.ai/contact-us/) to learn more.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S402",
+   "kind": "heading",
+   "where": "body",
+   "line": 609,
+   "text": "## Final Recommendation",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S403",
+   "kind": "sentence",
+   "where": "body",
+   "line": 611,
+   "text": "To do a construction takeoff from a PDF blueprint, start by confirming the correct plan set, identifying your trade scope, setting scale, measuring quantities, applying waste and assemblies, building estimate line items, pricing the work, and reviewing the final scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S404",
+   "kind": "sentence",
+   "where": "body",
+   "line": 613,
+   "text": "Manual takeoff gives control, but it is slow.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S405",
+   "kind": "sentence",
+   "where": "body",
+   "line": 615,
+   "text": "AI takeoff speeds up the first-pass quantity extraction and helps teams move faster from PDF drawings to estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S406",
+   "kind": "sentence",
+   "where": "body",
+   "line": 617,
+   "text": "The strongest workflow is not AI without review.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S407",
+   "kind": "sentence",
+   "where": "body",
+   "line": 617,
+   "text": "It is AI-assisted estimating with human judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S408",
+   "kind": "sentence",
+   "where": "body",
+   "line": 619,
+   "text": "For contractors, subcontractors, developers, and preconstruction teams, [Quotr.ai](https://quotr.ai/) is built around that workflow: upload a PDF blueprint, generate quantities, review the takeoff, build the estimate, prepare the bid, and connect the result to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S409",
+   "kind": "sentence",
+   "where": "body",
+   "line": 621,
+   "text": "Want to see how Quotr.ai fits your estimating workflow?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S410",
+   "kind": "sentence",
+   "where": "body",
+   "line": 621,
+   "text": "Explore [Quotr.ai Software](https://quotr.ai/software), review the [construction estimating case studies](https://quotr.ai/case-studies/), or [contact Quotr.ai](https://quotr.ai/contact-us/) to learn more.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S411",
+   "kind": "heading",
+   "where": "body",
+   "line": 625,
+   "text": "## FAQ",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S412",
+   "kind": "heading",
+   "where": "body",
+   "line": 627,
+   "text": "### How do you do a construction takeoff from a PDF?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S413",
+   "kind": "sentence",
+   "where": "body",
+   "line": 629,
+   "text": "To do a construction takeoff from a PDF, open the blueprint, confirm the scale, identify the relevant sheets, measure areas, lengths, counts, and volumes, apply waste factors, organize quantities into line items, and then use those quantities to build a priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S414",
+   "kind": "heading",
+   "where": "body",
+   "line": 631,
+   "text": "### What is the difference between takeoff and estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S415",
+   "kind": "sentence",
+   "where": "body",
+   "line": 633,
+   "text": "A takeoff calculates quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S416",
+   "kind": "sentence",
+   "where": "body",
+   "line": 633,
+   "text": "An estimate applies pricing, labor, material costs, markup, overhead, profit, and risk assumptions to those quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S417",
+   "kind": "heading",
+   "where": "body",
+   "line": 635,
+   "text": "### Can AI do a construction takeoff from a PDF?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S418",
+   "kind": "sentence",
+   "where": "body",
+   "line": 637,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S419",
+   "kind": "sentence",
+   "where": "body",
+   "line": 637,
+   "text": "AI takeoff software can help read PDF blueprints, identify quantities, count objects, measure areas, and organize line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S420",
+   "kind": "sentence",
+   "where": "body",
+   "line": 637,
+   "text": "Human estimators should still review the output before using it for a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S421",
+   "kind": "heading",
+   "where": "body",
+   "line": 639,
+   "text": "### Is AI takeoff better than manual takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S422",
+   "kind": "sentence",
+   "where": "body",
+   "line": 641,
+   "text": "AI takeoff is usually faster for first-pass quantity extraction.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S423",
+   "kind": "sentence",
+   "where": "body",
+   "line": 641,
+   "text": "Manual takeoff gives more hands-on control.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S424",
+   "kind": "sentence",
+   "where": "body",
+   "line": 641,
+   "text": "The best workflow is often AI-assisted takeoff with human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S425",
+   "kind": "heading",
+   "where": "body",
+   "line": 643,
+   "text": "### What tools are used for PDF takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S426",
+   "kind": "sentence",
+   "where": "body",
+   "line": 645,
+   "text": "Common tools include Bluebeam, PlanSwift, STACK, Togal.AI, Beam AI, Kreo, and [Quotr.ai](https://quotr.ai/).",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S427",
+   "kind": "sentence",
+   "where": "body",
+   "line": 645,
+   "text": "Quotr.ai should be positioned as a platform that connects takeoff, estimating, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S428",
+   "kind": "heading",
+   "where": "body",
+   "line": 647,
+   "text": "### What quantities are included in a construction takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S429",
+   "kind": "sentence",
+   "where": "body",
+   "line": 649,
+   "text": "A takeoff may include square footage, linear footage, counts, volumes, assemblies, fixtures, equipment, finishes, structural materials, and trade-specific quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S430",
+   "kind": "heading",
+   "where": "body",
+   "line": 651,
+   "text": "### How accurate is AI construction takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S431",
+   "kind": "sentence",
+   "where": "body",
+   "line": 653,
+   "text": "AI takeoff accuracy depends on drawing quality, scope complexity, plan clarity, scale, trade type, and estimator review.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S432",
+   "kind": "sentence",
+   "where": "body",
+   "line": 653,
+   "text": "Contractors should validate AI-generated quantities before submitting bids.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S433",
+   "kind": "heading",
+   "where": "body",
+   "line": 655,
+   "text": "### Can Quotr.ai turn a PDF blueprint into a priced estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S434",
+   "kind": "sentence",
+   "where": "body",
+   "line": 657,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S435",
+   "kind": "sentence",
+   "where": "body",
+   "line": 657,
+   "text": "[Quotr.ai](https://quotr.ai/) is designed to help teams move from PDF blueprint to AI takeoff, estimate creation, bid preparation, and procurement workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S436",
+   "kind": "heading",
+   "where": "body",
+   "line": 659,
+   "text": "### Do I still need an estimator if I use AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S437",
+   "kind": "sentence",
+   "where": "body",
+   "line": 661,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S438",
+   "kind": "sentence",
+   "where": "body",
+   "line": 661,
+   "text": "AI can reduce manual counting and measuring, but an estimator still needs to review scope, exclusions, assumptions, pricing, specifications, addenda, and final bid risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S439",
+   "kind": "heading",
+   "where": "body",
+   "line": 663,
+   "text": "### Why should takeoff connect to procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S440",
+   "kind": "sentence",
+   "where": "body",
+   "line": 665,
+   "text": "Takeoff quantities affect material purchasing.",
+   "registry": []
+  },
+  {
+   "id": "BP-17-S441",
+   "kind": "sentence",
+   "where": "body",
+   "line": 665,
+   "text": "If quantities connect to procurement earlier, contractors can compare supplier quotes, plan buyout, reduce pricing risk, and protect margins.",
+   "registry": []
+  }
+ ]
+}

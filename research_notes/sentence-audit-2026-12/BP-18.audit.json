@@ -1,0 +1,3162 @@
+{
+ "post": "BP-18",
+ "results": [
+  {
+   "id": "BP-18-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S002",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and an AI Agent for drawing questions; CLM-003 (in-review): Software, Service and Procurement. https://quotr.ai/software/ (snapshot 2026-12-01) \"One platform from takeoff to purchase order\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S005",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S006",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S013",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S014",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S018",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S021",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S022",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S024",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S031",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S036",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S038",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S040",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S041",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S043",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S044",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S045",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SEO keyword list.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S048",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to Quotr blog (live URL returns 200).",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S055",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S060",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S061",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S062",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S065",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S068",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S073",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S076",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S077",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S079",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S084",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to Quotr blog (live URL returns 200).",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S086",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S092",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S095",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S097",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S099",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S101",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to Quotr blog.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S102",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and an AI Agent for drawing questions; CLM-003 (in-review): Software, Service and Procurement. https://quotr.ai/software/ (snapshot 2026-12-01) \"One platform from takeoff to purchase order\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S107",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S110",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S111",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S115",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S116",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S117",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S119",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S121",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S122",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S123",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S124",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S125",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S126",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S127",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to Quotr comparison post; no factual claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S128",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S130",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S132",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S135",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S136",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S137",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S138",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S139",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S141",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S143",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S144",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S145",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S146",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S147",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S148",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S149",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S150",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S151",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S152",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S154",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S155",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S156",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S157",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S159",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S161",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S162",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and an AI Agent for drawing questions; CLM-003 (in-review): Software, Service and Procurement. Bid packages map to bid management/RFQs (\"RFQs and bid comparison when you need them\", /software/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S163",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link to Quotr blog.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S164",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S167",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S168",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S169",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\" Homepage also has a \"For developers\" path.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S170",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S171",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S172",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S173",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S175",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S176",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) \"Every extracted quantity stays editable — full estimator control\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S178",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S180",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S181",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S182",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Understates general AI tools: OpenAI says ChatGPT reads drawings in PDFs too. https://help.openai.com/en/articles/8555545-file-uploads-faq — \"ChatGPT can analyze both text and images in PDFs, including charts and diagrams.\"",
+   "fix": "General AI tools like ChatGPT can read PDFs, including drawings, and answer questions about them, but they are not connected to your takeoff, cost database or bid."
+  },
+  {
+   "id": "BP-18-S183",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S184",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S185",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S187",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S188",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S190",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S191",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S192",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S193",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S194",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S195",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and an AI Agent for drawing questions; CLM-003 (in-review): Software, Service and Procurement. https://quotr.ai/software/ (snapshot 2026-12-01) \"One platform from takeoff to purchase order\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S196",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S197",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S198",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S200",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S201",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S202",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S203",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S204",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S205",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S206",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S207",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S208",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S209",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S210",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S211",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S212",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S213",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S214",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S215",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S216",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S217",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S218",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S219",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S220",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Example questions you can ask Quotr AI about drawings, specs, scope, and pricing.\" / https://quotr.ai/prompt-library/ (fetched 2026-12-01) — \"Summarize the project basics, the [trade] scope, the material list, and where each item is on the drawings.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S221",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S222",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S223",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S224",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S225",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S226",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S227",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S228",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S229",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S230",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S231",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S232",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S233",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S234",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S235",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S236",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S237",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S238",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S239",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S240",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S241",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S242",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S243",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S244",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S245",
+   "class": "external-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Vague trend; consistent with ABC estimate of 349,000 net new workers needed in 2026 (round 1). No number stated.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S246",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S247",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S248",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S249",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S250",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S251",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S252",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S253",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S254",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S255",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S256",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S257",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S258",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S259",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S260",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S261",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S262",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S263",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S264",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sweeping claim that \"many estimating tools stop at measurement\" with no criteria; mainstream tools (STACK, PlanSwift, Togal) include estimating or pricing features (ConstructConnect 2026 guide, saved snapshot).",
+   "fix": "Quotr.ai has written about [the takeoff-to-transaction gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/) because measurement is only the first step toward a priced, purchased job."
+  },
+  {
+   "id": "BP-18-S265",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S266",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S267",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S268",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S269",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S270",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S271",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S272",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S273",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S274",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S275",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S276",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S277",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S278",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S279",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S280",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S281",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S282",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S283",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S284",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S285",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S286",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S287",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S288",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S289",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S290",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S291",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S292",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Trend statement; link anchor \"turns plans into prices in minutes\" echoes /software/ (\"Minutes from plan to priced estimate\") and is not a measured claim here. Live URL returns 200.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S293",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S294",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S295",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S296",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S297",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S298",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S299",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S300",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S301",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S302",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example question / list item; capability examples consistent with the prompt library.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S303",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S304",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S305",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S306",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S307",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S308",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S309",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S310",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S311",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S312",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S313",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S314",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S315",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S316",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S317",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\" Note: Lite includes a \"Basic AI agent\" and Plus \"Advanced AI\" (https://quotr.ai/pricing/ snapshot); the post never says which plan answers which questions.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S318",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S319",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S320",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S321",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable description of ChatGPT; no number or legal claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S322",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, supplier price comparison, proposals and an AI Agent for drawing questions; CLM-003 (in-review): Software, Service and Procurement. https://quotr.ai/software/ (snapshot 2026-12-01) \"One platform from takeoff to purchase order\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S323",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S324",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S325",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S326",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S327",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S328",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S329",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S330",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S331",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S332",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S333",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S334",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S335",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S336",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S337",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S338",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S339",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S340",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S341",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S342",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S343",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software \"has an AI Agent that answers questions about the drawings\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Ask in plain language — the AI Agent reads your plans directly.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S344",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S345",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S346",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-18-S347",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

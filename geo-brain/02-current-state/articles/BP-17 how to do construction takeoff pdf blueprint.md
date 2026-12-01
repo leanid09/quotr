@@ -41,6 +41,8 @@ updated_shown: 2026-05-14 (one search summary cited 'Quotr (May 14, 2026)'. It m
 ---
 # BP-17. How to Do a Construction Takeoff From a PDF Blueprint: Step-by-Step Manual vs AI Guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-17 sentence audit]] (8 problems, 0 high).
+
 > [!abstract] In one line
 > This is the strongest post in the group. It ranks in web search, it is the mapped page for tracked prompt T26 (L-031, High) and for L-032 (High), and it is the agreed G12 keeper. Perplexity did not cite it in either test. It lacks an answer-first block with units and a Quotr worked example.
 

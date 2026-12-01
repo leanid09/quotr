@@ -1,0 +1,1209 @@
+{
+ "post": "BP-12",
+ "file": "is-ai-takeoff-actually-accurate-yet-honest-2026-answer-quotr-ai.md",
+ "slug": "is-ai-takeoff-actually-accurate-yet",
+ "title": "Is AI Takeoff Actually Accurate Yet? Honest 2026 Answer | Quotr.ai",
+ "pubDate": "2026-05-07 12:26:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-12-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Is AI Takeoff Actually Accurate Yet?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S002",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Honest 2026 Answer | Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Is AI takeoff actually accurate yet?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "An unfiltered 2026 breakdown — where AI quantity takeoff hits 95–99%, where it still breaks, and how to vet any tool before you bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr ai is AI takeoff actually accurate yet card",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S006",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr ai is AI takeoff actually accurate yet banner",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 24,
+   "text": "There is a specific kind of skepticism that lives in every preconstruction department right now.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 24,
+   "text": "It’s the look an estimator gives a set of \"AI-counted\" plans before they go ahead and re-count the whole thing by hand anyway.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "They do it because they don’t trust the black box.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "And frankly, in 2026, that skepticism is often justified.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "The question isn't *can* AI do a takeoff—it can.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "The real question is: Is AI takeoff actually accurate enough to bid real money against?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "We build [AI construction estimating software](https://quotr.ai/) at Quotr.ai, so we have a bias.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "But we also have the data from thousands of audits.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "Here is the honest breakdown of where AI quantity takeoff is genuinely sharp in 2026, where it still misses, and how to stress-test any tool before you put your name on a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S016",
+   "kind": "heading",
+   "where": "body",
+   "line": 32,
+   "text": "## The short answer (because you're probably bidding something this week)",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "On clean, vector-based PDFs with consistent symbology, modern AI takeoff tools — including ours — hit **95–99% accuracy** on item counts, lengths, and areas across most repeat trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "On scanned PDFs, hand-marked redlines, and mixed-scale sheets, accuracy drops into the **80–88% range** without human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "The number that almost never makes it into the comparison: manual takeoff isn't 100% either.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "Industry studies and our own customer audits put experienced human estimators at **92–96% accuracy** under normal workload, and noticeably lower late in bid week when fatigue compounds.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-12-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "So the right question isn't *\"is AI as accurate as a human\"* — it's *\"is AI plus a human review tighter, faster, and more consistent than a human alone at 9pm on Thursday?\"* In 2026, on the right plan sets, the answer is yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "That's the TL;DR.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "The rest of this post is the part the demos skip.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S024",
+   "kind": "heading",
+   "where": "body",
+   "line": 40,
+   "text": "## What an AI takeoff actually does (in one paragraph)",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "AI takeoff uses computer vision to read a construction PDF the way an estimator does — it identifies the legend, recognizes symbols (receptacles, fixtures, doors, hatch patterns), follows linear elements (walls, conduit, piping), and measures areas (slabs, roofing, finishes).",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "The output is a quantity list mapped back to plan locations, so each count is auditable.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "If you want the deeper version of this, we wrote a primer on [how AI construction estimating works](https://quotr.ai/blog/how-ai-construction-estimating-works/) and a separate one on [what a construction takeoff actually is](https://quotr.ai/blog/construction-takeoff-guide/).",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 44,
+   "text": "The mechanics matter for accuracy, because **how the model \"sees\" your plans is what determines whether the number on the bid sheet is real**.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S029",
+   "kind": "heading",
+   "where": "body",
+   "line": 46,
+   "text": "## Where AI takeoff is genuinely accurate in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "We’ve watched accuracy in these categories climb from \"decent\" to \"stop-doing-it-by-hand\" territory over the last 18 months:",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "* **Architectural counts on vector PDFs** — doors, windows, fixtures, receptacles, lights.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "With a clean symbol legend, modern AI hits 97–99%.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "We see this every week on residential and small commercial sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "* **Linear measurements** — wall lengths, conduit runs, piping, fencing. 96–98% on vector sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 52,
+   "text": "* **Area takeoffs** — flooring, roofing, drywall surface area, painting. 95–98% on standard architectural sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "* **Repetitive trades on multifamily and tract residential** — when a plan set repeats unit types, AI will out-count a human every time, and it doesn't get bored on unit 47.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 54,
+   "text": "* **Symbol-heavy MEP fixture counts** — the work that historically chewed through estimator hours is now where AI has the biggest edge.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "If you're a sub doing high-volume bidding on similar sheet types, this is the tier where [AI takeoff software](https://quotr.ai/) earns its keep on day one.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "We see [Quotr.ai Software](https://quotr.ai/software) compress from six hours to twenty minutes per bid in this category — and the bid that goes out the door is *more* consistent than the one done by hand, not less.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S040",
+   "kind": "heading",
+   "where": "body",
+   "line": 57,
+   "text": "## Where AI takeoff still misses — the part nobody puts on a sales slide",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "We'd rather you find these limits in a demo than after you've lost a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "Here's where current-gen AI quantity takeoff still struggles in 2026:",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 61,
+   "text": "* **Scanned PDFs at low DPI** — anything below 300 DPI, or anything that started as a printed sheet someone re-scanned, costs the model real accuracy.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 61,
+   "text": "We've seen the same plan set go from 97% on the original PDF to 84% on a phone-photo'd version.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 61,
+   "text": "Always feed the cleanest source available.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "* **Hand-marked redlines and field markups** — sketched-in revisions, contractor pencil marks, \"ADD 4\" notes scribbled across a wall.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "The model can sometimes parse them; more often it can't.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S048",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "These need human eyes.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S049",
+   "kind": "list-item",
+   "where": "body",
+   "line": 63,
+   "text": "* **Mixed scales on a single sheet** — when a detail callout at 1/2\" sits on a sheet at 1/8\", a model that hasn't been trained to switch reference scales mid-page will mis-measure linears and areas.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S050",
+   "kind": "list-item",
+   "where": "body",
+   "line": 63,
+   "text": "Better tools handle this; many don't.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S051",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "* **Custom or non-standard symbol libraries** — if your client uses a symbol set the model has never seen, expect to spend the first run \"teaching\" the tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S052",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "After one project, it's fine.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "On run zero, it isn't.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "* **Garbage in** — and we mean this honestly: if the plan set has errors, the AI happily counts those errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "Manual estimators sometimes catch sheet contradictions in the moment.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "Most AI tools won't, yet.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "(Though the better ones flag confidence drops on contradictory pages.)",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 66,
+   "text": "If you want the deeper version of \"what makes a takeoff go sideways,\" we cataloged the patterns we see most in our [construction estimating mistakes to avoid](https://quotr.ai/blog/construction-estimating-mistakes-to-avoid) post.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S059",
+   "kind": "heading",
+   "where": "body",
+   "line": 68,
+   "text": "## Manual vs. AI Construction Estimating: The 2026 Reality",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "Most \"manual vs AI construction estimating\" comparisons benchmark AI on a hard plan set against a senior estimator on a good day.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "That isn't reality.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "Here's the comparison we'd actually trust:",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S063",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| Dimension                         | Senior estimator (manual) | Modern AI takeoff (2026)          |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S064",
+   "kind": "table-row",
+   "where": "body",
+   "line": 74,
+   "text": "| Accuracy on clean vector PDFs     | 92–96%                    | 95–99%                            |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S065",
+   "kind": "table-row",
+   "where": "body",
+   "line": 75,
+   "text": "| Accuracy on scanned/redlined sets | 88–94% (with experience)  | 80–88% (without human review)     |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S066",
+   "kind": "table-row",
+   "where": "body",
+   "line": 76,
+   "text": "| Speed (typical mid-size set)      | 4–8 hours                 | 5–25 minutes                      |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S067",
+   "kind": "table-row",
+   "where": "body",
+   "line": 77,
+   "text": "| Consistency across bids           | Drifts with fatigue       | Identical run-to-run              |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S068",
+   "kind": "table-row",
+   "where": "body",
+   "line": 78,
+   "text": "| Edge case judgment                | High                      | Improving, not yet complete       |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S069",
+   "kind": "table-row",
+   "where": "body",
+   "line": 79,
+   "text": "| Cost per takeoff                  | $250–$700 in loaded labor | A fraction, even with review time |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S070",
+   "kind": "table-row",
+   "where": "body",
+   "line": 80,
+   "text": "| Scaling more bids per week        | Hire more estimators      | Add more bids                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "The honest read: **AI takeoff wins on speed, consistency, and unit economics.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Humans still win on edge-case judgment.** The contractors who are pulling away from their competitors in 2026 aren't picking one — they're using AI as the first pass and an experienced estimator as the auditor.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S073",
+   "kind": "heading",
+   "where": "body",
+   "line": 86,
+   "text": "## How to actually test whether an AI takeoff tool is accurate (don't trust the demo)",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S074",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "Every vendor will run a polished plan set through their tool in a webinar.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S075",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "That isn't the test.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "Here's the protocol we tell prospects to use on us — and on every other [AI powered construction takeoff software](https://quotr.ai/) they're evaluating:",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "**Bring your own plan set.** Specifically: pull a job you already won and already executed.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S079",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "You know the actual quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S080",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "That's your ground truth.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S081",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S082",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "**Pick your worst sheet, not your best.** The model that handles a clean architectural set is table stakes.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "The model that handles your scanned-and-redlined existing-conditions sheet is the one that survives bid week.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "**Compare line-by-line.** Don't just compare totals.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "Two takeoffs can hit the same total by canceling out errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "Audit at the item level.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S089",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "**Demand a confidence score.** Any serious 2026 tool exposes per-item confidence.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S090",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "If the vendor only gives you a number with no signal of *how sure* the model is, that's a flag.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S091",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "**Run the same sheet three times.** Real AI takeoff is deterministic on identical input.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "If counts drift between runs, that's a problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "**Test the auditability.** Click into a count.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "Can you see exactly which symbols on which sheet drove that number?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "If you can't show your client where every count came from, you can't defend the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S098",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "**Run a hybrid week.** Give the AI half your bids and your estimator the other half.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "Compare win rate, turnaround time, and quantity variance against actuals on awarded jobs.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "**Check exports.** A takeoff number trapped inside a tool is half a takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "Make sure it lands clean in your estimating workflow, your bid sheet, your CRM.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 98,
+   "text": "This is the same audit framework we walk customers through during a [Quotr.ai's trial](https://quotr.ai/) — and the only one we recommend even when prospects don't choose us.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 98,
+   "text": "The tools that survive this test are the ones worth bidding with.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S106",
+   "kind": "heading",
+   "where": "body",
+   "line": 100,
+   "text": "## What we tell skeptical contractors at Quotr.ai (and what we don't tell them)",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 102,
+   "text": "A few things we'll say out loud that most vendors won't:",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S108",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "* We don't claim 100% accuracy.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "We claim **the highest measured accuracy paired with full auditability**, which is the only honest version of the metric.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "* We surface a per-item confidence score on every takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "When the model isn't sure, you see it before the bid leaves the door.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "* We pair the count with [factory-direct material pricing](https://quotr.ai/), so the accuracy of the takeoff translates directly into the accuracy of the cost — which is the number that actually wins or loses jobs.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S113",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "* For [Quotr.ai Service](https://quotr.ai/service), the same accuracy questions apply at concept-level — and the answer is similar: AI gets you to a defensible feasibility number in hours instead of weeks, with audit trails that hold up in front of a lender.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S114",
+   "kind": "heading",
+   "where": "body",
+   "line": 109,
+   "text": "## Bottom line",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S115",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "Is AI takeoff actually accurate yet?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "In 2026, on the work that makes up most of your week, yes — and meaningfully more accurate than a tired estimator at the end of bid week.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "On the edge cases, not yet.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "The contractors winning more jobs aren't the ones picking a side.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "They're the ones using AI for the first pass on every bid, a human for the audit on the ones that matter, and the time they get back to chase more work.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "The takeoff isn't the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "The bid is what you do with the time the takeoff used to cost you.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "If you want to run the audit protocol above against your own plans, that's exactly what a [Quotr.ai](https://quotr.ai/) trial is built for.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "Bring the worst sheet you've got.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "We'd rather you stress-test it than take our word.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S125",
+   "kind": "heading",
+   "where": "body",
+   "line": 119,
+   "text": "## Frequently asked questions",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S126",
+   "kind": "heading",
+   "where": "body",
+   "line": 121,
+   "text": "### Is AI takeoff accurate enough to bid commercial work?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "For most commercial trades on vector-based architectural and MEP sheets, modern AI takeoff hits 95–99% accuracy on counts, lengths, and areas — accurate enough to bid, with a short human review on confidence-flagged items.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "For specialty trades with heavy custom detailing, treat AI as a draft and have an estimator close it out.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S129",
+   "kind": "heading",
+   "where": "body",
+   "line": 125,
+   "text": "### Can AI takeoff read scanned blueprints?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "Yes, but accuracy drops.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "On clean 300+ DPI scans, expect mid-90s.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "On low-DPI or photographed plans, accuracy can fall to 80–88%.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "The fix is simple where possible: feed the original vector PDF instead of the scanned version, and your numbers tighten immediately.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S134",
+   "kind": "heading",
+   "where": "body",
+   "line": 129,
+   "text": "### How accurate is Quotr.ai's AI takeoff specifically?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "On vector PDFs across our 2025–2026 customer benchmarks, Quotr.ai lands between 95% and 98% accuracy.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-12-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "More importantly, Quotr.ai surfaces a confidence score, so you never have to guess which numbers need a second look.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S137",
+   "kind": "heading",
+   "where": "body",
+   "line": 133,
+   "text": "### Will AI replace estimators?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "Not the senior ones.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "The estimators who'll be most valuable in 2026 and beyond are the ones who use AI to handle volume takeoff and spend their judgment hours on scope, risk, and the conversation with the client.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S140",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "The work that disappears is the symbol-counting at midnight — not the trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S141",
+   "kind": "heading",
+   "where": "body",
+   "line": 137,
+   "text": "### How does AI takeoff compare to manual takeoff in Bluebeam or PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S142",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "Manual tools like Bluebeam and PlanSwift digitize the *process* but you still drive the count.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "AI takeoff produces the count and asks you to audit it.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "Both are valid; they're optimizing for different things.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "On speed and consistency, AI wins.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "On highly custom one-offs, manual still has an edge.",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S147",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "We expand on this in h[ow Quotr.ai ai compares to traditional estimating workflows](https://quotr.ai/blog/quotr-vs-traditional-estimating/).",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S148",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "*Want to put this to the test on your own plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-12-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "[Start a Quotr.ai trial](https://quotr.ai/) — bring your last won bid and we'll show you what the audit protocol looks like in practice.*",
+   "registry": []
+  }
+ ]
+}

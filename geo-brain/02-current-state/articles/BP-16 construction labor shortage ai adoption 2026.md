@@ -37,6 +37,8 @@ status: todo
 ---
 # BP-16. Construction labor shortage ai adoption 2026
 
+> [!check] Sentence audit 2026-12-01: [[BP-16 sentence audit]] (29 problems, 4 high).
+
 > [!abstract] In one line
 > Unread May 2026 post on the labor shortage and AI. It shares its only prompt, L-042 'will AI replace construction estimators', with the State of AI post. The overlap map keeps both, and suggests this post should own L-042 unless a read shows it repeats the State of AI figures.
 

@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-11. How ai construction estimating works
 
+> [!check] Sentence audit 2026-12-01: [[BP-11 sentence audit]] (31 problems, 6 high).
+
 > [!abstract] In one line
 > One of four Quotr posts that explain the same mechanism. Search does not return it, so fold it into the 'what is' explainer and redirect it.
 

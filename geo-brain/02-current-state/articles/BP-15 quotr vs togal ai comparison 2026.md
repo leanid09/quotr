@@ -49,6 +49,8 @@ updated_shown: May 12, 2026 (date shown in a search summary; no later update dat
 ---
 # BP-15. Quotr.ai vs Togal.AI: Which AI Takeoff Platform Is Better for Contractors in 2026?
 
+> [!check] Sentence audit 2026-12-01: [[BP-15 sentence audit]] (37 problems, 4 high).
+
 > [!abstract] In one line
 > The page behind two tracked Togal prompts (T17, T37), already used by Perplexity in brand answers. It is well structured, but it carries leftover brief text, a 'By quotr.ai' byline, a 'Best For' table that contradicts its own conclusion and no Quotr price. AI answers fill that gap with the retired $299.90 price from other posts.
 

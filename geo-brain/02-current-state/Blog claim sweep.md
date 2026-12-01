@@ -29,36 +29,39 @@ cssclasses:
 | Post | Flagged | Claims |
 |---|---|---|
 | [[BP-70 construction costs surged 12 6 in 2026 how ai estimation helps\|BP-70]] Construction Costs Surged 12.6% in 2026 \| How AI Estimation Helps | 14 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-048 Material savings percentage\|CLM-048]] ×7, [[CLM-064 Up to 80% and 90% faster\|CLM-064]] ×6 |
+| [[BP-81 best planswift alternatives 2026\|BP-81]] Top 7 PlanSwift Alternatives for 2026 (AI Takeoff & Estimating) | 13 | [[CLM-036 PlanSwift price\|CLM-036]] ×5, [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-056 Runs in a browser\|CLM-056]] ×5 |
 | [[BP-96 quotr service estimates\|BP-96]] Quotr.ai Service Has Delivered Estimates for $1.2B+ in Construction Projects  | 11 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] ×9, [[CLM-064 Up to 80% and 90% faster\|CLM-064]] |
 | [[BP-50 construction procurement software\|BP-50]] Construction Procurement Software: Cutting Material Costs in 2026 | 10 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×5, [[CLM-050 Procurement delivery area\|CLM-050]] ×3 |
 | `quotr-raises-4m-seed` (no BP note) Quotr.ai Raised $4M to Fix the Slowest Part of Construction | 9 | [[CLM-045 Founding year\|CLM-045]], [[CLM-046 Funding amount\|CLM-046]] ×5, [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]], [[CLM-064 Up to 80% and 90% faster\|CLM-064]] ×2 |
-| [[BP-81 best planswift alternatives 2026\|BP-81]] Top 7 PlanSwift Alternatives for 2026 (AI Takeoff & Estimating) | 8 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-056 Runs in a browser\|CLM-056]] ×5 |
+| [[BP-54 best concrete estimating software 2026\|BP-54]] Best Concrete Estimating Software in 2026: Top Tools for Concrete Contractors | 7 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×3, [[CLM-036 PlanSwift price\|CLM-036]] ×4 |
+| [[BP-43 best togal ai alternatives 2026\|BP-43]] Top 10 Togal AI Alternatives for Construction Takeoff and Estimating (2026) | 7 | [[CLM-036 PlanSwift price\|CLM-036]] ×2, [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×3 |
+| [[BP-20 quotr ai vs planswift ai takeoff procurement comparison 2026\|BP-20]] Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procu | 7 | [[CLM-036 PlanSwift price\|CLM-036]] ×6, [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-61 reduce construction material costs\|BP-61]] How to Reduce Construction Material Costs in 2026 \| Procurement | 7 | [[CLM-044 Headquarters city\|CLM-044]] ×2, [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×3, [[CLM-050 Procurement delivery area\|CLM-050]] |
+| [[BP-24 best ai construction estimating software 2026\|BP-24]] The Best AI Construction Estimating Software in 2026  | 6 | [[CLM-036 PlanSwift price\|CLM-036]] ×2, [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]], [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] |
 | [[BP-49 construction proforma software\|BP-49]] The Construction Proforma Software Every Developer Should Use | 6 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] ×2, [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-049 Service turnaround\|CLM-049]] ×2 |
 | [[BP-15 quotr vs togal ai comparison 2026\|BP-15]] Quotr.ai vs Togal.AI: Which AI Takeoff Platform Is Better for Contractors in 202 | 6 | [[CLM-046 Funding amount\|CLM-046]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]] ×3, [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] ×2 |
 | [[BP-88 sourcing building materials china cbd fair 2026\|BP-88]] 2026 CBD Fair Field Notes: Building Material Trends & How to Source Them From Ch | 6 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] ×3, [[CLM-048 Material savings percentage\|CLM-048]] ×2 |
-| [[BP-43 best togal ai alternatives 2026\|BP-43]] Top 10 Togal AI Alternatives for Construction Takeoff and Estimating (2026) | 5 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×3 |
+| [[BP-55 best drywall estimating software in 2026\|BP-55]] Best Drywall Estimating Software in 2026 | 5 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2, [[CLM-036 PlanSwift price\|CLM-036]] ×3 |
+| [[BP-76 best glazing estimating software 2026\|BP-76]] Best Glazing Estimating Software in 2026: Top Tools for Glazing Contractors | 5 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2, [[CLM-036 PlanSwift price\|CLM-036]] ×3 |
 | [[BP-68 hospitality procurement consolidated sourcing\|BP-68]] One-Stop Procurement: Why Smart Hospitality & Residential Developers Are Consoli | 5 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×3 |
 | [[BP-59 how developers source building materials\|BP-59]] Why Smart Developers Are Rethinking How They Source Building Materials \| Procur | 5 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] ×3, [[CLM-048 Material savings percentage\|CLM-048]] |
 | [[BP-39 quotr ai vs beam ai takeoff estimating comparison\|BP-39]] Quotr.ai vs Beam AI: AI Takeoff and Estimating Compared (2026) | 5 | [[CLM-046 Funding amount\|CLM-046]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]] ×2, [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] ×2 |
+| [[BP-83 rebar estimating and takeoff software\|BP-83]] Top 7 Rebar Estimating & Takeoff Software in 2026  | 5 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×3, [[CLM-036 PlanSwift price\|CLM-036]] ×2 |
+| [[BP-77 structural steel estimating\|BP-77]] Best Structural Steel Estimating Software in 2026: Top Tools for Steel Contracto | 5 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2, [[CLM-036 PlanSwift price\|CLM-036]] ×3 |
 | [[BP-75 the architects survival guide unlocking new revenue streams in pre construction\|BP-75]] The Architect's Survival Guide: Unlocking New Revenue Streams in Pre-Constructio | 5 | [[CLM-016 Investors\|CLM-016]] ×2, [[CLM-044 Headquarters city\|CLM-044]], [[CLM-046 Funding amount\|CLM-046]] ×2 |
 | [[BP-02 the takeoff to transaction gap\|BP-02]] The Takeoff-to-Transaction Gap: Why Speed-to-Count Is the Wrong Benchmark for AI | 5 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] ×2, [[CLM-048 Material savings percentage\|CLM-048]] ×2 |
 | [[BP-63 ai agents for construction procurement and buyout\|BP-63]] AI Agents for Construction Procurement and Buyout  | 4 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-048 Material savings percentage\|CLM-048]] ×3 |
-| [[BP-24 best ai construction estimating software 2026\|BP-24]] The Best AI Construction Estimating Software in 2026  | 4 | [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]], [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] |
+| [[BP-32 best togal ai alternatives\|BP-32]] The Best Togal.AI Alternative by Trade (2026) | 4 | [[CLM-036 PlanSwift price\|CLM-036]], [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] |
 | [[BP-84 construction estimating services california\|BP-84]] Outsource Construction Estimating Services in California (2026) | 4 | [[CLM-044 Headquarters city\|CLM-044]] ×3, [[CLM-049 Service turnaround\|CLM-049]] |
 | [[BP-25 quotr developer desk underwriting grade estimates 72 hours\|BP-25]] The Quotr.ai Developer Desk: How VPs of Construction Get Underwriting-Grade Esti | 4 | [[CLM-049 Service turnaround\|CLM-049]] ×4 |
+| [[BP-51 stack alternative\|BP-51]] STACK Alternatives in 2026: The Best Construction Takeoff & Estimating Tools | 4 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]], [[CLM-036 PlanSwift price\|CLM-036]] ×2, [[CLM-046 Funding amount\|CLM-046]] |
 | [[BP-80 best ai bid software for construction\|BP-80]] Best AI Bid Software for Construction 2026 | 3 | [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] ×2 |
-| [[BP-54 best concrete estimating software 2026\|BP-54]] Best Concrete Estimating Software in 2026: Top Tools for Concrete Contractors | 3 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×3 |
 | [[BP-48 best flooring estimating software in 2026\|BP-48]] Best Flooring Estimating Software in 2026 | 3 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]] |
 | [[BP-52 best plumbing estimating software 2026\|BP-52]] Best Plumbing Estimating Software in 2026: Top Tools for Plumbers | 3 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]], [[CLM-044 Headquarters city\|CLM-044]], [[CLM-048 Material savings percentage\|CLM-048]] |
-| [[BP-32 best togal ai alternatives\|BP-32]] The Best Togal.AI Alternative by Trade (2026) | 3 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]] |
 | [[BP-57 bluebeam alternative\|BP-57]] Bluebeam Alternatives for Takeoff in 2026  | 3 | [[CLM-047 Factory network size\|CLM-047]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-056 Runs in a browser\|CLM-056]] |
 | [[BP-37 electrical estimating software buyers guide\|BP-37]] Electrical Estimating Software: 2026 Buyer's Guide | 3 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]], [[CLM-052 AI takeoff accuracy on scans 80-88%\|CLM-052]] |
 | [[BP-04 how to price construction job\|BP-04]] How to Price a Construction Job: A 6-Step Method for Subcontractors (2026) | 3 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-048 Material savings percentage\|CLM-048]], [[CLM-064 Up to 80% and 90% faster\|CLM-064]] |
-| [[BP-83 rebar estimating and takeoff software\|BP-83]] Top 7 Rebar Estimating & Takeoff Software in 2026  | 3 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×3 |
 | [[BP-65 ai agent for construction\|BP-65]] Quotr.ai Agent: The AI Agent for Construction Takeoff | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-064 Up to 80% and 90% faster\|CLM-064]] |
-| [[BP-55 best drywall estimating software in 2026\|BP-55]] Best Drywall Estimating Software in 2026 | 2 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2 |
-| [[BP-76 best glazing estimating software 2026\|BP-76]] Best Glazing Estimating Software in 2026: Top Tools for Glazing Contractors | 2 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2 |
 | [[BP-30 commercial electrical takeoff drawings to proposal\|BP-30]] Commercial Electrical Takeoff: The Fastest Way to Go from Drawings to Proposal | 2 | [[CLM-057 Export formats and integrations\|CLM-057]], [[CLM-064 Up to 80% and 90% faster\|CLM-064]] |
 | [[BP-79 construction estimating services\|BP-79]] Construction Estimating Services: What They Do and When to Use One | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-049 Service turnaround\|CLM-049]] |
 | [[BP-69 construction procurement process\|BP-69]] The Construction Procurement Process: Takeoff to Buyout | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] |
@@ -66,8 +69,7 @@ cssclasses:
 | [[BP-74 metric imperial construction takeoff\|BP-74]] New in Quotr.ai: International Measurement — Take Off in Metric or Imperial on A | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-047 Factory network size\|CLM-047]] |
 | `neca-2026-recap` (no BP note) NECA 2026 Recap: What We Saw, and What We Brought to Booth #6432 | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-051 AI takeoff accuracy 95-99%\|CLM-051]] |
 | [[BP-82 outsource construction estimating\|BP-82]] Should You Outsource Construction Estimating? Costs, Pros & Cons (2026) | 2 | [[CLM-044 Headquarters city\|CLM-044]], [[CLM-049 Service turnaround\|CLM-049]] |
-| [[BP-51 stack alternative\|BP-51]] STACK Alternatives in 2026: The Best Construction Takeoff & Estimating Tools | 2 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]], [[CLM-046 Funding amount\|CLM-046]] |
-| [[BP-77 structural steel estimating\|BP-77]] Best Structural Steel Estimating Software in 2026: Top Tools for Steel Contracto | 2 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] ×2 |
+| [[BP-23 tariff impact construction costs 2026 steel aluminum copper\|BP-23]] Tariff Impact on US Construction Costs: Steel, Aluminum, and Copper in the 2026  | 2 | [[CLM-036 PlanSwift price\|CLM-036]], [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-47 ai bidding software construction\|BP-47]] AI Bidding Software for Construction: 2026 Guide | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | `ai-construction-estimating software-buyers-guide` (no BP note) AI Construction Estimating Software: Buyer’s Guide (Quotr.ai) | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-66 ai construction estimating software that turns plans into prices in minutes\|BP-66]] How AI Construction Estimating Software Turns PDF Plans Into Quotes in Minutes | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
@@ -93,12 +95,10 @@ cssclasses:
 | [[BP-78 pcbc 2026 recap quotr ai takeoff service\|BP-78]] PCBC 2026 Recap: Builders Are Ready for AI — and Quotr.ai Can Do It For You | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-86 preconstruction services\|BP-86]] Preconstruction Services for General Contractors: Precon Capacity Without the He | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-87 quantity takeoff services\|BP-87]] Quantity Takeoff Services: Costs and When to Outsource (2026) | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
-| [[BP-20 quotr ai vs planswift ai takeoff procurement comparison 2026\|BP-20]] Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procu | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | `quotr-osaka-global-startup-expo-2026` (no BP note) Quotr.ai Heads to Osaka for Global Startup EXPO 2026 | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-06 quotr vs traditional estimating\|BP-06]] Quotr.ai vs Manual Estimating: The ROI Case (2026) | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-92 scope gap construction\|BP-92]] Scope Gaps Cost More Than Pricing Errors. Here's the Math. | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-38 takeoff to buyout construction estimating procurement platform\|BP-38]] From Takeoff to Buyout: Why Estimating Without Procurement Is Half a Tool | 1 | [[CLM-049 Service turnaround\|CLM-049]] |
-| [[BP-23 tariff impact construction costs 2026 steel aluminum copper\|BP-23]] Tariff Impact on US Construction Costs: Steel, Aluminum, and Copper in the 2026  | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-64 trade estimating software\|BP-64]] Construction Estimating Software by Trade: The 2026 Guide | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-01 vanderbilt classroom\|BP-01]] How Vanderbilt University is Revolutionizing Construction Estimation with AI | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
 | [[BP-45 what is ai construction estimating software\|BP-45]] What Is AI Construction Estimating Software? (2026) | 1 | [[CLM-044 Headquarters city\|CLM-044]] |
@@ -109,6 +109,7 @@ cssclasses:
 |---|---|---|---|
 | [[CLM-044 Headquarters city\|CLM-044]] Headquarters city: San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunch | to-confirm | 54 | 57 |
 | [[CLM-048 Material savings percentage\|CLM-048]] Material savings percentage: up to 50% / 40–50% / 40–55%. | to-confirm | 18 | 39 |
+| [[CLM-036 PlanSwift price\|CLM-036]] PlanSwift publishes annual pricing: Essential $2,000 per year for 1 seat ($1,500 per seat  | in-review | 12 | 34 |
 | [[CLM-047 Factory network size\|CLM-047]] Factory network size: 220+ vetted vs 50+ audited vs 30+ audited. | to-confirm | 15 | 21 |
 | [[CLM-053 $1.2B estimated and 300+ projects a month\|CLM-053]] '$1.2B+ in construction projects estimated' and '300+ projects a month'. | to-confirm | 5 | 15 |
 | [[CLM-032 PlanSwift owned by ConstructConnect\|CLM-032]] PlanSwift and On-Screen Takeoff are owned by ConstructConnect (not Trimble). | in-review | 7 | 14 |
@@ -143,7 +144,6 @@ cssclasses:
 | [[CLM-029 IEEPA ruling\|CLM-029]] The Supreme Court ruled on February 20, 2026 that IEEPA does not authorize tariffs; Sectio | in-review | 1 | 0 |
 | [[CLM-034 Togal Growth price\|CLM-034]] Togal.AI's Growth plan is $299 per user per month billed yearly; Business is custom. | in-review | 3 | 0 |
 | [[CLM-035 Handoff prices\|CLM-035]] Handoff costs $119 (Flex), $239 (Pro) or $719 (Scale) per month billed annually, with a 7- | in-review | 1 | 0 |
-| [[CLM-036 PlanSwift price\|CLM-036]] PlanSwift subscriptions start from about $2,000 for the first seat per year. | to-confirm | 12 | 0 |
 | [[CLM-037 Beam AI done-for-you price\|CLM-037]] Beam AI's done-for-you takeoff runs about $15–25K per year per trade. | in-review | 3 | 0 |
 | [[CLM-038 Kreo Lite and Plus\|CLM-038]] Kreo sells plans called Lite ($35) and Plus ($70); its AI tools are priced higher. | to-confirm | 1 | 0 |
 | [[CLM-055 Procurement categories\|CLM-055]] Procurement categories: windows and doors, cabinetry and millwork, flooring, bath and plum | in-review | 7 | 0 |
@@ -174,7 +174,7 @@ These live posts have no health record in [[Blog health audit]] yet (published a
 - `quotr-raises-4m-seed`: Quotr.ai Raised $4M to Fix the Slowest Part of Construction
 - `why-ai-miscounts-construction-takeoffs`: Why AI Miscounts Takeoffs, and How We Cut It by 98.8%
 
-Blog source: `../../../tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/blog/blog/src/content/blog`.
+Blog source: `../../../tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/blog2/blog/src/content/blog`.
 
 ## Related
 

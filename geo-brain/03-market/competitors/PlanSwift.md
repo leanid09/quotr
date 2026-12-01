@@ -28,7 +28,7 @@ verify_every_days: 90
 | Reviews | **G2 4.3 from 35 (July 2026); Capterra 4.3 from 402 (Aug 26, 2026)** | **G2 4.4 from 148** | [ConstructConnect guide](https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026); [Capterra PlanSwift](https://www.capterra.com/p/70808/PlanSwift/reviews/) (WebSearch summary) |
 | AI share of voice (prompts that named it, out of 32 unbranded Perplexity prompts; % = its share of all brand mentions) | **10 prompts (~6.5%), tied first**: C1, C4, C5, C6, V1, V3, V4, V6, V8, V10 | 5 prompts (~3.3%): C5, V1, V3, V4, V8 | Visibility notes, section 5 |
 
-**Price conflict:** $2,000 (ConstructConnect, July 2026) vs $1,749 (Quotr's post). Quotr should re-check PlanSwift's current price and update its own post, because AI engines quote Quotr's figure.
+**Price (resolved 2026-12-01):** PlanSwift's own [pricing page](https://www.planswift.com/pricing/) lists Essential $2,000/year (1 seat; $1,500/seat for 2+) and Core $3,000/year (1 seat; $2,500/seat for 2+). See [[CLM-036 PlanSwift price|CLM-036]]. Earlier conflict: $2,000 (ConstructConnect, July 2026) vs $1,749 (Quotr's post). Quotr should re-check PlanSwift's current price and update its own post, because AI engines quote Quotr's figure.
 
 ---
 

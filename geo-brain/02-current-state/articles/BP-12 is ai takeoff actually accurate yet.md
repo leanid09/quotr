@@ -41,6 +41,8 @@ status: todo
 ---
 # BP-12. Is ai takeoff actually accurate yet
 
+> [!check] Sentence audit 2026-12-01: [[BP-12 sentence audit]] (35 problems, 3 high).
+
 > [!abstract] In one line
 > The only Quotr AI explainer an AI engine cites: Perplexity's first source for 'how accurate is AI takeoff' (T30). The answer did not name Quotr, and the figures have no published method. Protect the quoted answer and attach the brand.
 

@@ -1,0 +1,302 @@
+{
+ "post": "BP-14",
+ "results": [
+  {
+   "id": "BP-14-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S002",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sponsorship/partnership not listed on the organiser's program page (https://nhca.pro/training-center/build-the-builder/: no sponsors named). Quotr's recap video exists (YouTube oEmbed: \"NHCA Build the Builder Program 2026 Recap | Quotr.ai\", channel QuotrAI). Not in the registry or fact sheet; Quotr must confirm sponsor status.",
+   "fix": "Quotr.ai sponsored the NHCA Build the Builder Program's 2026 Los Angeles cohort. [CONFIRM sponsor status with Quotr/NHCA]"
+  },
+  {
+   "id": "BP-14-S003",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sponsorship/partnership not listed on the organiser's program page (https://nhca.pro/training-center/build-the-builder/: no sponsors named). Quotr's recap video exists (YouTube oEmbed: \"NHCA Build the Builder Program 2026 Recap | Quotr.ai\", channel QuotrAI). Not in the registry or fact sheet; Quotr must confirm sponsor status.",
+   "fix": "Learn how we worked with the National Hispanic Construction Alliance to support the next generation of developers and contractors. [CONFIRM]"
+  },
+  {
+   "id": "BP-14-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S008",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sponsorship/partnership not listed on the organiser's program page (https://nhca.pro/training-center/build-the-builder/: no sponsors named). Quotr's recap video exists (YouTube oEmbed: \"NHCA Build the Builder Program 2026 Recap | Quotr.ai\", channel QuotrAI). Not in the registry or fact sheet; Quotr must confirm sponsor status.",
+   "fix": "That is why we were proud to sponsor the National Hispanic Construction Alliance (NHCA) Build the Builder Program, and why joining the 2026 Los Angeles cohort for a day was an experience we won't forget. [CONFIRM]"
+  },
+  {
+   "id": "BP-14-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S010",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://nhca.pro/training-center/build-the-builder/ (live page now shows the Charlotte 2026 cohort) — \"Training Week (3 days, in-person)\", \"Mentoring Phase\" Aug 24 – Sep 4, \"Showcase Presentations\"; no total length, module count, judges or sponsors named. ProWood release https://www.mannpublications.com/mannreport/2026/03/19/prowood-partners-with-nhca-to-aid-hispanic-builders/ — \"The inaugural Build the Builder event will take place May 6–10, 2026, in Los Angeles.\" \"Month-long\" fits the Charlotte timeline (orientation to showcase ≈ 4 weeks), but the listed topics (site control, budgeting, homeownership resources) are not on NHCA's page; partners describe \"real estate fundamentals, financing, project planning and community reinvestment\".",
+   "fix": "The NHCA Build the Builder Program identifies and supports emerging real estate developers, with education, mentorship and industry access covering real estate fundamentals, financing, project planning and community reinvestment."
+  },
+  {
+   "id": "BP-14-S011",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://nhca.pro/training-center/build-the-builder/ (live page now shows the Charlotte 2026 cohort) — \"Training Week (3 days, in-person)\", \"Mentoring Phase\" Aug 24 – Sep 4, \"Showcase Presentations\"; no total length, module count, judges or sponsors named. ProWood release https://www.mannpublications.com/mannreport/2026/03/19/prowood-partners-with-nhca-to-aid-hispanic-builders/ — \"The inaugural Build the Builder event will take place May 6–10, 2026, in Los Angeles.\" \"Four days\", \"nine modules\" and \"a panel of judges\" could not be found on any NHCA or partner page; the LA event window was five days (May 6–10).",
+   "fix": "The 2026 Los Angeles cohort began with in-person training in May 2026, followed by mentorship from experienced industry professionals, and ended with a Showcase where teams presented real development projects. [NEEDS DATA: confirm days, modules and judging with NHCA]"
+  },
+  {
+   "id": "BP-14-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S014",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "What Quotr did on the day (panel, live demo, one training day) is only in Quotr's own post and video; not in the registry. Quotr must confirm before reuse.",
+   "fix": "We joined the 2026 Los Angeles cohort for one of their training days, and the energy was clear: these were builders who came ready to work. [CONFIRM]"
+  },
+  {
+   "id": "BP-14-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S016",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "What Quotr did on the day (panel, live demo, one training day) is only in Quotr's own post and video; not in the registry. Quotr must confirm before reuse.",
+   "fix": "First, we joined a panel with other industry professionals to discuss tools, technology and what it takes to run a successful construction business. [CONFIRM]"
+  },
+  {
+   "id": "BP-14-S017",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "What Quotr did on the day (panel, live demo, one training day) is only in Quotr's own post and video; not in the registry. Quotr must confirm before reuse. Product walk-through itself matches CLM-011.",
+   "fix": "Then we gave a live demo of Quotr.ai: what it does, how it works, and how attendees can start using it in their business. [CONFIRM]"
+  },
+  {
+   "id": "BP-14-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S023",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Early access\" suggests a special offer or pre-release access for the cohort; no such program is in the registry or on /pricing/. Quotr must confirm or reword.",
+   "fix": "Introducing them to tools like Quotr.ai, and showing how technology can streamline their workflows and sharpen their competitive edge, is the kind of impact we set out to create."
+  },
+  {
+   "id": "BP-14-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S028",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "An ongoing partnership with NHCA is not in the registry or on NHCA's pages (https://nhca.pro/training-center/build-the-builder/ names no sponsors). Quotr must confirm.",
+   "fix": "We're proud to support the work NHCA is doing, and we hope to keep supporting the program as it grows."
+  },
+  {
+   "id": "BP-14-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S031",
+   "class": "structural",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=jnUmtRFgzPU — \"title\":\"NHCA Build the Builder Program 2026 Recap | Quotr.ai\", \"author_name\":\"QuotrAI\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-14-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}
