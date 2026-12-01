@@ -38,6 +38,37 @@ last_verified: 2026-09-25
 
 **Not changed:** no blog post was edited, and no Quotr fact changed.
 
+### 2026-12-01 — ICP trends from billing, and what they mean for GEO
+
+**Type:** New page
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** the vault check script (no new problems); numbers re-derived from the billing table (not yet reviewed by Quotr)
+
+**What changed**
+- Added [[ICP trends from billing and GEO]]: the 2026-12-01 billing "ICP trends" table (trials since 2026-06-01), what is solid vs noise, and what it changes for GEO.
+- Key findings:
+  - Company-email trials end up as retained customers about 3x as often as free-email trials (16% vs 5% of trials).
+  - Only 20 of 56 paying accounts (36%) that have had 30 days are still active.
+  - Plus Monthly keeps 17%; Plus Yearly brings in the most cash per trial.
+  - The trade split is too small to act on.
+- GEO recommendations:
+  - Weight [[Tracking set]] toward firm-level buying questions.
+  - Make annual the headline price once confirmed.
+  - Add a "who Quotr is for" page.
+  - Ask retained company-email customers first for reviews and case studies.
+  - Judge GEO on retained company-email trials from AI referrals.
+
+**Why**
+- First real conversion and retention data. It tests the buyer ranking in [[Quotr ICP psychology and GEO system]] against actual billing.
+
+**Files affected**
+- `08-action-plan/ICP trends from billing and GEO.md` (new)
+
+**TO CONFIRM items resolved or added**
+- [[Q-24 Plans]] partly informed: billing shows a Plus Yearly plan exists. The annual prices ($828 Lite, $2,999 Plus) are still unconfirmed, so the question stays open and [[Entity fact sheet]] is unchanged.
+
+**Vault check:** 4 problems, all already on `main` and all in `content-os/` (a duplicate "readme" name and 3 `primary_query` list values). None comes from this change; left for a separate fix.
+
 ### 2026-12-01 — Sentence audit of BP-01 to BP-10
 
 **Type:** New pages / Evidence
