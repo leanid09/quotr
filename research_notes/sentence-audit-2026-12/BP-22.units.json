@@ -1,0 +1,733 @@
+{
+ "post": "BP-22",
+ "file": "real-estate-pro-forma-software-comparison-quotr-ai-vs-aprao-vs-excel-spreadsheets.md",
+ "slug": "real-estate-pro-forma-software-comparison",
+ "title": "Real Estate Pro Forma Software Comparison: Quotr.ai vs. Aprao vs. Excel Spreadsheets",
+ "pubDate": "2026-05-21 10:37:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-22-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Real Estate Pro Forma Software Comparison: Quotr.ai vs.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S002",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Aprao vs.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S003",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Excel Spreadsheets",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Compare the top real estate pro forma software platforms.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S005",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how shifting from legacy Excel and financial templates to a blueprint-driven AI platform protects your margins.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S006",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai real-estate-pro-forma-software-comparison card",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S007",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai real-estate-pro-forma-software-comparison banner",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "For real estate developers, building a defensible financial model is the most high-stakes phase of preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "Whether underwriting a multi-family mid-rise or assessing a light commercial site, your asset relies entirely on your pro forma.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "Historically, this meant choosing between an incredibly error-prone spreadsheet or rigid financial templates.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "Today, true cloud-native **real estate pro forma software** has fundamentally broken the mold.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 32,
+   "text": "However, as platforms add automated modeling to their feature sets, a massive operational gap has emerged between systems that handle pure financial formulas and systems that actually understand physical drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "This comprehensive guide breaks down the 2026 market by running a head-to-head comparison of **[Quotr.ai](https://quotr.ai/)**, **Aprao**, and legacy **Excel Spreadsheets** to show exactly how each handles feasibility, cost mapping, and underwriting risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S014",
+   "kind": "heading",
+   "where": "body",
+   "line": 38,
+   "text": "## The Ultimate Preconstruction Metric: Form vs. Physical Ground Truth",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "When evaluating **real estate pro forma software**, developers must categorize their options into three distinct tiers of project modeling:",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S016",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S017",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "**The Disconnected Grid (Excel):** Highly customizable but completely static.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S018",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "It requires manual input for every single cell, exposing your fund to severe execution risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 43,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 43,
+   "text": "**The Cloud Financial Wrapper (Aprao):** A standardized, formulaic template ecosystem that automates cash flows, residual land math, and loan interest modeling beautifully, but relies entirely on your team to type in the correct baseline building costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 44,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 44,
+   "text": "**The Unified Physical-to-Financial Platform (Quotr.ai):** A predictive preconstruction system that extracts raw physical volumes natively from drawing data and instantly pipes those hard metrics into an active, procurement-backed financial pro forma.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "The massive flaw with traditional modeling isn't the interest formula—it's the hard cost assumption.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "If your baseline construction inputs are off by even 5% because of stale data, your pro forma isn't a financial strategy; it’s a liability.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S025",
+   "kind": "heading",
+   "where": "body",
+   "line": 50,
+   "text": "## Detailed Real Estate Pro Forma Software Reviews",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S026",
+   "kind": "heading",
+   "where": "body",
+   "line": 52,
+   "text": "### 1. Quotr.ai – Best for Natively Unifying Blueprints, Pro Formas, and Supply Chains",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "Quotr.ai bridges the gap between architectural concept and financial validation.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "Purpose-built for commercial developers and preconstruction executives who need to stress-test high volumes of land opportunities rapidly, the platform links physical blueprints directly to a live underwriting model.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S029",
+   "kind": "list-item",
+   "where": "body",
+   "line": 56,
+   "text": "* **How it Works:** The developer uploads a schematic PDF plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S030",
+   "kind": "list-item",
+   "where": "body",
+   "line": 56,
+   "text": "Quotr.ai’s semantic vision engine instantly parses the sheets to map out baseline interior footprints, envelope perimeters, and core components.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 56,
+   "text": "It then converts those raw physical counts into a live pro forma.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 57,
+   "text": "* **The Procurement Wedge:** Instead of filling hard cost lines with regional guesses or historical book rates, Quotr.ai connects the takeoff data directly to a network of 220+ global manufacturing factories.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S033",
+   "kind": "list-item",
+   "where": "body",
+   "line": 57,
+   "text": "This allows developers to see true, buyable hard costs up to **40% to 50% below standard retail markup** at the earliest stage of feasibility.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 58,
+   "text": "* **Best Fit:** Infill developers, commercial builders, and preconstruction teams who need exact, blueprint-verified hard costs to defend their pro formas to lenders.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S035",
+   "kind": "heading",
+   "where": "body",
+   "line": 60,
+   "text": "### 2. Aprao – Best for Standardizing Pure Financial Feasibility and Residual Land Value",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "Aprao is an exceptional, cloud-based appraisal and feasibility tool designed specifically to move real estate finance out of traditional desktop spreadsheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "* **How it Works:** It provides structured, consistent cloud templates for residual land evaluations, multi-tier finance calculations, sensitivity analyses, and stakeholder reporting.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "* **The 2026 Catch:** Aprao is entirely focused on the *financial* layer.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "It does not read architectural drawings, run automated vector takeoffs, or host a live material supply line.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "To populate an Aprao pro forma, your team must execute a separate takeoff in a tool like Bluebeam or PlanSwift, apply local pricing, and manually input the total sum into Aprao's cost boxes.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 66,
+   "text": "* **Best Fit:** Land brokers, development surveyors, and financial analysts whose primary task is modeling site acquisitions, residual values, and debt/equity capital stacks without managing drawing files.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S042",
+   "kind": "heading",
+   "where": "body",
+   "line": 68,
+   "text": "### 3. Excel Spreadsheets – Best for Completely Custom, One-Off Edge Case Models",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "The humble Excel spreadsheet remains the default backdrop for real estate modeling because of its infinite, unconditional flexibility.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 72,
+   "text": "* **How it Works:** An analyst shapes rows and columns to match a highly unique joint-venture waterfall structure or complex tax-credit arrangement.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "* **The 2026 Catch:** It acts as a complete data silo.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "Over 80% of human-compiled spreadsheets contain formula or transcription errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "Furthermore, Excel has zero awareness of volatile material markets or changing plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S048",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "The moment construction costs surge mid-quarter, your entire spreadsheet model must be manually audited line-by-line.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S049",
+   "kind": "list-item",
+   "where": "body",
+   "line": 74,
+   "text": "* **Best Fit:** Financial engineers modeling hyper-unusual institutional structures that off-the-shelf software cannot map out out-of-the-box.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S050",
+   "kind": "heading",
+   "where": "body",
+   "line": 78,
+   "text": "## Head-to-Head real estate pro forma software Feature Matrix",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S051",
+   "kind": "table-row",
+   "where": "body",
+   "line": 80,
+   "text": "| Core Performance         | Excel Spreadsheets                  | Aprao                                  | Quotr.ai                                                                                                                                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S052",
+   "kind": "table-row",
+   "where": "body",
+   "line": 82,
+   "text": "| **Data Infrastructure**  | Static local file (`.xlsx`)         | Cloud-native financial dashboard       | **Cloud-native physical + financial database**                                                                                                 |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S053",
+   "kind": "table-row",
+   "where": "body",
+   "line": 83,
+   "text": "| **Blueprint Takeoff**    | Fully disconnected manual process   | Requires separate external software    | **Native automated computer-vision extraction**                                                                                                |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S054",
+   "kind": "table-row",
+   "where": "body",
+   "line": 84,
+   "text": "| **Cost Basis Veracity**  | User-typed historical book rates    | User-typed manual cost inputs          | **Live transactional factory-direct tracking**                                                                                                 |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S055",
+   "kind": "table-row",
+   "where": "body",
+   "line": 85,
+   "text": "| **Sensitivity Analysis** | Manual data tables (highly fragile) | Automated variables & interest stress  | **Automated plan modifications + supply chain stress**                                                                                         |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S056",
+   "kind": "table-row",
+   "where": "body",
+   "line": 86,
+   "text": "| **Primary Value Asset**  | Infinite programmatic customization | Fast, consistent bank-ready formatting | **[Blueprint to priced pro forma in 12 minutes](https://www.google.com/search?q=https://quotr.ai/blog/blueprint-to-priced-estimate-workflow)** |",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S057",
+   "kind": "heading",
+   "where": "body",
+   "line": 90,
+   "text": "## Decoupling the Cost Assumptions: Why the Takeoff to Transaction Gap Kills Pro Formas",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "If your development team is evaluating land using separate systems for design and financial modeling, you are absorbing a massive operational risk known as **[The Takeoff-to-Transaction Gap](https://www.google.com/search?q=https://quotr.ai/blog/the-takeoff-to-transaction-gap)**.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 94,
+   "text": "When input costs shift dramatically—such as the recent [12.6% construction price surge](https://www.google.com/search?q=https://quotr.ai/blog/construction-costs-surged-in-2026-how-ai-estimation-helps)—a static pro forma breaks instantly.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "* **The Broken Flow:** A designer updates a PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "An estimator counts it manually in Bluebeam (**[Bluebeam AI Alternatives Guide](https://www.google.com/search?q=https://quotr.ai/blog/how-to-do-construction-takeoff-pdf-blueprint)**).",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S062",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "An analyst updates an Excel workbook or Aprao cell (**[Quotr.ai vs Traditional Estimating](https://www.google.com/search?q=https://quotr.ai/blog/quotr-vs-traditional-estimating)**).",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S063",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "* **The Connected Flow:** With a unified platform, the drawing *is* the data source.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S064",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "When architectural sheets are updated or substituted, the underlying quantities regenerate instantly, causing your capital stack, construction loan interest calculations, and expected internal rate of return (IRR) to adjust automatically.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S065",
+   "kind": "heading",
+   "where": "body",
+   "line": 101,
+   "text": "## The Verdict: How to Build Your Development Stack",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S066",
+   "kind": "list-item",
+   "where": "body",
+   "line": 103,
+   "text": "* **Choose Excel** if you are an institutional quantitative analyst running highly complex, non-standard equity waterfall logic that requires fully manual programmatic tinkering.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "* **Choose Aprao** if your primary day-to-day focus is pure financial modeling for land appraisals, underwriting simple debt-to-equity ratios, and you already have an internal team handling separate manual construction takeoffs.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "* **Choose Quotr.ai** if you are a modern real estate developer, general contractor, or preconstruction director who wants to remove manual counting entirely, tie your financial pro formas directly to real drawing data, and lock down up to 50% material savings via a factory-direct supply pipeline.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "**Stop guessing your hard costs.** Ready to bridge your design data directly into an ironclad underwriting structure?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Learn [how AI construction takeoff works](https://www.google.com/search?q=https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026) natively alongside live project financials, and explore how **[Quotr.ai Service](https://quotr.ai/service)** today.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S071",
+   "kind": "heading",
+   "where": "body",
+   "line": 111,
+   "text": "## Frequently Asked Questions (FAQ)",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S072",
+   "kind": "heading",
+   "where": "body",
+   "line": 113,
+   "text": "### How accurate is the blueprint-to-pro-forma translation in AI platforms?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "On clean, vector-based architectural PDF plan sets, modern semantic engines achieve **95% to 99% accuracy** on initial space classifications, structural perimeters, and component counts.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S074",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "By combining this geometry parsing with a built-in cost matrix, the software completely removes the hours of manual entry typically required to transition from a conceptual design to a preliminary capital expenditure (CapEx) budget.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S075",
+   "kind": "heading",
+   "where": "body",
+   "line": 117,
+   "text": "### Can Aprao read or audit structural and architectural drawing sheets?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "Aprao is strictly a real estate development financial appraisal and cash flow forecasting platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "It does not possess computer vision capabilities to parse blueprints, analyze vector data, or map out materials.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "To populate its cost buckets, developers must execute their takeoff inside separate, traditional tracing software and type the finished numbers into Aprao manually.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S080",
+   "kind": "heading",
+   "where": "body",
+   "line": 121,
+   "text": "### Why do traditional spreadsheet pro formas pose a structural risk to land acquisitions?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "Legacy spreadsheets are static data islands.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "According to industry metrics, over 80% of human-managed Excel workbooks contain structural formula or transcription errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "More importantly, Excel cannot track live market volatility or design changes.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "If material input costs spike mid-due diligence, your spreadsheet models will fail to flag the margin crunch unless an analyst completely rebuilds the model manually.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S085",
+   "kind": "heading",
+   "where": "body",
+   "line": 125,
+   "text": "### Does using a unified software platform allow developers to bypass general contractor markups?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "Because a unified system like Quotr.ai maps blueprint quantities directly to a verified network of over 220 global manufacturing plants, developers can view true, un-escalated material costs at the earliest phase of underwriting.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 127,
+   "text": "This grants preconstruction teams immense leverage when negotiating buyout contracts, verifying sub bids, or purchasing finishes and core packages factory-direct to save 40% to 50% on retail distributor premiums.",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "**Ready to close the Takeoff-to-Transaction Gap?",
+   "registry": []
+  },
+  {
+   "id": "BP-22-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "[Book a 15-Minute Preconstruction Audit with Quotr.ai](https://quotr.ai/book-demo) and stress-test your hardest blueprint live.**",
+   "registry": []
+  }
+ ]
+}

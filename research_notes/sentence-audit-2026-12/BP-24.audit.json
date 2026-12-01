@@ -1,0 +1,949 @@
+{
+ "post": "BP-24",
+ "results": [
+  {
+   "id": "BP-24-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S002",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "\"save 40% on material procurement\": CLM-048 (to-confirm): savings % conflicts (up to 50% / 40–50% / 40–55%); must not be stated as fact. Also a grammar slip (\"how Quotr.ai do faster\").",
+   "fix": "Compare the top AI construction estimating software in 2026, with real pricing, and see how Quotr.ai combines AI takeoff, estimating and factory-direct procurement."
+  },
+  {
+   "id": "BP-24-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S005",
+   "class": "structural",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-051",
+    "CLM-007"
+   ],
+   "severity": "high",
+   "evidence": "Schema repeats body errors: FAQ \"Beam AI is quote-based\" (wrong: https://www.ibeam.ai/pricing (2026-12-01) — Do It Yourself \"Starts at\" \"$8K\" per year, per trade; Done For You \"Starts at\" \"$25K\" annual license; Done For You includes \"I...); PlanSwift \"about $2,000/year for a desktop license\" (two annual plans, see S013); \"confidence scores\" (S079); ItemList ranks Quotr #1 with no scores (S006); Beam URL \"https://www.beamai.com/\" should be https://www.ibeam.ai/; datePublished 2026-10-11 conflicts with pubDate 2026-05-22.",
+   "fix": "Update the JSON-LD to match the corrected body: Beam AI url https://www.ibeam.ai/, Beam price \"from $8,000/year per trade (DIY), from $25,000/year (done-for-you)\", PlanSwift \"Essential $2,000/yr, Core $3,000/yr (annual plans)\", remove \"with confidence scores\", datePublished 2026-05-22."
+  },
+  {
+   "id": "BP-24-S006",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr ranks itself #1 (\"The best ... is Quotr.ai\") in a post written by a Quotr employee. Criteria are listed (S020) but no scores, test files or results are published for any tool, and the comparison prices Togal against Quotr Lite, which lacks the AI area/wall detection Togal includes (that is Quotr Plus, $299.90/mo). \"A priced estimate in minutes, not days\" has no source. Prices match CLM-004/CLM-058.",
+   "fix": "Quotr.ai (our product) is the pick for contractors who want AI takeoff, estimating and procurement in one tool, starting at $79.90 per seat per month (or $828 per seat per year on Lite); below we show the criteria we used and where each alternative is stronger."
+  },
+  {
+   "id": "BP-24-S007",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "PlanSwift has no one-time license. https://www.planswift.com/pricing/ (2026-12-01) — \"PlanSwift Essential $2,000 / year · 1 seat\"; \"PlanSwift Core $3,000 / year · 1 seat\"; \"AI tools: Auto Count · Auto Scale · Auto Bookmark\"; Core adds \"Auto Takeoff, the AI tool that builds a first-pass takeoff\"; \"Essential and Core are annual plans.\"; \"one annual plan includes the software, updates, priority support, and training. There are no hidden fees.\"",
+   "fix": "For pure takeoff on commercial plans, Togal.AI is the strongest alternative; PlanSwift fits teams that want a Windows desktop tool on an annual plan; and STACK is the pick for cloud-based takeoff across a large crew."
+  },
+  {
+   "id": "BP-24-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S011",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004, CLM-005, CLM-006, CLM-007, CLM-058 (in-review): Lite $79.90/mo or $828/yr, Plus $299.90/mo or $2,999/yr, Enterprise custom, 7-day trial (30 days until Jan 15 per CLM-068); pricing page: \"Per seat, no setup fee.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S012",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "high",
+   "evidence": "Price is right: https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). But the visible link text \"— [confirm]\" is a leftover editing note shown to readers, and it points to G2 instead of the vendor.",
+   "fix": "| Togal.AI | AI takeoff on commercial plans | Yes, auto-detects spaces/areas | [$299/user/mo (Growth, billed yearly); Business custom](https://www.togal.ai/pricing) | Takeoff-focused; leans commercial |"
+  },
+  {
+   "id": "BP-24-S013",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "\"No, manual point-and-click\", \"one plan\", \"trade packs extra\" and \"updates cost extra\" are all wrong. https://www.planswift.com/pricing/ (2026-12-01) — \"PlanSwift Essential $2,000 / year · 1 seat\"; \"PlanSwift Core $3,000 / year · 1 seat\"; \"AI tools: Auto Count · Auto Scale · Auto Bookmark\"; Core adds \"Auto Takeoff, the AI tool that builds a first-pass takeoff\"; \"Essential and Core are annual plans.\"; \"one annual plan includes the software, updates, priority support, and training. There are no hidden fees.\"",
+   "fix": "| PlanSwift | Teams wanting a Windows desktop tool | Yes (Takeoff BOOST: Auto Count/Scale/Bookmark on Essential; Auto Takeoff on Core) | [Essential $2,000/yr; Core $3,000/yr (1 seat)](https://www.planswift.com/pricing/) | Windows only; annual plans |"
+  },
+  {
+   "id": "BP-24-S014",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" with \"AI Takeoffs, STACK IQ, and symbol search\"; Pro $349; free account keeps \"Core takeoff tools\", one active project a month, 50 measurements per project.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S015",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Quote-based\" is wrong and \"narrower feature set\" is outdated. https://www.ibeam.ai/pricing (2026-12-01) — Do It Yourself \"Starts at\" \"$8K\" per year, per trade; Done For You \"Starts at\" \"$25K\" annual license; Done For You includes \"In-platform estimates\" and \"Bid Management tools\"; audience: subcontractors, general contractors, suppliers and distributors. Beam (Attentive.ai) raised a $30.5M Series B in Nov 2025 (competitor profile).",
+   "fix": "| Beam AI | Done-for-you and DIY AI takeoff for trades and GCs | Yes, plus QA-checked done-for-you takeoffs | [From $8K/yr per trade (DIY); from $25K/yr (done-for-you)](https://www.ibeam.ai/pricing) | Priced per trade; annual licenses |"
+  },
+  {
+   "id": "BP-24-S016",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Prices were taken from Capterra and G2 rather than vendor pages, and two of them (PlanSwift, Beam AI) are wrong today. See S013, S015.",
+   "fix": "Pricing checked December 1, 2026 on each vendor's own pricing page."
+  },
+  {
+   "id": "BP-24-S017",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Leftover editing note shown to readers (\"confirm before publishing\").",
+   "fix": "Prices change often, so check each vendor's pricing page before you buy."
+  },
+  {
+   "id": "BP-24-S018",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "high",
+   "evidence": "Leftover editing note (\"unlike the September update\") shown to readers. The fact itself is right: https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review).",
+   "fix": "Togal.AI publishes its price: $299 per user per month on the Growth plan, billed yearly."
+  },
+  {
+   "id": "BP-24-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S021",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Says \"the ratings reflect hands-on evaluation\", but the post shows no ratings, scores, test plans or results for any tool, and the evaluator works for Quotr.ai. Readers cannot check the ranking.",
+   "fix": "This comparison was written by Xian Li, a cost estimator at Quotr.ai, using the criteria above; we have not published test scores, so treat it as an informed view from a vendor."
+  },
+  {
+   "id": "BP-24-S022",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Hands-on tests of Togal, PlanSwift, STACK and Beam on \"real plan sets\" are not documented in the registry or the post.",
+   "fix": "Ask Quotr for the test log (tools, plan sets, dates); if none exists, delete this sentence."
+  },
+  {
+   "id": "BP-24-S023",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Publicly verified\" pricing came from Capterra/G2 and is wrong for PlanSwift and Beam AI (S013, S015).",
+   "fix": "We checked pricing on each vendor's own website on December 1, 2026, and say where a vendor shows only starting prices."
+  },
+  {
+   "id": "BP-24-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Good disclosure.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S028",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S029",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff, estimating, bid management, proposals.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S030",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm) verbatim: \"at 95–99% accuracy on clean vector PDFs (Quotr.ai internal benchmarking)\". Label present but no method page linked (rubric: misleading, low). \"Instantly\" overstates.",
+   "fix": "The estimator uploads a PDF plan set; Quotr.ai's AI counts symbols, measures lengths and calculates areas, reaching 95–99% accuracy on clean vector PDFs in Quotr.ai's internal benchmarking [link to method page]."
+  },
+  {
+   "id": "BP-24-S031",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Agent answering plan questions = CLM-011 (in-review); /software/: \"Get symbol counts, room dimensions, and spec answers\". \"Cited to the sheet\" is not on the site or in the registry.",
+   "fix": "The Quotr.ai Agent lives inside Quotr.ai Software: ask your plans about symbol counts, room dimensions or openings and get plain-language answers without hunting through the drawings."
+  },
+  {
+   "id": "BP-24-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S033",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"3–4 business days\" / \"Pro formas in 2–3 business days\" but /service/ says \"as fast as 24 hours, depending on scope\". Stated as settled.",
+   "fix": "If you'd rather not run the takeoff in-house, Quotr.ai's estimators deliver development cost estimates and pro formas, priced per project and scoped before work begins [TO CONFIRM turnaround]."
+  },
+  {
+   "id": "BP-24-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S037",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-047",
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-047 (to-confirm): factory network 220+ vetted vs 50+ audited vs 30+ audited. CLM-048 (to-confirm): savings % conflicts (up to 50% / 40–50% / 40–55%); must not be stated as fact. DDP, one door-to-door price = CLM-013 (in-review). \"US-certified materials\" is not registered.",
+   "fix": "Instead of leaving the estimator to chase local supplier quotes, Quotr.ai Procurement quotes factory-direct windows, doors, cabinetry, flooring and bath door-to-door: one number covering factory cost, export packing, ocean freight, US customs clearance and jobsite delivery."
+  },
+  {
+   "id": "BP-24-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S040",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"up to 80%\". The 20 → 1–2 hours figure is one customer quote (CLM-018), not \"contractors\" in general.",
+   "fix": "* **Takeoff speed:** RL Electric says, \"Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours with Quotr.ai.\""
+  },
+  {
+   "id": "BP-24-S041",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-053"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-053 (to-confirm): \"$1.2B+ estimated\" has no counting method.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-24-S042",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"About 40% more bids per month\" is not in the registry, the case studies or any Quotr page; no source or method. (The /software/ ROI calculator's \"Extra bids\" figure is illustrative.)",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-24-S043",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-017",
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-017 (changed) names RL Electric as a customer; CLM-018 (in-review) case study on manual takeoff replaced by AI takeoff.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S044",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S045",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Image caption is a leftover drafting placeholder (\"a labelled shot of ...\"), not a caption.",
+   "fix": "Quotr.ai running an AI takeoff on a plan set, with the AI Agent answering a question about the drawings."
+  },
+  {
+   "id": "BP-24-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S049",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — Togal \"detects spaces and features, and returns material quantities for you to review.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S050",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-034",
+    "CLM-004"
+   ],
+   "severity": "medium",
+   "evidence": "https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review). Comparing Togal's full AI plan with Quotr Lite is unfair: AI area/symbol/wall detection is a Plus feature ($299.90/mo, CLM-005/CLM-008), about the same price as Togal Growth.",
+   "fix": "Trade-off: it focuses on takeoff rather than the full path to a priced bid and procurement, and at [$299 per user per month billed yearly](https://www.togal.ai/pricing) it costs about the same as Quotr.ai Plus ($299.90), which adds estimating, bids and procurement."
+  },
+  {
+   "id": "BP-24-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S053",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.planswift.com/about/ — \"Founded in 2007\"; https://www.planswift.com/pricing/ — estimating features include \"Excel Import\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S054",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "\"Professional plan\" was renamed Core and costs $3,000; \"manual (no AI auto-takeoff)\" is wrong since Takeoff BOOST (May 2026); \"updates can cost extra\" is wrong. Windows-only is right. https://www.planswift.com/pricing/ (2026-12-01) — \"PlanSwift Essential $2,000 / year · 1 seat\"; \"PlanSwift Core $3,000 / year · 1 seat\"; \"AI tools: Auto Count · Auto Scale · Auto Bookmark\"; Core adds \"Auto Takeoff, the AI tool that builds a first-pass takeoff\"; \"Essential and Core are annual plans.\"; \"one annual plan includes the software, updates, priority support, and training. There are no hidden fees.\"",
+   "fix": "PlanSwift sells annual plans: Essential at $2,000 a year for one seat (with AI Auto Count, Auto Scale and Auto Bookmark) and Core at $3,000 a year, which adds AI Auto Takeoff (planswift.com, December 2026). It is Windows-only."
+  },
+  {
+   "id": "BP-24-S055",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Frames PlanSwift as a by-hand tool; it now ships AI tools on both plans (S054).",
+   "fix": "Best for estimators who want a mature Windows desktop tool with a large assembly library."
+  },
+  {
+   "id": "BP-24-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S057",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" with \"AI Takeoffs, STACK IQ, and symbol search\"; Pro $349; free account keeps \"Core takeoff tools\", one active project a month, 50 measurements per project.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S058",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" with \"AI Takeoffs, STACK IQ, and symbol search\"; Pro $349; free account keeps \"Core takeoff tools\", one active project a month, 50 measurements per project.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S061",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S062",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Beam sells to \"all Subcontractors\", general contractors, and suppliers and distributors (ibeam.ai/pricing), not mainly GCs.",
+   "fix": "An AI-takeoff company selling do-it-yourself and done-for-you takeoffs to subcontractors, general contractors and suppliers."
+  },
+  {
+   "id": "BP-24-S063",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Quote-based pricing\" is wrong; \"earlier-stage\" and \"narrower feature set\" are misleading. https://www.ibeam.ai/pricing (2026-12-01) — Do It Yourself \"Starts at\" \"$8K\" per year, per trade; Done For You \"Starts at\" \"$25K\" annual license; Done For You includes \"In-platform estimates\" and \"Bid Management tools\"; audience: subcontractors, general contractors, suppliers and distributors. Beam (Attentive.ai) raised a $30.5M Series B in Nov 2025 (competitor profile).",
+   "fix": "It automates measurement in the same spirit as Togal and adds QA-checked done-for-you takeoffs, estimates and bid management; beam AI publishes starting prices: from $8,000 a year per trade for do-it-yourself AI takeoff and from $25,000 a year for its done-for-you service (ibeam.ai/pricing, December 2026)."
+  },
+  {
+   "id": "BP-24-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S069",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Implies PlanSwift is manual-only; it now has AI tools (S054).",
+   "fix": "**Quotr.ai** or **Togal.AI** for AI-first takeoff; **PlanSwift** if you want a Windows desktop tool and already live in Excel."
+  },
+  {
+   "id": "BP-24-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S074",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr prices registry-ok, but STACK's free tier does not include AI takeoff: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" with \"AI Takeoffs, STACK IQ, and symbol search\"; Pro $349; free account keeps \"Core takeoff tools\", one active project a month, 50 measurements per project.",
+   "fix": "* **Tightest budget:** **STACK's** free tier (manual takeoff, one project a month) costs nothing, and **Quotr.ai Lite at $79.90/seat/mo** (or $828/seat/yr) is a low-cost way into AI takeoff."
+  },
+  {
+   "id": "BP-24-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S076",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S079",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm). Says \"internally\" but no method page is linked (rubric: misleading, low). \"Confidence scores flagging which items to check\" is not on /software/ or in the registry (/software/: \"Every extracted quantity stays editable\").",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reached 95–99% accuracy on clean vector PDFs [link to method page], and every quantity stays editable so the estimator can check it."
+  },
+  {
+   "id": "BP-24-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S085",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058",
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "Quotr part registry-ok; STACK supported; Togal supported. \"Beam AI is quote-based\" is wrong (https://www.ibeam.ai/pricing (2026-12-01) — Do It Yourself \"Starts at\" \"$8K\" per year, per trade; Done For You \"Starts at\" \"$25K\" annual license; Done...). PlanSwift \"~$2,000/year\" is only Essential; Core is $3,000.",
+   "fix": "Quotr.ai Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, with a 7-day free trial and no setup fee; STACK is free to start and $299/user per month paid; Togal.AI is $299/user per month billed yearly; PlanSwift is $2,000 (Essential) or $3,000 (Core) a year; Beam AI starts at $8,000 a year per trade."
+  },
+  {
+   "id": "BP-24-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S088",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "/software/ lists trades incl. electrical, concrete, drywall, flooring, HVAC as supported, but \"is used across\" claims customer usage; only RL Electric (electrical) is a named customer (CLM-017). Trade count is to-confirm (CLM-059).",
+   "fix": "Quotr.ai is multi-trade by design, with takeoff set up for electrical, concrete, drywall, flooring and HVAC, among others."
+  },
+  {
+   "id": "BP-24-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S090",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-007 (in-review): 7-day trial; STACK free plan: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" ",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S094",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-036"
+   ],
+   "severity": "low",
+   "evidence": "Uses Capterra instead of the vendor page; the price taken from it is wrong (S013).",
+   "fix": "* PlanSwift pricing, [planswift.com](https://www.planswift.com/pricing/) (checked December 2026)"
+  },
+  {
+   "id": "BP-24-S095",
+   "class": "structural",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" with \"AI Takeoffs, STACK IQ, and symbol search\"; Pro $349; free account keeps \"Core takeoff tools\", one active project a month, 50 measurements per project.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S096",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "low",
+   "evidence": "Uses G2 instead of the vendor page. https://www.togal.ai/pricing (snapshot 2026-12-01) — Growth \"$299 / mo per user, billed yearly\"; Business \"Custom for teams with 4+ users\" (CLM-034, in-review).",
+   "fix": "* Togal.AI pricing, [togal.ai](https://www.togal.ai/pricing) (checked December 2026)"
+  },
+  {
+   "id": "BP-24-S097",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018",
+    "CLM-046",
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "Cites a \"seed-round announcement\" and \"internal benchmarking\" with no link; the seed amount (CLM-046) and accuracy (CLM-051) are to-confirm. RL Electric link is fine.",
+   "fix": "* Quotr.ai figures: [pricing page](https://quotr.ai/pricing/) and [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/)"
+  }
+ ]
+}

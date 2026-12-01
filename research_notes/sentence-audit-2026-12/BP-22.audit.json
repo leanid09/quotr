@@ -1,0 +1,843 @@
+{
+ "post": "BP-22",
+ "results": [
+  {
+   "id": "BP-22-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S013",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S017",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S020",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Calls Aprao \"formulaic templates\" relying \"entirely\" on typed costs. Aprao now imports deals with AI: https://www.aprao.com/ — \"Describe a deal in plain language or drop in the documents you already have\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Connect Aprao to any AI tool that supports MCP connections.\" Costs need not be typed cell by cell, though Aprao still does no drawing takeoff.",
+   "fix": "**The Cloud Financial Model (Aprao):** a cloud pro forma tool with templates and AI import that models cash flow, land value and debt well, but takes building costs from your own estimate rather than from the drawings."
+  },
+  {
+   "id": "BP-22-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S022",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Takeoff from drawings = CLM-011 (in-review). But \"instantly pipes ... into an active, procurement-backed financial pro forma\" is not a Quotr Software feature. No Quotr page describes software that builds a live pro forma, capital stack, loan interest or IRR. quotr.ai/pricing/: pro formas are a Service deliverable, \"Development cost estimates and pro formas, priced by project size\" ... \"Pro formas in 2–3 business days\". Software (CLM-011) = takeoff, estimating, bids, proposals.",
+   "fix": "**The Drawing-Based Estimate (Quotr.ai):** AI takeoff measures quantities from the drawings and turns them into a priced estimate; Quotr.ai Service can also build the development cost estimate and pro forma for you."
+  },
+  {
+   "id": "BP-22-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S026",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Quotr ranks itself #1 in its own comparison with no stated criteria, scores or tests; the post is published by Quotr.ai.",
+   "fix": "### Quotr.ai – Best for linking drawings to a priced estimate (our product)"
+  },
+  {
+   "id": "BP-22-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S028",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Links physical blueprints directly to a live underwriting model\": No Quotr page describes software that builds a live pro forma, capital stack, loan interest or IRR. quotr.ai/pricing/: pro formas are a Service deliverable, \"Development cost estimates and pro formas, priced by project size\" ... \"Pro formas in 2–3 business days\". Software (CLM-011) = takeoff, estimating, bids, proposals.",
+   "fix": "It is built for developers and preconstruction teams who need drawing-based hard costs quickly: AI takeoff in Quotr.ai Software, or a development cost estimate and pro forma from Quotr.ai Service."
+  },
+  {
+   "id": "BP-22-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S030",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): \"AI counts symbols, measures lengths, and calculates areas across the full set.\" \"Instantly\" and \"semantic vision engine\" overstate; /software/ says \"detect quantities in minutes\".",
+   "fix": "Quotr.ai's AI reads the sheets and counts symbols, measures lengths and calculates areas across the full set in minutes."
+  },
+  {
+   "id": "BP-22-S031",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "No Quotr page describes software that builds a live pro forma, capital stack, loan interest or IRR. quotr.ai/pricing/: pro formas are a Service deliverable, \"Development cost estimates and pro formas, priced by project size\" ... \"Pro formas in 2–3 business days\". Software (CLM-011) = takeoff, estimating, bids, proposals.",
+   "fix": "It then turns those quantities into a priced estimate you can review and adjust."
+  },
+  {
+   "id": "BP-22-S032",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-047",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-047 (to-confirm): factory network 220+ vetted vs 50+ audited vs 30+ audited. quotr.ai/pricing/ (2026-12-01): Procurement is a \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job\" (CLM-013, CLM-055). It does not price all hard costs, and /software/ prices from \"your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "* **The Procurement Wedge:** Instead of filling every hard cost line with regional guesses, Quotr.ai can quote factory-direct windows, doors, cabinetry, flooring and bath door-to-door through Quotr.ai Procurement."
+  },
+  {
+   "id": "BP-22-S033",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-048"
+   ],
+   "severity": "high",
+   "evidence": "CLM-048 (to-confirm): savings % conflicts (up to 50% / 40–50% / 40–55%); must not be stated as fact. Also presents procurement quotes as \"true, buyable hard costs\" at feasibility, though Procurement covers only some categories and quotes in days. quotr.ai/pricing/ (2026-12-01): Procurement is a \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job\" (CLM-013, CLM-055). It does not price all hard costs, and /software/ prices from \"your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "For those categories, developers can see a real factory-direct, door-to-door price early in feasibility [TO CONFIRM savings %]."
+  },
+  {
+   "id": "BP-22-S034",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Exact, blueprint-verified hard costs\" overstates: Quotr prices from \"your cost database or Quotr's average costs by US zip code\" (/software/).",
+   "fix": "* **Best Fit:** Infill developers, builders and preconstruction teams who want drawing-based hard costs to support their pro formas."
+  },
+  {
+   "id": "BP-22-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S036",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.aprao.com/ (2026-12-01) — \"Aprao is cloud-based and connected to AI\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Test changes to rents, costs, timing and debt side by side\"; models \"land purchase, build costs and other costs\". No drawing, plan or takeoff feature is mentioned.",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S037",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.aprao.com/ (2026-12-01) — \"Aprao is cloud-based and connected to AI\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Test changes to rents, costs, timing and debt side by side\"; models \"land purchase, build costs and other costs\". No drawing, plan or takeoff feature is mentioned. Also \"Start from one of nine US templates\"; \"Share branded reports and live results with your team, clients and lenders\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S039",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.aprao.com/ (2026-12-01) — \"Aprao is cloud-based and connected to AI\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Test changes to rents, costs, timing and debt side by side\"; models \"land purchase, build costs and other costs\". No drawing, plan or takeoff feature is mentioned.",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S040",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "True that Aprao does no takeoff, but \"manually input the total sum\" is outdated. Aprao now imports deals with AI: https://www.aprao.com/ — \"Describe a deal in plain language or drop in the documents you already have\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Connect Aprao to any AI tool that supports MCP connections.\" Costs need not be typed cell by cell, though Aprao still does no drawing takeoff.",
+   "fix": "To fill in Aprao's building costs, your team still needs a takeoff and estimate from another tool or estimator, which Aprao can then import from a spreadsheet."
+  },
+  {
+   "id": "BP-22-S041",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Aprao names \"Developers, land acquisition teams, commercial real estate brokers and real estate professionals\" (aprao.com); developers come first, not only brokers and analysts.",
+   "fix": "* **Best Fit:** Developers, land teams and brokers who need a fast, consistent cloud pro forma and already have their construction costs."
+  },
+  {
+   "id": "BP-22-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S046",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source given. Closest evidence: Panko's field audits, e.g. https://www.computerworld.com/article/1704893/sidebar-oops.html (2004) — \"recent audits of 54 spreadsheets found that 49 (or 91%) had errors\". These are small, dated audit samples of operational spreadsheets, not \"human-compiled spreadsheets\" in general, and \"industry metrics\" is a vague attribution.",
+   "fix": "Spreadsheet audits by Professor Raymond Panko found errors in most of the operational spreadsheets examined (49 of 54 in one set of audits), so a model nobody has checked is a risk."
+  },
+  {
+   "id": "BP-22-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S050",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S051",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S052",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "\"Cloud-native physical + financial database\": Quotr Software has no financial/pro forma module (No Quotr page describes software that builds a live pro forma, capital stack, loan interest or IRR. quotr.ai/pricing/: p...). Browser/cloud delivery is to-confirm (CLM-056).",
+   "fix": "| **Data Infrastructure** | Static local file (`.xlsx`) | Cloud financial model | **Takeoff and estimate database tied to the drawings** |"
+  },
+  {
+   "id": "BP-22-S053",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI takeoff from PDF and image plans. Aprao: no takeoff (aprao.com).",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S054",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "\"Live transactional factory-direct tracking\" as Quotr's cost basis: rubric — claims of live factory-direct prices for all materials are misleading, high. quotr.ai/pricing/ (2026-12-01): Procurement is a \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job\" (CLM-013, CLM-055). It does not price all hard costs, and /software/ prices from \"your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "| **Cost Basis** | User-typed historical book rates | User-entered or imported cost inputs | **Your cost database or Quotr.ai's zip-code averages, plus factory-direct quotes for some categories** |"
+  },
+  {
+   "id": "BP-22-S055",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"Automated plan modifications + supply chain stress\" sensitivity analysis is not described on any Quotr page or in the registry.",
+   "fix": "| **Sensitivity Analysis** | Manual data tables (highly fragile) | Automated variables & interest stress | **Re-run the takeoff when drawings change** |"
+  },
+  {
+   "id": "BP-22-S056",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "\"Blueprint to priced pro forma in 12 minutes\" has no source and is an unsourced speed claim (CLM-064 class); Quotr Service quotes pro formas in 2–3 business days (pricing page). Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page.",
+   "fix": "| **Primary Value Asset** | Infinite programmatic customization | Fast, consistent bank-ready formatting | **[Drawings to a priced estimate in one platform](https://quotr.ai/software/)** |"
+  },
+  {
+   "id": "BP-22-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S058",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page.",
+   "fix": "Fix the link: use https://quotr.ai/blog/the-takeoff-to-transaction-gap directly."
+  },
+  {
+   "id": "BP-22-S059",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "ABC \"12.6%\" was an annualized all-inputs rate for Jan–Feb 2026; the year-over-year change was 3.1% (rubric, round 2). Presented as a \"surge\" in prices. Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page.",
+   "fix": "When input costs shift sharply (AGC reports construction input prices up 12.4% from October 2025 to October 2026), a static pro forma breaks quickly."
+  },
+  {
+   "id": "BP-22-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S061",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page. Link text (\"Bluebeam AI Alternatives Guide\") does not match the target slug (how-to-do-construction-takeoff-pdf-blueprint).",
+   "fix": "An estimator counts it manually in Bluebeam (see [how to do a construction takeoff from a PDF](https://quotr.ai/blog/how-to-do-construction-takeoff-pdf-blueprint))."
+  },
+  {
+   "id": "BP-22-S062",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page.",
+   "fix": "An analyst updates an Excel workbook or Aprao cell (see [Quotr.ai vs traditional estimating](https://quotr.ai/blog/quotr-vs-traditional-estimating))."
+  },
+  {
+   "id": "BP-22-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S064",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Says capital stack, loan interest and IRR \"adjust automatically\" when sheets change. No Quotr page describes software that builds a live pro forma, capital stack, loan interest or IRR. quotr.ai/pricing/: pro formas are a Service deliverable, \"Development cost estimates and pro formas, priced by project size\" ... \"Pro formas in 2–3 business days\". Software (CLM-011) = takeoff, estimating, bids, proposals.",
+   "fix": "When sheets are updated, you re-run the takeoff and the estimate updates from the new quantities, so your pro forma's hard cost line stays current."
+  },
+  {
+   "id": "BP-22-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S068",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "\"Lock down up to 50% material savings\": CLM-048 (to-confirm): savings % conflicts (up to 50% / 40–50% / 40–55%); must not be stated as fact. \"Remove manual counting entirely\" also overstates (estimators review AI output).",
+   "fix": "* **Choose Quotr.ai** if you are a developer, general contractor or preconstruction lead who wants AI takeoff from your drawings, a priced estimate, and factory-direct quotes for finishes and openings."
+  },
+  {
+   "id": "BP-22-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S070",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Link is wrapped in a Google search URL (https://www.google.com/search?q=https://quotr.ai/...), an AI-drafting artefact; readers land on a search page. The sentence is also broken (\"explore how Quotr.ai Service today\").",
+   "fix": "Learn [how AI construction takeoff works](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026) and explore [Quotr.ai Service](https://quotr.ai/service) today."
+  },
+  {
+   "id": "BP-22-S071",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S072",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S073",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm). 95–99% stated without the \"internal benchmarking\" label, and extended to \"space classifications\" and \"structural perimeters\".",
+   "fix": "Quotr.ai's internal benchmarking found 95–99% accuracy on counts on clean vector PDFs [link to method page]; results on scans and complex sheets are lower, so estimators review every quantity."
+  },
+  {
+   "id": "BP-22-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S076",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S077",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.aprao.com/ (2026-12-01) — \"Aprao is cloud-based and connected to AI\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Test changes to rents, costs, timing and debt side by side\"; models \"land purchase, build costs and other costs\". No drawing, plan or takeoff feature is mentioned.",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S078",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.aprao.com/ (2026-12-01) — \"Aprao is cloud-based and connected to AI\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Test changes to rents, costs, timing and debt side by side\"; models \"land purchase, build costs and other costs\". No drawing, plan or takeoff feature is mentioned. Its AI imports documents (OMs, briefs, spreadsheets), not drawings.",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S079",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S040. Aprao now imports deals with AI: https://www.aprao.com/ — \"Describe a deal in plain language or drop in the documents you already have\"; \"Turn an offering memorandum, a client brief or a spreadsheet into a working pro forma\"; \"Connect Aprao to any AI tool that supports MCP connections.\" Costs need not be typed cell by cell, though Aprao still does no drawing takeoff.",
+   "fix": "To fill in Aprao's building costs, your team still needs a takeoff and estimate from another tool or estimator, which Aprao can then import from a spreadsheet."
+  },
+  {
+   "id": "BP-22-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S082",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S046. No source given. Closest evidence: Panko's field audits, e.g. https://www.computerworld.com/article/1704893/sidebar-oops.html (2004) — \"recent audits of 54 spreadsheets found that 49 (or 91%) had errors\". These are small, dated audit samples of operational spreadsheets, not \"human-compiled spreadsheets\" in general, and \"industry metrics\" is a vague attribution.",
+   "fix": "Spreadsheet audits by Professor Raymond Panko found errors in most of the operational spreadsheets examined (49 of 54 in one set of audits), so a model nobody has checked is a risk."
+  },
+  {
+   "id": "BP-22-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S085",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S086",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "Answers \"Yes\" to bypassing GC markups. quotr.ai/pricing/ (2026-12-01): Procurement is a \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job\" (CLM-013, CLM-055). It does not price all hard costs, and /software/ prices from \"your cost database or Quotr's average costs by US zip code.\" Most hard costs (labor, structure, MEP) still go through the GC.",
+   "fix": "Partly: for windows, doors, cabinetry, flooring and bath, Quotr.ai Procurement can quote factory-direct, so you can check those lines against your GC's numbers."
+  },
+  {
+   "id": "BP-22-S087",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-047"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-047 (to-confirm): factory network 220+ vetted vs 50+ audited vs 30+ audited. \"True, un-escalated material costs\" also overstates. quotr.ai/pricing/ (2026-12-01): Procurement is a \"Door-to-door quote for factory-direct windows, doors, cabinetry, flooring, and bath. One price for the job\" (CLM-013, CLM-055). It does not price all hard costs, and /software/ prices from \"your cost database or Quotr's average costs by US zip code.\"",
+   "fix": "Quotr.ai can link takeoff quantities to factory-direct, door-to-door quotes for windows, doors, cabinetry, flooring and bath, so developers see a real price for those packages early in underwriting."
+  },
+  {
+   "id": "BP-22-S088",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-048 (to-confirm): savings % conflicts (up to 50% / 40–50% / 40–55%); must not be stated as fact.",
+   "fix": "That gives preconstruction teams leverage when negotiating buyout, checking sub bids or buying finishes factory-direct [TO CONFIRM savings %]."
+  },
+  {
+   "id": "BP-22-S089",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-22-S090",
+   "class": "structural",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "quotr.ai/pricing/ (snapshot 2026-12-01): \"Live walkthrough Book a 30-minute demo\". No 15-minute \"Preconstruction Audit\" is offered on the site.",
+   "fix": "[Book a 30-minute demo of Quotr.ai](https://quotr.ai/book-demo) and see takeoff, estimates and bid management on your own plans."
+  }
+ ]
+}

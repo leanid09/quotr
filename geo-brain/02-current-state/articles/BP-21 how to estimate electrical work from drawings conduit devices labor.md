@@ -36,6 +36,8 @@ status: todo
 ---
 # BP-21. How to estimate electrical work from drawings conduit devices labor
 
+> [!check] Sentence audit 2026-12-01: [[BP-21 sentence audit]] (12 problems, 0 high).
+
 > [!abstract] In one line
 > The core electrical estimating how-to for a High-priority prompt (L-091), untested so far. Add the residential per-opening pricing section (L-092), brand-attached takeoff steps and a clear split from the commercial takeoff post.
 

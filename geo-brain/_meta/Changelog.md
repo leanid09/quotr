@@ -25,6 +25,19 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-01 — Sentence audit round 3 (BP-21 to BP-30) and Beam AI price sourced
+
+**Type:** New pages / Evidence / Facts
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** coverage script (one verdict per unit for all 10 posts); findings re-checked by hand (Beam AI pricing page, BP-30 schema tag and speed claim, BP-23 IEEPA date and "Llama Capital"); claim sweep (0 verbatim problems); the vault check script
+
+**What happened**
+- Audited every unit of BP-21 to BP-30: 1,948 units, 432 factual claims, 118 verified (27%), 309 problems (44 high). Added 10 notes in `02-current-state/sentence-audits/` and extended [[Sentence audit 2026-12]] to 30 posts.
+- [[CLM-037 Beam AI done-for-you price|CLM-037]] updated from Beam AI's own pricing page: Do It Yourself from $8K/yr per trade, Done For You from $25K/yr (saved copy `research_notes/source-snapshots/2026-12-01/beam-ai-pricing.txt`). The sweep now flags "Beam ... quote-based" and "beamai.com" as conflicts.
+- Raw round-3 data in `research_notes/sentence-audit-2026-12/`.
+
+**Not changed:** no blog post was edited, and no Quotr fact changed.
+
 ### 2026-12-01 — Sentence audit round 2 (BP-11 to BP-20) and PlanSwift price sourced
 
 **Type:** New pages / Evidence / Facts

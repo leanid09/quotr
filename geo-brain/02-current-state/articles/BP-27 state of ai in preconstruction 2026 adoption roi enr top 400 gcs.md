@@ -42,6 +42,8 @@ status: todo
 ---
 # BP-27. State of ai in preconstruction 2026 adoption roi enr top 400 gcs
 
+> [!check] Sentence audit 2026-12-01: [[BP-27 sentence audit]] (26 problems, 1 high).
+
 > [!abstract] In one line
 > 'State of AI in Preconstruction 2026' is a roundup of public sources with no Quotr data. Every link carries a ChatGPT tracking tag, the copy has a line written for bots, and the byline is 'By quotr.ai'. It is the G19 keeper, but the overlap map suggests L-042 belongs to the labor-shortage post.
 

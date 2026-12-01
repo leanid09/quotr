@@ -41,6 +41,8 @@ status: todo
 ---
 # BP-23. Tariff impact construction costs 2026 steel aluminum copper
 
+> [!check] Sentence audit 2026-12-01: [[BP-23 sentence audit]] (80 problems, 15 high).
+
 > [!abstract] In one line
 > This is Quotr's tariff post for tracked prompt T46, and Perplexity answered that prompt on 2026-09-25 without it. The slug covers three metals, but its two High-priority prompts ask about lumber and about residential costs. Rebuild it on the same URL as the quarterly R-12 guide in November.
 

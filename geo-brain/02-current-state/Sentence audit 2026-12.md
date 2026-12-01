@@ -1,6 +1,6 @@
 ---
 type: log
-description: 'Sentence-by-sentence fact audit of the first 20 Quotr blog posts (BP-01 to BP-20): 3,751 units, 891 factual claims, 275 verified, 627 problems.'
+description: 'Sentence-by-sentence fact audit of the first 30 Quotr blog posts (BP-01 to BP-30): 5,699 units, 1,323 factual claims, 393 verified, 936 problems.'
 aliases:
 - Sentence audit
 last_verified: 2026-12-01
@@ -8,13 +8,13 @@ verify_every_days: 90
 cssclasses:
 - wide
 ---
-# Sentence audit, December 2026 (BP-01 to BP-20)
+# Sentence audit, December 2026 (BP-01 to BP-30)
 
 > [!abstract] What this page is for
-> The results of checking **every sentence** of Quotr's first 20 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
+> The results of checking **every sentence** of Quotr's first 30 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
 
 > [!info]- Sources and method
-> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 20 posts. Findings re-checked by hand against the primary source before publishing: round 1, ABC 349,000, the AGC gypsum, lumber, ready-mix, copper and rebar rows, and the markup maths; round 2, the drafting notes in the BP-16 source, Quotr's plan features (BP-15), and PlanSwift's published prices and founding year (BP-20). Raw data: `research_notes/sentence-audit-2026-12/`.
+> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 30 posts. Findings re-checked by hand against the primary source before publishing: round 1, ABC 349,000, the AGC gypsum, lumber, ready-mix, copper and rebar rows, and the markup maths; round 2, the drafting notes in the BP-16 source, Quotr's plan features (BP-15), and PlanSwift's published prices and founding year (BP-20); round 3, Beam AI's published prices (BP-24), the broken schema tag and "10x faster" in BP-30, and the IEEPA date and "Llama Capital" in BP-23. Raw data: `research_notes/sentence-audit-2026-12/`.
 
 ---
 
@@ -24,9 +24,47 @@ cssclasses:
 |---|---|---|---|---|---|---|
 | 1 | BP-01 to BP-10 | 1,295 | 405 | 63 (16%) | 334 | 43 |
 | 2 | BP-11 to BP-20 | 2,456 | 486 | 212 (44%) | 293 | 40 |
-| **Total** | **20** | **3,751** | **891** | **275 (31%)** | **627** | **83** |
+| 3 | BP-21 to BP-30 | 1,948 | 432 | 118 (27%) | 309 | 44 |
+| **Total** | **30** | **5,699** | **1,323** | **393 (30%)** | **936** | **127** |
 
 Round 2 posts verify far better because they lean on Quotr's own documented product (prices, features, the RL Electric quote) instead of market statistics. Their problems cluster in three posts: [[BP-20 sentence audit|BP-20]] (PlanSwift facts), [[BP-12 sentence audit|BP-12]] (accuracy figures) and [[BP-16 sentence audit|BP-16]] (drafting notes left in the post).
+
+## Round 3: BP-21 to BP-30
+
+| Post | Units | Factual claims | Verified | Problems | High | Medium | Low | Audit |
+|---|---|---|---|---|---|---|---|---|
+| [[BP-21 how to estimate electrical work from drawings conduit devices labor\|BP-21]] Estimating electrical work | 184 | 32 | 12 | 12 | 0 | 4 | 8 | [[BP-21 sentence audit]] |
+| [[BP-22 real estate pro forma software comparison\|BP-22]] Pro forma software vs Aprao | 90 | 29 | 6 | 30 | 9 | 15 | 6 | [[BP-22 sentence audit]] |
+| [[BP-23 tariff impact construction costs 2026 steel aluminum copper\|BP-23]] Tariff impact 2026 | 219 | 98 | 16 | 80 | 15 | 54 | 11 | [[BP-23 sentence audit]] |
+| [[BP-24 best ai construction estimating software 2026\|BP-24]] Best AI estimating software | 97 | 36 | 10 | 34 | 13 | 8 | 13 | [[BP-24 sentence audit]] |
+| [[BP-25 quotr developer desk underwriting grade estimates 72 hours\|BP-25]] Developer Desk, 72 hours | 363 | 90 | 37 | 46 | 0 | 10 | 36 | [[BP-25 sentence audit]] |
+| [[BP-26 quotr vs excel\|BP-26]] Quotr vs Excel | 193 | 30 | 8 | 22 | 2 | 10 | 10 | [[BP-26 sentence audit]] |
+| [[BP-27 state of ai in preconstruction 2026 adoption roi enr top 400 gcs\|BP-27]] State of AI in preconstruction | 319 | 25 | 17 | 26 | 1 | 11 | 14 | [[BP-27 sentence audit]] |
+| [[BP-28 how to bid commercial construction projects subcontractor estimating takeoff guide\|BP-28]] Bidding commercial work | 230 | 13 | 4 | 5 | 0 | 1 | 4 | [[BP-28 sentence audit]] |
+| [[BP-29 the proforma that never stops changing\|BP-29]] The pro forma that never stops changing | 74 | 32 | 1 | 13 | 3 | 4 | 6 | [[BP-29 sentence audit]] |
+| [[BP-30 commercial electrical takeoff drawings to proposal\|BP-30]] Commercial electrical takeoff | 179 | 47 | 7 | 41 | 1 | 14 | 26 | [[BP-30 sentence audit]] |
+| **Total** | **1,948** | **432** | **118** | **309** | **44** | **131** | **134** | |
+
+### Round 3: the 10 most serious problems
+
+| # | Post | Problem | Fix |
+|---|---|---|---|
+| 1 | BP-23 | **Tariff law errors.** Dates the IEEPA ruling "November 2025" (decided Feb 20, 2026; November was oral argument) and says it "explicitly preserved Section 232". Dates the copper 50% tariff to Aug 18 (it took effect Aug 1, 2025, Proclamation 10962). Lists a "10% global baseline" that was struck down; a separate Section 122 surcharge ran Feb 24 to Jul 24, 2026 | Rewrite the tariff table from the proclamations and CBP notices, dated |
+| 2 | BP-23 | **Quotr "procurement engine" offsets 8–15% of copper tariff cost.** Procurement doesn't cover electrical or metals, the percentages have no source, and factory-direct imports still pay Section 232 duties | Delete the claim |
+| 3 | BP-23 | **Customer and investor errors**: "Llama Capital" (it is Llama Ventures, Quotr's seed investor), an altered Biltwise quote, PlanSwift at "$1,749/seat" | Correct names, quote and price ([[CLM-036 PlanSwift price\|CLM-036]]) |
+| 4 | BP-24 | **Competitor facts wrong.** PlanSwift "manual, no AI, one-time desktop license". Beam AI "quote-based", though it publishes prices from $8K and $25K a year ([[CLM-037 Beam AI done-for-you price\|CLM-037]]). Beam's site given as beamai.com instead of ibeam.ai | Use each vendor's own pricing page |
+| 5 | BP-24 | **Drafting notes visible** ("confirm before publishing", "unlike the September update", a placeholder caption, a "[confirm]" link). Quotr ranks itself #1 with no published scores | Delete the notes; publish criteria or drop the ranking |
+| 6 | BP-22, BP-29 | **Invented product capabilities**: Quotr Software builds a live pro forma (capital stack, interest, IRR updating automatically), and "Quotr.ai's model delivers reliable predictions in the three-to-four-month window". No Quotr page describes either | Describe the Service pro forma (2–3 business days) |
+| 7 | BP-22, BP-29 | **CTA offers a "15-Minute Preconstruction Audit"**; the site offers a 30-minute demo. BP-22 also wraps 5 links in Google search URLs | Use the real demo link; unwrap the links |
+| 8 | BP-30 | **"Close to 10x faster"** (never-use), in a first-person case written by Quotr's CTO without disclosure. "S sheets" called security drawings (S means Structural) | Use the RL Electric quote; disclose the author's role |
+| 9 | BP-25 | **"Underwriting-grade estimates in 72 hours"** in the title, URL and 5 body sentences. No Quotr page says 72 hours ([[CLM-049 Service turnaround\|CLM-049]]) | Use the pricing-page turnaround once Quotr confirms it |
+| 10 | BP-27 | **Promises "adoption and ROI" data it never gives**, and credits AI lessons to Turner, Bechtel and Kiewit with no source; SEO commentary shown to readers | Use the AGC/Sage 2026 survey figures; cut the unsourced firm "lessons" |
+
+Also found in round 3:
+- **Broken structured data:** BP-29 and BP-30 use `application/ld-json` instead of `application/ld+json`, so search engines ignore their schema.
+- **ChatGPT tracking links:** BP-27 is the second post with `utm_source=chatgpt.com` links.
+- **Unsourced numbers:** BP-26 gives an unsourced Excel "92–96% accuracy". BP-21 gives unsourced labor shares ("40–60% of job cost") and margins.
+- **Clean posts:** BP-28 (bidding guide) and BP-21 (electrical method) are technically sound.
 
 ## Round 2: BP-11 to BP-20
 
@@ -145,10 +183,11 @@ Also worth fixing:
 
 ## Next
 
+- **Round 3 adds two:** never describe a Quotr capability that is not on a live Quotr page (live pro formas, cost-prediction models, procurement for metals); and check tariff and legal facts against the proclamation or court record on publish day.
 - **Round 2 adds three must-fix patterns:** remove AI drafting notes and `utm_source=chatgpt.com` links before publishing; fact-check every competitor fact on the competitor's own site on publish day; never put a speed figure in a headline without a measured method.
 
 - Fix the high-severity items first. Each audit note lists the exact sentence and a ready-to-paste fix. The blog lives in its own repository and a push to its `main` deploys to production, so fixes go through a pull request there.
-- Audit BP-21 to BP-96 with the same method, cost and comparison posts first.
+- Audit BP-31 to BP-96 with the same method, cost and comparison posts first.
 - After fixing, re-run `claim_sweep.py` so the [[Blog claim sweep]] reflects the corrected posts.
 
 ## Related

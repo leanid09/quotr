@@ -81,6 +81,7 @@ P = [
     ('CLM-034', r'Togal[^.|]{0,60}\$\d[\d,]*', 'review', False),
     ('CLM-035', r'Handoff[^.|]{0,60}\$\d[\d,]*', 'review', False),
     ('CLM-037', r'Beam[^.|]{0,60}\$\d[\d,]*', 'review', False),
+    ('CLM-037', r'Beam[^.|]{0,60}(?:quote-based|not published|custom quote only)|beamai\.com', 'conflict', False),
     ('CLM-038', r'Kreo[^.|]{0,60}\$\d[\d,]*', 'review', False),
     ('CLM-033', r'STACK[^.|]{0,80}\b[\d,]{3,}\+? reviews', 'review', False),
     ('CLM-044', r'(?:based|headquartered|offices?) in (?:San Francisco|Berkeley)|(?:San Francisco|Berkeley)-based', 'blocked', True),

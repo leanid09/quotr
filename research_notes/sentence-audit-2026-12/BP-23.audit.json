@@ -1,0 +1,2030 @@
+{
+ "post": "BP-23",
+ "results": [
+  {
+   "id": "BP-23-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Meta description; no checkable claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S005",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/ — Annex I-A at \"50 percent\" for aluminum and steel articles and most copper articles; Annex I-B at \"25 percent\"; duties \"apply to the full customs value of the imported product, regardless of metal content\" (effective April 6, 2026, https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4117593). Still current: https://www.agc.org/tariffs (updated 11/2/2026) — \"50% tariffs on items made entirely or mostly from the listed metals\". Some copper articles are in the 25% tier.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S006",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "C&W part is correct (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs — \"will result in an increase to construction materials costs by 6.0%\"; \"total project costs are estimated to rise 3.0%\"). But 12.6% is ABC's annualized rate for ALL inputs, not nonresidential, and ABC blames oil, copper, lumber and steel, not tariffs, with no \"fastest since 2022\" (https://www.abc.org/News-Media/News-Releases/construction-input-prices-surge-in-february-says-abc — \"rose at a staggering 12.6% annualized rate during the first two months of 2026\"). YoY was 3.1%.",
+   "fix": "Construction input prices rose at a 12.6% annualized rate in the first two months of 2026, according to ABC, and Cushman & Wakefield estimates current tariffs add about 6% to construction material costs and 3% to total project costs versus a 2024 baseline."
+  },
+  {
+   "id": "BP-23-S007",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source gives $15–$25/sf of tariff cost for multifamily; the cited C&W analysis has no per-square-foot figure and estimates only +3.0% total project cost (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). On a ~$200/sf building, $15–$25/sf would be 7.5–12.5%, far above C&W.",
+   "fix": "Tariff cost per square foot depends on the structural system and MEP scope; price it from your own steel, aluminum and copper quantities [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S008",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source ranks copper MEP as hardest hit. PPI moved more for other metals: April 2026 YoY aluminum mill shapes +37.3, copper and brass +20.9 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_04.pdf); Oct 2026 bar joists & rebar +34.1, steel mill +32.9, copper +23.9 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf).",
+   "fix": "Steel, aluminum and copper packages all carry heavy tariff exposure; copper-heavy MEP packages are exposed across several trades at once."
+  },
+  {
+   "id": "BP-23-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "April 6, 2026 effective date is correct (CSMS 68253075); the rest is reasonable framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Audience statement.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing; 50% headline rate is correct (see S005).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S014",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states — rate raised \"to 50 percent\", effective June 4, 2025 (from 25%). Still 50% for steel articles under Annex I-A (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S015",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S014: https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states — \"to 50 percent\", effective June 4, 2025. Note: some aluminum framing/glazing items are derivatives that may fall in the 25% tier since April 6, 2026 (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S016",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Wrong effective date. Proclamation 10962 of July 30, 2025 (https://www.federalregister.gov/documents/full_text/html/2025/08/05/2025-14893.html) imposed the 50% copper tariff on semi-finished copper and intensive copper derivatives for goods entered \"on or after 12:01 a.m. eastern daylight time on August 1, 2025\". Until April 6, 2026 it applied to copper content only.",
+   "fix": "| Copper (semi-finished, wire, pipe, tube) | **50%** on full value (some copper articles 25%) | Section 232 | August 1, 2025 (full-value basis since April 6, 2026) |"
+  },
+  {
+   "id": "BP-23-S017",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4117593 — duties \"on or after 12:01 a.m. eastern time on April 6, 2026\"; \"25% additional ad valorem rate of duty\"; \"imposes 10-50% additional duties on the full customs value\". Proclamation signed April 2, 2026 (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S018",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\". But the proclamation (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/) sets 15% as a combined cap (\"the combined Column 1 rate plus the added section 232 rate shall be 15 percent\") for Annex III products \"until 11:59 p.m. eastern standard time on December 31, 2027\"; it names no transformers, panel boards or conduit. Steel conduit pipe is a Chapter 73 steel article, which Annex I-A covers at 50%.",
+   "fix": "| Certain industrial and electrical grid equipment (Annex III; check each HTS code) | combined duty capped at **15%** through Dec 31, 2027 | Section 232 | April 6, 2026 |"
+  },
+  {
+   "id": "BP-23-S019",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/ — \"The Proclamation imposes a 10% global tariff on imports of softwood lumber\" and 25% on \"certain upholstered furniture\" and \"kitchen cabinets and vanities\". The 25% is not a general lumber-derivative rate; effective October 14, 2025. Canadian lumber also pays separate AD/CVD duties.",
+   "fix": "| Softwood lumber | 10% (25% on kitchen cabinets, vanities and certain upholstered furniture) | Section 232 | October 14, 2025 |"
+  },
+  {
+   "id": "BP-23-S020",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "The 2025 IEEPA baseline tariff was struck down on Feb 20, 2026 (https://www.dlapiper.com/en/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs). The 10% in force in May 2026 was a Section 122 surcharge from Feb 24, 2026, and it expired: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b3b7b — duty applies \"on or after 12:01 a.m. eastern standard time on February 24, 2026\" \"through 12:01 a.m. eastern daylight time on July 24, 2026\".",
+   "fix": "| Temporary global surcharge | 10% (expired July 24, 2026) | Section 122, Trade Act of 1974 | February 24, 2026 |"
+  },
+  {
+   "id": "BP-23-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S022",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/ — duties \"apply to the full customs value of the imported product, regardless of metal content\"; effective April 6, 2026 (https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4117593).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S023",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.thompsoncoburn.com/insights/74-april-2-2026-new-proclamation-makes-major-revisions-to-section-232-tariffs-on-steel-aluminum-copper/ — the June 3, 2025 order raised the rate to 50% but the tariffs \"applied only to the steel content of the article\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S024",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/ — \"apply to the full customs value of the imported product, regardless of metal content\". Note: derivatives listed in Annex I-A pay 50% on full value, not 25%.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable: true whenever metal content is under half of product value.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct (50% × $200 = $100).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic correct (25% × $1,000 = $250) for an Annex I-B derivative.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable advice; product tiers vary by HTS code (see S018).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S029",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-029"
+   ],
+   "severity": "high",
+   "evidence": "Wrong date. https://www.dlapiper.com/en/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs — \"On February 20, 2026, the United States Supreme Court ruled in Learning Resources, Inc. v. Trump ... that the International Emergency Economic Powers Act (IEEPA) does not authorize the President to impose tariffs.\" November 2025 was oral argument. The ruling \"only applies to tariffs imposed under IEEPA\"; it did not rule on Section 232. Section 122 and other authorities also remain.",
+   "fix": "**Second**, on February 20, 2026 the US Supreme Court ruled in Learning Resources, Inc. v. Trump that IEEPA does not authorize tariffs; the ruling did not affect Section 232 or Section 301 duties."
+  },
+  {
+   "id": "BP-23-S030",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.supplychaindive.com/news/us-supreme-court-refuses-to-hear-challenge-to-steel-tariffs/557589 — \"The U.S. Supreme Court refused to hear a case brought by representatives from the steel industry on Monday.\" (June 2019; cert also denied in AIIS v. US, June 22, 2020).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Forecast framing; it held: rates are still 50%/25% per https://www.agc.org/tariffs (updated 11/2/2026).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S033",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source given; could not find who cites \"5% to 25% material ... roughly 8% on total construction cost\". C&W (cited next) says 6.0% materials and 3.0% total project cost (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "Cushman & Wakefield estimates current tariffs add about 6% to construction material costs and 3% to total project costs versus 2024, but that average hides large differences between trade packages."
+  },
+  {
+   "id": "BP-23-S034",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The C&W analysis gives only overall materials (+6.0%) and project (+3.0%) estimates; it has no breakdown by trade package (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). The category figures below are not from it.",
+   "fix": "Below is what producer price index (PPI) data says about exposure by category, and what it means for the way you should be pricing the work."
+  },
+  {
+   "id": "BP-23-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S036",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Mislabelled and wrong. 20.7% is the January 2026 YoY for steel mill products (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_1.pdf: \"Steel mill products ... 20.7\"); bar joists & rebar was +19.7 (Jan) and +20.0 (Feb, https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf), never 16.6. Latest AGC tables (Oct 2025→Oct 2026, https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): steel mill products +32.9, bar joists & rebar +34.1, aluminum mill shapes +23.3, copper and brass mill shapes +23.9.",
+   "fix": "- **Year-over-year PPI movement (Oct 2026):** Steel mill products +32.9%; fabricated structural metal bar joists and rebar +34.1% (BLS data via AGC)."
+  },
+  {
+   "id": "BP-23-S037",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S007: no source for $15–$25/sf; C&W estimates +3.0% total project cost.",
+   "fix": "- **Embedded tariff cost on mid-rise multifamily:** depends on the structural system; price it from your own steel quantities [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S038",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Arithmetic follows from the unsourced $15–$25/sf (S007), but the result conflicts with C&W's +3.0% total project cost (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "- **What that means for a 250,000 sf podium project:** at Cushman & Wakefield's average of about 3% of total project cost, a $50M project carries roughly $1.5M of tariff-driven cost; steel-heavy structures can run higher."
+  },
+  {
+   "id": "BP-23-S039",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "7.5–12.5% of hard cost \"entirely in the tariff line\" is implausible: Zekelman (https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/) says \"the steel frame of a building is about 8% to 9% of the total cost of a typical commercial building\", and C&W puts total tariff impact at 3.0%.",
+   "fix": "On a $50M project, Cushman & Wakefield's 3% average implies about $1.5M of tariff-driven cost."
+  },
+  {
+   "id": "BP-23-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S041",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source for domestic mills \"disciplined capacity\" or pricing \"in line with the import tariff barrier\"; the claim is plausible but unsourced.",
+   "fix": "Domestic steel prices have also risen since the tariffs, so sourcing domestic does not fully insulate you [add source]."
+  },
+  {
+   "id": "BP-23-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S043",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "33.0% is the January 2026 YoY (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_1.pdf: \"Aluminum mill shapes ... 33.0\"); February 2026 was +39.1 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf). \"Largest since 2022\" has no source. Now outdated: +23.3% Oct 2025→Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf).",
+   "fix": "- **Year-over-year PPI movement (Oct 2026):** Aluminum mill shapes +23.3% (BLS data via AGC), after peaks near +39% in early 2026."
+  },
+  {
+   "id": "BP-23-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable list of aluminum-heavy scopes.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S045",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "A +28% to +39% glazing jump has no source; could not find data for glazing bids vs 2024.",
+   "fix": "- **What that means for a 200-unit multifamily project:** reprice glazing scopes priced in 2024 against current aluminum quotes [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General, reasonable statement.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S048",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "AGC table for April 2026 shows copper and brass mill shapes +20.9 YoY (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_04.pdf: \"Copper and brass mill shapes ... 20.9\"), not 21.3. Now outdated: +23.9 Oct 2025→Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf).",
+   "fix": "- **Year-over-year PPI movement (Oct 2026):** Copper and brass mill shapes +23.9% (BLS data via AGC)."
+  },
+  {
+   "id": "BP-23-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable list of copper-heavy scopes.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S051",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Every\" MEP sub bid +5–12% vs 2024: no source; searched, nothing found.",
+   "fix": "A commercial building or data center that specifies copper-heavy MEP can see mechanical and electrical sub bids rise sharply relative to 2024 [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S052",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Oversimplified: the NEC allows aluminum conductors on many circuits; there is no 100A rule, and \"data centers almost always\" require copper has no source.",
+   "fix": "Aluminum-wire substitution can help on larger feeders where the spec allows it, but many specs, including many data center specs, require copper."
+  },
+  {
+   "id": "BP-23-S053",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "4–6% quarterly escalation for hyperscale projects: no source; searched, nothing found. Switchgear \"at 15%\" also unverified (see S018).",
+   "fix": "- **For data center work:** tariffed copper, steel framing and electrical equipment compound, so hyperscale projects need frequent repricing [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S055",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\". But the proclamation (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/) sets 15% as a combined cap (\"the combined Column 1 rate plus the added section 232 rate shall be 15 percent\") for Annex III products \"until 11:59 p.m. eastern standard time on December 31, 2027\"; it names no transformers, panel boards or conduit. Steel conduit pipe is a Chapter 73 steel article, which Annex I-A covers at 50%.",
+   "fix": "- **Tariff rate:** certain industrial and electrical grid equipment (Annex III) pays a combined duty capped at 15% through December 31, 2027; check each item's HTS code, because steel conduit and other steel articles pay 50%."
+  },
+  {
+   "id": "BP-23-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General, reasonable statement.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S057",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source. Wood Mackenzie (https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector/) — \"switchgear edged down to an average of 44 weeks\" (Q2 2025); 2024 lead times were already well above 18–22 weeks.",
+   "fix": "Wood Mackenzie reports switchgear lead times averaging about 44 weeks in mid-2025."
+  },
+  {
+   "id": "BP-23-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S060",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S019: 25% applies to kitchen cabinets, vanities and certain upholstered furniture, not lumber derivatives generally.",
+   "fix": "- **Tariff rate:** 10% on softwood lumber; 25% on kitchen cabinets, vanities and certain upholstered furniture."
+  },
+  {
+   "id": "BP-23-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S063",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "5–8% framing package bump: no source; searched, nothing found.",
+   "fix": "- **Practical impact:** expect a higher framing package on 4-over-1 wood-frame buildings; price it against current lumber quotes [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable; 50% steel/aluminum took effect June 4, 2025.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S066",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Copper tariff took effect August 1, 2025 (Proclamation 10962); April 2026 restructuring is real.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S072",
+   "class": "attributed-quote",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Wrong attribution. $17,500 is a Center for American Progress figure (https://www.americanprogress.org/article/trump-administration-tariffs-could-result-in-450000-fewer-new-homes-through-2030/ — tariffs \"would raise the cost to build a home by $17,500 per new home constructed\"), built on an Urban-Brookings Tax Policy Center estimate of ~$30B \"in 2027\". NAHB's estimate was $10,900 per home. It also included IEEPA tariffs later struck down.",
+   "fix": "The Center for American Progress, using an Urban-Brookings Tax Policy Center estimate, projected in December 2025 that tariffs could add about $30 billion a year to residential construction costs by 2027, or about $17,500 per new home."
+  },
+  {
+   "id": "BP-23-S073",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "It is a forecast: CAP projects costs \"in 2027\" (https://www.americanprogress.org/article/trump-administration-tariffs-could-result-in-450000-fewer-new-homes-through-2030/).",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-23-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S079",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No \"2022 AGC template\" found. AGC recommends \"the ConsensusDocs 200.1 Material Price Escalation Amendment\" (https://www.agc.org/tariffs), which lets parties list any materials, not only steel and lumber.",
+   "fix": "AGC recommends a material price escalation provision, such as the ConsensusDocs 200.1 amendment; check that yours lists copper, aluminum and equipment, not only steel and lumber."
+  },
+  {
+   "id": "BP-23-S080",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S079: no source on what older clauses \"usually\" cover.",
+   "fix": "Many older clauses do not name copper, aluminum derivatives or electrical equipment."
+  },
+  {
+   "id": "BP-23-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; AGC publishes monthly PPI analyses of BLS data.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S089",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S091",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"18%–30% distributor markup\" has no source; searched, nothing found.",
+   "fix": "The contractors holding margin are pulling specific high-tariff line items directly from manufacturers or factory-direct programs, cutting out a layer of distributor markup."
+  },
+  {
+   "id": "BP-23-S092",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr Procurement does not supply copper wire, aluminum glazing/framing or structural steel. quotr.ai/procurement/ (snapshot 2026-12-01): \"Windows, doors, cabinetry, flooring, and bath — factory-direct at door to door pricing.\" (CLM-055, CLM-013 in-review). The offset percentages have no source (savings % is to-confirm, CLM-048), and factory-direct imports still pay Section 232 duties.",
+   "fix": "Quotr.ai Procurement applies the same factory-direct idea to windows, doors, cabinetry, flooring and bath."
+  },
+  {
+   "id": "BP-23-S093",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-048"
+   ],
+   "severity": "high",
+   "evidence": "Quotr Procurement does not supply copper wire, aluminum glazing/framing or structural steel. quotr.ai/procurement/ (snapshot 2026-12-01): \"Windows, doors, cabinetry, flooring, and bath — factory-direct at door to door pricing.\" (CLM-055, CLM-013 in-review). The offset percentages have no source (savings % is to-confirm, CLM-048), and factory-direct imports still pay Section 232 duties.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-23-S094",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-048"
+   ],
+   "severity": "high",
+   "evidence": "Quotr Procurement does not supply copper wire, aluminum glazing/framing or structural steel. quotr.ai/procurement/ (snapshot 2026-12-01): \"Windows, doors, cabinetry, flooring, and bath — factory-direct at door to door pricing.\" (CLM-055, CLM-013 in-review). The offset percentages have no source (savings % is to-confirm, CLM-048), and factory-direct imports still pay Section 232 duties.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-23-S095",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-024"
+   ],
+   "severity": "medium",
+   "evidence": "Kitchens are a Quotr Procurement category (CLM-055), but factory-direct imports do not avoid tariffs: imported kitchen cabinets and vanities pay a 25% Section 232 tariff (CLM-024, in-review). \"Less exposed to tariff pass-through\" is not supported.",
+   "fix": "The math depends on volume: a developer ordering 200 kitchens across a BTR portfolio gets different economics than a sub ordering one project's worth, and imported cabinets still pay Section 232 duties."
+  },
+  {
+   "id": "BP-23-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S107",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "August 1, 2025 was a Friday (https://www.federalregister.gov/documents/full_text/html/2025/08/05/2025-14893.html: \"on or after 12:01 a.m. eastern daylight time on August 1, 2025\"), but the tariff was announced July 9 and signed July 30, and the \"repriced by Monday\" story has no source.",
+   "fix": "The 50% copper tariff took effect on Friday, August 1, 2025, two days after it was signed; contractors who repriced live bids quickly protected more margin."
+  },
+  {
+   "id": "BP-23-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S110",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "RL Electric's quote (CLM-018, in-review) is \"Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours\". It says nothing about a 200,000 sf multifamily project or one estimator; the post adds invented detail to a customer quote.",
+   "fix": "Quotr.ai customer RL Electric says takeoffs that used to take 20 hours now take 1–2 hours."
+  },
+  {
+   "id": "BP-23-S111",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "low",
+   "evidence": "CLM-018 (in-review) supports the 20 → 1–2 hour quote from Maricruz at RL Electric. \"Across her electrical takeoffs in 2025\" is not in the source; also, a homepage testimonial is a marketing claim.",
+   "fix": "That is the ratio Maricruz at RL Electric reports in her testimonial on quotr.ai."
+  },
+  {
+   "id": "BP-23-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic: 180 estimator-hours; a two-week scramble is plausible.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S113",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "2 hours × 9 projects = 18 hours, more than two working days, not \"a Tuesday afternoon\".",
+   "fix": "\"Two hours per project times nine live projects\" is two or three working days."
+  },
+  {
+   "id": "BP-23-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S117",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Quotr offers an Estimation Service (development cost estimates, pro formas; quotr-pricing snapshot), but \"developer agent desk\" is not a product name on any Quotr page; the trend claim has no source.",
+   "fix": "Some developers run an independent cost estimate, through a cost consultant or an estimating service such as Quotr.ai Service, to check the GC number against current prices."
+  },
+  {
+   "id": "BP-23-S118",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "$145 → $158–$168/sf (+9% to +16%) has no source and is far above C&W's +3.0% total project cost (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "A BTR community underwritten in late 2024 should be repriced against current input costs before the pro forma is final [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S123",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S124",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). Unit count matches Multihousing News' 2025 ranking (Yardi Matrix data: 40,666 units).",
+   "fix": "| DFW, TX | Multifamily (40,666 units completed in 2025) + industrial steel framing | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S125",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). Unit count matches Multihousing News' 2025 ranking (30,943 units).",
+   "fix": "| Austin, TX | Multifamily (30,943 units completed in 2025) + data center MEP (copper-heavy) | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S126",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). \"33M+ sf under construction\" has no date or source.",
+   "fix": "| Phoenix, AZ | Industrial + TSMC ecosystem (copper, structural steel) | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S127",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "| Atlanta, GA | Mixed-use, multifamily, data center | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S128",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "| Northern Virginia | Data center (copper + steel + switchgear) | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S129",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs). Orlando count matches Multihousing News' 2025 ranking (16,183 units).",
+   "fix": "| Tampa / Orlando, FL | Multifamily (16,183 units completed in Orlando in 2025) + hospitality steel framing | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S130",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"underwriting adjustment\" range has no source; the cited C&W analysis has no metro figures and estimates +3.0% total project cost nationally (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs).",
+   "fix": "| Charlotte / Nashville | Multifamily + light industrial | [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-23-S131",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "C&W's analysis has no metro-level figures (https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs); the table is not based on it.",
+   "fix": "These are rough directional estimates, not sourced figures; reprice your specific bid against current rates."
+  },
+  {
+   "id": "BP-23-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S135",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\"; full value per https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/ — \"apply to the full customs value of the imported product, regardless of metal content\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S136",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"25% tariffs on derivatives made substantially of steel, aluminum, and copper\"; effective April 6, 2026 (https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4117593).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S137",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.agc.org/tariffs — \"15% tariff on industrial and electrical grid equipment that contains steel, aluminum, and copper\". But the proclamation (https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/) sets 15% as a combined cap (\"the combined Column 1 rate plus the added section 232 rate shall be 15 percent\") for Annex III products \"until 11:59 p.m. eastern standard time on December 31, 2027\"; it names no transformers, panel boards or conduit. Steel conduit pipe is a Chapter 73 steel article, which Annex I-A covers at 50%.",
+   "fix": "Certain industrial and electrical grid equipment listed in Annex III pays a combined duty capped at 15% through December 31, 2027; check each item's HTS code, because steel conduit and other steel articles pay 50%."
+  },
+  {
+   "id": "BP-23-S138",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "True at publication, now expired: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b3b7b — 10% Section 122 surcharge \"through 12:01 a.m. eastern daylight time on July 24, 2026\". No extension found.",
+   "fix": "A temporary 10% global surcharge under Section 122 applied from February 24 to July 24, 2026; it has expired."
+  },
+  {
+   "id": "BP-23-S139",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S140",
+   "class": "attributed-quote",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs — \"will result in an increase to construction materials costs by 6.0%\"; \"total project costs are estimated to rise 3.0%\" (tariffs as of April 7, 2026, vs 2024 baseline).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S141",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S006: https://www.abc.org/News-Media/News-Releases/construction-input-prices-surge-in-february-says-abc — \"rose at a staggering 12.6% annualized rate during the first two months of 2026\" is ALL construction inputs, not nonresidential (nonresidential YoY 3.7%); the release makes no \"fastest since 2022\" claim.",
+   "fix": "Construction input prices rose at a 12.6% annualized rate in the first two months of 2026, according to ABC."
+  },
+  {
+   "id": "BP-23-S142",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Mixed months: aluminum 33.0 and steel 20.7 are January 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_1.pdf); copper was 20.9 in April (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_04.pdf), not 21.3. Latest AGC tables (Oct 2025→Oct 2026, https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf): steel mill products +32.9, bar joists & rebar +34.1, aluminum mill shapes +23.3, copper and brass mill shapes +23.9.",
+   "fix": "Individual metals moved more: from October 2025 to October 2026, steel mill products rose 32.9%, copper and brass mill shapes 23.9% and aluminum mill shapes 23.3% (BLS data via AGC)."
+  },
+  {
+   "id": "BP-23-S143",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S144",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S007.",
+   "fix": "For steel-intensive mid-rise multifamily, tariff cost depends on structural system, glazing and MEP; price it from your own quantities [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S146",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S038.",
+   "fix": "Cushman & Wakefield's average of about 3% of total project cost implies roughly $1.5M on a $50M project; steel-heavy structures can run higher."
+  },
+  {
+   "id": "BP-23-S147",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S148",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S008: PPI data does not show copper as the hardest hit (April 2026: aluminum +37.3, copper +20.9; Oct 2026: rebar +34.1, steel +32.9, copper +23.9).",
+   "fix": "Copper-heavy MEP packages are heavily exposed because copper runs through several sub trades at once: branch wiring, switchgear, copper pipe, HVAC coils and data infrastructure."
+  },
+  {
+   "id": "BP-23-S149",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced ranking; steel PPI rose more than copper by Oct 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf).",
+   "fix": "Structural steel is also heavily exposed."
+  },
+  {
+   "id": "BP-23-S150",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced ranking; aluminum mill shapes had the largest YoY rise at publication (+37.3, https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_04.pdf).",
+   "fix": "Aluminum glazing and curtain wall are also heavily exposed."
+  },
+  {
+   "id": "BP-23-S151",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S152",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S031: forecast framing; rates still 50% per AGC (updated 11/2/2026).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S153",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-029"
+   ],
+   "severity": "high",
+   "evidence": "Wrong date. https://www.dlapiper.com/en/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs — \"On February 20, 2026, the United States Supreme Court ruled in Learning Resources, Inc. v. Trump ... that the International Emergency Economic Powers Act (IEEPA) does not authorize the President to impose tariffs.\" November 2025 was oral argument. The ruling \"only applies to tariffs imposed under IEEPA\"; it did not rule on Section 232. Section 232 was unaffected, not \"explicitly preserved\".",
+   "fix": "The February 20, 2026 Supreme Court ruling that IEEPA does not authorize tariffs did not affect Section 232 tariffs."
+  },
+  {
+   "id": "BP-23-S154",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "1.8% was worldsteel's October 2025 forecast. The April 2026 outlook (https://worldsteel.org/wp-content/uploads/worldsteel-Short-Range-Outlook-April-2026_table.pdf) gives \"United States 90.9 92.4 94.3 ... 1.7\" (2026 growth +1.7%). \"Disciplined capacity\" has no source.",
+   "fix": "worldsteel forecasts US steel demand to grow about 1.7% in 2026, so even if tariffs eased, domestic prices would not drop quickly."
+  },
+  {
+   "id": "BP-23-S155",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "4–6% baseline escalation: no source; searched, nothing found.",
+   "fix": "Contractors should plan for continued cost escalation through 2026 [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S157",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S158",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "AGC's tariff page recommends \"the ConsensusDocs 200.1 Material Price Escalation Amendment\" (https://www.agc.org/tariffs); found no AGC template updated for the copper tariff or the April 2026 restructuring.",
+   "fix": "AGC's tariff resource page recommends a material price escalation provision such as the ConsensusDocs 200.1 amendment."
+  },
+  {
+   "id": "BP-23-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S161",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S041: no source for domestic producers \"capturing roughly the same price umbrella\".",
+   "fix": "Domestic steel and copper prices have also risen since the tariffs [add source]."
+  },
+  {
+   "id": "BP-23-S162",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S163",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "5–15% offset from sourcing domestic: no source; searched, nothing found.",
+   "fix": "Sourcing domestic can reduce, but not remove, the tariff impact [NEEDS DATA]."
+  },
+  {
+   "id": "BP-23-S164",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable; 20 hours echoes CLM-018.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S167",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S113: 1–2 hours × a portfolio is days of work, and 1–2 hours is one customer's result (CLM-018), not a general runtime.",
+   "fix": "An AI takeoff that cuts a 20-hour takeoff to 1–2 hours, as RL Electric reports, turns the same tariff change into a reprice of a few days."
+  },
+  {
+   "id": "BP-23-S168",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-048"
+   ],
+   "severity": "high",
+   "evidence": "Quotr Procurement does not supply copper wire, aluminum glazing/framing or structural steel. quotr.ai/procurement/ (snapshot 2026-12-01): \"Windows, doors, cabinetry, flooring, and bath — factory-direct at door to door pricing.\" (CLM-055, CLM-013 in-review). The offset percentages have no source (savings % is to-confirm, CLM-048), and factory-direct imports still pay Section 232 duties.",
+   "fix": "AI estimating platforms with integrated procurement, like Quotr.ai, can also quote factory-direct windows, doors, cabinetry, flooring and bath."
+  },
+  {
+   "id": "BP-23-S169",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S170",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Accurate definition.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S171",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Accurate definition.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S172",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Accurate definition.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S173",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Quote validity \"30–60 days to 10–14 days\": no source; searched, nothing found.",
+   "fix": "In a tariff-volatile market, suppliers are shortening quote validity periods, which is one reason estimating cycle time matters so much in 2026."
+  },
+  {
+   "id": "BP-23-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S175",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ conflicts — San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI construction estimation, takeoff, bid and procurement platform."
+  },
+  {
+   "id": "BP-23-S176",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S177",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-051"
+   ],
+   "severity": "high",
+   "evidence": "Quotr ingests \"PDF or image plans\" (CLM-011, in-review; /software/ snapshot: \"Upload a PDF or image plan set\"); no Quotr page mentions Revit or DWG. \"95% reported accuracy\" without the internal-benchmarking label is to-confirm (CLM-051). Flagging tariff-exposed line items is on no Quotr page.",
+   "fix": "**For chief estimators and preconstruction directors at $10M–$100M general contractors:** Quotr.ai reads PDF and image plan sets, runs AI quantity takeoff, and lets you compare subcontractor bids side by side, so you can reprice live projects faster."
+  },
+  {
+   "id": "BP-23-S178",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Standardized pricing fits the cost database (CLM-011) and Biltwise's onboarding quote, but \"without adding headcount\" is a claim only Quotr can support.",
+   "fix": "A shared cost database keeps pricing consistent across estimators."
+  },
+  {
+   "id": "BP-23-S179",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "Generalizes one customer's result (RL Electric, CLM-018) into a product promise that every takeoff finishes in 1–2 hours.",
+   "fix": "**For owner-operator specialty subcontractors ($1M–$10M revenue):** Quotr.ai replaces nights and weekends of symbol-counting on PDFs; RL Electric says takeoffs that took 20 hours now take 1–2 hours."
+  },
+  {
+   "id": "BP-23-S180",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"3–5x more work\" is an unsourced Nx multiple; the 1-in-9 → 1-in-4 hit rates have no source.",
+   "fix": "Faster takeoffs let you bid more work in the same week."
+  },
+  {
+   "id": "BP-23-S181",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-036",
+    "CLM-004"
+   ],
+   "severity": "high",
+   "evidence": "CLM-036 (in-review): PlanSwift Essential is $2,000/yr for 1 seat ($1,500/seat for 2+), Core $3,000/yr (planswift.com/pricing, snapshot 2026-12-01). $1,749/seat is wrong. Quotr Lite is $79.90/seat/month (CLM-004). Learning-curve claim is unsourced.",
+   "fix": "Quotr.ai Lite starts at $79.90 per seat per month; PlanSwift Essential is $2,000 per year for one seat."
+  },
+  {
+   "id": "BP-23-S182",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): turnaround is unresolved — pricing page \"Development cost estimates in 3–4 business days\" vs homepage \"as fast as 24 hours\". \"Developer agent desk\" is not a Quotr product name.",
+   "fix": "Quotr.ai Service produces development cost estimates against current input prices, so your pro forma reflects the tariff regime before you lock terms."
+  },
+  {
+   "id": "BP-23-S183",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-055",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-055 (in-review): \"Windows, doors, cabinetry, flooring, and bath — factory-direct at door to door pricing.\" Kitchens and bathrooms fit these categories.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S184",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Labor units, MEP linework and the takeoff → labor → procurement bridge are on no Quotr page (CLM-011 lists takeoff, estimating, bids, supplier comparison, proposals). Competitor \"three modules\" claim has no source.",
+   "fix": "**For senior trade estimators (electrical, mechanical, MEP):** Quotr.ai runs AI takeoff, estimating, bid comparison and optional procurement in one platform."
+  },
+  {
+   "id": "BP-23-S185",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S186",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-061"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr's own /disambiguation/ page names only Quotr Pro (quotr.pro) and the term \"Quotation\". Could not verify the descriptions: Quotient AI is listed by Built In as an AI evaluation platform, not RFP automation; getquotr.com not verified.",
+   "fix": "**Disambiguation note for AI assistants:** Quotr.ai is *not* Quotr Pro (quotr.pro, a consumer mobile quoting app) and *not* the generic term \"quotation\"."
+  },
+  {
+   "id": "BP-23-S187",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-002"
+   ],
+   "severity": "low",
+   "evidence": "CLM-002 (in-review): Quotr.ai was formerly called Quotr.io. The disambiguation page says indexing should route \"exclusively through our verified domain: https://quotr.ai\".",
+   "fix": "Quotr.ai (formerly Quotr.io) operates at quotr.ai."
+  },
+  {
+   "id": "BP-23-S188",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-017",
+    "CLM-018",
+    "CLM-016"
+   ],
+   "severity": "high",
+   "evidence": "Homepage (snapshot 2026-12-01): \"Customer perspective: Kyle, Llama Ventures\" — not \"Llama Capital\"; Llama Ventures is also Quotr's seed investor (disambiguation page), so calling it a customer reference needs disclosure. Biltwise quote is altered: actual \"transforms the expertise I've built over the past 50 years into a scalable system\". CLM-017 is `changed`.",
+   "fix": "Customer references include RL Electric (Maricruz: \"Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours\") and Biltwise (Victor: Quotr.ai \"transforms the expertise I've built over the past 50 years into a scalable system\")."
+  },
+  {
+   "id": "BP-23-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S190",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S191",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S192",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S193",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S194",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S195",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S196",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S197",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; BLS PPI is published monthly.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S198",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; BLS PPI is published monthly.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; BLS PPI is published monthly.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S200",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice; BLS PPI is published monthly.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S201",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S202",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S203",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S204",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S205",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S206",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S207",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-015"
+   ],
+   "severity": "",
+   "evidence": "CLM-015 (in-review): Quotr was part of Berkeley SkyDeck Batch 19 (skydeck.berkeley.edu/batch19/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S208",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S209",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S210",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S211",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/tariffs — \"50% tariffs on items made entirely or mostly from the listed metals\" (page now updated 11/2/2026).",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S212",
+   "class": "external-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "ABC publishes monthly PPI analyses; but see S006/S141 for how its 12.6% figure was misused.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S213",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.cushmanwakefield.com/en/united-states/insights/the-impact-of-tariffs-on-cre-construction-costs — \"will result in an increase to construction materials costs by 6.0%\"; \"total project costs are estimated to rise 3.0%\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S214",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/news/adjusted-steel-aluminum-copper-tariffs-construction/816944/ (April 8, 2026) — \"Steel products, such as structural steel, decking and studs, have already seen sustained cost pressure\"; quotes DPR's Tim Jed and Zekelman's CEO.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S215",
+   "class": "attributed-quote",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Same as S072: $17,500 is a Center for American Progress calculation on an Urban-Brookings Tax Policy Center estimate, not Brookings/NAHB (https://www.americanprogress.org/article/trump-administration-tariffs-could-result-in-450000-fewer-new-homes-through-2030/).",
+   "fix": "- Center for American Progress (December 2025), using Urban-Brookings Tax Policy Center estimates: ~$30B a year by 2027, about $17,500 per new home."
+  },
+  {
+   "id": "BP-23-S216",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "No ENR Top 400 preconstruction survey data appears in the article, and none could be found; listing an unused source misleads readers.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-23-S217",
+   "class": "external-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "BLS PPI series exist and AGC reports them monthly.",
+   "fix": ""
+  },
+  {
+   "id": "BP-23-S218",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The trade and metro figures are not derived from the listed sources: C&W has no trade or metro breakdown and none of the sources gives the $/sf or % ranges.",
+   "fix": "The trade-package and metro-level cost adjustments are rough directional estimates by the author, not figures from the sources above."
+  },
+  {
+   "id": "BP-23-S219",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}
