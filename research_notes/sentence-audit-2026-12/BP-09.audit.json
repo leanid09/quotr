@@ -1,0 +1,864 @@
+{
+ "post": "BP-09",
+ "results": [
+  {
+   "id": "BP-09-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S002",
+   "class": "quotr-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S004",
+   "class": "structural",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "",
+   "evidence": "CLM-014 (in-review): Quotr.ai was founded by Hanyang Liu (CEO). Luma listing also names \"Hanyang Liu, Co-Founder of Quotr.ai\" as host.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S005",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Schema \"datePublished\": \"2026-07-24\" conflicts with frontmatter pubDate 2026-05-05 and the event date (Apr 29, 2026). \"@id\" uses /re-forge-sf-2026-building-smarter-recap but the post slug is re-forge-sf-2026-recap. \"mentions\" names speakers Quotr has not confirmed (see S090).",
+   "fix": "Set \"@id\" to https://quotr.ai/blog/re-forge-sf-2026-recap, \"datePublished\" to \"2026-05-05T13:16:00-04:00\", \"dateModified\" to \"2026-07-24T20:47:51Z\", and keep \"mentions\" only for speakers Quotr confirms."
+  },
+  {
+   "id": "BP-09-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S008",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://luma.com/b578v7sv — event \"startDate\":\"2026-04-29T18:00:00.000-07:00\" (a Wednesday). Correct at publication (May 5), but a relative date on an evergreen page goes stale (post updated Jul 24, 2026).",
+   "fix": "On Wednesday, April 29, 2026, we got to find out if that was true."
+  },
+  {
+   "id": "BP-09-S009",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://luma.com/b578v7sv — hosted by \"quotr.ai x RE//Forge SF\"; the series is \"RE//Forge SF — AI x Real Estate Week\", not \"Real Estate x AI Week\". Title and partnership are correct.",
+   "fix": "In partnership with RE//Forge SF as part of AI x Real Estate Week, we hosted **Building Smarter: A Developer-Founder Conversation** — an evening bringing together real estate developers, builders, and investors for an honest discussion about AI, budget certainty, and where the construction industry is actually headed."
+  },
+  {
+   "id": "BP-09-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S012",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://luma.com/b578v7sv — the organiser describes it as \"RE//Forge SF — AI x Real Estate Week\", a \"4 day decentralized event series\" across \"Multiple venues across SF\", not a standing community.",
+   "fix": "RE//Forge SF — AI x Real Estate Week is a four-day series of events across San Francisco on AI, proptech and real estate operations."
+  },
+  {
+   "id": "BP-09-S013",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Week name is wrong: https://luma.com/b578v7sv — \"RE//Forge SF — AI x Real Estate Week ... AI, PropTech, Real Estate Operators\". The audience description is otherwise consistent.",
+   "fix": "AI x Real Estate Week brought together founders, operators, and investors to explore how AI is reshaping real estate — not in theory, but in practice."
+  },
+  {
+   "id": "BP-09-S014",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S016",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "The audience was largely made up of active real estate developers and investors operating in the Bay Area market. [Quotr to confirm]"
+  },
+  {
+   "id": "BP-09-S017",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S022",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S026",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S027",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms the speakers made this point."
+  },
+  {
+   "id": "BP-09-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S030",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S031",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S036",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms attendees said this."
+  },
+  {
+   "id": "BP-09-S037",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S041",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S042",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S044",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S049",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S051",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S054",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms the speakers addressed this."
+  },
+  {
+   "id": "BP-09-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S057",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S067",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S071",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S073",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms; no change to wording needed."
+  },
+  {
+   "id": "BP-09-S074",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: \"a candid fireside conversation\".",
+   "fix": "Keep after Quotr confirms (same as S073)."
+  },
+  {
+   "id": "BP-09-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S076",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S082",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does AI takeoff, estimating, bid management, supplier price comparison and proposals. Matches \"connecting takeoffs, estimates, and pricing\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S087",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S088",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S089",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Quotr exhibited at IBS 2026 (Feb) and Dallas Build Expo 2026 (Apr 22–23, Booth #277) before this Apr 29 event (Entity fact sheet, Events attended; blog recaps BP-07, BP-73). \"Our first event\" contradicts that unless it means the first event Quotr hosted.",
+   "fix": "Building Smarter was the first event we hosted, and it will not be our last."
+  },
+  {
+   "id": "BP-09-S090",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Partnership confirmed (https://luma.com/b578v7sv — \"Hosted by https://quotr.ai/ x RE//Forge SF\"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only \"Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer\". Quotr must confirm names and permission.",
+   "fix": "We are grateful to RE//Forge SF for the partnership, to our speakers [NAMES CONFIRMED BY QUOTR] for bringing their honest perspective to the stage, and to every developer and investor who showed up and made the room what it was."
+  },
+  {
+   "id": "BP-09-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S095",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

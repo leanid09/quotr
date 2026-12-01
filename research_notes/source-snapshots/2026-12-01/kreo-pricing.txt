@@ -1,0 +1,769 @@
+URL: https://www.kreo.net/pricing
+RETRIEVED: 2026-12-01
+
+Pricing Plans — Kreo Software
+Solutions
+for Construction Takeofffor Cost PlanningAI Agentic WorkflowAPI Auto Measurefor Quantity Surveyorsfor Cost Estimatorsfor Contractorsfor Measuring blueprintsBIM Takeoff
+Customers
+Trades
+FlooringConcreteElectricalFramingDrywallPaintingSteelMasonry
+Resources
+EventsHelp CenterPromo Presentation
+Blog
+Pricing
+Talk with Sales
+Book a Demo
+Get StartedLogin
+Sign Up
+Book a Call
+Pricing
+$ USD
+£ GBP
+€ EUR
+Essential
+Professional takeoff and estimating — without AI
+$
+100
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+$
+1,200
+every
+12 months.
+PDF, CAD and image file support
+Area, length, volume and count measurements
+2D and 3D takeoff views
+Drawing comparison and annotations
+Live-linked estimates and custom assemblies
+Shared company cost database
+Excel import and export, plus PDF reports
+Unlimited guests for viewing and commenting
+Email and chat support
+Search for Drawings
+Plan Overlay
+PDF Export
+Pro
+AI-powered takeoff for estimators who need to move faster
+$
+175
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+$
+2,100
+every
+12 months.
+Everything in
+Essential
+, plus
+One-click area & line measurements
+Auto symbol counting
+AI takeoff: rooms, walls, doors, windows
+Custom AI takeoff requests
+AI scale detection & drawing naming
+Batch AI takeoff across sheets
+Caddie AI assistant
+Reusable Skills automation
+Priority support
+Business
+Includes 5 seats
+AI estimating for teams that cannot afford inconsistent pricing
+$
+250
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+$
+15,000
+every
+12 months.
+Everything in
+Pro
+, plus
+Branded report templates
+Cost database import/export
+IFC export for BIM
+Enterprise SSO & security
+Data export & team analytics
+API access for projects & AI
+Shared CSM & standard SLA
+Invoice billing
+Enterprise
+Kreo, configured around how your company prices work
+Custom
+Talk with Sales
+Everything in
+Business
+, plus
+Custom AI allowance
+Advanced permissions
+Custom integrations & workflows
+AI fine-tuning & custom dev
+Hands-on data migration
+Dedicated CSM
+Custom SLA
+Essential
+Professional takeoff and estimating — without AI
+£
+80
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+£
+960
+every
+12 months.
+PDF, CAD and image file support
+Area, length, volume and count measurements
+2D and 3D takeoff views
+Drawing comparison and annotations
+Live-linked estimates and custom assemblies
+Shared company cost database
+Excel import and export, plus PDF reports
+Unlimited guests for viewing and commenting
+Email and chat support
+Search for Drawings
+Plan Overlay
+PDF Export
+Pro
+AI-powered takeoff for estimators who need to move faster
+£
+125
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+£
+1,500
+every
+12 months.
+Everything in
+Essential
+, plus
+One-click area & line measurements
+Auto symbol counting
+AI takeoff: rooms, walls, doors, windows
+Custom AI takeoff requests
+AI scale detection & drawing naming
+Batch AI takeoff across sheets
+Caddie AI assistant
+Reusable Skills automation
+Priority support
+Business
+Includes 5 seats
+AI estimating for teams that cannot afford inconsistent pricing
+£
+210
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+£
+12,600
+every
+12 months.
+Everything in
+Pro
+, plus
+Branded report templates
+Cost database import/export
+IFC export for BIM
+Enterprise SSO & security
+Data export & team analytics
+API access for projects & AI
+Shared CSM & standard SLA
+Invoice billing
+Enterprise
+Kreo, configured around how your company prices work
+Custom
+Talk with Sales
+Everything in
+Business
+, plus
+Custom AI allowance
+Advanced permissions
+Custom integrations & workflows
+AI fine-tuning & custom dev
+Hands-on data migration
+Dedicated CSM
+Custom SLA
+Essential
+Professional takeoff and estimating — without AI
+€
+90
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+€
+1080
+every
+12 months.
+PDF, CAD and image file support
+Area, length, volume and count measurements
+2D and 3D takeoff views
+Drawing comparison and annotations
+Live-linked estimates and custom assemblies
+Shared company cost database
+Excel import and export, plus PDF reports
+Unlimited guests for viewing and commenting
+Email and chat support
+Search for Drawings
+Plan Overlay
+PDF Export
+Pro
+AI-powered takeoff for estimators who need to move faster
+€
+150
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+€
+1,800
+every
+12 months.
+Everything in
+Essential
+, plus
+One-click area & line measurements
+Auto symbol counting
+AI takeoff: rooms, walls, doors, windows
+Custom AI takeoff requests
+AI scale detection & drawing naming
+Batch AI takeoff across sheets
+Caddie AI assistant
+Reusable Skills automation
+Priority support
+Business
+Includes 5 seats
+AI estimating for teams that cannot afford inconsistent pricing
+€
+220
+per user per month
+billed annually
+Start 7-day Free Trial
+Billed at
+€
+13,200
+every
+12 months.
+Everything in
+Pro
+, plus
+Branded report templates
+Cost database import/export
+IFC export for BIM
+Enterprise SSO & security
+Data export & team analytics
+API access for projects & AI
+Shared CSM & standard SLA
+Invoice billing
+Enterprise
+Kreo, configured around how your company prices work
+Custom
+Talk with Sales
+Everything in
+Business
+, plus
+Custom AI allowance
+Advanced permissions
+Custom integrations & workflows
+AI fine-tuning & custom dev
+Hands-on data migration
+Dedicated CSM
+Custom SLA
+Test Kreo on live tenders before you commit to a year
+The free trial shows you how Kreo works. A Pilot shows whether it works for your team, on your projects, with our team helping you set it up. What you pay for the Pilot comes off your first annual plan.
+Pro Pilot
+1 month
+For individuals and small teams who want to prove Kreo on a month of real estimating work
+Full Pro features for 1 to 4 users
+1:1 onboarding session to set up your first project
+Results review call at the end of the month
+Pilot fee credited to your annual Pro plan
+Business Pilot
+1 to 3 months
+For estimating teams of 5 to 20 who need to test adoption across people, projects and workflows before rollout.
+Full Business features, including API access
+Pilot length matched to your tender cycle: 1, 2 or 3 months
+Named CSM and a success plan agreed up front
+Rollout review with your team before you decide
+Pilot fee credited to your annual Business plan
+Pilot fee credited if you move to an annual plan within 14 days of the Pilot ending.
+Request a Pilot
+See what your team will pay
+Choose a plan, set the number of users and switch on the APIs you want. The total updates as you go.
+Guests are free, and every plan is billed once a year.
+Plan
+Essential
+$100 / user / mo
+Pro
+$175 / user / mo
+Business
+$250 / user / mo
+Enterprise
+Custom
+Users
+Guests who only view and comment are free
+Business is for 5 to 20 users. Guests are free
+Need more than 40 users? Talk to Sales
+Pro covers up to 4 users. For 5 or more, switch to Business
+Business covers up to 20 users. For more, talk to Sales
+−
+1
++
+API and add-ons
++$0 / year
+APIs start on Pro. Tap any card to switch.
+Business includes every API below at no extra cost.
+On Enterprise, we set up APIs, limits and integrations in your contract.
+Core Platform API
+Create projects automatically and send takeoff data to your ERP
+Added to your Pro plan
+$140
+/ user / year
+Included in Business
+Available on Pro →
+Set up in your contract
+Items and Assemblies API
+Update your cost database and assemblies from your own systems
+Added to your Pro plan
+$160
+/ user / year
+Included in Business
+Available on Pro →
+Set up in your contract
+Auto Measure API
+Run Auto Measure from your own software, billed per launch. Auto Measure inside Kreo is included in your plan.
+200 API launches a month included. Extra launches cost 25% less than on Pro
+Added to your Pro plan
+$840
+/ year + usage
+Included in Business
+Available on Pro →
+Set up in your contract
+Excel Add-in
+Early Access
+Pull takeoff quantities straight into Excel
+Currently free
+Available on Pro →
+Set up in your contract
+How many Auto Measure API launches a month?
+One launch is one file (PDF, DWG or DXF) processed through the API. Processing the same file again counts as a new launch. Auto Measure inside Kreo is never billed per launch.
+500
+launches / month
+Business includes 200 API launches a month. Past that, each launch costs 25% less than on Pro.
+$0.97 average per launch
+$484 a month
+$5,808 a year
+1.50
+0
+30
+1.20
+0
+100
+1.00
+0
+200
+0.85
+0.64
+500
+0.75
+0.56
+1.5k
+0.70
+0.53
+5k
+0.68
+0.51
+15k
+Talk
+15k+
+Pro
+Business, 200 included
+Price per launch, USD
+Each rate applies only to the launches inside its band, so adding launches never lowers or jumps your bill. Usage is billed separately from your plan.
+Business saves you $2,478 / year at 1,000 launches / month.
+Pro
+1 user
+Total per year
+$2,100
+Equal to $175 / month
+You save $2,478 / year vs Pro with the same APIs
+Over 15,000 launches a month? We'll quote usage separately.
+Pro plan
+1 user × $2,100 a year
+$2,100
+Core Platform API
+1 user × $140 a year
+$140
+Items and Assemblies API
+1 user × $160 a year
+$160
+Auto Measure API
+API access, per year
+$840
+Excel Add-in
+Early Access
+Currently free
+Auto Measure API usage
+500 launches a month, avg $0.97 × 12
+$5,100
+Compare plans
+1 user
+Essential
+no AI, no APIs
+$1,200
+−$900
+Pro
+no APIs
+$2,100
+Your pick
+Business
+all APIs, 5 users
+$15,000
++$12,900
+Business costs less per year.
+Compare with Business
+Start 7-day Free TrialWant to pay by invoice or need more users? Talk to Sales
+Custom
+We price Enterprise around your team: users, AI usage, APIs, integrations, your SLA and a dedicated success manager.
+Talk with Sales
+Prices exclude VAT and sales tax. Billed once a year.
+Calculator state classes. The script adds these to elements; style them here. Hidden on the live site. Do not delete.
+kc-plan-active
+kc-plan-active-biz
+kc-step-disabled
+kc-addon-clickable
+kc-addon-on
+kc-addon-free
+kc-addon-off
+kc-badge-biz
+kc-l-note
+kc-mini-row-cur
+kc-mini-fill-biz
+kc-mini-d-down
+kc-cta-ghost
+Choose Your Level of Automation
+From basic AI features to a full-scale enterprise solution. Each Kreo plan unlocks a new level of speed and accuracy for your construction projects. Find your perfect balance.
+Plan
+Essential
+Pro
+Business
+Enterprise
+Seats
+Minimum and maximum number of seats per plan
+From 1
+1 – 4
+5 – 20
+By agreement
+Unlimited guest seats
+Free view and comment access for clients and supervisors
+Trial
+Free period to test the product on your own drawings
+7 days
+7 days
+7 days
+Custom
+Pilot trial
+1 month
+1-3 month
+Custom
+Invoice payment
+Pay by invoice through accounts instead of by card
+Projects and Files
+Essential
+Pro
+Business
+Enterprise
+Projects, folders, project templates
+Cost of one paid seat when billed annually
+PDF, DWG, DXF, DWF, DGN, raster
+Work with the documentation exactly as it was sent, no conversion needed
+File Manager, Quick Access, file filters
+Sort sheets into folders, keep only the ones you are working on open, and see what is still not measured
+Sharing, roles, Activity
+Give the team access and see who changed what
+AI rename files
+AI gives sheets readable names from the title block (A-101, Level 2)
+Drawing
+Essential
+Pro
+Business
+Enterprise
+Calibrate, standard scale, recalculation on scale change
+Set the scale from a known length or from the title block; quantities recalculate automatically
+AI Scale
+AI finds the scale on the sheet, the user just confirms it
+Snapping, Dynamic Guideline, Show Dimensions
+CAD-grade snapping to corners and lines, with dimensions shown right on the sheet
+Text Search, Compare pages
+Search text across all sheets and compare revisions: what was added and what was removed
+2D / 3D / Split, height, thickness, offset, 3D layers
+Get vertical areas and volumes and check them in 3D
+Manual takeoff
+Essential
+Pro
+Business
+Enterprise
+Polygon, Polyline, Rectangle, Count
+Core tools: areas, lengths, countsy
+Modify, Merge, Subtract, Offset, Knife, Enclose
+Edit geometry instead of redrawing it: join, subtract, cut, offset
+Copy → Paste in Place
+Move measurements onto typical floors keeping position, names and folders
+Select Like, Isolate, Hide, styles and colours
+Select measurements of the same type in bulk and control what is visible on the sheet
+Manager: nested folders, filters, group templates
+Your estimate structure as a tree (block, floor, work type), one structure across every project
+AI takeoff
+Essential
+Pro
+Business
+Enterprise
+One-Click Area
+Room area or wall length in one click, AI completes the outline
+Auto Count
+Count identical symbols across all sheets and break them down by their labels
+Auto Measure
+A full sheet takeoff in minutes, the user only checks it. Included in your plan, never billed per run.
+AI classification geometry
+Measurement names taken from the drawing; find every matching area across the project from one of them
+Wand, Dropper
+Trace an outline along a vector line in one click and find all similar ones
+Batch AI takeoff
+Run AI across the whole sheet set at once instead of sheet by sheet
+Reports and Database
+Essential
+Pro
+Business
+Enterprise
+Move to Cell, Dynamic Table, Group to Cell, Presets
+Push quantities and tables from takeoff into the estimate; the report updates itself when you measure more
+Spreadsheet, Takeoffs and Items Report, Charts
+An Excel-style estimate with live links, automated grouped reports and charts
+Import / Export Excel, custom report templates
+Carry on with your estimate inside Kreo, hand the estimate over in Excel and keep your own output format
+Properties, formulas, Items, Assemblies, Variants
+Parameters, calculation rules and work compositions attached to a measurement
+Shared company database, Kreo database
+One rate database across every project, plus a ready-made one to start from
+Custom report template (built by Kreo), report customisation
+The Kreo team builds a report in your company format, with your branding
+Database import / export
+Upload your own rate and material database or export it
+Export to IFC
+Turn a 2D takeoff into a 3D model for BIM software
+Caddie and Skills
+Essential
+Pro
+Business
+Enterprise
+Caddie Ask: drawing questions, Zone Mapping, Cross-reference, voice
+Ask the AI about the drawing by text or voice; it understands sheet zones and cross-sheet references
+Caddie Execute: takeoff, chat-based edits, reports, files in context
+Caddie executes tasks directly in Kreo: runs takeoff, edits project data, works with files, and builds reports from the results
+Skills: creation, If/Else, import / export
+Record your company's repeatable process and run it on every job
+Handover and Collaboration
+Essential
+Pro
+Business
+Enterprise
+PDF export: layers, logo, visible only
+Hand over the marked-up drawing in the form the client wants, with layers and branding
+Comments (project, point, zone, cell), @mention, Resolve
+Discuss questions right on the drawing or in the estimate and close them off
+Sticky Note, Dimension Line, Legend, Symbols
+Notes, check dimensions and a colour legend on the sheet
+Admin and Security
+Essential
+Pro
+Business
+Enterprise
+Social login, encryption, session monitoring
+Baseline account and data security
+Admin console: seats, billing, roles
+Manage seats, payment and company roles in one place
+Enterprise SSO (SAML / OIDC)
+Sign in through your corporate Okta, Entra ID or OneLogin
+Domain control, session timeout
+Security policies for every user on the corporate domain
+Workspace data export, advanced analytics
+Export all company data and get reporting on team activity
+Advanced permission groups
+Granular rights over individual parts of projects
+API and automation
+Essential
+Pro
+Business
+Enterprise
+Auto Measure API
+Run Auto Measure from your own software through the API. Billed per launch: one launch is one file processed. Auto Measure inside Kreo is not billed per launch.
+Add-on
+Platform Core API
+Automate project creation and data export into your ERP
+Add-on
+Items & Assemblies API
+Manage the database via API
+Add-on
+Model fine-tuning, custom dev
+Fine-tune the AI on the client's drawings and extend the product for them
+Support
+Essential
+Pro
+Business
+Enterprise
+Email and chat
+Support replies in under an hour on average
+Training webinars
+Sessions on how to work in the product
+Group
+Premium support
+Priority in the support queue
+SLA
+Guaranteed response time
+Standart
+Custom
+Customer Success Manager
+A person who owns the rollout and the company's outcome
+Shared
+Dedicated
+Data migration
+The Kreo team moves projects and data over from your old system
+Questions & answers
+From basic AI features to a full-scale enterprise solution. Each Kreo plan unlocks a new level of speed and accuracy for your construction projects. Find your perfect balance.
+Is there a free trial?
+Yes. Essential, Pro and Business start with a 7-day free trial. If your team needs longer to test Kreo on real projects, ask us about a pilot: 1 month on Pro, 1 to 3 months on Business.
+How is billing done?
+All plans are billed annually, per user. The monthly prices on this page are the annual price divided by 12; there is no monthly subscription. Prices exclude VAT and other taxes.
+Which plan fits my team size?
+Essential works for any team size. Pro is for 1 to 4 users. Business is for teams of 5 to 20 and starts at 5 seats. For more than 20 users, several offices or custom contract terms, choose Enterprise.
+Do guests need a paid seat?
+No. Guests are free and don't take a paid seat.
+Can I add users later?
+Yes. The account owner can invite and manage team members at any time. If your Pro team grows past 4 users, you move to Business.
+Do I pay each time I run Auto Measure?
+No. Auto Measure inside Kreo is included in Pro, Business and Enterprise and is never billed per launch. Per-launch pricing only applies to the Auto Measure API, when you run Auto Measure from your own software.
+How is the Auto Measure API priced?
+On Pro, API access is a yearly add-on, and usage is charged per launch. One launch is one file (PDF, DWG or DXF) processed through the API; processing the same file again counts as a new launch. The rate drops as your monthly volume grows, and each rate applies only to the launches in its band. Business includes API access and 200 launches a month, and extra launches cost 25% less than on Pro. Use the calculator above to see your price.
+Can I pay by invoice?
+Yes, on Business and Enterprise. Essential and Pro are paid by card.
+Is the Excel Add-in included?
+Yes. The Excel Add-in is included in Pro and Business while it's in Early Access.
+Can I modify or cancel my plan?
+Yes, you can manage your subscription in your account settings. If you cancel before renewal, you won't be charged for the next billing period.
+Do you offer refunds?
+Yes, we offer a 7-day money-back guarantee after your first payment. Refunds requested after this period are not available.
+Which currencies do you accept?
+GBP (£), USD ($) and EUR (€). Switch currency at the top of this page.
+When do I need Enterprise?
+Choose Enterprise if you have more than 20 users or several offices, need custom integrations or AI tuned to your drawings, or need custom contract terms and SLA. Pricing is custom; talk to our sales team.
+How can I get support?
+Our support team is available by email and live chat. You can also book a call with our team for any account or billing questions.
+Is my payment information secure?
+Yes. We use industry-standard encryption and trusted payment gateways to keep your payment details safe.
+Don't leave yet!
+See how Kreo can boost your speed and save time!
+Discover how much faster Kreo's AI can boost your workflow!
+What is your primary professional role?
+Quantity Surveyor
+Cost Estimator
+Contractor
+Architect
+Other
+What types of projects do you work on most frequently?
+Residential
+Commercial
+Industrial
+Infrastructure
+Other
+What tools do you currently use for takeoff and estimating?
+Excel
+Specialized Software
+Manual Calculations
+Other
+How often do you perform takeoff and estimates for projects?
+Daily
+Weekly
+Monthly
+Less frequently
+What is your main challenge in takeoff and estimating?
+Errors and Inaccuracies
+Takes Too Long to Complete Tasks
+Lack of Automation
+High Cost of Existing Solutions
+How much time do you usually spend on a single estimate?
+Less than 1 Working Day
+1-2 Days
+2-5 Days
+1-2 Weeks
+More than 2 weeks
+Depends on Project Complexity
+What is the most important factor when choosing estimating software?
+Accuracy
+Speed
+Intuitive Interface
+Cost
+Support and Integrations
+Enter your email
+Enter an email to get the results
+See How Kreo Could Transform Your Workflow!
+Insights are calculated based on a 40-hour workweek.
+Work Speed Boost
+Time Saved
+Improving accuracy
+Ready to see the results? Try Kreo and transform your workflow!
+Get Started
+Oops! Something went wrong while submitting the form.
+Ready to see how Kreo Software can benefit you?
+Just 15 minutes to see if our solution is right for you
+Email Address
+Thank you! Your submission has been received!
+Oops! Something went wrong while submitting the form.
+Privacy PolicyTerms Of Service
+Copyright © 2026 Kreo Software
+COMPANY
+Home
+Contact Us
+About Us
+Blog
+Customers
+Partners
+Kreo for Education
+Solutions
+for Constuction Takeoff
+for Cost Planning
+for Quantity Surveyors
+for Cost Estimators
+for Contractors
+for Measuring Blueprints
+for BIM Takeoff
+trades
+Flooring
+Concrete
+Electrical
+Framing
+Drywall
+Painting
+Steel
+Masonry
+learn
+Events
+Help Center
+Book a Demo
+Glossary
+lATEST BLOGS
+Auto Measure 3.0 API, text extraction and ChatGPT & Claude integration
+November 25, 2026
+Caddie AI Agent: Takeoffs from a Text Prompt
+November 23, 2026
+Hey, Spot: just point at the drawing and ask
+October 14, 2026
+Read all blogs

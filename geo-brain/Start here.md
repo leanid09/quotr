@@ -79,6 +79,7 @@ The things you track are one small note each, in their own folders. Each has a l
 | Planned content pieces (68) | `05-content-strategy/roadmap` | [[Content roadmap.base\|All content pieces]] | [[Content roadmap]] |
 | Tasks in the 30-60-90 plan (48) | `08-action-plan/tasks` | [[Tasks.base\|All tasks]] | [[30-60-90 plan]] |
 | Open questions (60) | `00-quotr/open-questions` | [[Open questions.base\|All questions]] | [[QA log]] |
+| Claims (68), each with its exact source sentence and the blog sentences that depend on it | `00-quotr/claims` | [[Claims.base\|All claims]] | [[Claim registry]], [[Blog claim sweep]] |
 | Quotr's blog posts (96), each with a health score and a fix plan | `02-current-state/articles` | [[Articles.base\|All articles]] | [[Blog health audit]] |
 
 Plain-text copies of these tables, for AI tools and for reading on GitHub, are in `geo-brain/_exports`.

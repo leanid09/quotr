@@ -1,0 +1,945 @@
+{
+ "post": "BP-03",
+ "results": [
+  {
+   "id": "BP-03-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S006",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S013",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"8–12%\" margin advantage for AI-assisted firms attributed to unnamed \"industry observers\". Searched for any study or survey measuring margin gaps between AI-assisted and manual estimating firms; none found. Fabricated-looking statistic.",
+   "fix": "The first group — firms that have modernized their preconstruction workflows with AI — say they can adjust estimates faster and catch cost drift earlier, even in volatile markets."
+  },
+  {
+   "id": "BP-03-S014",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S015",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Two errors. (1) ABC estimates 349,000 workers needed in 2026 (https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds — \"Must Attract 349,000 Workers in 2026\"); ~500,000 was ABC's 2024 figure (https://www.abc.org/News-Media/News-Releases/abc-2024-construction-workforce-shortage-tops-half-a-million). (2) 12.6% is ABC's annualized rate for ALL construction inputs over Jan–Feb 2026, not \"key material categories\"; YoY was 3.1% (https://www.abc.org/News-Media/News-Releases/construction-input-prices-surge-in-february-says-abc — \"Overall construction input prices are 3.1% higher than one year ago\").",
+   "fix": "The second group — firms still running manual workflows — are absorbing two pressures at once: a labor shortage that ABC puts at 349,000 net new workers needed in 2026, and construction input prices that rose at a 12.6% annualized rate in the first two months of 2026 (ABC analysis of BLS data)."
+  },
+  {
+   "id": "BP-03-S016",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S017",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S022",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Presents the table as \"baseline escalation ranges\", but most 2025 figures do not match BLS PPI data (see S025–S032; AGC PPI tables https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf). The table blends commodity spot moves, YoY snapshots and unsourced forecasts.",
+   "fix": "The table below summarizes 2025 price changes from BLS Producer Price Index data and the main pressures to watch in 2026."
+  },
+  {
+   "id": "BP-03-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S025",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "BLS PPI copper wire & cable (https://fred.stlouisfed.org/series/WPU10260314, series WPU10260314): 2025 annual average +11.7% vs 2024; YoY by month in 2025 ranged +0.1% to +23.7% (Dec). Highest YoY to Oct 2026 is +30.6% (Sep 2026). No month reaches +36%. The 2026 forecast (+15–25%) has no source.",
+   "fix": "| Copper wire & cable | +11.7% (2025 avg., BLS PPI); +23.7% YoY in Dec 2025 | Continued pressure [NEEDS DATA] | AI data center demand, global supply deficit |"
+  },
+  {
+   "id": "BP-03-S026",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "BLS PPI lumber & plywood (AGC table https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf): \"Lumber and plywood 41.1 -0.8 -23.1 -1.7 3.4\" — 2025 average change +3.4%, and +0.9% YoY to Feb 2026, not +8–12%. Forecast +5–8% unsourced.",
+   "fix": "| Framing lumber (lumber & plywood) | +3.4% (2025 avg., BLS PPI) | [NEEDS DATA] | Tariff and duty risk on Canadian softwood imports |"
+  },
+  {
+   "id": "BP-03-S027",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "BLS PPI steel mill products (AGC table https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf): \"Steel mill products 90.3 8.7 -16.2 -8.8 2.4\" — 2025 average +2.4%; +20.9% YoY to Feb 2026. Neither is +14%. Registry tag CLM-024 (cabinet tariff) does not apply.",
+   "fix": "| Steel mill products | +2.4% (2025 avg.); +20.9% YoY to Feb 2026 (BLS PPI) | Elevated [NEEDS DATA] | Section 232 tariffs (50% since June 4, 2025), infrastructure competition |"
+  },
+  {
+   "id": "BP-03-S028",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "BLS PPI (AGC table https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf): cement 2025 avg +1.6%, ready-mixed concrete +0.8%, concrete products +2.1% — not +6%. Forecast +4–6% unsourced.",
+   "fix": "| Concrete/cement | +1–2% (2025 avg., BLS PPI: cement +1.6%, ready-mix +0.8%) | Stable [NEEDS DATA] | Regional demand variation, energy cost pass-through |"
+  },
+  {
+   "id": "BP-03-S029",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source given for HVAC equipment +10–18% (2025) or +12–20% (2026); searched AGC/BLS PPI tables and JLL outlooks, no matching figure found.",
+   "fix": "| HVAC equipment | [NEEDS DATA] | [NEEDS DATA] | Low-GWP refrigerant transition, supply chain lead times |"
+  },
+  {
+   "id": "BP-03-S030",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector/ — \"switchgear edged down to an average of 44 weeks\" (Q2 2025). The 2–4 year range matches power transformers (128 weeks), not switchgear.",
+   "fix": "| Electrical switchgear | Shortage-driven | Long lead times (about 44 weeks on average in Q2 2025, Wood Mackenzie) | Data center buildout diverting domestic supply |"
+  },
+  {
+   "id": "BP-03-S031",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Labelled a 2025 average, but BLS PPI aluminum mill shapes averaged +18.2% in 2025 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf: \"Aluminum mill shapes 24.9 12.8 -8.4 0.9 18.2\"); 33.0% was YoY to Jan 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_1.pdf), 39.1% YoY to Feb 2026. Tariff fact correct: https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states — rate raised \"to 50 percent\", effective June 4, 2025.",
+   "fix": "| Aluminum mill shapes | +18.2% (2025 avg.); +39.1% YoY to Feb 2026 (BLS PPI) | Elevated [NEEDS DATA] | Section 232 tariffs doubled to 50% in June 2025, reshoring constraints |"
+  },
+  {
+   "id": "BP-03-S032",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source for spray foam +5%. Closest BLS series, insulation materials, averaged +1.8% in 2025 and +0.3% YoY to Feb 2026 (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf: \"Insulation materials 11.2 16.7 5.4 5.4 1.8\").",
+   "fix": "| Insulation materials | +1.8% (2025 avg., BLS PPI) | Stable [NEEDS DATA] | Petrochemical pricing |"
+  },
+  {
+   "id": "BP-03-S033",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Cited titles (\"JLL Materials Report 2025\", \"KPMG Construction Spending Analysis Feb 2026\", \"Bloomberg Electrical Components Report April 2026\") were not found under those names (JLL publishes a \"2025 U.S. Construction Perspective\"). The table's values do not match BLS PPI, so the source line lends false authority.",
+   "fix": "*Source: U.S. Bureau of Labor Statistics Producer Price Index data, as compiled by AGC (PPI tables, February 2026): https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf*"
+  },
+  {
+   "id": "BP-03-S034",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S033 (continuation of the same source line).",
+   "fix": "Merge with S033 replacement."
+  },
+  {
+   "id": "BP-03-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S036",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.industrialinfo.com/news/article/how-will-tight-copper-market-affect-data-center-growth--353673 — Industrial Info's Shane Mullins: an AI data center \"can require up to 50,000 tons of copper for power distribution, grounding and cooling systems\"; \"older facilities used 5,000 to 15,000 tons\". Upper-end estimate; others give 25,000–35,000 t/GW.",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S038",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S030: https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector/ — \"switchgear edged down to an average of 44 weeks\". 2–4 years is not supported for switchgear.",
+   "fix": "Lead times for switchgear averaged about 44 weeks in mid-2025 (Wood Mackenzie) and run longer for some equipment, and residential projects are not at the front of that queue."
+  },
+  {
+   "id": "BP-03-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S041",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "The linked ABC page says 349,000, not 499,000: https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds — \"Construction Industry Must Attract 349,000 Workers in 2026\". The 41% by 2031 figure is NCCER's: https://www.nccer.org/newsroom/how-apprenticeships-empower-adult-learners-and-bridge-the-construction-workforce-gap/ — \"approximately 41 percent of the current construction workforce is projected to retire by 2031\".",
+   "fix": "The [Associated Builders and Contractors](https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds) estimated the industry needs to attract **349,000 net new workers** in 2026 to meet demand — and NCCER projects that about 41% of the current workforce will retire by 2031."
+  },
+  {
+   "id": "BP-03-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S043",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2025/08/28/construction-workforce-shortages-are-leading-cause-project-delays-immigration-enforcement-affects — \"92 percent of contractors report they are having a hard time filling open positions\" (2025 AGC-NCCER Workforce Survey).",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S044",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2025/08/28/construction-workforce-shortages-are-leading-cause-project-delays-immigration-enforcement-affects — \"Forty-five percent of respondents report experiencing project delays due to shortages\" (2025 survey).",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S045",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds — \"Approximately one-fifth of all electricians are over 55.\" (\"most acute shortage\" is framing.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S048",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S050",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/05/construction-survey-201502.pdf — \"Only 31% of all respondents' projects came within 10% of budget in the past 3 years\". Correct quote, but from a 2015 global survey of large projects, presented in present tense as current evidence for 2026.",
+   "fix": "According to [KPMG's 2015 Global Construction Survey](https://assets.kpmg.com/content/dam/kpmg/pdf/2015/05/construction-survey-201502.pdf), only 31% of respondents' projects came within 10% of their original budget over the previous three years."
+  },
+  {
+   "id": "BP-03-S051",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source in the post. The $273B figure appears only secondhand (Construction Dive attributes a US construction-error total to McKinsey); the original McKinsey source was not found. Related FMI/PlanGrid 2018 estimate is $177.5B for non-optimal activities. Could not verify.",
+   "fix": "delete (or add source: the original McKinsey report, if found)"
+  },
+  {
+   "id": "BP-03-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S055",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf — \"Inputs to new construction 18.8 14.6 -1.3 0.9 2.2 0.9 3.5 43.7\" (+43.7% Feb 2020–Feb 2026). Note residential inputs are +41.3%, single-family +39.6%; consider \"more than 40%\" for a residential audience.",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S058",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source given for \"$44 billion per year in direct costs\". Searched; no credible source found (published estimates of US change-order value range far wider and measure different things).",
+   "fix": "Change orders are a major source of budget creep that firms fail to anticipate at bid time."
+  },
+  {
+   "id": "BP-03-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S060",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"3–5 days per project\" for manual takeoff has no source and varies hugely by project size and trade. Searched; no credible benchmark found.",
+   "fix": "**Manual workflows can't keep pace.** When estimators spend days on manual quantity takeoffs and supplier calls, they lack the bandwidth to update assumptions mid-project or catch cost drift early."
+  },
+  {
+   "id": "BP-03-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S062",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Live /software/ describes pricing from \"your cost database or Quotr's average costs by US zip code\" (snapshot quotr-software.txt); \"real-time cost visibility\" is not stated on the live site or in the registry.",
+   "fix": "Review how Quotr.ai approaches this problem through [Quotr.ai Software](https://quotr.ai/software), which ties takeoff quantities to pricing from your cost database or Quotr's zip-level averages."
+  },
+  {
+   "id": "BP-03-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S066",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S068",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S073",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Firms that have made the shift report\" — no survey or customer source given; benefits listed in S074–S076 are generic.",
+   "fix": "Firms that have made the shift typically aim for:"
+  },
+  {
+   "id": "BP-03-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S079",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"the cost is recovered in the first few bids\" is an ROI claim with no data in the post or registry; the only registered proof is the RL Electric time quote (CLM-018).",
+   "fix": "Most modern platforms — including Quotr.ai — are designed for estimators who've never used AI before."
+  },
+  {
+   "id": "BP-03-S080",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Live /service/ says Quotr Service covers \"both commercial and residential plans, including commercial buildings, single-family homes, and multifamily housing\" (snapshot quotr-service.txt). \"Purpose-built for residential pipelines\" narrows and overstates it.",
+   "fix": "For residential developers evaluating preconstruction tools, [Quotr.ai Service](https://quotr.ai/service) delivers done-for-you estimates for residential and commercial plan sets, including single-family and multifamily projects."
+  },
+  {
+   "id": "BP-03-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S091",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "low",
+   "evidence": "CLM-018 (in-review) registers RL Electric's quote \"Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours\". \"Fully manual takeoffs\" and \"hit deadlines with less stress\" are not in the registry or on the live case study.",
+   "fix": "*Teams like RL Electric have already made this shift — RL Electric says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-03-S092",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"most teams are up and running on their first takeoff the same day\" — onboarding speed is not in the registry or on the live pricing/software pages.",
+   "fix": "If you're ready to see what that looks like for your projects, [book a demo with Quotr.ai](https://quotr.ai/book-demo).*"
+  },
+  {
+   "id": "BP-03-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S095",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Same errors as S015, S025, S031: ABC 2026 need is 349,000 (https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds); copper wire & cable 2025 avg +11.7%, Dec 2025 YoY +23.7%, never +36% (https://fred.stlouisfed.org/series/WPU10260314); aluminum mill shapes 2025 avg +18.2% (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_02.pdf). 12.6% is all inputs, annualized Jan–Feb 2026.",
+   "fix": "Construction costs in 2026 are elevated due to three overlapping pressures: a labor shortage that ABC puts at 349,000 net new workers needed this year, tariff-driven metal price increases (BLS PPI for copper wire and cable was up 23.7% year over year in December 2025, and aluminum mill shapes up 39.1% year over year in February 2026), and overall construction input prices that rose at a 12.6% annualized rate in the first two months of the year."
+  },
+  {
+   "id": "BP-03-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S101",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Copper % wrong (S025) and aluminum % mislabelled (S031). HVAC: EPA's low-GWP limit applied to manufacture/import from Jan 1, 2025; Jan 1, 2026 was only an installation deadline for older stock, and EPA has since removed it (https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf — \"Removes the January 1, 2026, installation compliance date\"). HVAC % unsourced. Registry tag CLM-024 does not apply.",
+   "fix": "The highest-risk materials for residential builders in 2026 are copper wire and cable (up 23.7% year over year in December 2025, BLS PPI, with AI data center demand adding pressure), aluminum mill shapes (up 39.1% year over year in February 2026, after Section 232 tariffs doubled to 50%), and HVAC equipment, which is moving to lower-GWP refrigerants under EPA rules that took effect for new equipment on January 1, 2025."
+  },
+  {
+   "id": "BP-03-S102",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S038: https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector/ — \"switchgear edged down to an average of 44 weeks\".",
+   "fix": "Electrical switchgear is in a separate category — it faces supply shortages, with average lead times of about 44 weeks in mid-2025 and longer for some equipment."
+  },
+  {
+   "id": "BP-03-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-03-S104",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ conflicts — San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase). Product description is fine (CLM-003).",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

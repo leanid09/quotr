@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-02. The takeoff to transaction gap
 
+> [!check] Sentence audit 2026-12-01: [[BP-02 sentence audit]] (29 problems, 0 high).
+
 > [!abstract] In one line
 > The oldest 2026 post, answering the same takeoff-to-purchase-order question as the main buyout page. Merge it into that page with a 301 when R-13 is rebuilt.
 

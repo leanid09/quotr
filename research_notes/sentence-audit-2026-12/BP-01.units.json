@@ -1,0 +1,331 @@
+{
+ "post": "BP-01",
+ "file": "quotr-s-classroom-impact-at-vanderbilt.md",
+ "slug": "vanderbilt-classroom",
+ "title": "How Vanderbilt University is Revolutionizing Construction Estimation with AI",
+ "pubDate": "2025-12-19 13:52:00-05:00",
+ "updatedDate": "2026-07-15 22:41:03.730000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-01-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "How Vanderbilt University is Revolutionizing Construction Estimation with AI",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Vanderbilt Professor Minh Nghiem discusses adoption of Quotr.ai’s AI for construction takeoffs, reducing overhead, and the shift from BIM to AI.",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Watch the case study.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Professor Minh (Vanderbilt/VCE) discusses the adoption of AI in construction industry.",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S005",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how Quotr.ai is accelerating takeoffs and empowering the next generation of estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 27,
+   "text": "[Quotr.ai](https://quotr.ai/) recently sat down with **Professor Minh (Minh Nghiem, P.E., M.E.)** from Vanderbilt University, introduced through UC Berkeley Extension, to discuss how he is adopting Quotr.ai in his classroom and teaching.",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "Throughout the conversation, Professor Minh reflects on the evolution of construction technology—from manual drafting to CAD to BIM—and explains why AI represents the next critical shift.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "Rather than replacing professionals, he sees tools like Quotr.ai as empowering estimators and contractors by reducing overhead, accelerating takeoffs, and giving smaller firms a competitive edge.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S009",
+   "kind": "heading",
+   "where": "body",
+   "line": 31,
+   "text": "## Watch the interview here:",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S010",
+   "kind": "html",
+   "where": "body",
+   "line": 34,
+   "text": "<iframe title=\"How Vanderbilt Uses AI for Construction Estimation\" src=\"",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 35,
+   "text": "https://www.youtube.com/embed/m7chxJgLuUI\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S012",
+   "kind": "heading",
+   "where": "body",
+   "line": 38,
+   "text": "### Academic Leadership & Professional Expertise",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "Our guest speaker, Minh Nghiem, P.E., M.E., brings a unique dual perspective to the conversation as both an active industry professional and an educator.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S014",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "* Vanderbilt University: Currently serving as an Adjunct Instructor in the [Department of Civil and Environmental Engineering](https://engineering.vanderbilt.edu/people/civil-environmental-engineering/), Professor Minh teaches the next generation of civil engineers how to bridge the gap between traditional mechanics and modern technology.",
+   "registry": [
+    "CLM-023:ok"
+   ]
+  },
+  {
+   "id": "BP-01-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 43,
+   "text": "* Professional Credentials: As a Licensed Professional Engineer (P.E.) with a Master of Engineering (M.E.), his insights into Quotr.ai are rooted in the rigorous technical and ethical standards required for modern infrastructure projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S016",
+   "kind": "list-item",
+   "where": "body",
+   "line": 44,
+   "text": "* UC Berkeley Extension: His work with the [UC Berkeley Extension](https://extension.berkeley.edu/) program highlights his commitment to continuing education and the adoption of AI in professional workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S017",
+   "kind": "heading",
+   "where": "body",
+   "line": 46,
+   "text": "### Why Use Quotr.ai? Key Benefits for Modern Construction",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "Based on Professor Minh’s firsthand experience and the platform's core capabilities, here is why industry leaders and academic institutions are making the shift to Quotr.ai:",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "* 90% Reduction in Takeoff Time: Automates the most tedious part of the estimation process, allowing teams to complete material counts in minutes rather than days.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "* Enhanced Bid Accuracy: Eliminates manual data entry errors by using AI to cross-reference digital blueprints with real-time material specs.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 52,
+   "text": "* Lower Operational Overhead: Enables smaller firms to compete for larger projects without the need to hire a massive team of full-time estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "* Seamless Digital Integration: Transitions workflows from outdated spreadsheets into a dynamic, cloud-based platform that bridges the gap between BIM and final procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S023",
+   "kind": "list-item",
+   "where": "body",
+   "line": 54,
+   "text": "* Future-Proofing the Workforce: Provides a user-friendly interface that helps new engineers and seasoned professionals alike adapt to AI-driven industry standards.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S024",
+   "kind": "list-item",
+   "where": "body",
+   "line": 55,
+   "text": "* Increased Competitive Edge: Faster turnarounds mean more bids submitted, significantly increasing the probability of winning new contracts.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S025",
+   "kind": "heading",
+   "where": "body",
+   "line": 57,
+   "text": "### Preparing the Next Generation of Estimators",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "Most importantly, Professor Minh emphasizes preparing students early.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S027",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "By introducing AI-driven tools in the classroom, students gain confidence navigating emerging platforms, develop adaptability, and enter the workforce ready to leverage technology instead of fearing it.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "As Professor Minh notes, the future of AI in construction isn’t coming—it’s already here.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S029",
+   "kind": "heading",
+   "where": "body",
+   "line": 63,
+   "text": "### Frequently Asked Questions: AI in Construction Estimation",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 65,
+   "text": "**How is AI used in construction estimation?** AI is used to automate the \"takeoff\" process by scanning blueprints and architectural drawings to identify materials and quantities instantly.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S031",
+   "kind": "sentence",
+   "where": "body",
+   "line": 65,
+   "text": "It reduces human error and calculates costs based on real-time market data.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 67,
+   "text": "**Will AI replace construction estimators?** No.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 67,
+   "text": "AI is a tool for empowerment, not replacement.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 67,
+   "text": "It handles repetitive, data-heavy tasks, allowing human estimators to focus on strategy, risk management, and value engineering.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S035",
+   "kind": "sentence",
+   "where": "body",
+   "line": 69,
+   "text": "**What are the benefits of using AI for small construction firms?** AI-powered platforms like Quotr.ai give smaller firms a competitive edge by significantly reducing overhead.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 69,
+   "text": "It allows them to bid on more projects with the same amount of staff, ensuring high accuracy and faster turnaround times.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 73,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-01-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 73,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}

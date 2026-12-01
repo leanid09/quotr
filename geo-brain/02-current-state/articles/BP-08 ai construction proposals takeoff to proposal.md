@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-08. Ai construction proposals takeoff to proposal
 
+> [!check] Sentence audit 2026-12-01: [[BP-08 sentence audit]] (29 problems, 0 high).
+
 > [!abstract] In one line
 > Quotr's only post on bid proposals, mapped to three prompts (E-020, L-025, L-026). The vault plan suggests it lacks the inclusions, exclusions and clarifications buyers ask about. The overlap map keeps the post but moves its 'best software' prompt to the AI bidding list. Not checked in search and never tested.
 

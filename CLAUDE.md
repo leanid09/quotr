@@ -24,9 +24,10 @@ This repository is an **Obsidian vault**: the Quotr.ai GEO knowledge brain. A no
 | Content piece | `geo-brain/05-content-strategy/roadmap/` | `roadmap-item` | `R-07 DDP vs FOB for building materials …` | `id`, `title`, `cluster`, `target_prompts` (links), `priority`, `month` (`YYYY-MM`), `status`, `owner` |
 | Task | `geo-brain/08-action-plan/tasks/` | `task` | `A1 Agree and sign off one fact sheet` | `id`, `task`, `phase`, `rank`, `owner`, `effort`, `impact`, `depends_on` (links), `status`, `done_when` |
 | Open question | `geo-brain/00-quotr/open-questions/` | `question` | `Q-01 Headquarters` | `id`, `question`, `topic`, `ask` (`Quotr` or `us`), `status`, `answer`, `answered_on` |
+| Claim (one fact Quotr states or relies on) | `geo-brain/00-quotr/claims/` | `claim` | `CLM-004 Lite plan monthly price` | `id`, `claim`, `category`, `status`, `confidence`, `source_url`, `snapshot`, `verbatim` (exact substring of the snapshot), `live_check`, `questions` (links); `blog_posts`, `blog_flags`, `articles` are written by the sweep script |
 | Blog article (health record for a live Quotr post) | `geo-brain/02-current-state/articles/` | `article` | `BP-45 quotr vs togal ai comparison 2026` | `id`, `title`, `quotr_url`, `published`, `cluster`, `format`, `byline`, `health`, `health_score`, `action`, `merge_into`, `priority`, `rank`, `status`, `flags` |
 
-Status values: tasks `todo`, `doing`, `blocked`, `done`, `dropped` · content `planned`, `writing`, `published`, `refreshed`, `dropped` · questions `open`, `answered` · articles `ok` (no work needed), `todo`, `doing`, `done`, `dropped`.
+Status values: tasks `todo`, `doing`, `blocked`, `done`, `dropped` · content `planned`, `writing`, `published`, `refreshed`, `dropped` · questions `open`, `answered` · claims `confirmed`, `in-review`, `changed`, `to-confirm`, `never-use`, `dropped` · articles `ok` (no work needed), `todo`, `doing`, `done`, `dropped`.
 
 Every other page (guides, plans, playbooks, profiles) has `type`, a one-line `description`, `last_verified` (the date someone last checked it against its sources) and `verify_every_days` (how often to re-check), plus optional `aliases`.
 
@@ -45,6 +46,12 @@ Every other page (guides, plans, playbooks, profiles) has `type`, a one-line `de
    - `python3 .claude/scripts/build_exports.py` (refreshes `geo-brain/_exports/`)
 10. **Git.** Work on a `claude/…` branch and open a pull request for the consultant to approve. Never push to `main`.
 11. **Style.** Plain English, short sentences, one idea per bullet. For anything that will be published, follow [[GEO writing style guide]].
+
+## Changing a claim
+
+1. Change the fact in [[Entity fact sheet]] first, then the claim note in `geo-brain/00-quotr/claims/`. Never edit a file in `research_notes/source-snapshots/`: save a new dated copy and point `snapshot` at it.
+2. If the registered value changed, update that claim's patterns in `.claude/scripts/claim_sweep.py`.
+3. Run `python3 .claude/scripts/claim_sweep.py --blog <blog repo>/src/content/blog` (or set `QUOTR_BLOG_DIR`). It must end with `0 verbatim problems`. Never hand-edit the generated section between the `claim-sweep` markers or [[Blog claim sweep]].
 
 ## Recording an AI test run
 

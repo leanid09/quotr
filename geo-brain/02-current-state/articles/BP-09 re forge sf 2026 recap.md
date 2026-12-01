@@ -35,6 +35,8 @@ status: ok
 ---
 # BP-09. Re forge sf 2026 recap
 
+> [!check] Sentence audit 2026-12-01: [[BP-09 sentence audit]] (22 problems, 0 high).
+
 > [!abstract] In one line
 > A short event recap aimed at developers, with low buyer value and no known problems. Keep it, use the organiser's spelling of the event name, and touch it only in the sweeps.
 

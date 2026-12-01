@@ -25,6 +25,41 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-01 — Sentence audit of BP-01 to BP-10
+
+**Type:** New pages / Evidence
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** coverage script (one verdict per unit, every problem has a severity and a fix, every "supported" has a URL); five findings re-checked against the primary source (ABC, AGC/BLS table rows, markup maths); the vault check script
+
+**What happened**
+- Audited every sentence, heading, list item, table row, frontmatter text and schema string of the first 10 blog posts: 1,295 units, 405 factual claims, 63 verified, 334 problems (43 high, 163 medium, 128 low).
+- Added [[Sentence audit 2026-12]] (summary) and 10 notes in `02-current-state/sentence-audits/`, one per post, with every unit, its verdict, evidence and a ready-to-paste fix. Each BP note links to its audit.
+- Raw data, rubric and scripts in `research_notes/sentence-audit-2026-12/`, with the AGC producer price table (Oct 2026) used for the price checks.
+
+**Not changed:** no blog post was edited (the blog is a separate repository), and no Quotr fact changed.
+
+### 2026-12-01 — Claim registry (OS-1) built from the live site and the blog
+
+**Type:** New pages / Structure / Facts
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** `claim_sweep.py` (48 of 48 source sentences are exact substrings of their saved copies); the vault check script (0 problems)
+
+**What happened**
+- Added [[Claim registry]] and 68 claim notes in `00-quotr/claims/` (CLM-001 … CLM-067 keep the workbook's Claim Ledger IDs; CLM-068 is new). Each has a status, the exact sentence from its live source and a live check dated 2026-12-01.
+- Saved copies of 26 source pages (quotr.ai pages, competitor pricing, tariff and Google sources) and the pricing-page script in `research_notes/source-snapshots/2026-12-01/`.
+- Added `.claude/scripts/claim_sweep.py`: checks every source sentence against its copy and maps every claim to the exact blog sentences that state it. Generated [[Blog claim sweep]] (fix queue). First run: 112 posts, 1,048 sentences, 208 flagged in 74 posts.
+- Added `Claims.base`, the `Claim` note template, a claim export in `_exports/`, the `claim` type to the vault check, and 15 properties to `types.json`.
+
+**Facts changed in [[Entity fact sheet]]** (source: live quotr.ai pages, 2026-12-01)
+- Software pricing: annual billing now shown by default, Lite $828/seat/year and Plus $2,999/seat/year (was: not published, TO CONFIRM). Monthly $79.90 / $299.90 unchanged.
+- Free trial: 30-day holiday offer on every plan until Jan 15 (standard 7-day trial shown struck through).
+- Plus plan: "2,000 sq ft of takeoff credits per month" no longer listed.
+- Named customers: Construction Inspection Specialists (CIS) case study added.
+- Seed funding: the blog now announces a $4M seed (three public amounts); two posts say "Lava Ventures". Added to [[Q-06 Amounts and dates]].
+- Procurement categories ([[CLM-055 Procurement categories|CLM-055]]) moved from TO CONFIRM to in-review: now stated on the live /procurement/ page.
+
+**Not changed:** no TO CONFIRM item was answered, and nothing was marked confirmed. `last_verified` is unchanged on the fact sheet.
+
 ### 2026-11-30 — GEO OS added
 
 **Type:** Added

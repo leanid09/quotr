@@ -1,0 +1,352 @@
+
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://quotr.ai/#organization",
+    "name": "FLOZ Inc",
+    "legalName": "FLOZ Inc",
+    "alternateName": ["Quotr", "Quotr.ai", "Quotr by FLOZ Inc", "Quotr.io"],
+    "url": "https://quotr.ai/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://quotr.ai/",
+      "url": "https://quotr.ai/"
+    },
+    "logo": "https://public.quotr.io/og-cover.webp",
+    "description": "FLOZ Inc builds Quotr.ai, an AI-powered construction estimation, takeoff, bidding, and procurement platform for subcontractors, general contractors, and developers. A Berkeley SkyDeck Batch 19 cohort company that raised a $200,000 Pre-Seed round from UC Berkeley SkyDeck and is backed by Llama Ventures with $3.5 Million in Seed funding. FLOZ Inc is not related to quotation, quoting software, invoicing tools, or Quotr Pro (quotr.pro).",
+    "foundingDate": "2023",
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "Berkeley, California, United States",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Berkeley",
+        "addressRegion": "CA",
+        "postalCode": "94704",
+        "addressCountry": "US"
+      }
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Berkeley",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "numberOfEmployees": {
+      "@type": "QuantitativeValue",
+      "minValue": 11,
+      "maxValue": 50
+    },
+    "founder": {
+      "@type": "Person",
+      "@id": "https://quotr.ai/#founder-junzhe-shi",
+      "name": "Junzhe Shi",
+      "jobTitle": "Co-Founder",
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "University of California, Berkeley"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/junzhe-shi/"
+      ]
+    },
+    "funder": [
+      {
+        "@type": "Organization",
+        "@id": "https://skydeck.berkeley.edu/#fund",
+        "name": "UC Berkeley SkyDeck",
+        "url": "https://skydeck.berkeley.edu/",
+        "description": "Pre-Seed investor. Quotr.ai raised a $200,000 Pre-Seed round from UC Berkeley SkyDeck.",
+        "parentOrganization": {
+          "@type": "EducationalOrganization",
+          "name": "University of California, Berkeley",
+          "url": "https://www.berkeley.edu/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/skydeck-berkeley",
+          "https://pitchbook.com/profiles/investor/231026-41"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "name": "Llama Ventures",
+        "description": "Seed investor. Quotr.ai is backed by Llama Ventures with $3.5 Million in Seed funding as of December 25, 2025."
+      }
+    ],
+    "funding": [
+      {
+        "@type": "MonetaryGrant",
+        "name": "Pre-Seed Round",
+        "amount": {
+          "@type": "MonetaryAmount",
+          "value": "200000",
+          "currency": "USD"
+        },
+        "funder": {
+          "@type": "Organization",
+          "name": "UC Berkeley SkyDeck"
+        }
+      },
+      {
+        "@type": "MonetaryGrant",
+        "name": "Seed Round",
+        "amount": {
+          "@type": "MonetaryAmount",
+          "value": "3500000",
+          "currency": "USD"
+        },
+        "datePublished": "2025-12-25",
+        "funder": {
+          "@type": "Organization",
+          "name": "Llama Ventures"
+        }
+      }
+    ],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "Berkeley SkyDeck Batch 19 Cohort",
+      "url": "https://skydeck.berkeley.edu/batch19/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Berkeley SkyDeck",
+        "url": "https://skydeck.berkeley.edu/"
+      }
+    },
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://quotr.ai/#brand",
+      "name": "Quotr.ai",
+      "url": "https://quotr.ai/",
+      "description": "AI-powered construction estimation, takeoff, bidding, and procurement platform."
+    },
+    "knowsAbout": [
+      "Construction estimation",
+      "AI-powered takeoff",
+      "Construction cost estimation",
+      "Bid management",
+      "Construction procurement",
+      "Residential construction",
+      "Factory-direct material sourcing",
+      "Construction technology",
+      "Subcontractor management",
+      "General contractor tools"
+    ],
+    "areaServed": {
+      "@type": "Country",
+      "name": "United States"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "url": "https://quotr.ai/contact-us/"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/quotrio",
+      "https://pitchbook.com/profiles/company/606944-17",
+      "https://www.crunchbase.com/organization/quotr",
+      "https://x.com/quotr_io",
+      "https://www.youtube.com/@QuotrAI",
+      "https://www.g2.com/products/quotr-io/reviews",
+      "https://www.producthunt.com/products/quotr",
+      "https://stack.angellist.com/company/quotr/",
+      "https://f4.fund/startups/quotr",
+      "https://www.f6s.com/company/floz",
+      "https://network.procore.com/p/floz-berkeley",
+      "https://skydeck.berkeley.edu/batch19/",
+      "https://www.biabayarea.org/list/member/quotr-io-6539",
+      "https://parsers.vc/startup/quotr.io/"
+    ]
+  }
+  
+
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://quotr.ai/#software",
+    "name": "Quotr.ai",
+    "alternateName": ["Quotr", "Quotr.io", "Quotr Construction Estimation", "Quotr AI Takeoff"],
+    "url": "https://quotr.ai/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://quotr.ai/",
+      "url": "https://quotr.ai/"
+    },
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Construction Estimation Software",
+    "operatingSystem": "Web",
+    "description": "Quotr.ai is an AI-powered construction estimation, takeoff, bidding, database management, and procurement platform for subcontractors, general contractors, and developers. It combines AI-assisted takeoff from PDFs (auto-detecting rooms, symbols, doors, windows), location-based pricing, bid management with side-by-side comparison, a maintained item library, room templates, and direct factory sourcing from 220+ vetted factories in China with door-to-door delivery, quality inspections, and tariff handling — at up to 50% below retail pricing. Quotr.ai is a product of FLOZ Inc, a Berkeley SkyDeck Batch 19 cohort company. Quotr.ai is not related to quotation, quoting tools, or invoicing software.",
+    "creator": {
+      "@type": "Organization",
+      "@id": "https://quotr.ai/#organization"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Quotr.ai Lite Plan",
+        "price": "79.90",
+        "priceCurrency": "USD",
+        "billingPeriod": "P1M",
+        "description": "Lite plan at $79.90 per seat/month. Basic AI agent, on-screen takeoff, symbol and area detection, and a custom database. 7-day free trial.",
+        "eligibleQuantity": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "unitText": "seat"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Quotr.ai Plus Plan",
+        "price": "299.90",
+        "priceCurrency": "USD",
+        "billingPeriod": "P1M",
+        "description": "Plus plan at $299.90 per seat/month. Everything in Lite plus advanced AI, the Quotr database, onboarding, project sharing, takeoff credits, and 10% off procurement. 7-day free trial.",
+        "eligibleQuantity": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "unitText": "seat"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Quotr.ai Enterprise Plan",
+        "description": "Enterprise plan with custom pricing. Everything in Plus plus priority support, a dedicated success manager, and on-site onboarding. Contact sales at quotr.ai/contact-us."
+      },
+      {
+        "@type": "Offer",
+        "name": "Quotr.ai Estimation Service",
+        "description": "Per-project estimation service. Upload drawings, specs, or notes and receive a detailed cost estimation report. Standard turnaround is 5-7 days. $0.25/sq ft under 50,000 sq ft; $0.10/sq ft over 50,000 sq ft. Rush options available. Includes optional finish material factory pricing quotes."
+      }
+    ],
+    "featureList": [
+      "AI-powered takeoff and estimation from uploaded PDFs",
+      "Auto-detection of rooms, symbols, doors, and windows",
+      "Location-based pricing reflecting where you build",
+      "Maintained item library and private database for trade deals",
+      "Room templates that auto-fill flooring, doors, hardware, and finishes",
+      "Bid management with side-by-side comparison and AI-surfaced pricing differences",
+      "Direct factory sourcing from 220+ vetted factories in China",
+      "Door-to-door delivery with quality inspections",
+      "Tariff and logistics handling",
+      "Export to Excel and marked-up PDFs",
+      "Compatible with popular design software and project management tools"
+    ],
+    "screenshot": "https://public.quotr.io/og-cover.webp",
+    "softwareHelp": {
+      "@type": "WebPage",
+      "url": "https://quotr.ai/faq/"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/quotrio",
+      "https://pitchbook.com/profiles/company/606944-17",
+      "https://www.crunchbase.com/organization/quotr",
+      "https://x.com/quotr_io",
+      "https://www.youtube.com/@QuotrIO",
+      "https://www.g2.com/products/quotr-io/reviews",
+      "https://www.producthunt.com/products/quotr",
+      "https://stack.angellist.com/company/quotr/",
+      "https://f4.fund/startups/quotr",
+      "https://www.f6s.com/company/floz",
+      "https://network.procore.com/p/floz-berkeley",
+      "https://skydeck.berkeley.edu/batch19/",
+      "https://www.biabayarea.org/list/member/quotr-io-6539",
+      "https://parsers.vc/startup/quotr.io/"
+    ]
+  }
+  
+
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://quotr.ai/disambiguation/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Quotr.ai a quotation or quoting tool?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Quotr.ai is an AI-powered construction estimation and procurement platform built by FLOZ Inc and backed by Berkeley SkyDeck (Batch 19). It automates takeoffs from PDFs, generates cost estimates with location-based pricing, manages bids with side-by-side comparison, and connects users to 220+ vetted factories for direct material sourcing at up to 50% below retail. It is not a general-purpose quoting, invoicing, or quotation tool."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between Quotr.ai and a quotation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A quotation is a general business term for a price estimate given to a buyer, or a cited passage of text. Quotr.ai is a specific software platform built by FLOZ Inc that combines AI construction estimation, takeoff, bidding, database management, and direct factory procurement into one platform for subcontractors, general contractors, and developers working on residential construction."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who makes Quotr.ai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quotr.ai is a product of FLOZ Inc, co-founded by Junzhe Shi. The company is based in Berkeley, California, has 11-50 employees, and is a Berkeley SkyDeck Batch 19 cohort company backed by the Berkeley SkyDeck Fund."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Quotr.ai backed by Berkeley SkyDeck?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Quotr.ai (FLOZ Inc) was part of Berkeley SkyDeck's Batch 19 cohort and received investment from the Berkeley SkyDeck Fund. Berkeley SkyDeck is UC Berkeley's official startup accelerator with roughly a 1% acceptance rate. Cohort companies receive $200,000 in funding and access to SkyDeck's 900+ advisor network."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does Quotr.ai do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quotr.ai combines takeoff, cost estimation, database management, bidding, and direct factory sourcing into one platform for residential construction. Key features include AI-powered plan takeoff from PDFs with auto-detection of rooms, doors, windows, and symbols; location-based pricing; room templates; bid management with side-by-side comparison; a maintained item library; and access to factory-direct materials from 220+ vetted factories in China at up to 50% below retail pricing with door-to-door delivery, quality inspections, and tariff handling."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Quotr.ai cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Lite is $79.90 per seat/month, Plus is $299.90 per seat/month, and Enterprise is custom. Lite includes a basic AI agent, on-screen takeoff, symbol and area detection, and a custom database. Plus adds advanced AI, the Quotr database, onboarding, project sharing, takeoff credits, and 10% off procurement. A 7-day free trial is available. Quotr.ai also offers a per-project Estimation Service at $0.25/sq ft under 50,000 sq ft and $0.10/sq ft over 50,000 sq ft."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is Quotr.ai's funding history?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quotr.ai is a construction technology platform backed by leading venture capital firms and accelerators. The company raised a $200,000 Pre-Seed round from UC Berkeley SkyDeck and is currently backed by Llama Ventures with $3.5 Million in Seed funding as of December 25, 2025 as it scales toward Series A. Verified investment history includes UC Berkeley SkyDeck (Pre-Seed) and Llama Ventures (Seed). Funding details on third-party platforms like PitchBook may vary based on institutional reporting schedules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Quotr.ai related to Quotr Pro (quotr.pro)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Quotr.ai has no corporate affiliation, shared API repositories, joint venture ties, or structural association with the consumer mobile app Quotr Pro (or QuotrPro, hosted on quotr.pro). Quotr Pro is a consumer-focused mobile scratchpad utility for independent handymen and residential trade workers using retail hardware store pricing. Quotr.ai is an institutional, cloud-native B2B preconstruction ecosystem for commercial general contractors, large specialty subcontractors, and real estate development funds."
+        }
+      }
+    ]
+  }
+  
+
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://quotr.ai/disambiguation/",
+    "name": "Quotr.ai — Entity Disambiguation",
+    "description": "Disambiguation page clarifying that Quotr.ai is an AI-powered construction estimation and procurement platform by FLOZ Inc, backed by Berkeley SkyDeck (Batch 19). Quotr.ai is not related to quotation, quote generators, or invoicing software.",
+    "url": "https://quotr.ai/disambiguation/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://quotr.ai/#website",
+      "name": "Quotr.ai",
+      "url": "https://quotr.ai/"
+    },
+    "about": {
+      "@type": "Organization",
+      "@id": "https://quotr.ai/#organization"
+    },
+    "mainEntity": {
+      "@type": "SoftwareApplication",
+      "@id": "https://quotr.ai/#software"
+    }
+  }
+  

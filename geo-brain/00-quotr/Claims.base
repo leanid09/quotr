@@ -1,0 +1,90 @@
+filters:
+  and:
+  - type == "claim"
+  - '!file.inFolder("geo-brain/_meta/note-templates")'
+formulas:
+  ID: file.asLink(id)
+properties:
+  formula.ID:
+    displayName: ID
+  note.claim:
+    displayName: Claim
+  note.category:
+    displayName: Category
+  note.status:
+    displayName: Status
+  note.confidence:
+    displayName: Confidence
+  note.live_check:
+    displayName: Live check (2026-12-01)
+  note.verbatim:
+    displayName: Exact source text
+  note.source_url:
+    displayName: Source
+  note.contradiction_group:
+    displayName: Group
+  note.blog_posts:
+    displayName: Blog posts
+  note.blog_flags:
+    displayName: Flagged sentences
+  note.articles:
+    displayName: Posts to fix
+  note.questions:
+    displayName: Open question
+newItemFolder: geo-brain/00-quotr/claims
+newItemTemplate: geo-brain/_meta/note-templates/Claim.md
+views:
+- type: table
+  name: Fix first
+  filters:
+    and:
+    - blog_flags > 0
+  order:
+  - formula.ID
+  - note.claim
+  - note.status
+  - note.blog_flags
+  - note.blog_posts
+  - note.articles
+  sort:
+  - property: note.blog_flags
+    direction: DESC
+- type: table
+  name: Live site problems
+  filters:
+    or:
+    - live_check == "changed"
+    - live_check == "still-conflicting"
+    - live_check == "still-live"
+  order:
+  - formula.ID
+  - note.claim
+  - note.live_check
+  - note.source_url
+  - note.questions
+- type: table
+  name: Needs a source
+  filters:
+    and:
+    - '!snapshot'
+    - status != "never-use"
+  order:
+  - formula.ID
+  - note.claim
+  - note.status
+  - note.source_url
+- type: table
+  name: All claims
+  order:
+  - formula.ID
+  - note.claim
+  - note.category
+  - note.status
+  - note.confidence
+  - note.live_check
+  - note.verbatim
+  - note.blog_posts
+  - note.blog_flags
+  groupBy:
+    property: note.status
+    direction: ASC

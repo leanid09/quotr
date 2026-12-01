@@ -36,6 +36,8 @@ status: ok
 ---
 # BP-07. Dallas build expo 2026 recap
 
+> [!check] Sentence audit 2026-12-01: [[BP-07 sentence audit]] (26 problems, 0 high).
+
 > [!abstract] In one line
 > A timely event recap, posted 5 days after the show, with low buyer value and no known problems. Keep it, and make sure the show dates and booth match the Product Hunt record.
 

@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-10. Construction estimating mistakes to avoid
 
+> [!check] Sentence audit 2026-12-01: [[BP-10 sentence audit]] (16 problems, 2 high).
+
 > [!abstract] In one line
 > This is a commodity '12 mistakes' post, and search did not return it. Its framing reportedly carries '2026' and product jargon. At least seven rival posts come back for the same query, and scope-gap-construction covers part of the topic.
 
