@@ -1,0 +1,1382 @@
+{
+ "post": "BP-12",
+ "results": [
+  {
+   "id": "BP-12-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S004",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): 95–99% may be used only as \"Quotr internal benchmarking\" with a method page. Here it is stated without the label and extended to all \"modern AI takeoff tools\".",
+   "fix": "An honest 2026 breakdown of how accurate AI quantity takeoff is, where it still breaks, and how to test any tool before you bid."
+  },
+  {
+   "id": "BP-12-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S013",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S014",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Data from thousands of audits\" — no count, method or data published; not in the registry (same pattern as round-1 \"after auditing thousands of bid sheets\").",
+   "fix": "But we also see a lot of real takeoffs. [NEEDS DATA: number of audited takeoffs and method]"
+  },
+  {
+   "id": "BP-12-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S017",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): 95–99% may be used only as \"Quotr internal benchmarking\" with a method page. Here it is stated without the label and extended to all \"modern AI takeoff tools\".",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reaches 95–99% accuracy on counts on clean vector PDFs ([NEEDS DATA: link to method page])."
+  },
+  {
+   "id": "BP-12-S018",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): 80–88% on scans has no source and no method.",
+   "fix": "On scanned PDFs, hand-marked redlines and mixed-scale sheets, accuracy drops and every count needs human review. [NEEDS DATA: measured figure and method]"
+  },
+  {
+   "id": "BP-12-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S020",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No study named. Search (2026-12-01) found no study giving 92–96% for experienced manual estimators; closest is a student study finding no accuracy difference between manual and software takeoff (peer.asee.org/20592.pdf). Sweep pre-tag CLM-051 overridden: this is a human-accuracy figure.",
+   "fix": "Manual takeoff is not 100% accurate either, and errors rise late in bid week when fatigue sets in."
+  },
+  {
+   "id": "BP-12-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S025",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable description of computer-vision takeoff.",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S026",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S030",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Quotr's own observation over 18 months; no data in the registry.",
+   "fix": "We have watched accuracy in these categories improve over the last 18 months. [NEEDS DATA]"
+  },
+  {
+   "id": "BP-12-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S032",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "97–99% for all \"modern AI\" has no named source and differs from the only registered figure (CLM-051, to-confirm, internal benchmarking only).",
+   "fix": "delete the figure; keep the category list, or: In Quotr.ai's internal benchmarking, accuracy on clean vector PDFs is 95–99% ([NEEDS DATA: method page])."
+  },
+  {
+   "id": "BP-12-S033",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Internal observation, not in registry.",
+   "fix": "Keep only if Quotr confirms."
+  },
+  {
+   "id": "BP-12-S034",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "96–98% for all \"modern AI\" has no named source and differs from the only registered figure (CLM-051, to-confirm, internal benchmarking only).",
+   "fix": "delete the figure; keep the category list, or: In Quotr.ai's internal benchmarking, accuracy on clean vector PDFs is 95–99% ([NEEDS DATA: method page])."
+  },
+  {
+   "id": "BP-12-S035",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "95–98% for all \"modern AI\" has no named source and differs from the only registered figure (CLM-051, to-confirm, internal benchmarking only).",
+   "fix": "delete the figure; keep the category list, or: In Quotr.ai's internal benchmarking, accuracy on clean vector PDFs is 95–99% ([NEEDS DATA: method page])."
+  },
+  {
+   "id": "BP-12-S036",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Out-count a human every time\" is an absolute with no evidence.",
+   "fix": "When a plan set repeats unit types, AI keeps counting consistently, and it does not get bored on unit 47."
+  },
+  {
+   "id": "BP-12-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S039",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-018",
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "\"Six hours to twenty minutes per bid\" is a precise speed figure with no source; not in the registry. The only registered speed proof is RL Electric (CLM-018); unsourced speed claims are never-use (CLM-064).",
+   "fix": "RL Electric says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-12-S040",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S044",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "97% → 84% is an accuracy statistic with no data or method; scan figures are to-confirm (CLM-052).",
+   "fix": "We have seen the same plan set lose a lot of accuracy when it is fed in as a phone photo instead of the original PDF. [NEEDS DATA]"
+  },
+  {
+   "id": "BP-12-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S052",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"After one project, it's fine\" promises symbol learning after one run with no evidence.",
+   "fix": "After the first project, the tool usually needs much less correction."
+  },
+  {
+   "id": "BP-12-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S060",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Generalisation about \"most comparisons\" with no source; vendor demos usually use clean sets (as S074 says).",
+   "fix": "Some comparisons pit AI on a hard plan set against a senior estimator on a good day."
+  },
+  {
+   "id": "BP-12-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S064",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "AI 95–99%: CLM-051 to-confirm, unlabelled. Manual 92–96%: no source (see S020).",
+   "fix": "| Accuracy on clean vector PDFs | High, but drops with fatigue [NEEDS DATA] | 95–99% in Quotr.ai internal benchmarking [NEEDS DATA: method page] |"
+  },
+  {
+   "id": "BP-12-S065",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): 80–88% on scans has no source and no method. Manual 88–94% has no source.",
+   "fix": "| Accuracy on scanned/redlined sets | Depends on experience | Lower; needs human review [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-12-S066",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "4–8 hours vs 5–25 minutes: no source; not in registry.",
+   "fix": "| Speed (typical mid-size set) | Hours | Minutes, plus review time [NEEDS DATA] |"
+  },
+  {
+   "id": "BP-12-S067",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Identical run-to-run\" is not true for every AI tool (generative/LLM-based tools can vary); no source.",
+   "fix": "| Consistency across bids | Drifts with fatigue | Consistent; test by re-running the same sheet |"
+  },
+  {
+   "id": "BP-12-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S069",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "$250–$700 loaded labor per takeoff: no source.",
+   "fix": "| Cost per takeoff | Several hours of loaded estimator labor [NEEDS DATA] | A fraction, even with review time |"
+  },
+  {
+   "id": "BP-12-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S077",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S084",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S088",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S089",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Any serious 2026 tool exposes per-item confidence\" sets Quotr's own feature as the market standard; Togal's pricing and homepage list no confidence score (https://www.togal.ai/pricing).",
+   "fix": "**Ask for a confidence signal.** Some tools show per-item confidence; ask how each vendor flags uncertain counts."
+  },
+  {
+   "id": "BP-12-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S092",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Not all AI takeoff is deterministic; some generative components vary between runs. Stated as a rule with no source.",
+   "fix": "**Run the same sheet three times.** A good AI takeoff gives the same counts on identical input."
+  },
+  {
+   "id": "BP-12-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S101",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S104",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "What happens during Quotr trials is internal; not in registry.",
+   "fix": "Keep only after Quotr confirms the trial walkthrough."
+  },
+  {
+   "id": "BP-12-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S109",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "high",
+   "evidence": "\"The highest measured accuracy\" is a superlative over all competitors with no published method or comparison; Quotr's own figure is to-confirm (CLM-051). Togal has a peer-reviewed study: https://www.togal.ai/case-study/peer-reviewed-study-togal-ai-vs-on-screen-takeoff — \"approximately 70% time savings\"; \"Accuracy remained within a 5% margin compared to On-Screen Takeoff\"",
+   "fix": "We claim measured accuracy paired with full auditability, and we will show you how we measure it."
+  },
+  {
+   "id": "BP-12-S110",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores appear only in Quotr blog posts (e.g. best-togal-ai-alternatives-2026), not on live /software/, /pricing/ or /faq/ pages, and are not in the registry.",
+   "fix": "Keep only after Quotr confirms per-item confidence scores (add to registry)."
+  },
+  {
+   "id": "BP-12-S111",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S110.",
+   "fix": "Keep only after Quotr confirms per-item confidence scores."
+  },
+  {
+   "id": "BP-12-S112",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "high",
+   "evidence": "Software prices from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/). Factory-direct pricing covers only windows, doors, cabinetry, flooring and bath via Procurement (CLM-055), not every takeoff item.",
+   "fix": "We price the count with your cost database or Quotr's zip-code averages, so takeoff and pricing stay tied together; for windows, doors, cabinetry, flooring and bath you can also get a factory-direct quote."
+  },
+  {
+   "id": "BP-12-S113",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "\"Hours instead of weeks\": Service turnaround is to-confirm (CLM-049); live /pricing/ says \"Development cost estimates in 3–4 business days\".",
+   "fix": "For Quotr.ai Service, the same accuracy questions apply at concept level: estimators review every deliverable, and each comes with a trail back to the source drawings."
+  },
+  {
+   "id": "BP-12-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S116",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Meaningfully more accurate than a tired estimator\" rests on unsourced figures (S020, S064).",
+   "fix": "In 2026, on the work that makes up most of your week, yes, with a human review of flagged items."
+  },
+  {
+   "id": "BP-12-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S118",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S124",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S125",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S126",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S127",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): 95–99% may be used only as \"Quotr internal benchmarking\" with a method page. Here it is stated without the label and extended to all \"modern AI takeoff tools\".",
+   "fix": "For most commercial trades on clean vector sheets, AI takeoff is accurate enough to bid with a short human review; Quotr.ai's internal benchmarking shows 95–99% on counts ([NEEDS DATA: method page])."
+  },
+  {
+   "id": "BP-12-S128",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S131",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "\"Mid-90s on 300+ DPI scans\": no source or method.",
+   "fix": "On clean, high-resolution scans, accuracy is close to vector PDFs. [NEEDS DATA]"
+  },
+  {
+   "id": "BP-12-S132",
+   "class": "external-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): 80–88% on scans has no source and no method.",
+   "fix": "On low-DPI or photographed plans, accuracy falls and every count needs review."
+  },
+  {
+   "id": "BP-12-S133",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S135",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "95–98% \"across our 2025–2026 customer benchmarks\" is a different range and method from CLM-051 (to-confirm; 95–99%, internal benchmarking only, needs method page).",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reaches 95–99% accuracy on counts on clean vector PDFs ([NEEDS DATA: link to method page])."
+  },
+  {
+   "id": "BP-12-S136",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores appear only in Quotr blog posts (e.g. best-togal-ai-alternatives-2026), not on live /software/, /pricing/ or /faq/ pages, and are not in the registry. \"Never have to guess\" overclaims.",
+   "fix": "Quotr.ai also shows a confidence score so you can see which numbers need a second look."
+  },
+  {
+   "id": "BP-12-S137",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S138",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S139",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S140",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S141",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S142",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Bluebeam now ships AI takeoff help: https://press.bluebeam.com/2026/05/bluebeam-max-launches-globally-bringing-ai-powered-productivity-to-aec-teams-everywhere/ (May 19, 2026) — Magic Markups \"automate repetitive markup and reduce manual clicks, making takeoffs faster\".",
+   "fix": "Classic on-screen tools like PlanSwift and core Bluebeam Revu digitize the process, but you still drive most of the count; Bluebeam Max has started adding AI markup help."
+  },
+  {
+   "id": "BP-12-S143",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S144",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S146",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S147",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Link text has a typo (\"h[ow Quotr.ai ai compares\"); fix in edit pass.",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S148",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-12-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

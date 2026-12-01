@@ -1,0 +1,1985 @@
+{
+ "post": "BP-20",
+ "file": "quotr-ai-vs-planswift-why-estimators-are-leaving-desktop-takeoff-for-ai-procurement-2026.md",
+ "slug": "quotr-ai-vs-planswift-ai-takeoff-procurement-comparison-2026",
+ "title": "Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procurement (2026)",
+ "pubDate": "2026-05-19 11:33:00-04:00",
+ "updatedDate": "2026-07-23 21:56:53.927000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-20-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procurement (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Compare Quotr.ai and PlanSwift for construction estimating in 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "See how AI takeoff, cloud collaboration, priced estimates, procurement, supplier quote comparison, and material price locking differ from desktop takeoff workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr-ai-vs-planswift-ai-takeoff-procurement-comparison-2026 card",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr-ai-vs-planswift-ai-takeoff-procurement-comparison-2026 Banner",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S006",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procurement (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S007",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "Quotr.ai vs PlanSwift in 2026: how AI takeoff, priced estimates, done-for-you service, and factory-direct procurement compare to desktop point-and-click takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S008",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S009",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S010",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[0].name",
+   "line": null,
+   "text": "Is PlanSwift better than Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S011",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "For a narrow profile — a solo estimator who already owns a perpetual PlanSwift license, only uses Windows, and bids at low volume — PlanSwift can still be the right choice.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S012",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "For most contractors in 2026, Quotr.ai is faster, works on any device, and covers more of the bid workflow, including procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S013",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].name",
+   "line": null,
+   "text": "Does PlanSwift have AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S014",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes — PlanSwift added an AI module called Takeoff Boost in 2024 (Auto Takeoff, Auto Count, Auto Scale), with Auto Takeoff producing a full page of results in as little as 30 seconds.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S015",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "The difference is architectural: PlanSwift's AI is an add-on to a desktop product, while Quotr.ai is AI-native — the AI is the foundation, not a feature.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S016",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].name",
+   "line": null,
+   "text": "How much does Quotr.ai cost compared to PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S017",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr Software is per seat: Lite $79.90 per seat per month or $828 per seat per year, Plus $299.90 per seat per month or $2,999 per seat per year, Enterprise custom, 7-day free trial, no setup fee.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S018",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "PlanSwift's pricing isn't published but historically starts around $1,749-$2,000/year, plus a separate estimating tool.",
+   "registry": [
+    "CLM-036:review"
+   ]
+  },
+  {
+   "id": "BP-20-S019",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "On an all-in basis Quotr.ai is generally more cost-effective for teams currently running multiple tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S020",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[3].name",
+   "line": null,
+   "text": "Can Quotr.ai replace both PlanSwift and my estimating software?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S021",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S022",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai covers takeoff, estimates, bidding management, and bid comparison in one platform — typically two or three separate tools in a legacy workflow — and adds factory-direct procurement on top.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S023",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].name",
+   "line": null,
+   "text": "Can I have Quotr.ai do the takeoff for me instead of running the software?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S024",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S025",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai Service processes your plans and delivers a finished estimate, priced at $0.25/sq ft under 50,000 sq ft and $0.10/sq ft over 50,000 sq ft.",
+   "registry": [
+    "CLM-009:ok",
+    "CLM-010:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S026",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "PlanSwift offers no comparable done-for-you service.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S027",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[5].name",
+   "line": null,
+   "text": "Can PlanSwift run on Mac?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S028",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "No. PlanSwift is Windows-only, with no native Mac or mobile version. Quotr.ai runs in any modern browser on any operating system.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S029",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].name",
+   "line": null,
+   "text": "Does PlanSwift connect to procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S030",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S031",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "PlanSwift exports quantities to Excel and stops there; procurement and material-price locking aren't part of the product.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S032",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai's factory-direct procurement is built into the same session as the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S033",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[7].name",
+   "line": null,
+   "text": "How accurate is Quotr.ai's AI compared to a human using PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S034",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "Manual takeoff is only as accurate as the estimator, and accuracy drifts with fatigue on long sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S035",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai's AI runs at 95-99% accuracy on counts and areas on clean vector PDFs (Quotr.ai internal benchmarking), with per-item confidence scores and human-in-the-loop review on edge cases.",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-20-S036",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[8].name",
+   "line": null,
+   "text": "What is the Takeoff-to-Transaction Gap?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S037",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[8].acceptedAnswer.text",
+   "line": null,
+   "text": "It's the time between completing a takeoff and locking in actual material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S038",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[8].acceptedAnswer.text",
+   "line": null,
+   "text": "In stable markets it's an inefficiency; in 2026's tariff-driven environment — with aluminum up 30.5% year-over-year — it's a margin risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S039",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[8].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai closes it in-session; PlanSwift can't, by design.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S040",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[9].name",
+   "line": null,
+   "text": "How long does it take to switch from PlanSwift to Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S041",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[9].acceptedAnswer.text",
+   "line": null,
+   "text": "Days, not weeks — nothing to install.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S042",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[9].acceptedAnswer.text",
+   "line": null,
+   "text": "Rebuild assemblies quickly or start fresh and let the AI populate quantities from day one.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S043",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[9].acceptedAnswer.text",
+   "line": null,
+   "text": "Onboarding is designed to get an estimator to a first AI takeoff the same day.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S044",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[10].name",
+   "line": null,
+   "text": "Can I try Quotr.ai before switching?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S045",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[10].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes — a 7-day free trial on every software plan, no credit card required.",
+   "registry": [
+    "CLM-007:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 66,
+   "text": "[Quotr.ai](https://quotr.ai/) and [PlanSwift](https://www.planswift.com/) are not the same kind of product, even though both are sold to construction estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "PlanSwift is a Windows desktop takeoff and estimating application, first released in 2005 and owned by ConstructConnect.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "It digitizes the point-and-click measurement of materials, areas, and lengths from PDF plans, then exports those quantities to Excel for pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 68,
+   "text": "The 2025 shift from perpetual licenses to a subscription model (roughly $1,749–$2,000/year as of mid-2026 — confirm current pricing on the vendor site), combined with persistent stability complaints on large plan sets, triggered a wave of estimators looking for modern alternatives.",
+   "registry": [
+    "CLM-036:review"
+   ]
+  },
+  {
+   "id": "BP-20-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "[Quotr.ai](https://quotr.ai/) is an AI-native, cloud-based platform that reads PDF blueprints, generates quantity takeoffs automatically, builds priced estimates, and connects directly to factory-direct procurement in the same session.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 70,
+   "text": "Quotr.ai comes in three parts: **[Quotr.ai Software](https://quotr.ai/software)** (AI takeoff, estimating, and bidding — including the AI agent that reads your plans), **[Quotr.ai Service](https://quotr.ai/service)** (done-for-you estimates and pro formas for developers and busy teams), and **[Quotr.ai Procurement](https://quotr.ai/procurement)** (factory-direct materials, delivered door-to-door).",
+   "registry": [
+    "CLM-013:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 72,
+   "text": "The simple difference:",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S053",
+   "kind": "quote",
+   "where": "body",
+   "line": 73,
+   "text": "> **PlanSwift** helps an estimator click faster on a Windows desktop.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S054",
+   "kind": "quote",
+   "where": "body",
+   "line": 75,
+   "text": "> **Quotr.ai** turns a PDF blueprint into a priced estimate and a procurement decision — without the click.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S055",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "For contractors comparing these two in 2026, the question is not which one has a better point-and-click interface.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S056",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "It is whether you want a tool that automates the measurement, or a platform that closes the [Takeoff-to-Transaction Gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/) between quantities and locked-in material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S057",
+   "kind": "heading",
+   "where": "body",
+   "line": 81,
+   "text": "## Quotr.ai vs PlanSwift at a Glance",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S058",
+   "kind": "table-row",
+   "where": "body",
+   "line": 83,
+   "text": "| Category | Quotr.ai | PlanSwift |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S059",
+   "kind": "table-row",
+   "where": "body",
+   "line": 85,
+   "text": "| **Best for** | AI-driven takeoff → priced estimate → procurement | Manual digital takeoff on Windows desktop |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S060",
+   "kind": "table-row",
+   "where": "body",
+   "line": 86,
+   "text": "| **Launched** | 2024 | 2005 |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S061",
+   "kind": "table-row",
+   "where": "body",
+   "line": 87,
+   "text": "| **Architecture** | Cloud-native, browser-based, multi-device | Windows desktop application |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S062",
+   "kind": "table-row",
+   "where": "body",
+   "line": 88,
+   "text": "| **AI takeoff** | Native — AI reads plans and auto-identifies items | Takeoff Boost™ AI add-on (2024), layered on the desktop app |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S063",
+   "kind": "table-row",
+   "where": "body",
+   "line": 89,
+   "text": "| **Engagement model** | Self-serve software **or** done-for-you per-project service | Self-run software only |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S064",
+   "kind": "table-row",
+   "where": "body",
+   "line": 90,
+   "text": "| **Pricing** | Per seat: Lite $79.90/mo or $828/yr; Plus $299.90/mo or $2,999/yr; Enterprise custom ([see pricing](https://quotr.ai/pricing/)) | ~$1,749–$2,000/yr; quote-based (confirm on vendor site) |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-036:review",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S065",
+   "kind": "table-row",
+   "where": "body",
+   "line": 91,
+   "text": "| **Real-time collaboration** | Yes — multi-user, browser-based | Typically shared drives / third-party tooling |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S066",
+   "kind": "table-row",
+   "where": "body",
+   "line": 92,
+   "text": "| **Mac / iPad / mobile** | Yes — any device with a browser | No — Windows desktop only |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S067",
+   "kind": "table-row",
+   "where": "body",
+   "line": 93,
+   "text": "| **Stability on large plan sets** | Cloud rendering, no local memory ceiling | Users report freezes/crashes/data loss on very large sets |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S068",
+   "kind": "table-row",
+   "where": "body",
+   "line": 94,
+   "text": "| **Procurement** | Core differentiator — factory-direct (door-to-door, DDP) in-session | Not in scope |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S069",
+   "kind": "table-row",
+   "where": "body",
+   "line": 95,
+   "text": "| **Material price locking** | In-session | Not in scope — relies on Excel exports |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S070",
+   "kind": "table-row",
+   "where": "body",
+   "line": 96,
+   "text": "| **Revision handling** | AI detects plan changes; review the deltas | Manual re-measurement |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S071",
+   "kind": "table-row",
+   "where": "body",
+   "line": 97,
+   "text": "| **Free trial** | 7 days, no credit card | 14 days (confirm on vendor site) |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S072",
+   "kind": "quote",
+   "where": "body",
+   "line": 99,
+   "text": "> **New to construction takeoff?** Read the foundational [What Is a Construction Takeoff?](https://quotr.ai/blog/construction-takeoff-guide/) guide first — it explains the workflow this comparison is built on.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S073",
+   "kind": "heading",
+   "where": "body",
+   "line": 103,
+   "text": "## What Is PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S074",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "PlanSwift is one of the original digital takeoff tools for construction.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S075",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "Launched in 2005 and acquired by ConstructConnect, it replaced paper plans and measuring wheels with a Windows desktop application that lets an estimator draw lines, areas, and counts directly onto a PDF or image of a blueprint.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S076",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "It has a large installed base and is known inside the industry as the \"old reliable\" of takeoff software.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "The product is built around a point-and-click model.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Estimators import a PDF, calibrate the scale, then click linears, areas, counts, and volumes on the digitized plan.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Drag-and-drop assemblies — pre-built combinations of materials, labor, and waste factors — price specific takeoff items.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Quantities export to Microsoft Excel for downstream estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "In 2024, PlanSwift added an AI module called **Takeoff Boost™** — Auto Takeoff (a full page of results in as little as 30 seconds), Auto Count, Auto Scale, and Auto Bookmark.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "It is a real AI feature set, but it is bolted onto the existing desktop product rather than rebuilt around it.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "That distinction — AI *added to* a desktop tool vs an AI-*native* platform — is the heart of this comparison.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "**Where PlanSwift still works well:** estimators who know it inside-out and have built custom assembly libraries over years; shops with stable Windows infrastructure; small-volume bidders where speed isn't the bottleneck; users on an existing perpetual license.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "**Where PlanSwift struggles:** it is Windows-only (no Mac, iPad, or browser); the learning curve is steep (reviewers describe it as \"huge\"); large plan sets can freeze, crash, or lose data (on 32-bit Windows, RAM addressing is also capped); and cloud collaboration isn't native.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S086",
+   "kind": "heading",
+   "where": "body",
+   "line": 117,
+   "text": "## What Is Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "[Quotr.ai](https://quotr.ai/) is an AI-native construction estimating platform that combines blueprint takeoff, priced estimates, bid preparation, and factory-direct procurement into a single cloud-based workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "Where PlanSwift gives you a digital ruler, Quotr.ai gives you an AI assistant.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "Upload a set of plans and Quotr.ai's model reads them, identifies common elements (walls, doors, windows, fixtures, symbols, linear runs), and produces a first-pass takeoff automatically.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "The estimator reviews, adjusts, and finalizes — editing a draft instead of starting from a blank page.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "On clean vector PDFs, Quotr.ai's AI takeoff runs at **95–99% accuracy** on counts and areas (Quotr.ai internal benchmarking), with per-item confidence scoring that flags where to review, and it stays human-in-the-loop.",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-20-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "The platform was built around a different premise: the takeoff is not the final deliverable.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "It is the first step in a chain that ends with materials purchased and a margin protected.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S094",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "With aluminum prices up 30.5%, steel 17%, and copper 11.8% in 2025 — and [accelerating into 2026](https://www.agc.org/news/2026/02/27/extreme-increases-aluminum-steel-and-copper-costs-drive-prices-construction-materials-january) — the time between measuring a quantity and locking in supplier pricing is now a financial risk, not a workflow inconvenience.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S095",
+   "kind": "sentence",
+   "where": "body",
+   "line": 125,
+   "text": "For a deeper view, see [How AI Construction Estimating Works](https://quotr.ai/blog/how-ai-construction-estimating-works/) and [How AI Construction Takeoff Works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S096",
+   "kind": "heading",
+   "where": "body",
+   "line": 129,
+   "text": "## Two Ways to Work With Quotr.ai: Software or Done-for-You Service",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "This is a category PlanSwift doesn't compete in at all.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "PlanSwift is software you install, learn, and run yourself.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "Full stop.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "Quotr.ai gives you two paths:",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 133,
+   "text": "- **Quotr.ai Software (self-serve).** Your team runs the platform like any SaaS tool — AI takeoff, priced estimates, bidding, and bid comparison in the browser, on any device.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "- **[Quotr.ai Service](https://quotr.ai/service) (done-for-you).** Don't want to run the software on a given bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "Quotr.ai's estimating desk processes your plans and delivers a finished estimate, priced at **$0.25/sq ft under 50,000 sq ft** and **$0.10/sq ft over 50,000 sq ft**.",
+   "registry": [
+    "CLM-009:ok",
+    "CLM-010:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "No software learning required.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "For contractors who bid constantly, the software subscription is the core tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "For those who only occasionally take on a large project, the per-project Service replaces the need to hire an outside estimating firm or add headcount — a single 40,000 sq ft project runs about $10,000, a fraction of a typical outsourced estimating engagement.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "Most legacy takeoff tools offer nothing like this.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S108",
+   "kind": "heading",
+   "where": "body",
+   "line": 139,
+   "text": "## Why Estimators Are Leaving PlanSwift in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S109",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "The PlanSwift exodus is documented in user reviews, peer comparisons, and analyst reports — and it accelerated after the 2025 licensing change.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S110",
+   "kind": "heading",
+   "where": "body",
+   "line": 143,
+   "text": "### 1. The 2025 Perpetual License Reversal",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "For years PlanSwift's selling point was a one-time license.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "In 2025 that changed, moving long-time users to an annual subscription (reported around $1,749/year) and triggering backlash.",
+   "registry": [
+    "CLM-036:review"
+   ]
+  },
+  {
+   "id": "BP-20-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "One verified Capterra review: *\"I paid thousands of dollars back in 2017 to buy perpetual licenses… in 2025, they told me they no longer support perpetual licenses and that we would have to pay an annual subscription fee to 'support' our license.\"* When a user is asked to repurchase software they already own, the switching math changes.",
+   "registry": [
+    "CLM-067:review"
+   ]
+  },
+  {
+   "id": "BP-20-S114",
+   "kind": "heading",
+   "where": "body",
+   "line": 146,
+   "text": "### 2. Stability on Large Plan Sets",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S115",
+   "kind": "sentence",
+   "where": "body",
+   "line": 147,
+   "text": "Users report freezes, crashes, and data loss on large plan sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 147,
+   "text": "A senior estimator review: *\"Constantly running out of memory, hour-long loading of zipped PS files, and loss of data\"* before switching to a cloud-based tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 147,
+   "text": "For a GC on a 400-page set, that's a deadline-night failure mode that costs bids.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S118",
+   "kind": "heading",
+   "where": "body",
+   "line": 149,
+   "text": "### 3. No Native Cloud, Mobile, or Remote Access",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "PlanSwift is a Windows desktop application — no native Mac, iPad, or browser version.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "It offers cloud *storage* for files (up to 30 days), but cloud storage isn't cloud *computing*: team collaboration depends on shared drives or third-party tooling, not native multi-user workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S121",
+   "kind": "heading",
+   "where": "body",
+   "line": 152,
+   "text": "### 4. Takeoff Without Procurement Is Half the Workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "This is the deepest difference.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "PlanSwift does quantity takeoff and basic estimating; it does not do procurement, sourcing, or material-price locking.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "For a contractor bidding where [aluminum is up 33% and steel 20.7% year-over-year as of January 2026](https://www.agc.org/news/2026/02/27/extreme-increases-aluminum-steel-and-copper-costs-drive-prices-construction-materials-january), the absence of an integrated procurement workflow isn't a missing feature — it's the entire margin-protection problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S125",
+   "kind": "heading",
+   "where": "body",
+   "line": 157,
+   "text": "## The 2026 Material Pricing Context (Why This Comparison Matters Now)",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "PlanSwift was designed for a market where material pricing was relatively stable.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "That market doesn't exist in 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "Per the Associated General Contractors of America's producer price index analysis:",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S129",
+   "kind": "list-item",
+   "where": "body",
+   "line": 161,
+   "text": "- Aluminum mill shapes rose **30.5%** from December 2024 to last December — the largest year-over-year increase since early 2022.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S130",
+   "kind": "list-item",
+   "where": "body",
+   "line": 162,
+   "text": "- Steel mill products, subject to a 50% tariff, jumped **17%** in 2025.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S131",
+   "kind": "list-item",
+   "where": "body",
+   "line": 163,
+   "text": "- Copper and brass mill shapes climbed **11.8%** last year.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "By February 2026, aluminum and steel indexes had risen **33.0%** and **20.7%** year-over-year.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "AGC Chief Economist Ken Simonson: *\"It is clear that the steep tariffs on imported metals and products are enabling U.S. sellers to push up costs… Construction costs are sure to rise further in 2026 as long as the current tariffs remain in place.\"*",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S134",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "**The implication for the PlanSwift workflow:** an estimator finishes a takeoff Monday → quantities export to Excel → supplier pricing is pulled from a sheet updated three weeks ago → the bid goes out Friday → the number is already stale.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "That stretch is the [Takeoff-to-Transaction Gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "In a flat market it's an inefficiency; in 2026's tariff-driven environment it's a structural margin risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "Quotr.ai's factory-direct procurement closes that gap in the same session.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "PlanSwift cannot, by design.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "For deeper analysis, see [Construction Cost Trends 2026](https://quotr.ai/blog/construction-cost-trends-2026/) and [Construction Costs Surged 12.6% in 2026](https://quotr.ai/blog/construction-costs-surged-12-6-in-2026-how-ai-estimation-helps/).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S140",
+   "kind": "heading",
+   "where": "body",
+   "line": 172,
+   "text": "## Head-to-Head by Category",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S141",
+   "kind": "table-row",
+   "where": "body",
+   "line": 174,
+   "text": "| Workflow Stage | Quotr.ai | PlanSwift |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S142",
+   "kind": "table-row",
+   "where": "body",
+   "line": 176,
+   "text": "| **Upload PDF plans** | Browser upload, no install | Local file open, desktop install |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S143",
+   "kind": "table-row",
+   "where": "body",
+   "line": 177,
+   "text": "| **AI quantity recognition** | Native, first-pass in minutes | Takeoff Boost™ add-on |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S144",
+   "kind": "table-row",
+   "where": "body",
+   "line": 178,
+   "text": "| **Manual click takeoff** | Available when needed | Core workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S145",
+   "kind": "table-row",
+   "where": "body",
+   "line": 179,
+   "text": "| **Priced estimate** | Native, in-session | Manual via Excel |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S146",
+   "kind": "table-row",
+   "where": "body",
+   "line": 180,
+   "text": "| **Bid prep & comparison** | Native | Manual + external tools |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S147",
+   "kind": "table-row",
+   "where": "body",
+   "line": 181,
+   "text": "| **Factory-direct procurement** | Native (door-to-door, DDP) | Not supported |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S148",
+   "kind": "table-row",
+   "where": "body",
+   "line": 182,
+   "text": "| **Material price locking** | In-session | Not supported |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S149",
+   "kind": "table-row",
+   "where": "body",
+   "line": 183,
+   "text": "| **Revisions/addenda** | AI flags the deltas | Manual re-measurement |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S150",
+   "kind": "table-row",
+   "where": "body",
+   "line": 184,
+   "text": "| **Collaboration** | Real-time, multi-user | Shared drives only |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S151",
+   "kind": "table-row",
+   "where": "body",
+   "line": 185,
+   "text": "| **Devices** | Mac, Windows, iPad, browser | Windows desktop only |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S152",
+   "kind": "table-row",
+   "where": "body",
+   "line": 186,
+   "text": "| **Accuracy** | 95–99% on clean vector PDFs (internal benchmarking) + confidence scoring | As accurate as the estimator; drifts with fatigue on long sets |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S153",
+   "kind": "table-row",
+   "where": "body",
+   "line": 187,
+   "text": "| **Learning curve** | Hours | Weeks |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S154",
+   "kind": "heading",
+   "where": "body",
+   "line": 191,
+   "text": "## Pricing Comparison: The True Cost of Each Platform",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "Sticker price is the wrong lens.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S156",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "The right lens is total workflow cost — the software plus everything you still need around it.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S157",
+   "kind": "table-row",
+   "where": "body",
+   "line": 195,
+   "text": "| | Quotr.ai | PlanSwift |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S158",
+   "kind": "table-row",
+   "where": "body",
+   "line": 197,
+   "text": "| **Entry (per seat)** | Lite $79.90/seat/mo or $828/seat/yr | ~$1,749–$2,000/yr; quote-based |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-036:review",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S159",
+   "kind": "table-row",
+   "where": "body",
+   "line": 198,
+   "text": "| **Plus (per seat)** | Plus $299.90/seat/mo or $2,999/seat/yr | Per-user, quote-based |",
+   "registry": [
+    "CLM-005:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S160",
+   "kind": "table-row",
+   "where": "body",
+   "line": 199,
+   "text": "| **Enterprise** | Custom | Quote-based |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S161",
+   "kind": "table-row",
+   "where": "body",
+   "line": 200,
+   "text": "| **Per-project service** | Yes — $0.10–$0.25 per sq ft | No |",
+   "registry": [
+    "CLM-009:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S162",
+   "kind": "table-row",
+   "where": "body",
+   "line": 201,
+   "text": "| **Price transparency** | Published on the website | Redirects to sales |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S163",
+   "kind": "table-row",
+   "where": "body",
+   "line": 202,
+   "text": "| **Free trial** | 7 days, no credit card | 14 days (confirm on vendor site) |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S164",
+   "kind": "table-row",
+   "where": "body",
+   "line": 203,
+   "text": "| **Included** | Takeoff, priced estimates, bidding manager, bid comparison, assemblies | Takeoff only |",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 205,
+   "text": "The PlanSwift sticker price isn't the whole cost — it's the license **plus** Excel for estimating, **plus** separate tools for procurement and sourcing, **plus** the time cost of moving data between systems, **plus** the margin risk of stale pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 205,
+   "text": "Quotr.ai's subscription bundles takeoff, estimating, bidding, and procurement into one price, and the per-project Service lets you scale with demand without a permanent commitment.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S167",
+   "kind": "sentence",
+   "where": "body",
+   "line": 205,
+   "text": "See [Quotr.ai pricing](https://quotr.ai/pricing/) for current tiers.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S168",
+   "kind": "heading",
+   "where": "body",
+   "line": 209,
+   "text": "## Who Should Pick Which",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 211,
+   "text": "**Stay with PlanSwift if:**",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S170",
+   "kind": "list-item",
+   "where": "body",
+   "line": 212,
+   "text": "- You already own a perpetual license and aren't being forced onto a subscription",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S171",
+   "kind": "list-item",
+   "where": "body",
+   "line": 213,
+   "text": "- You have a small, stable team of Windows-based estimators who know it deeply",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S172",
+   "kind": "list-item",
+   "where": "body",
+   "line": 214,
+   "text": "- Your bid volume is low enough that speed isn't the bottleneck",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S173",
+   "kind": "list-item",
+   "where": "body",
+   "line": 215,
+   "text": "- You've built a rich custom assembly library and migration cost is high",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S174",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "**Switch to Quotr.ai if:**",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S175",
+   "kind": "list-item",
+   "where": "body",
+   "line": 217,
+   "text": "- You bid more than a handful of projects a month and speed matters",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S176",
+   "kind": "list-item",
+   "where": "body",
+   "line": 218,
+   "text": "- Anyone on your team uses a Mac or iPad, or works across locations",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S177",
+   "kind": "list-item",
+   "where": "body",
+   "line": 219,
+   "text": "- You're tired of re-keying takeoff quantities into a separate estimating tool",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S178",
+   "kind": "list-item",
+   "where": "body",
+   "line": 220,
+   "text": "- You bid in trades exposed to steel, aluminum, copper, or lumber volatility and want pricing locked *during* the takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S179",
+   "kind": "list-item",
+   "where": "body",
+   "line": 221,
+   "text": "- You want AI to do the repetitive counting so estimators focus on strategy",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S180",
+   "kind": "list-item",
+   "where": "body",
+   "line": 222,
+   "text": "- You occasionally need to outsource a big bid and prefer a predictable per-sq-ft price",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S181",
+   "kind": "list-item",
+   "where": "body",
+   "line": 223,
+   "text": "- You're an [architect](https://quotr.ai/blog/the-architects-survival-guide-unlocking-new-revenue-streams-in-pre-construction/), [developer](https://quotr.ai/service/), or [contractor](https://quotr.ai/software/) who wants validated pricing without becoming a procurement specialist",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S182",
+   "kind": "sentence",
+   "where": "body",
+   "line": 224,
+   "text": "**Evaluate both if:**",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S183",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "- You're a mid-sized GC or sub doing 5–20 bids a month with a mix of experienced and new estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S184",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "Start Quotr.ai's 7-day free trial and run one live bid through each tool — compare hours spent and the accuracy of the final numbers.",
+   "registry": [
+    "CLM-007:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S185",
+   "kind": "quote",
+   "where": "body",
+   "line": 226,
+   "text": "> **Make the switch to Quotr.ai.** Start free — no card, bring your hardest plan set and run a real takeoff → estimate → procurement in one session.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S186",
+   "kind": "quote",
+   "where": "body",
+   "line": 227,
+   "text": "> **[Make the switch to Quotr.ai →](https://quotr.ai/sign-up)**  ·  [talk to our team](https://quotr.ai/contact-us)",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 229,
+   "text": "For an applied view, see [How RL Electric Cut Estimating Time with AI-Powered Takeoffs](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/) and [Blueprint to Priced Estimate Workflow](https://quotr.ai/blog/blueprint-to-priced-estimate-workflow/).",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S188",
+   "kind": "heading",
+   "where": "body",
+   "line": 233,
+   "text": "## Frequently Asked Questions",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S189",
+   "kind": "heading",
+   "where": "body",
+   "line": 235,
+   "text": "### Is PlanSwift better than Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S190",
+   "kind": "sentence",
+   "where": "body",
+   "line": 236,
+   "text": "For a narrow profile — a solo estimator who already owns a perpetual PlanSwift license, only uses Windows, and bids at low volume — PlanSwift can still be the right choice.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S191",
+   "kind": "sentence",
+   "where": "body",
+   "line": 236,
+   "text": "For most contractors in 2026, Quotr.ai is faster, works on any device, and covers more of the bid workflow, including procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S192",
+   "kind": "heading",
+   "where": "body",
+   "line": 238,
+   "text": "### Does PlanSwift have AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S193",
+   "kind": "sentence",
+   "where": "body",
+   "line": 239,
+   "text": "Yes — PlanSwift added an AI module called Takeoff Boost™ in 2024 (Auto Takeoff, Auto Count, Auto Scale), with Auto Takeoff producing a full page of results in as little as 30 seconds.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S194",
+   "kind": "sentence",
+   "where": "body",
+   "line": 239,
+   "text": "The difference is architectural: PlanSwift's AI is an add-on to a desktop product, while Quotr.ai is AI-native — the AI is the foundation, not a feature.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S195",
+   "kind": "heading",
+   "where": "body",
+   "line": 241,
+   "text": "### How much does Quotr.ai cost compared to PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "Quotr Software is per seat: Lite $79.90 per seat per month or $828 per seat per year, Plus $299.90 per seat per month or $2,999 per seat per year, Enterprise custom, all with a 7-day free trial and no setup fee.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "PlanSwift's pricing isn't published but historically starts around $1,749–$2,000/year, plus a separate estimating tool.",
+   "registry": [
+    "CLM-036:review"
+   ]
+  },
+  {
+   "id": "BP-20-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "On an all-in basis — takeoff plus estimating plus bidding plus procurement — Quotr.ai is generally more cost-effective for teams currently running multiple tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S199",
+   "kind": "heading",
+   "where": "body",
+   "line": 244,
+   "text": "### Can Quotr.ai replace both PlanSwift and my estimating software?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "Quotr.ai covers takeoff, estimates, bidding management, and bid comparison in one platform — typically two or three separate tools in a legacy workflow — and adds factory-direct procurement on top.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S202",
+   "kind": "heading",
+   "where": "body",
+   "line": 247,
+   "text": "### Can I have Quotr.ai do the takeoff for me instead of running the software?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 248,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S204",
+   "kind": "sentence",
+   "where": "body",
+   "line": 248,
+   "text": "Quotr.ai Service processes your plans and delivers a finished estimate, priced at $0.25/sq ft under 50,000 sq ft and $0.10/sq ft over 50,000 sq ft.",
+   "registry": [
+    "CLM-009:ok",
+    "CLM-010:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 248,
+   "text": "PlanSwift offers no comparable done-for-you service.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S206",
+   "kind": "heading",
+   "where": "body",
+   "line": 250,
+   "text": "### Can PlanSwift run on Mac?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S207",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S208",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "PlanSwift is Windows-only, with no native Mac or mobile version.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S209",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "Quotr.ai runs in any modern browser on any operating system.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S210",
+   "kind": "heading",
+   "where": "body",
+   "line": 253,
+   "text": "### Does PlanSwift connect to procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S211",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "PlanSwift exports quantities to Excel and stops there; procurement and material-price locking aren't part of the product.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "Quotr.ai's factory-direct procurement is built into the same session as the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S214",
+   "kind": "heading",
+   "where": "body",
+   "line": 256,
+   "text": "### How accurate is Quotr.ai's AI compared to a human using PlanSwift?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S215",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "Manual takeoff is only as accurate as the estimator, and accuracy drifts with fatigue on long sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "Quotr.ai's AI runs at 95–99% accuracy on counts and areas on clean vector PDFs (Quotr.ai internal benchmarking), with per-item confidence scores and human-in-the-loop review on edge cases.",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-20-S217",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "See [Is AI Takeoff Actually Accurate Yet?](https://quotr.ai/blog/is-ai-takeoff-actually-accurate-yet/).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S218",
+   "kind": "heading",
+   "where": "body",
+   "line": 259,
+   "text": "### What is the Takeoff-to-Transaction Gap?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "It's the time between completing a takeoff and locking in actual material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "In stable markets it's an inefficiency; in 2026's tariff-driven environment — with aluminum up 30.5% year-over-year — it's a margin risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S221",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "Quotr.ai closes it in-session; PlanSwift can't, by design.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S222",
+   "kind": "sentence",
+   "where": "body",
+   "line": 260,
+   "text": "Read [The Takeoff-to-Transaction Gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S223",
+   "kind": "heading",
+   "where": "body",
+   "line": 262,
+   "text": "### How long does it take to switch from PlanSwift to Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 263,
+   "text": "Days, not weeks — nothing to install.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 263,
+   "text": "Rebuild assemblies quickly or start fresh and let the AI populate quantities from day one.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 263,
+   "text": "Onboarding is designed to get an estimator to a first AI takeoff the same day.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S227",
+   "kind": "heading",
+   "where": "body",
+   "line": 265,
+   "text": "### Can I try Quotr.ai before switching?",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S228",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "Yes — a 7-day free trial on every software plan, no credit card required.",
+   "registry": [
+    "CLM-007:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S229",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "Start at [quotr.ai](https://quotr.ai/sign-up).",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S230",
+   "kind": "heading",
+   "where": "body",
+   "line": 270,
+   "text": "## The Bottom Line",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 272,
+   "text": "PlanSwift is a competent desktop takeoff tool that added an AI add-on and moved to a subscription.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 272,
+   "text": "For a single-estimator Windows shop on small plan sets, it still works.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S233",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "Quotr.ai is built for 2026's market: AI-native takeoff, priced estimates, bidding, and factory-direct procurement in one browser-based platform — plus a done-for-you Service for the bids you'd rather hand off.",
+   "registry": [
+    "CLM-056:review"
+   ]
+  },
+  {
+   "id": "BP-20-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 274,
+   "text": "When [steel is up 17% year-over-year](https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction), tariffs reshape every bid, and your team needs Mac and mobile, the gap between PlanSwift's architecture and your business's reality keeps widening.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 276,
+   "text": "If you're not locked in by an existing license, start with Quotr.ai's 7-day free trial — no credit card, so the downside is zero.",
+   "registry": [
+    "CLM-007:ok"
+   ]
+  },
+  {
+   "id": "BP-20-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 278,
+   "text": "**[Make the switch to Quotr.ai →](https://quotr.ai/sign-up)**  ·  [see it on your own plans](https://quotr.ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 280,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-20-S238",
+   "kind": "sentence",
+   "where": "body",
+   "line": 280,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}

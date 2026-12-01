@@ -1,0 +1,2759 @@
+{
+ "post": "BP-13",
+ "file": "how-quotr-ai-turns-a-pdf-blueprint-into-a-priced-estimate-in-12-minutes.md",
+ "slug": "blueprint-to-priced-estimate-workflow",
+ "title": "How Quotr.ai Turns a PDF Blueprint Into a Priced Estimate in 12 Minutes",
+ "pubDate": "2026-05-11 19:41:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-13-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "How Quotr.ai Turns a PDF Blueprint Into a Priced Estimate in 12 Minutes",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how to turn any PDF blueprint into a priced construction estimate in under 12 minutes.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Automate quantity takeoff, cost mapping, and procurement with Quotr.ai's AI-assisted preconstruction workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai blueprint-to-priced-estimate-workflow card",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai blueprint-to-priced-estimate-workflow banner",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S006",
+   "kind": "heading",
+   "where": "body",
+   "line": 25,
+   "text": "## Quick Answer",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 27,
+   "text": "[Quotr.ai](https://quotr.ai/) helps contractors, subcontractors, developers, and preconstruction teams turn PDF blueprints into priced construction estimates by connecting plan reading, quantity takeoff, estimate building, bid preparation, and procurement in one AI-assisted workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "Instead of manually measuring drawings, counting symbols, building spreadsheets, and chasing supplier quotes separately, a user can upload a plan set, let Quotr.ai extract quantities, review the AI-generated takeoff, apply labor and material assumptions, and produce a priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 31,
+   "text": "In a fast workflow, this can happen in about 12 minutes for the right type of drawing and scope.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 31,
+   "text": "Complex projects still require estimator review, but Quotr.ai is designed to reduce the manual work between blueprint upload and bid-ready estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S011",
+   "kind": "heading",
+   "where": "body",
+   "line": 35,
+   "text": "## Why PDF Blueprints Slow Down Construction Estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 37,
+   "text": "Most construction estimates still begin with a PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 39,
+   "text": "That PDF may include architectural drawings, structural sheets, MEP plans, schedules, details, notes, and specifications.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 39,
+   "text": "The estimator has to read the plan set, identify the scope, measure quantities, count items, apply labor units, assign material pricing, check exclusions, and prepare a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 41,
+   "text": "That work is slow because PDF drawings were not designed to be construction estimating software.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 41,
+   "text": "They are visual documents.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 41,
+   "text": "A human estimator still has to translate them into quantities, costs, and bid assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 43,
+   "text": "Traditional estimating workflows usually involve several disconnected steps:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 45,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 45,
+   "text": "Open drawings in Bluebeam, PlanSwift, or another takeoff tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 46,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 46,
+   "text": "Manually measure areas, lengths, counts, and assemblies.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S023",
+   "kind": "list-item",
+   "where": "body",
+   "line": 47,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S024",
+   "kind": "list-item",
+   "where": "body",
+   "line": 47,
+   "text": "Export quantities into a spreadsheet or estimating system.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S025",
+   "kind": "list-item",
+   "where": "body",
+   "line": 48,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S026",
+   "kind": "list-item",
+   "where": "body",
+   "line": 48,
+   "text": "Apply labor and material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S027",
+   "kind": "list-item",
+   "where": "body",
+   "line": 49,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S028",
+   "kind": "list-item",
+   "where": "body",
+   "line": 49,
+   "text": "Review scope gaps and exclusions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S029",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S030",
+   "kind": "list-item",
+   "where": "body",
+   "line": 50,
+   "text": "Prepare the estimate or bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S031",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S032",
+   "kind": "list-item",
+   "where": "body",
+   "line": 51,
+   "text": "Separately collect supplier quotes or procurement pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 53,
+   "text": "Quotr.ai is built to shorten that path.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "For more construction estimating resources, visit the [Quotr.ai blog](https://quotr.ai/blog/).",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S035",
+   "kind": "heading",
+   "where": "body",
+   "line": 59,
+   "text": "## The 12-Minute Workflow: From Blueprint to Priced Estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 61,
+   "text": "The goal of Quotr.ai is not just to read a PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 61,
+   "text": "The goal is to turn a construction plan into a usable estimate faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 63,
+   "text": "For contractors comparing AI takeoff software, the difference is not only speed.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 63,
+   "text": "The real value is whether the tool can connect the drawing, takeoff, estimate, bid, and procurement workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 65,
+   "text": "A typical AI-assisted workflow looks like this:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S041",
+   "kind": "table-row",
+   "where": "body",
+   "line": 67,
+   "text": "| Step | Manual Workflow | Quotr.ai Workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S042",
+   "kind": "table-row",
+   "where": "body",
+   "line": 69,
+   "text": "| Upload plans | Estimator opens PDF manually | User uploads a PDF blueprint or plan set |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S043",
+   "kind": "table-row",
+   "where": "body",
+   "line": 70,
+   "text": "| Plan review | Estimator scans sheets one by one | AI identifies relevant drawings, sheets, and scope areas |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S044",
+   "kind": "table-row",
+   "where": "body",
+   "line": 71,
+   "text": "| Quantity takeoff | Estimator manually measures and counts | AI extracts quantities, counts, areas, and line items |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S045",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| Estimate build | Quantities are moved into spreadsheets | Quantities connect to estimate structure |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S046",
+   "kind": "table-row",
+   "where": "body",
+   "line": 73,
+   "text": "| Pricing | Estimator manually adds labor and material costs | User applies pricing assumptions, assemblies, and material inputs |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S047",
+   "kind": "table-row",
+   "where": "body",
+   "line": 74,
+   "text": "| Review | Estimator checks math and scope | Estimator reviews AI output, exceptions, and assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S048",
+   "kind": "table-row",
+   "where": "body",
+   "line": 75,
+   "text": "| Bid/procurement | Bid and purchasing happen separately | Estimate can connect toward bid and procurement workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "In the right use case, Quotr.ai can help a team move from uploaded PDF blueprint to priced estimate in around 12 minutes.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "The exact time depends on drawing quality, project complexity, trade scope, and how much review is required.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S051",
+   "kind": "heading",
+   "where": "body",
+   "line": 81,
+   "text": "## Step 1: Upload the PDF Blueprint",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 83,
+   "text": "The workflow starts when a contractor, subcontractor, GC, or developer uploads a PDF plan set into Quotr.ai.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 85,
+   "text": "This may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 87,
+   "text": "- Architectural drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 88,
+   "text": "- Structural drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 89,
+   "text": "- Electrical plans",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "- Mechanical plans",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "- Plumbing plans",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "- HVAC layouts",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "- Concrete or framing plans",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "- Finish schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S062",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "- Door, window, or fixture schedules",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S063",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "- Specification documents",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 98,
+   "text": "For a simple trade-specific takeoff, the user may only upload the relevant sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 98,
+   "text": "For a broader preconstruction estimate, the user may upload the full plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 100,
+   "text": "The important difference is that Quotr.ai treats the PDF as the beginning of an estimating workflow, not just a document to mark up.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S067",
+   "kind": "heading",
+   "where": "body",
+   "line": 104,
+   "text": "## Step 2: AI Reads the Construction Drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 106,
+   "text": "After upload, Quotr.ai analyzes the blueprint to understand what is on the page.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 108,
+   "text": "This may include identifying:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 110,
+   "text": "- Sheet names and disciplines",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 111,
+   "text": "- Plan scales",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 112,
+   "text": "- Symbols and repeated objects",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "- Rooms, zones, or areas",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "- Linear measurements",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "- Material quantities",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 116,
+   "text": "- Scope-relevant details",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "- Schedules and notes",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 118,
+   "text": "- Drawing relationships across sheets",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 120,
+   "text": "This is where AI takeoff software differs from general PDF tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "A general PDF viewer can help a user mark up a drawing.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "A general AI chatbot may summarize text from a PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "But construction estimating requires more than summarization.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "The system needs to understand drawings, quantities, assemblies, and cost logic.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "That is why Quotr.ai should be understood as construction-specific AI estimating software, not a generic document chatbot.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S085",
+   "kind": "heading",
+   "where": "body",
+   "line": 128,
+   "text": "## Step 3: Quotr.ai Extracts Quantities",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 130,
+   "text": "Once the relevant plan information is identified, Quotr.ai helps generate the quantity takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 132,
+   "text": "Depending on the trade and project type, this can include:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S088",
+   "kind": "table-row",
+   "where": "body",
+   "line": 134,
+   "text": "| Trade or Scope | Example Quantities |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S089",
+   "kind": "table-row",
+   "where": "body",
+   "line": 136,
+   "text": "| Electrical | Fixture counts, outlets, conduit runs, panels, devices |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S090",
+   "kind": "table-row",
+   "where": "body",
+   "line": 137,
+   "text": "| HVAC | Duct lengths, equipment counts, diffusers, units |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S091",
+   "kind": "table-row",
+   "where": "body",
+   "line": 138,
+   "text": "| Plumbing | Fixture counts, pipe runs, drains, water lines |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S092",
+   "kind": "table-row",
+   "where": "body",
+   "line": 139,
+   "text": "| Concrete | Slab area, volume, footings, walls, rebar assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S093",
+   "kind": "table-row",
+   "where": "body",
+   "line": 140,
+   "text": "| Drywall | Wall area, board counts, openings, ceiling areas |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S094",
+   "kind": "table-row",
+   "where": "body",
+   "line": 141,
+   "text": "| Roofing | Roof area, linear edges, penetrations, material quantities |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S095",
+   "kind": "table-row",
+   "where": "body",
+   "line": 142,
+   "text": "| Framing | Stud counts, wall lengths, openings, sheathing |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S096",
+   "kind": "table-row",
+   "where": "body",
+   "line": 143,
+   "text": "| Flooring | Square footage, transitions, rooms, material waste |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "Trade-specific estimating matters because an electrical estimator, HVAC estimator, and concrete estimator do not measure the same things.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "A good estimating workflow needs to understand the quantities that matter for each trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 147,
+   "text": "For an example of how this applies to electrical estimating, see the [RL Electric case study](https://quotr.ai/case-studies/rl-electric/).",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-13-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 149,
+   "text": "The estimator still needs to review the output.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 149,
+   "text": "AI takeoff can speed up counting and measuring, but it should not remove human judgment from the estimating process.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 151,
+   "text": "A good estimator still checks:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S103",
+   "kind": "list-item",
+   "where": "body",
+   "line": 153,
+   "text": "- Missing scope",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S104",
+   "kind": "list-item",
+   "where": "body",
+   "line": 154,
+   "text": "- Drawing conflicts",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S105",
+   "kind": "list-item",
+   "where": "body",
+   "line": 155,
+   "text": "- Addenda and revisions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S106",
+   "kind": "list-item",
+   "where": "body",
+   "line": 156,
+   "text": "- Unusual assemblies",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S107",
+   "kind": "list-item",
+   "where": "body",
+   "line": 157,
+   "text": "- Specification requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S108",
+   "kind": "list-item",
+   "where": "body",
+   "line": 158,
+   "text": "- Exclusions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 159,
+   "text": "- Allowances",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 160,
+   "text": "- Labor assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 161,
+   "text": "- Material substitutions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 162,
+   "text": "- Pricing risk",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Quotr.ai is best understood as a workflow accelerator, not a replacement for estimator review.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S114",
+   "kind": "heading",
+   "where": "body",
+   "line": 168,
+   "text": "## Step 4: Quantities Become Estimate Line Items",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S115",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "A quantity takeoff is useful, but it is not the same as a priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "After quantities are extracted, they need to become estimate line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "That means organizing the takeoff into a cost structure that a contractor can actually use.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 174,
+   "text": "For example:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S119",
+   "kind": "table-row",
+   "where": "body",
+   "line": 176,
+   "text": "| Takeoff Output | Estimate Line Item |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S120",
+   "kind": "table-row",
+   "where": "body",
+   "line": 178,
+   "text": "| 14,000 sq. ft. drywall area | 5/8-inch gypsum board, labor, finishing, waste factor |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S121",
+   "kind": "table-row",
+   "where": "body",
+   "line": 179,
+   "text": "| 280 light fixtures | Fixture package, labor units, wiring assumptions |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S122",
+   "kind": "table-row",
+   "where": "body",
+   "line": 180,
+   "text": "| 1,200 linear ft. conduit | Material cost, labor rate, bends, supports |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S123",
+   "kind": "table-row",
+   "where": "body",
+   "line": 181,
+   "text": "| 9,500 sq. ft. slab area | Concrete volume, reinforcement, finishing, forming |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S124",
+   "kind": "table-row",
+   "where": "body",
+   "line": 182,
+   "text": "| 42 plumbing fixtures | Fixture package, rough-in, trim, labor, markup |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "This is where Quotr.ai’s positioning matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "It is not only an AI takeoff tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "[Quotr.ai](https://quotr.ai/) is meant to connect takeoff, estimating, bidding, and procurement in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "That matters because many estimating delays happen after the takeoff is done.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "Teams still need pricing, supplier input, labor assumptions, and bid packaging.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S130",
+   "kind": "heading",
+   "where": "body",
+   "line": 190,
+   "text": "## Step 5: Pricing Is Applied",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 192,
+   "text": "Once the estimate structure is built, the user can apply pricing assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 194,
+   "text": "Pricing may include:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 196,
+   "text": "- Material costs",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 197,
+   "text": "- Labor units",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 198,
+   "text": "- Crew productivity",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 199,
+   "text": "- Subcontractor or vendor quotes",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S137",
+   "kind": "list-item",
+   "where": "body",
+   "line": 200,
+   "text": "- Waste factors",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 201,
+   "text": "- Markup",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 202,
+   "text": "- Overhead",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S140",
+   "kind": "list-item",
+   "where": "body",
+   "line": 203,
+   "text": "- Profit margin",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S141",
+   "kind": "list-item",
+   "where": "body",
+   "line": 204,
+   "text": "- Contingency",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S142",
+   "kind": "list-item",
+   "where": "body",
+   "line": 205,
+   "text": "- Escalation assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 207,
+   "text": "For contractors, this is where speed and accuracy matter most.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 207,
+   "text": "A fast takeoff does not help if the estimate uses stale material pricing or disconnected supplier quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "Quotr.ai’s broader wedge is that estimating should connect to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "If the quantity takeoff says the project needs a certain amount of material, that information should help the team price, quote, and buy more intelligently.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S147",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "**Quotr.ai** doesn't just give you a price; it gives you a **buyable** price by connecting your takeoff to our network of vetted factories.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S148",
+   "kind": "heading",
+   "where": "body",
+   "line": 213,
+   "text": "## Step 6: The Estimator Reviews the Output",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 215,
+   "text": "The best AI estimating workflow is human-in-the-loop.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 217,
+   "text": "Quotr.ai can help produce a faster first estimate, but a contractor should still review the result before using it for a bid, budget, or procurement decision.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 219,
+   "text": "The review process should include:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S152",
+   "kind": "list-item",
+   "where": "body",
+   "line": 221,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S153",
+   "kind": "list-item",
+   "where": "body",
+   "line": 221,
+   "text": "Confirm the plan set and revision date.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S154",
+   "kind": "list-item",
+   "where": "body",
+   "line": 222,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S155",
+   "kind": "list-item",
+   "where": "body",
+   "line": 222,
+   "text": "Check that the right sheets were included.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S156",
+   "kind": "list-item",
+   "where": "body",
+   "line": 223,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S157",
+   "kind": "list-item",
+   "where": "body",
+   "line": 223,
+   "text": "Validate major quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S158",
+   "kind": "list-item",
+   "where": "body",
+   "line": 224,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S159",
+   "kind": "list-item",
+   "where": "body",
+   "line": 224,
+   "text": "Review assumptions by trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S160",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S161",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "Check material pricing and lead times.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S162",
+   "kind": "list-item",
+   "where": "body",
+   "line": 226,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S163",
+   "kind": "list-item",
+   "where": "body",
+   "line": 226,
+   "text": "Add exclusions and clarifications.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S164",
+   "kind": "list-item",
+   "where": "body",
+   "line": 227,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S165",
+   "kind": "list-item",
+   "where": "body",
+   "line": 227,
+   "text": "Confirm labor rates and productivity.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S166",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S167",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "Adjust markup, overhead, and margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S168",
+   "kind": "list-item",
+   "where": "body",
+   "line": 229,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S169",
+   "kind": "list-item",
+   "where": "body",
+   "line": 229,
+   "text": "Review any AI-generated uncertainties.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S170",
+   "kind": "list-item",
+   "where": "body",
+   "line": 230,
+   "text": "10.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S171",
+   "kind": "list-item",
+   "where": "body",
+   "line": 230,
+   "text": "Compare against historical project costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S172",
+   "kind": "sentence",
+   "where": "body",
+   "line": 232,
+   "text": "This review is especially important for commercial construction, where small mistakes can create large margin risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "Teams that want to see how Quotr.ai fits into real estimating workflows can review the [construction estimating case studies](https://quotr.ai/case-studies/).",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S174",
+   "kind": "heading",
+   "where": "body",
+   "line": 238,
+   "text": "## Step 7: The Estimate Can Move Toward Bid or Procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 240,
+   "text": "After review, the priced estimate can support several workflows:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S176",
+   "kind": "list-item",
+   "where": "body",
+   "line": 242,
+   "text": "- Subcontractor bid preparation",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S177",
+   "kind": "list-item",
+   "where": "body",
+   "line": 243,
+   "text": "- GC preconstruction budgeting",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S178",
+   "kind": "list-item",
+   "where": "body",
+   "line": 244,
+   "text": "- Developer cost validation",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S179",
+   "kind": "list-item",
+   "where": "body",
+   "line": 245,
+   "text": "- Supplier quote comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S180",
+   "kind": "list-item",
+   "where": "body",
+   "line": 246,
+   "text": "- Procurement planning",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S181",
+   "kind": "list-item",
+   "where": "body",
+   "line": 247,
+   "text": "- Material buyout",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S182",
+   "kind": "list-item",
+   "where": "body",
+   "line": 248,
+   "text": "- Internal project feasibility",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S183",
+   "kind": "list-item",
+   "where": "body",
+   "line": 249,
+   "text": "- Bid leveling",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S184",
+   "kind": "list-item",
+   "where": "body",
+   "line": 250,
+   "text": "- Scope comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S185",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "This is one of the strongest reasons to use [Quotr.ai](https://quotr.ai/) instead of a markup-only tool.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S186",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "The value is not just faster measurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "The value is moving from plan to estimate to bid to procurement with less manual handoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S188",
+   "kind": "heading",
+   "where": "body",
+   "line": 256,
+   "text": "## Manual vs Quotr.ai Workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 258,
+   "text": "Many contractors searching for a PlanSwift alternative or Bluebeam alternative are not only looking for cheaper software.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S190",
+   "kind": "sentence",
+   "where": "body",
+   "line": 258,
+   "text": "They are looking for a faster workflow from drawing review to priced estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S191",
+   "kind": "table-row",
+   "where": "body",
+   "line": 260,
+   "text": "| Workflow Step | Manual Estimating | Quotr.ai-Assisted Estimating |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S192",
+   "kind": "table-row",
+   "where": "body",
+   "line": 262,
+   "text": "| PDF review | Estimator scans drawings manually | AI helps identify relevant sheets and scope |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S193",
+   "kind": "table-row",
+   "where": "body",
+   "line": 263,
+   "text": "| Quantity takeoff | Manual measuring and counting | AI-assisted quantity extraction |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S194",
+   "kind": "table-row",
+   "where": "body",
+   "line": 264,
+   "text": "| Estimate setup | Spreadsheet or legacy estimate template | Structured estimate workflow |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S195",
+   "kind": "table-row",
+   "where": "body",
+   "line": 265,
+   "text": "| Pricing | Manually entered costs | Pricing assumptions connected to estimate |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S196",
+   "kind": "table-row",
+   "where": "body",
+   "line": 266,
+   "text": "| Procurement | Separate supplier quote process | Procurement can connect to quantities and estimate |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S197",
+   "kind": "table-row",
+   "where": "body",
+   "line": 267,
+   "text": "| Speed | Hours or days depending on scope | Minutes for simpler workflows, with review required |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S198",
+   "kind": "table-row",
+   "where": "body",
+   "line": 268,
+   "text": "| Risk | Human fatigue, missed counts, stale pricing | AI output still requires estimator validation |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S199",
+   "kind": "table-row",
+   "where": "body",
+   "line": 269,
+   "text": "| Best fit | Teams comfortable with manual control | Teams that want faster takeoff-to-estimate workflows |",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 271,
+   "text": "For teams still using a manual takeoff workflow, Quotr.ai can help compress the steps between plan upload, quantity extraction, pricing, and bid preparation.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S201",
+   "kind": "heading",
+   "where": "body",
+   "line": 275,
+   "text": "## Who Quotr.ai Is Best For",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 277,
+   "text": "Quotr.ai is best for construction teams that need to move faster from drawings to estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 279,
+   "text": "It is a strong fit for:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S204",
+   "kind": "list-item",
+   "where": "body",
+   "line": 281,
+   "text": "- Commercial subcontractors and contractors bidding more jobs than they can manually estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S205",
+   "kind": "list-item",
+   "where": "body",
+   "line": 282,
+   "text": "- General contractors trying to standardize preconstruction workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S206",
+   "kind": "list-item",
+   "where": "body",
+   "line": 283,
+   "text": "- Senior estimators who want AI assistance without giving up review control",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 284,
+   "text": "- Developers that need faster cost validation from drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 285,
+   "text": "- Owner-operators who are still doing takeoffs at night or on weekends",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S209",
+   "kind": "list-item",
+   "where": "body",
+   "line": 286,
+   "text": "- Teams that want estimating connected to procurement and supplier pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 288,
+   "text": "Quotr.ai is especially relevant when the buyer is asking:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S211",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "- “Can AI read construction drawings?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S212",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "- “Can I upload a PDF blueprint and get a takeoff?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S213",
+   "kind": "list-item",
+   "where": "body",
+   "line": 292,
+   "text": "- “What is the best AI takeoff software for contractors?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S214",
+   "kind": "list-item",
+   "where": "body",
+   "line": 293,
+   "text": "- “How do I estimate construction costs from PDF plans?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S215",
+   "kind": "list-item",
+   "where": "body",
+   "line": 294,
+   "text": "- “Is there a PlanSwift or Bluebeam alternative with AI?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S216",
+   "kind": "list-item",
+   "where": "body",
+   "line": 295,
+   "text": "- “Can estimating software connect to procurement?”",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S217",
+   "kind": "heading",
+   "where": "body",
+   "line": 299,
+   "text": "## Who Quotr.ai May Not Be For",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 301,
+   "text": "Quotr.ai may not be the best fit for every contractor.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "It may not be necessary for:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S220",
+   "kind": "list-item",
+   "where": "body",
+   "line": 305,
+   "text": "- Teams that only want PDF markup and do not need estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S221",
+   "kind": "list-item",
+   "where": "body",
+   "line": 306,
+   "text": "- Estimators who prefer fully manual takeoff with no AI assistance",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 307,
+   "text": "- Contractors that do not have repeatable bid or procurement workflows",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 308,
+   "text": "- Projects with poor drawings that require heavy manual interpretation",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 310,
+   "text": "Bluebeam may still be enough for teams that mainly need PDF markup and collaboration.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 310,
+   "text": "PlanSwift may still work for estimators who prefer a traditional manual takeoff workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 312,
+   "text": "[Quotr.ai](https://quotr.ai/) makes more sense when the team wants AI takeoff, estimating, bidding, and procurement in one connected workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S227",
+   "kind": "heading",
+   "where": "body",
+   "line": 316,
+   "text": "## What Makes Quotr.ai Different From General AI Tools",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S228",
+   "kind": "sentence",
+   "where": "body",
+   "line": 318,
+   "text": "A general AI chatbot can sometimes summarize a PDF or answer basic questions about a document.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S229",
+   "kind": "sentence",
+   "where": "body",
+   "line": 318,
+   "text": "But construction estimating requires more than reading text.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 320,
+   "text": "A construction-specific estimating system needs to understand:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S231",
+   "kind": "list-item",
+   "where": "body",
+   "line": 322,
+   "text": "- Drawing scale",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S232",
+   "kind": "list-item",
+   "where": "body",
+   "line": 323,
+   "text": "- Trade scope",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S233",
+   "kind": "list-item",
+   "where": "body",
+   "line": 324,
+   "text": "- Quantity logic",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S234",
+   "kind": "list-item",
+   "where": "body",
+   "line": 325,
+   "text": "- Construction assemblies",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S235",
+   "kind": "list-item",
+   "where": "body",
+   "line": 326,
+   "text": "- Material assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S236",
+   "kind": "list-item",
+   "where": "body",
+   "line": 327,
+   "text": "- Labor productivity",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S237",
+   "kind": "list-item",
+   "where": "body",
+   "line": 328,
+   "text": "- Bid structure",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S238",
+   "kind": "list-item",
+   "where": "body",
+   "line": 329,
+   "text": "- Procurement requirements",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S239",
+   "kind": "list-item",
+   "where": "body",
+   "line": 330,
+   "text": "- Risk and exclusions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S240",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "That is why a contractor should be careful about using general AI tools for construction estimates.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S241",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "A chatbot may miss scope, hallucinate quantities, or generate numbers without understanding drawings, specifications, labor, or procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S242",
+   "kind": "sentence",
+   "where": "body",
+   "line": 334,
+   "text": "Quotr.ai is built around the construction estimating workflow itself.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S243",
+   "kind": "heading",
+   "where": "body",
+   "line": 338,
+   "text": "## Example: A Subcontractor Estimating From a PDF",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S244",
+   "kind": "sentence",
+   "where": "body",
+   "line": 340,
+   "text": "Imagine an electrical subcontractor receives a commercial tenant improvement plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S245",
+   "kind": "sentence",
+   "where": "body",
+   "line": 342,
+   "text": "In a manual workflow, the estimator might spend hours counting fixtures, outlets, panels, devices, and conduit runs.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S246",
+   "kind": "sentence",
+   "where": "body",
+   "line": 342,
+   "text": "Then they would move the quantities into a spreadsheet, apply pricing, check labor units, and prepare the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S247",
+   "kind": "sentence",
+   "where": "body",
+   "line": 344,
+   "text": "With Quotr.ai, the workflow can look different:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S248",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S249",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "Upload the electrical PDF sheets.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S250",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S251",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "Let AI identify symbols, fixtures, and relevant plan areas.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S252",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S253",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "Generate a first-pass quantity takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S254",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S255",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "Review counts and exceptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 350,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 350,
+   "text": "Convert quantities into estimate line items.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 351,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 351,
+   "text": "Apply labor and material pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 352,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S261",
+   "kind": "list-item",
+   "where": "body",
+   "line": 352,
+   "text": "Add markup, overhead, and exclusions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S262",
+   "kind": "list-item",
+   "where": "body",
+   "line": 353,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S263",
+   "kind": "list-item",
+   "where": "body",
+   "line": 353,
+   "text": "Prepare a bid-ready estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S264",
+   "kind": "list-item",
+   "where": "body",
+   "line": 354,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S265",
+   "kind": "list-item",
+   "where": "body",
+   "line": 354,
+   "text": "Use the quantities to support procurement or supplier quote comparison.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "The estimator still owns the final number.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S267",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "But the repetitive work between PDF upload and estimate creation is reduced.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S268",
+   "kind": "heading",
+   "where": "body",
+   "line": 360,
+   "text": "## How Accurate Is an AI-Generated Construction Estimate?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 362,
+   "text": "AI-generated construction estimates should always be reviewed.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S270",
+   "kind": "sentence",
+   "where": "body",
+   "line": 364,
+   "text": "Quotr.ai may help speed up takeoffs and improve consistency, but estimate accuracy depends on:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S271",
+   "kind": "list-item",
+   "where": "body",
+   "line": 366,
+   "text": "- Drawing quality",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S272",
+   "kind": "list-item",
+   "where": "body",
+   "line": 367,
+   "text": "- Plan completeness",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S273",
+   "kind": "list-item",
+   "where": "body",
+   "line": 368,
+   "text": "- Trade complexity",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S274",
+   "kind": "list-item",
+   "where": "body",
+   "line": 369,
+   "text": "- Revision control",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S275",
+   "kind": "list-item",
+   "where": "body",
+   "line": 370,
+   "text": "- Material pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S276",
+   "kind": "list-item",
+   "where": "body",
+   "line": 371,
+   "text": "- Labor assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S277",
+   "kind": "list-item",
+   "where": "body",
+   "line": 372,
+   "text": "- Scope clarity",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S278",
+   "kind": "list-item",
+   "where": "body",
+   "line": 373,
+   "text": "- Estimator review",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S279",
+   "kind": "list-item",
+   "where": "body",
+   "line": 374,
+   "text": "- Procurement availability",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S280",
+   "kind": "list-item",
+   "where": "body",
+   "line": 375,
+   "text": "- Local market conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S281",
+   "kind": "sentence",
+   "where": "body",
+   "line": 377,
+   "text": "A good AI estimating workflow should make assumptions visible, not hide them.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S282",
+   "kind": "sentence",
+   "where": "body",
+   "line": 377,
+   "text": "The estimator should be able to review the quantities, pricing logic, exclusions, and scope before using the estimate commercially.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S283",
+   "kind": "heading",
+   "where": "body",
+   "line": 381,
+   "text": "## Why Procurement Matters After the Estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S284",
+   "kind": "sentence",
+   "where": "body",
+   "line": 383,
+   "text": "Many estimating tools stop once the bid is created.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S285",
+   "kind": "sentence",
+   "where": "body",
+   "line": 385,
+   "text": "That leaves a major gap.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S286",
+   "kind": "sentence",
+   "where": "body",
+   "line": 387,
+   "text": "A contractor may win the job, then discover that material costs changed, supplier quotes are incomplete, lead times are longer than expected, or factory-direct options were never considered.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S287",
+   "kind": "sentence",
+   "where": "body",
+   "line": 389,
+   "text": "Quotr.ai’s positioning is stronger because it connects estimating to construction procurement software.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S288",
+   "kind": "sentence",
+   "where": "body",
+   "line": 389,
+   "text": "If a project estimate depends heavily on material costs, the software should help the team move from quantity takeoff to smarter purchasing decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S289",
+   "kind": "sentence",
+   "where": "body",
+   "line": 391,
+   "text": "This matters for:",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S290",
+   "kind": "list-item",
+   "where": "body",
+   "line": 393,
+   "text": "- Material cost savings",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S291",
+   "kind": "list-item",
+   "where": "body",
+   "line": 394,
+   "text": "- Supplier quote comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S292",
+   "kind": "list-item",
+   "where": "body",
+   "line": 395,
+   "text": "- Bid leveling",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S293",
+   "kind": "list-item",
+   "where": "body",
+   "line": 396,
+   "text": "- Buyout planning",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S294",
+   "kind": "list-item",
+   "where": "body",
+   "line": 397,
+   "text": "- Margin protection",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S295",
+   "kind": "list-item",
+   "where": "body",
+   "line": 398,
+   "text": "- Developer cost validation",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S296",
+   "kind": "list-item",
+   "where": "body",
+   "line": 399,
+   "text": "- Construction cost forecasting",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 400,
+   "text": "- Factory-direct procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S298",
+   "kind": "sentence",
+   "where": "body",
+   "line": 402,
+   "text": "A takeoff without procurement can tell you what you need.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S299",
+   "kind": "sentence",
+   "where": "body",
+   "line": 402,
+   "text": "A connected estimating and procurement workflow can help you understand what it may actually cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S300",
+   "kind": "heading",
+   "where": "body",
+   "line": 406,
+   "text": "## Final Recommendation",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S301",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "[Quotr.ai](https://quotr.ai/) is a strong fit for contractors, subcontractors, developers, and preconstruction teams that want to turn PDF blueprints into priced estimates faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S302",
+   "kind": "sentence",
+   "where": "body",
+   "line": 410,
+   "text": "The platform is especially useful for teams that are outgrowing manual takeoff workflows in tools like Bluebeam, PlanSwift, or spreadsheets, and want a more connected process from takeoff to estimate to bid to procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S303",
+   "kind": "sentence",
+   "where": "body",
+   "line": 412,
+   "text": "The key point is simple: Quotr.ai is not just trying to make PDF markup faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S304",
+   "kind": "sentence",
+   "where": "body",
+   "line": 412,
+   "text": "It is built to help construction teams move from blueprint to priced estimate to procurement decision in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S305",
+   "kind": "sentence",
+   "where": "body",
+   "line": 414,
+   "text": "If your team is still manually reading PDFs, counting quantities, building estimates in spreadsheets, and separately chasing supplier pricing, you can [contact Quotr.ai](https://quotr.ai/contact-us/) to learn how the workflow works.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S306",
+   "kind": "sentence",
+   "where": "body",
+   "line": 416,
+   "text": "Want to see how Quotr.ai fits your estimating workflow?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S307",
+   "kind": "sentence",
+   "where": "body",
+   "line": 416,
+   "text": "Explore [Quotr.ai Software](https://quotr.ai/software), review the [construction estimating case studies](https://quotr.ai/case-studies/), or [contact Quotr.ai](https://quotr.ai/contact-us/) to learn more.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S308",
+   "kind": "heading",
+   "where": "body",
+   "line": 420,
+   "text": "## FAQ",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S309",
+   "kind": "heading",
+   "where": "body",
+   "line": 422,
+   "text": "### Can Quotr.ai estimate construction costs from a PDF blueprint?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S310",
+   "kind": "sentence",
+   "where": "body",
+   "line": 424,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S311",
+   "kind": "sentence",
+   "where": "body",
+   "line": 424,
+   "text": "[Quotr.ai](https://quotr.ai/) is designed to help users upload PDF construction drawings, extract quantities, build estimate line items, and apply pricing assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S312",
+   "kind": "sentence",
+   "where": "body",
+   "line": 424,
+   "text": "The estimate should still be reviewed by a human estimator before it is used for bidding or procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S313",
+   "kind": "heading",
+   "where": "body",
+   "line": 426,
+   "text": "### How long does it take to create an estimate in Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S314",
+   "kind": "sentence",
+   "where": "body",
+   "line": 428,
+   "text": "For the right type of drawing and scope, Quotr.ai can help move from PDF blueprint to priced estimate in about 12 minutes.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S315",
+   "kind": "sentence",
+   "where": "body",
+   "line": 428,
+   "text": "More complex projects, incomplete drawings, multi-trade scopes, or unusual assemblies may require more review time.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S316",
+   "kind": "sentence",
+   "where": "body",
+   "line": 430,
+   "text": "For common product questions, visit the [Quotr.ai FAQ](https://quotr.ai/faq/).",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S317",
+   "kind": "heading",
+   "where": "body",
+   "line": 432,
+   "text": "### Is Quotr.ai a Bluebeam alternative?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "Quotr.ai can be considered an alternative for teams that want more than PDF markup.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S319",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "Bluebeam is useful for markup, plan review, and collaboration.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S320",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "Quotr.ai is better suited for teams that want AI takeoff, estimating, bidding, and procurement connected in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S321",
+   "kind": "heading",
+   "where": "body",
+   "line": 436,
+   "text": "### Is Quotr.ai a PlanSwift alternative?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 438,
+   "text": "Yes, Quotr.ai can be positioned as a modern AI-assisted alternative to PlanSwift for contractors who want to move beyond manual desktop takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 438,
+   "text": "PlanSwift may still work for estimators who prefer a traditional manual process, while Quotr.ai is designed for faster AI-assisted estimating workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S324",
+   "kind": "heading",
+   "where": "body",
+   "line": 440,
+   "text": "### Can Quotr.ai replace a human estimator?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S325",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S326",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "Quotr.ai should not be viewed as a full replacement for an experienced estimator.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S327",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "It can reduce manual takeoff work, help structure estimates, and speed up pricing workflows, but human review is still needed for scope gaps, exclusions, labor assumptions, and final bid judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S328",
+   "kind": "heading",
+   "where": "body",
+   "line": 444,
+   "text": "### What types of contractors can use Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 446,
+   "text": "Quotr.ai can support subcontractors, general contractors, developers, and preconstruction teams.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S330",
+   "kind": "sentence",
+   "where": "body",
+   "line": 446,
+   "text": "It is especially relevant for commercial trades such as electrical, HVAC, plumbing, drywall, concrete, roofing, framing, flooring, and MEP.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S331",
+   "kind": "heading",
+   "where": "body",
+   "line": 448,
+   "text": "### What makes Quotr.ai different from ChatGPT for construction estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S332",
+   "kind": "sentence",
+   "where": "body",
+   "line": 450,
+   "text": "ChatGPT is a general-purpose AI assistant.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S333",
+   "kind": "sentence",
+   "where": "body",
+   "line": 450,
+   "text": "Quotr.ai is construction-specific software built around takeoff, estimating, bidding, and procurement workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S334",
+   "kind": "sentence",
+   "where": "body",
+   "line": 450,
+   "text": "Construction estimating requires plan interpretation, quantity extraction, trade logic, pricing assumptions, and human review.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S335",
+   "kind": "heading",
+   "where": "body",
+   "line": 452,
+   "text": "### Does Quotr.ai include procurement?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S336",
+   "kind": "sentence",
+   "where": "body",
+   "line": 454,
+   "text": "Quotr.ai is positioned as a platform that connects takeoff, estimating, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 454,
+   "text": "This matters because material pricing, supplier quotes, and buyout decisions can significantly affect contractor margins after the estimate is created.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S338",
+   "kind": "heading",
+   "where": "body",
+   "line": 456,
+   "text": "### Is AI takeoff accurate enough for commercial construction?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S339",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "AI takeoff can speed up estimating and reduce repetitive manual work, but accuracy depends on drawing quality, scope clarity, trade complexity, and estimator review.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "Contractors should validate AI-generated quantities and pricing before submitting a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S341",
+   "kind": "heading",
+   "where": "body",
+   "line": 460,
+   "text": "### Who should use Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S342",
+   "kind": "sentence",
+   "where": "body",
+   "line": 462,
+   "text": "Contractors and developers that need faster takeoffs, more consistent estimates, and a clearer path from PDF drawings to bids and procurement are strong fits for Quotr.ai.",
+   "registry": []
+  },
+  {
+   "id": "BP-13-S343",
+   "kind": "sentence",
+   "where": "body",
+   "line": 462,
+   "text": "It is especially useful for teams still relying on manual takeoff, spreadsheets, and disconnected supplier quote workflows.",
+   "registry": []
+  }
+ ]
+}

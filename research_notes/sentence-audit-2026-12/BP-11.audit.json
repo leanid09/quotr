@@ -1,0 +1,785 @@
+{
+ "post": "BP-11",
+ "results": [
+  {
+   "id": "BP-11-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S003",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Feature names are not on the live site or in the registry (Q-23 Feature names is open); /software/ describes \"advanced computer vision\" and \"Use your cost database or Quotr's average costs by US zip code\". \"Neural pattern recognition\" and \"semantic cost mapping\" are not product names Quotr uses publicly.",
+   "fix": "Learn how AI construction estimating works in 2026 and how Quotr.ai takes you from PDF plans to a priced, defensible bid."
+  },
+  {
+   "id": "BP-11-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S006",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S008",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"The only way to stay competitive\" is an absolute claim with no evidence; plenty of contractors bid competitively without AI.",
+   "fix": "To understand how this technology actually works, and why it helps you stay competitive in a volatile market, look at the three layers of the Quotr.ai workflow."
+  },
+  {
+   "id": "BP-11-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S011",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Feature names are not on the live site or in the registry (Q-23 Feature names is open); /software/ describes \"advanced computer vision\" and \"Use your cost database or Quotr's average costs by US zip code\". \"Neural Pattern Recognition\" is not a named Quotr feature.",
+   "fix": "Quotr.ai uses computer vision to read your plans, count symbols, measure lengths and calculate areas."
+  },
+  {
+   "id": "BP-11-S012",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Understands construction context\" is not stated on /software/ or in the registry; the site says AI \"counts symbols, measures lengths, and calculates areas\" and \"detects trade-specific symbols\". Quotr to confirm context-aware symbol classification.",
+   "fix": "It doesn't just match pixels; it detects trade-specific symbols on your plans."
+  },
+  {
+   "id": "BP-11-S013",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Specific example of context-based classification (same circle = light vs pipe penetration by room) is not shown on the live site or registry. Quotr to confirm, ideally with a demo.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-11-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S015",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S016",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S020",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Feature names are not on the live site or in the registry (Q-23 Feature names is open); /software/ describes \"advanced computer vision\" and \"Use your cost database or Quotr's average costs by US zip code\". \"Semantic Mapping\" and \"AI cost database\" are not on the live site; the live page confirms costs from your database or zip-code averages.",
+   "fix": "Quotr.ai links your quantities to your own cost database or to Quotr's average costs by US zip code."
+  },
+  {
+   "id": "BP-11-S021",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Lite includes a \"Custom database\" (https://quotr.ai/pricing/ snapshot) and /software/ says \"Layer in your own pricing and supplier costs\", but AI interpretation of uploaded Excel or PDF price books is not shown anywhere. Quotr to confirm import formats (CLM-057 on formats is to-confirm).",
+   "fix": "Instead of retyping prices, you layer your own pricing into Quotr.ai's cost database."
+  },
+  {
+   "id": "BP-11-S022",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic matching of plan labels to database items (\"Type A Fixtures\" = \"Lithonia 2x4 LED\") is not shown on the live site or in the registry (\"Smart Matching\" name is TO CONFIRM in CLM-011 notes).",
+   "fix": "* **Matching:** Quotr.ai links each counted item to a line in your cost database, and you can review and adjust every match. [NEEDS QUOTR CONFIRMATION]"
+  },
+  {
+   "id": "BP-11-S023",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "/software/ (snapshot): \"Material, labor & assembly rates maintained by region\" and \"Layer in your own pricing and supplier costs\" support rates; automatic application of your own labor burden is not stated.",
+   "fix": "* **Rates:** Quotr.ai applies your material and labor rates, or its regional averages, to the quantities."
+  },
+  {
+   "id": "BP-11-S024",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): unsourced speed multiples. \"6-hour manual estimation into a 20-minute review\" (~18x) has no source; the only registered speed evidence is RL Electric 20 hours to 1–2 hours (CLM-018).",
+   "fix": "* **Efficiency:** RL Electric says takeoffs that used to take about 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-11-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S026",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion; but see S028/S029: the layer it describes does not exist as written.",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S028",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "high",
+   "evidence": "Quotr has no live marketplace. Pricing comes from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (snapshot 2026-12-01)); procurement is quote-based: https://quotr.ai/procurement/ (snapshot 2026-12-01) \"Quote in 3–5 days\", \"We'll come back with a quote\", and covers only windows, doors, cabinetry, flooring and bath (CLM-013, CLM-055).",
+   "fix": "Quotr.ai ties your quantities to your own cost database or Quotr's zip-code average costs, and for windows, doors, cabinetry, flooring and bath you can request a factory-direct, door-to-door quote through Quotr.ai Procurement."
+  },
+  {
+   "id": "BP-11-S029",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "No feature that checks historical costs against factory-direct pricing or flags local supplier price spikes appears on the live site or in the registry. Quotr has no live marketplace. Pricing comes from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (snapshot 2026-12-01)); procurement is quote-based: https://quotr.ai/procurement/ (snapshot 2026-12-01) \"Quote in 3–5 days\", \"We'll come back with a quote\", and covers only windows, doors, cabinetry, flooring and bath (CLM-013, CLM-055).",
+   "fix": "For windows, doors, cabinetry, flooring and bath, you can compare your supplier prices with a factory-direct, door-to-door quote from Quotr.ai Procurement."
+  },
+  {
+   "id": "BP-11-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S033",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/pricing/ (snapshot 2026-12-01) — Lite includes \"AI symbol detection\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"AI counts symbols, measures lengths, and calculates areas\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S034",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Feature names are not on the live site or in the registry (Q-23 Feature names is open); /software/ describes \"advanced computer vision\" and \"Use your cost database or Quotr's average costs by US zip code\". \"Dynamic semantic cost mapping\" is not a Quotr feature name.",
+   "fix": "| **Logic**      | Fragile, disconnected Excel formulas. | **Quantities and pricing stay in sync.** |"
+  },
+  {
+   "id": "BP-11-S035",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr has no live marketplace. Pricing comes from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (snapshot 2026-12-01)); procurement is quote-based: https://quotr.ai/procurement/ (snapshot 2026-12-01) \"Quote in 3–5 days\", \"We'll come back with a quote\", and covers only windows, doors, cabinetry, flooring and bath (CLM-013, CLM-055).",
+   "fix": "| **Pricing**    | Stale, weeks-old supplier sheets.     | **Your cost database or Quotr zip-code averages, plus factory-direct quotes for key categories.** |"
+  },
+  {
+   "id": "BP-11-S036",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "\"Under 1 hour per bid\" is not in the registry and is stated as a universal result. The only registered customer evidence is takeoff going from about 20 hours to 1–2 hours (CLM-018), which is longer than \"under 1 hour\". /software/ says only \"Minutes from plan to priced estimate\" with no data.",
+   "fix": "| **Turnaround** | Hours to days per bid.                | **Takeoff in hours, not days (RL Electric: 20 hours to 1–2).** |"
+  },
+  {
+   "id": "BP-11-S037",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S039",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"The most transparent tool on the market\" is an unsupported superlative with no criteria or comparison.",
+   "fix": "We built Quotr.ai so you can always see where a number came from."
+  },
+  {
+   "id": "BP-11-S040",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) — \"Line items link to editable markups on the drawing — takeoff and pricing stay tied together.\" Also \"Line items tied to markups\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S041",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Markups tied to line items are on /software/ (see S040), but the specific \"click the total to see each counted symbol\" behaviour is not shown. Quotr to confirm the UI.",
+   "fix": "* **Visual Verification:** Each line item links to its markups on the drawing, so you can see what the AI counted."
+  },
+  {
+   "id": "BP-11-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S043",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S045",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"bid 3x more work\" is an unsourced Nx multiple. No customer data supports it.",
+   "fix": "By unifying takeoff, estimating and procurement, Quotr.ai helps your team take on more bids without adding headcount. RL Electric says takeoffs that used to take about 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-11-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S048",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007",
+    "CLM-068"
+   ],
+   "severity": "",
+   "evidence": "CLM-007 (in-review): 7-day free trial on every plan. Note CLM-068: until Jan 15, 2027 the holiday offer is 30 days free.",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S050",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The live site offers a 30-minute demo: https://quotr.ai/pricing/ (snapshot 2026-12-01) — \"Book a 30-minute demo\". A \"15-minute walkthrough\" is not offered anywhere on the site.",
+   "fix": "**[Book a 30-minute demo](https://quotr.ai/book-demo)** to see the workflow on your own plans."
+  },
+  {
+   "id": "BP-11-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S055",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): \"95–99% on counts on clean vector PDFs (Quotr internal benchmarking)\". Stated here as a settled industry fact with no method or source.",
+   "fix": "For standard architectural and MEP symbols on clean, vector-based PDFs, AI takeoff gets most counts right, and you review the output before you bid."
+  },
+  {
+   "id": "BP-11-S056",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): accuracy \"roughly 80–88% on low-resolution scans\". No source or method.",
+   "fix": "On hand-sketched, low-resolution or non-standard plans, accuracy drops, so plan more review time."
+  },
+  {
+   "id": "BP-11-S057",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "The 90% / 10% split is an invented-looking figure with no source. \"Audit Trail\" as a feature name and AI \"low confidence\" flags are not on the live site or in the registry (per-item confidence scoring was also unconfirmed in round 1, BP-02).",
+   "fix": "This is why Quotr.ai keeps every quantity tied to its markup on the drawing: let the AI handle the routine counts and spend your expert time reviewing the hard ones."
+  },
+  {
+   "id": "BP-11-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S061",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S062",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic matching of a wall type to a database assembly is not shown on the live site or in the registry (\"Smart Matching\" TO CONFIRM, CLM-011 notes).",
+   "fix": "If your takeoff finds \"Wall Type A\", you link it once to \"3-5/8\" metal stud w/ 5/8\" gyp\" in your database, and the cost follows the quantity. [NEEDS QUOTR CONFIRMATION of automatic matching]"
+  },
+  {
+   "id": "BP-11-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S068",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S069",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Own pricing is supported (Lite \"Custom database\"; /software/ \"Layer in your own pricing and supplier costs\"), but Excel import specifically is not confirmed (CLM-057 formats to-confirm).",
+   "fix": "Yes. You can layer your own pricing into Quotr.ai's custom database. [Confirm Excel import with Quotr]"
+  },
+  {
+   "id": "BP-11-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S071",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/pricing/ (snapshot 2026-12-01) — Lite: \"Custom database\"; https://quotr.ai/software/ (snapshot 2026-12-01) \"Layer in your own pricing and supplier costs\". (\"BYOD\" is the post's label, not a Quotr feature name.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S072",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Uploading Excel or PDF price books and having AI structure them is not shown on the live site or in the registry.",
+   "fix": "You can bring your own prices into Quotr.ai's custom database so they are ready for your next takeoff. [NEEDS QUOTR CONFIRMATION of Excel/PDF import]"
+  },
+  {
+   "id": "BP-11-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S074",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Vague swipe at unnamed \"Tier 1 tools\" with no criteria or source; mainstream takeoff tools let users set scale per sheet or per viewport.",
+   "fix": "Mixed-scale sheets trip up many takeoff workflows."
+  },
+  {
+   "id": "BP-11-S075",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Mixed-scale handling is not mentioned on the live site or in the registry.",
+   "fix": "Quotr.ai is built for real-world plans, including sheets with details at different scales. [NEEDS QUOTR CONFIRMATION]"
+  },
+  {
+   "id": "BP-11-S076",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic detection of scale callouts and per-detail scale adjustment is not shown on the live site or in the registry; \"ensuring\" is an absolute promise.",
+   "fix": "Check the scale on each detail before you rely on its quantities; Quotr.ai keeps every quantity editable so you can correct it. [NEEDS QUOTR CONFIRMATION of auto-scale]"
+  },
+  {
+   "id": "BP-11-S077",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S079",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Most contractors lose money\" between estimate and purchase is an unsourced statistic-like claim; no study found.",
+   "fix": "Contractors can lose money between the time they finish an estimate and the time they actually buy the materials, when prices move."
+  },
+  {
+   "id": "BP-11-S080",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr has no live marketplace. Pricing comes from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (snapshot 2026-12-01)); procurement is quote-based: https://quotr.ai/procurement/ (snapshot 2026-12-01) \"Quote in 3–5 days\", \"We'll come back with a quote\", and covers only windows, doors, cabinetry, flooring and bath (CLM-013, CLM-055).",
+   "fix": "Quotr.ai narrows this gap: you price from your own cost database or Quotr's zip-code averages, and for windows, doors, cabinetry, flooring and bath you can get a factory-direct, door-to-door quote."
+  },
+  {
+   "id": "BP-11-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S082",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"The only AI construction estimating software\" that does this is an unsupported uniqueness claim; no comparison or criteria. Live site wording: \"Quotr.ai owns the full bid-to-buyout workflow.\"",
+   "fix": "[Quotr.ai](https://quotr.ai/) connects AI takeoff, estimating, bids and optional factory-direct procurement in one platform."
+  },
+  {
+   "id": "BP-11-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-11-S084",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "CTA. Typo: \"Book you specialized demo\" should read \"Book your demo\".",
+   "fix": ""
+  }
+ ]
+}

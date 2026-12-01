@@ -1,6 +1,6 @@
 ---
 type: log
-description: 'Sentence-by-sentence fact audit of the first 10 Quotr blog posts (BP-01 to BP-10): 1,295 units, 405 factual claims, 63 verified, 334 problems.'
+description: 'Sentence-by-sentence fact audit of the first 20 Quotr blog posts (BP-01 to BP-20): 3,751 units, 891 factual claims, 275 verified, 627 problems.'
 aliases:
 - Sentence audit
 last_verified: 2026-12-01
@@ -8,15 +8,66 @@ verify_every_days: 90
 cssclasses:
 - wide
 ---
-# Sentence audit, December 2026 (BP-01 to BP-10)
+# Sentence audit, December 2026 (BP-01 to BP-20)
 
 > [!abstract] What this page is for
-> The results of checking **every sentence** of Quotr's first 10 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
+> The results of checking **every sentence** of Quotr's first 20 blog posts as a claim: body text, headings, list items, table rows, titles, alt text and the FAQ/schema text that AI engines read. Each post has its own note with every unit, its verdict, the evidence and a ready-to-paste fix.
 
 > [!info]- Sources and method
-> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 10 posts. Five findings were independently re-checked against the primary source before publishing this page (ABC 349,000; AGC gypsum, lumber, ready-mix, copper and rebar rows; the markup maths). Raw data: `research_notes/sentence-audit-2026-12/`.
+> Posts: the blog source in the `Quotr-GEO-AEO` repository (`blog/src/content/blog/`, snapshot of Quotr-io/Quotr_Blog at c67ba75, 2026-11-30). Each post was split by script into numbered units (every sentence, heading, list item, table row, frontmatter text and schema string). Each unit was classed and judged against the [[Claim registry]], the saved live pages in `research_notes/source-snapshots/2026-12-01/` and primary web sources (BLS/AGC producer price tables, ABC, IRS, EPA, Grand View Research, event organisers). A coverage check confirmed one verdict per unit for all 20 posts. Findings re-checked by hand against the primary source before publishing: round 1, ABC 349,000, the AGC gypsum, lumber, ready-mix, copper and rebar rows, and the markup maths; round 2, the drafting notes in the BP-16 source, Quotr's plan features (BP-15), and PlanSwift's published prices and founding year (BP-20). Raw data: `research_notes/sentence-audit-2026-12/`.
 
 ---
+
+## Both rounds at a glance
+
+| Round | Posts | Units | Factual claims | Verified | Problems | High |
+|---|---|---|---|---|---|---|
+| 1 | BP-01 to BP-10 | 1,295 | 405 | 63 (16%) | 334 | 43 |
+| 2 | BP-11 to BP-20 | 2,456 | 486 | 212 (44%) | 293 | 40 |
+| **Total** | **20** | **3,751** | **891** | **275 (31%)** | **627** | **83** |
+
+Round 2 posts verify far better because they lean on Quotr's own documented product (prices, features, the RL Electric quote) instead of market statistics. Their problems cluster in three posts: [[BP-20 sentence audit|BP-20]] (PlanSwift facts), [[BP-12 sentence audit|BP-12]] (accuracy figures) and [[BP-16 sentence audit|BP-16]] (drafting notes left in the post).
+
+## Round 2: BP-11 to BP-20
+
+| Post | Units | Factual claims | Verified | Problems | High | Medium | Low | Audit |
+|---|---|---|---|---|---|---|---|---|
+| [[BP-11 how ai construction estimating works\|BP-11]] How AI estimating works | 84 | 37 | 4 | 31 | 6 | 8 | 17 | [[BP-11 sentence audit]] |
+| [[BP-12 is ai takeoff actually accurate yet\|BP-12]] Is AI takeoff accurate yet | 149 | 30 | 0 | 35 | 3 | 20 | 12 | [[BP-12 sentence audit]] |
+| [[BP-13 blueprint to priced estimate workflow\|BP-13]] Blueprint to priced estimate | 343 | 58 | 39 | 17 | 1 | 7 | 9 | [[BP-13 sentence audit]] |
+| [[BP-14 nhca build the builder 2026 recap\|BP-14]] NHCA Build the Builder | 33 | 10 | 0 | 10 | 0 | 1 | 9 | [[BP-14 sentence audit]] |
+| [[BP-15 quotr vs togal ai comparison 2026\|BP-15]] Quotr vs Togal | 241 | 100 | 64 | 37 | 4 | 12 | 21 | [[BP-15 sentence audit]] |
+| [[BP-16 construction labor shortage ai adoption 2026\|BP-16]] Labor gap 2026 | 352 | 40 | 30 | 29 | 4 | 9 | 16 | [[BP-16 sentence audit]] |
+| [[BP-17 how to do construction takeoff pdf blueprint\|BP-17]] Takeoff from a PDF | 441 | 27 | 17 | 8 | 0 | 0 | 8 | [[BP-17 sentence audit]] |
+| [[BP-18 ai that reads construction drawings chat with blueprints\|BP-18]] Chat with blueprints | 347 | 32 | 24 | 2 | 0 | 0 | 2 | [[BP-18 sentence audit]] |
+| [[BP-19 ai construction estimating software buyers guide\|BP-19]] Buyer's guide | 228 | 31 | 4 | 32 | 2 | 18 | 12 | [[BP-19 sentence audit]] |
+| [[BP-20 quotr ai vs planswift ai takeoff procurement comparison 2026\|BP-20]] Quotr vs PlanSwift | 238 | 121 | 30 | 92 | 20 | 39 | 33 | [[BP-20 sentence audit]] |
+| **Total** | **2,456** | **486** | **212** | **293** | **40** | **114** | **139** | |
+
+### Round 2: the 10 most serious problems
+
+| # | Post | Problem | Fix |
+|---|---|---|---|
+| 1 | BP-16 | **ChatGPT drafting notes are published as body copy**: "One important correction:", "That keeps the strong number while avoiding a factual mismatch", a block of headline options, and four "Quotr.ai should be positioned as…" lines. Five links carry `?utm_source=chatgpt.com` | Delete the notes; strip the tracking parameter (2 posts on the blog have it) |
+| 2 | BP-20 | **PlanSwift price wrong.** Says pricing "isn't published" and is "about $1,749–$2,000". [planswift.com/pricing](https://www.planswift.com/pricing/) lists Essential $2,000/yr and Core $3,000/yr ([[CLM-036 PlanSwift price\|CLM-036]]) | Quote the published prices with the date |
+| 3 | BP-20 | **PlanSwift history wrong.** Says it launched in 2005 (its site says "Founded in 2007"), that Takeoff Boost arrived in 2024 (PlanSwift says May 2026), and that it is "takeoff only" (it sells "Takeoff and estimating in one") | Correct each fact from planswift.com |
+| 4 | BP-11, BP-12, BP-13, BP-19, BP-20 | **Pricing overstated again**: a "live factory-direct marketplace", "price locked in-session" for steel, copper and lumber, "buyable price" from the factory network | Software prices from your cost database or zip-code averages; procurement is a 3–5 day quote for 5 categories |
+| 5 | BP-15 | **Wrong plan facts**: "Plus adds bidding and procurement". Procurement needs no subscription (Plus gets 10% off) and bidding is not listed as Plus-only | Use the pricing-page plan lists |
+| 6 | BP-11, BP-12, BP-15, BP-19 | **Never-use speed claims**: "6 hours to 20 minutes", "bid 3x more work", "up to 80%" | Replace with the RL Electric quote |
+| 7 | BP-12 | **Accuracy figures with no source**: human accuracy "92–96% (industry studies)", per-category 95–99%, "the highest measured accuracy" | Remove, or publish the method |
+| 8 | BP-13 | **"Priced estimate in 12 minutes"** headline, repeated 5 times, has no source | Drop the number until Quotr has a measured benchmark |
+| 9 | BP-15 | **Unfair Togal comparison**: Togal is framed as architectural-only and its peer-reviewed University of Kansas study is left out | Add Togal's trade coverage and the study |
+| 10 | BP-19 | **Slug bug**: the slug "AI-Construction-Estimating Software-Buyers-Guide" (mixed case, with a space) publishes a URL that returns 404 | `slug: ai-construction-estimating-software-buyers-guide` |
+
+Also worth fixing in round 2:
+- **BP-15** says "Founded 2024" and "$4M seed", both still undecided ([[CLM-045 Founding year|CLM-045]], [[CLM-046 Funding amount|CLM-046]]), and shows an internal note, "Confirm current before publishing".
+- **BP-17** shows a list of SEO search phrases ("relevant for buyers searching for:") to readers.
+- **BP-12** calls Bluebeam purely manual, but Bluebeam Max (May 2026) automates markups.
+- **BP-11** offers a "15-minute walkthrough" (the site offers a 30-minute demo) and has the typo "Book you specialized demo".
+
+---
+
+# Round 1: BP-01 to BP-10
 
 ## The short version
 
@@ -94,8 +145,10 @@ Also worth fixing:
 
 ## Next
 
+- **Round 2 adds three must-fix patterns:** remove AI drafting notes and `utm_source=chatgpt.com` links before publishing; fact-check every competitor fact on the competitor's own site on publish day; never put a speed figure in a headline without a measured method.
+
 - Fix the high-severity items first. Each audit note lists the exact sentence and a ready-to-paste fix. The blog lives in its own repository and a push to its `main` deploys to production, so fixes go through a pull request there.
-- Audit BP-11 to BP-96 with the same method, cost and comparison posts first.
+- Audit BP-21 to BP-96 with the same method, cost and comparison posts first.
 - After fixing, re-run `claim_sweep.py` so the [[Blog claim sweep]] reflects the corrected posts.
 
 ## Related

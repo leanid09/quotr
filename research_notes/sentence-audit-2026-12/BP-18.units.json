@@ -1,0 +1,2789 @@
+{
+ "post": "BP-18",
+ "file": "ai-that-reads-construction-drawings-chat-with-your-blueprints-using-quotr-ai.md",
+ "slug": "ai-that-reads-construction-drawings-chat-with-blueprints",
+ "title": "AI That Reads Construction Drawings: Chat With Your Blueprints Using Quotr.ai",
+ "pubDate": "2026-05-18 15:15:00-04:00",
+ "updatedDate": "None",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-18-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "AI That Reads Construction Drawings: Chat With Your Blueprints Using Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Quotr.ai lets contractors, estimators, GCs, and developers upload PDF construction plans, ask plain-English questions about drawing sets, and move faster from blueprint review to takeoff, estimate, bid, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S003",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr. ai ai-that-reads-construction-drawings-chat-with-blueprints card",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai ai-that-reads-construction-drawings-chat-with-blueprints banner",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S005",
+   "kind": "sentence",
+   "where": "body",
+   "line": 27,
+   "text": "Construction teams are starting to ask a new question:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 29,
+   "text": "**Can AI read construction drawings and answer questions about a blueprint set?**",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 31,
+   "text": "For contractors, estimators, developers, and preconstruction teams, the answer matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 33,
+   "text": "A construction drawing set can include architectural plans, structural sheets, MEP drawings, reflected ceiling plans, finish schedules, door schedules, plumbing layouts, electrical rooms, details, notes, legends, and addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 33,
+   "text": "The information is there, but it is often buried across dozens or hundreds of PDF pages.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 35,
+   "text": "That creates a daily problem for estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 37,
+   "text": "They do not just need to measure quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 37,
+   "text": "They need to understand the scope fast.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 39,
+   "text": "[Quotr.ai](https://quotr.ai/) helps construction teams do that by letting them ask plain-English questions about PDF blueprints and drawing sets.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 41,
+   "text": "Instead of manually searching every sheet or doing a [construction takeoff from a PDF blueprint](https://quotr.ai/blog/how-to-do-construction-takeoff-pdf-blueprint/) the old way, users can ask Quotr.ai’s AI agent questions like:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 43,
+   "text": "- “Which sheets are relevant to electrical scope?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S016",
+   "kind": "list-item",
+   "where": "body",
+   "line": 44,
+   "text": "- “Where are the plumbing fixtures?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S017",
+   "kind": "list-item",
+   "where": "body",
+   "line": 45,
+   "text": "- “Are there restroom details?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S018",
+   "kind": "list-item",
+   "where": "body",
+   "line": 46,
+   "text": "- “Which drawings should I review for drywall takeoff?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S019",
+   "kind": "list-item",
+   "where": "body",
+   "line": 47,
+   "text": "- “What scope should I double-check before bidding?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 48,
+   "text": "- “Are there any notes that affect pricing?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "That is the core idea behind Quotr.ai’s **chat-with-blueprints** workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 52,
+   "text": "You upload construction plans, ask questions, and use the AI agent to move faster from drawings to scope understanding, takeoff, estimate review, and bid decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S023",
+   "kind": "heading",
+   "where": "body",
+   "line": 56,
+   "text": "## What is AI construction drawing Q&A?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 58,
+   "text": "**AI construction drawing Q&A** means using an AI agent to answer questions about a construction drawing set.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S025",
+   "kind": "sentence",
+   "where": "body",
+   "line": 60,
+   "text": "Instead of treating blueprints as static PDFs, the drawing set becomes something your team can query.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 62,
+   "text": "A contractor can ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S027",
+   "kind": "quote",
+   "where": "body",
+   "line": 64,
+   "text": "> “What does this drawing set include?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S028",
+   "kind": "sentence",
+   "where": "body",
+   "line": 67,
+   "text": "A subcontractor can ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S029",
+   "kind": "quote",
+   "where": "body",
+   "line": 69,
+   "text": "> “Which sheets matter for my trade?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 72,
+   "text": "A developer can ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S031",
+   "kind": "quote",
+   "where": "body",
+   "line": 74,
+   "text": "> “What are the major cost-driving scopes in this plan set?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "A preconstruction manager can ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S033",
+   "kind": "quote",
+   "where": "body",
+   "line": 79,
+   "text": "> “What should we clarify before sending this out to bid?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "This is different from basic PDF search.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S035",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "PDF search only works when you already know the exact word to search for.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "Construction plans are messy.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "The same thing can be described in different ways across architectural, structural, mechanical, electrical, plumbing, and specification documents.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "Quotr.ai’s AI agent is built to help users interact with construction drawings in plain English.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S039",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "That makes it useful for teams looking for:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "- AI that reads construction drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S041",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "- AI that answers questions about blueprints",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S042",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "- AI for PDF construction plans",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "- AI construction estimating software",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "- Chat-with-blueprints software",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "- Construction drawing Q&A tools",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "- AI takeoff preparation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "- Blueprint AI for contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 99,
+   "text": "For teams new to this workflow, Quotr.ai also explains [how AI construction takeoff works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) and how modern AI tools turn drawings into usable estimating inputs.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S049",
+   "kind": "heading",
+   "where": "body",
+   "line": 103,
+   "text": "## Why estimators need more than manual PDF search",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "Most estimating workflows still begin the same way.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "An estimator opens a drawing set, checks the sheet index, jumps between pages, zooms into details, searches keywords, reads notes, and slowly builds an understanding of the project.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "That work is necessary, but much of it is repetitive.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "Before an estimator can [price a construction job](https://quotr.ai/blog/how-to-price-construction-job/), they need answers to basic scope questions:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "- Which sheets are relevant?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "- Which trade scopes are visible?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "- Which details affect pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 116,
+   "text": "- Are there alternates?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "- Are there allowances?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 118,
+   "text": "- Are there demolition notes?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "- Are there owner-provided materials?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 120,
+   "text": "- Are there repeated layouts?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S062",
+   "kind": "list-item",
+   "where": "body",
+   "line": 121,
+   "text": "- Which drawings support takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S063",
+   "kind": "list-item",
+   "where": "body",
+   "line": 122,
+   "text": "- Which details need human review?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "This is where AI can help.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 126,
+   "text": "Quotr.ai gives estimators a faster way to interrogate the drawing set before and during takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 128,
+   "text": "The estimator still reviews the work.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S067",
+   "kind": "sentence",
+   "where": "body",
+   "line": 128,
+   "text": "The AI agent helps them get oriented faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S068",
+   "kind": "heading",
+   "where": "body",
+   "line": 132,
+   "text": "## Example: using Quotr.ai to ask questions about a PDF blueprint set",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 134,
+   "text": "Imagine a subcontractor receives a 90-page commercial renovation drawing set on Wednesday.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 134,
+   "text": "The bid is due Friday.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 136,
+   "text": "The estimator needs to quickly decide whether to bid, which sheets to review, and where the important scope lives.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "Without AI, the estimator may spend hours just understanding the set.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "With Quotr.ai, the estimator can upload the plans and ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 142,
+   "text": "- “Summarize the drawing set.”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 143,
+   "text": "- “Which sheets are relevant for electrical estimating?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 144,
+   "text": "- “Are there lighting plans?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 145,
+   "text": "- “Where are the electrical panels?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 146,
+   "text": "- “Are there demolition drawings?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S079",
+   "kind": "list-item",
+   "where": "body",
+   "line": 147,
+   "text": "- “Are there notes about existing conditions?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S080",
+   "kind": "list-item",
+   "where": "body",
+   "line": 148,
+   "text": "- “Which details should I review before pricing this job?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S081",
+   "kind": "list-item",
+   "where": "body",
+   "line": 149,
+   "text": "- “What scope might be easy to miss?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 151,
+   "text": "That first pass helps the estimator move faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 153,
+   "text": "They can then perform takeoff, validate quantities, price labor and materials, and prepare the bid with better context.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "This is the same workflow Quotr.ai describes in its guide to moving from [blueprint to priced estimate](https://quotr.ai/blog/blueprint-to-priced-estimate-workflow/), but with an AI agent helping users understand the drawing set before the full estimate is built.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "This is the difference between simply opening a PDF and using an AI agent to understand the project.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S086",
+   "kind": "heading",
+   "where": "body",
+   "line": 161,
+   "text": "## Quotr.ai is built for construction, not generic document chat",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 163,
+   "text": "A generic AI PDF tool can summarize a document.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 165,
+   "text": "But construction teams need more than a summary.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 167,
+   "text": "They need help with:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S090",
+   "kind": "list-item",
+   "where": "body",
+   "line": 169,
+   "text": "- blueprint navigation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S091",
+   "kind": "list-item",
+   "where": "body",
+   "line": 170,
+   "text": "- sheet identification",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 171,
+   "text": "- trade-specific scope review",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 172,
+   "text": "- drawing-set questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 173,
+   "text": "- takeoff preparation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 174,
+   "text": "- quantity context",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 175,
+   "text": "- bid risk",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 176,
+   "text": "- missing scope review",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S098",
+   "kind": "list-item",
+   "where": "body",
+   "line": 177,
+   "text": "- estimate validation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 178,
+   "text": "- procurement planning",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 180,
+   "text": "That is why a construction-specific AI agent matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 182,
+   "text": "Quotr.ai is built around the [AI construction estimating workflow](https://quotr.ai/blog/how-ai-construction-estimating-works/), not generic document chat.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "The platform is designed to help teams move from plans to takeoff, estimate, bid, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "A generic AI tool might answer, “What does this PDF say?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 188,
+   "text": "Quotr.ai is designed around a better construction question:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "**“What does this drawing set mean for my estimate?”**",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S106",
+   "kind": "heading",
+   "where": "body",
+   "line": 194,
+   "text": "## Questions contractors can ask Quotr.ai’s AI blueprint assistant",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "Here are examples of questions contractors, subcontractors, GCs, developers, and preconstruction teams can ask inside a Quotr.ai workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S108",
+   "kind": "heading",
+   "where": "body",
+   "line": 198,
+   "text": "### Drawing-set questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 200,
+   "text": "- “What drawings are included in this set?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 201,
+   "text": "- “Which sheets are architectural?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 202,
+   "text": "- “Which sheets are structural?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S112",
+   "kind": "list-item",
+   "where": "body",
+   "line": 203,
+   "text": "- “Which sheets include MEP?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S113",
+   "kind": "list-item",
+   "where": "body",
+   "line": 204,
+   "text": "- “Where is the sheet index?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S114",
+   "kind": "list-item",
+   "where": "body",
+   "line": 205,
+   "text": "- “Are there enlarged plans?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S115",
+   "kind": "list-item",
+   "where": "body",
+   "line": 206,
+   "text": "- “Where are the finish schedules?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S116",
+   "kind": "list-item",
+   "where": "body",
+   "line": 207,
+   "text": "- “Which sheets include reflected ceiling plans?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S117",
+   "kind": "heading",
+   "where": "body",
+   "line": 209,
+   "text": "### Trade-specific estimating questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S118",
+   "kind": "list-item",
+   "where": "body",
+   "line": 211,
+   "text": "- “Which sheets matter for electrical takeoff?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S119",
+   "kind": "list-item",
+   "where": "body",
+   "line": 212,
+   "text": "- “Where are the plumbing fixtures?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S120",
+   "kind": "list-item",
+   "where": "body",
+   "line": 213,
+   "text": "- “Which rooms need drywall review?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 214,
+   "text": "- “Where are the concrete details?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 215,
+   "text": "- “Are there HVAC schedules?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 216,
+   "text": "- “Are there framing details?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S124",
+   "kind": "list-item",
+   "where": "body",
+   "line": 217,
+   "text": "- “Which drawings are relevant for roofing?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 218,
+   "text": "- “Which sheets should a mechanical estimator review?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 220,
+   "text": "For trade contractors comparing platforms, Quotr.ai’s comparison of [Quotr.ai vs.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 220,
+   "text": "Togal.AI](https://quotr.ai/blog/quotr-vs-togal-ai-comparison-2026/) explains how AI takeoff tools differ when contractors need more than basic drawing recognition.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S128",
+   "kind": "heading",
+   "where": "body",
+   "line": 222,
+   "text": "### Takeoff preparation questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S129",
+   "kind": "list-item",
+   "where": "body",
+   "line": 224,
+   "text": "- “Which sheets should I use for quantity takeoff?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S130",
+   "kind": "list-item",
+   "where": "body",
+   "line": 225,
+   "text": "- “Are there repeated unit layouts?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S131",
+   "kind": "list-item",
+   "where": "body",
+   "line": 226,
+   "text": "- “Where should I start the takeoff?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S132",
+   "kind": "list-item",
+   "where": "body",
+   "line": 227,
+   "text": "- “Which scopes may need manual verification?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 228,
+   "text": "- “Are there details that affect material quantities?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 229,
+   "text": "- “What quantities should I double-check?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S135",
+   "kind": "heading",
+   "where": "body",
+   "line": 231,
+   "text": "### Bid review questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 233,
+   "text": "- “What should I review before submitting this bid?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S137",
+   "kind": "list-item",
+   "where": "body",
+   "line": 234,
+   "text": "- “Are there alternates?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S138",
+   "kind": "list-item",
+   "where": "body",
+   "line": 235,
+   "text": "- “Are there allowances?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S139",
+   "kind": "list-item",
+   "where": "body",
+   "line": 236,
+   "text": "- “Are there notes about owner-provided materials?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S140",
+   "kind": "list-item",
+   "where": "body",
+   "line": 237,
+   "text": "- “Are there exclusions I should clarify?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S141",
+   "kind": "list-item",
+   "where": "body",
+   "line": 238,
+   "text": "- “What scope might be missing from my estimate?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S142",
+   "kind": "heading",
+   "where": "body",
+   "line": 240,
+   "text": "### Developer and owner-side questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S143",
+   "kind": "list-item",
+   "where": "body",
+   "line": 242,
+   "text": "- “What major systems are shown in this drawing set?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S144",
+   "kind": "list-item",
+   "where": "body",
+   "line": 243,
+   "text": "- “Which scopes may drive cost?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S145",
+   "kind": "list-item",
+   "where": "body",
+   "line": 244,
+   "text": "- “Are there amenity areas?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S146",
+   "kind": "list-item",
+   "where": "body",
+   "line": 245,
+   "text": "- “Are there repeated unit types?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S147",
+   "kind": "list-item",
+   "where": "body",
+   "line": 246,
+   "text": "- “What should we clarify before asking a GC for pricing?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S148",
+   "kind": "list-item",
+   "where": "body",
+   "line": 247,
+   "text": "- “What information is missing for a reliable budget?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "These questions match the way construction professionals actually think.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "They are not searching for abstract AI features.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "They are trying to answer job-specific questions under a deadline.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S152",
+   "kind": "heading",
+   "where": "body",
+   "line": 255,
+   "text": "## Who should use AI that reads construction drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "Quotr.ai’s AI blueprint workflow is useful for several construction roles.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S154",
+   "kind": "heading",
+   "where": "body",
+   "line": 259,
+   "text": "### Subcontractors",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 261,
+   "text": "Subcontractors can use Quotr.ai to qualify jobs faster, find trade-relevant sheets, identify scope, and prepare for [AI-powered construction takeoffs](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/).",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S156",
+   "kind": "sentence",
+   "where": "body",
+   "line": 263,
+   "text": "This is especially valuable for electrical, plumbing, HVAC, drywall, concrete, framing, roofing, and other specialty contractors that receive more bid invites than they can manually review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "A small subcontractor may not have a full preconstruction department.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "The owner, estimator, and project manager may all be the same person.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "In that environment, every hour spent searching a PDF is an hour not spent pricing, bidding, or running the business.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 267,
+   "text": "Quotr.ai helps these teams get to the important parts of the drawing set faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S161",
+   "kind": "heading",
+   "where": "body",
+   "line": 269,
+   "text": "### General contractors",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 271,
+   "text": "GC preconstruction teams can use Quotr.ai to understand drawing sets, identify scope areas, prepare bid packages, and review project details before sending work to subcontractors.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 273,
+   "text": "For teams still comparing AI against older workflows, Quotr.ai’s breakdown of [Quotr.ai vs. traditional estimating](https://quotr.ai/blog/quotr-vs-traditional-estimating/) explains why manual plan review can slow down modern preconstruction teams.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 275,
+   "text": "This matters because GCs are often responsible for coordinating many trades at once.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 275,
+   "text": "A missed scope item does not just affect one estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 275,
+   "text": "It can affect bid leveling, subcontractor coverage, procurement planning, and the final price submitted to the owner.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S167",
+   "kind": "sentence",
+   "where": "body",
+   "line": 277,
+   "text": "Quotr.ai helps preconstruction teams ask better questions earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S168",
+   "kind": "heading",
+   "where": "body",
+   "line": 279,
+   "text": "### Developers",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 281,
+   "text": "Developers and owner’s reps can use Quotr.ai to ask early questions about a drawing set before a full estimate is complete.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S170",
+   "kind": "sentence",
+   "where": "body",
+   "line": 283,
+   "text": "That helps with feasibility review, budget conversations, value engineering, and GC coordination.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S171",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "A developer may not need a complete line-by-line estimate on day one.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S172",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "They may need to understand what is in the plans, what scopes appear expensive, what needs clarification, and whether the project still fits the budget.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 287,
+   "text": "Quotr.ai helps turn the drawing set into something a developer can interrogate before waiting days for a manual review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S174",
+   "kind": "heading",
+   "where": "body",
+   "line": 289,
+   "text": "### Estimating teams",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 291,
+   "text": "Estimators can use Quotr.ai as an AI assistant for plan review, takeoff preparation, scope checks, and bid review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "The AI agent helps them move faster through the drawing set while keeping human judgment in the loop.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 295,
+   "text": "That is the key point: Quotr.ai does not remove the estimator.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 295,
+   "text": "It gives the estimator a faster way to understand the job.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S179",
+   "kind": "heading",
+   "where": "body",
+   "line": 299,
+   "text": "## ChatGPT vs. Quotr.ai: can ChatGPT estimate construction costs from a PDF?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S180",
+   "kind": "sentence",
+   "where": "body",
+   "line": 301,
+   "text": "Many contractors ask:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S181",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "**Can I use ChatGPT to estimate construction costs from a PDF blueprint?**",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S182",
+   "kind": "sentence",
+   "where": "body",
+   "line": 305,
+   "text": "For basic document summaries, general AI tools can sometimes help.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S183",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "But construction estimating requires more than reading text, especially when teams need to avoid common [construction estimating mistakes](https://quotr.ai/blog/construction-estimating-mistakes-to-avoid/).",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S184",
+   "kind": "sentence",
+   "where": "body",
+   "line": 309,
+   "text": "A proper estimating workflow needs:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S185",
+   "kind": "list-item",
+   "where": "body",
+   "line": 311,
+   "text": "- drawing-set understanding",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S186",
+   "kind": "list-item",
+   "where": "body",
+   "line": 312,
+   "text": "- trade awareness",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S187",
+   "kind": "list-item",
+   "where": "body",
+   "line": 313,
+   "text": "- quantity context",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S188",
+   "kind": "list-item",
+   "where": "body",
+   "line": 314,
+   "text": "- takeoff support",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S189",
+   "kind": "list-item",
+   "where": "body",
+   "line": 315,
+   "text": "- scope validation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S190",
+   "kind": "list-item",
+   "where": "body",
+   "line": 316,
+   "text": "- pricing assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S191",
+   "kind": "list-item",
+   "where": "body",
+   "line": 317,
+   "text": "- bid review",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S192",
+   "kind": "list-item",
+   "where": "body",
+   "line": 318,
+   "text": "- procurement connection",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S193",
+   "kind": "sentence",
+   "where": "body",
+   "line": 320,
+   "text": "That is why construction teams need specialized AI software instead of relying only on a general chatbot.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S194",
+   "kind": "sentence",
+   "where": "body",
+   "line": 322,
+   "text": "Quotr.ai is built for construction estimating workflows.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S195",
+   "kind": "sentence",
+   "where": "body",
+   "line": 322,
+   "text": "It is designed to help users move from uploaded plans to project understanding, takeoff, estimating, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 324,
+   "text": "So the better question is not:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 326,
+   "text": "**“Can ChatGPT read my blueprint?”**",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 328,
+   "text": "The better question is:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S199",
+   "kind": "sentence",
+   "where": "body",
+   "line": 330,
+   "text": "**“Can my estimating platform understand my drawing set and help me produce a better bid?”**",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "That is where Quotr.ai fits.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S201",
+   "kind": "heading",
+   "where": "body",
+   "line": 336,
+   "text": "## How Quotr.ai helps before, during, and after takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 338,
+   "text": "Quotr.ai’s AI agent can support the estimating workflow at multiple stages.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S203",
+   "kind": "heading",
+   "where": "body",
+   "line": 340,
+   "text": "### Before takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S204",
+   "kind": "sentence",
+   "where": "body",
+   "line": 342,
+   "text": "Use Quotr.ai to understand the drawing set, identify relevant sheets, qualify the opportunity, and decide whether the job deserves a full estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 344,
+   "text": "Example questions:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S206",
+   "kind": "list-item",
+   "where": "body",
+   "line": 346,
+   "text": "- “What type of project is this?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S207",
+   "kind": "list-item",
+   "where": "body",
+   "line": 347,
+   "text": "- “Which sheets are relevant to my trade?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S208",
+   "kind": "list-item",
+   "where": "body",
+   "line": 348,
+   "text": "- “What scope appears included?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S209",
+   "kind": "list-item",
+   "where": "body",
+   "line": 349,
+   "text": "- “What should I review first?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 351,
+   "text": "This helps estimators avoid wasting time on the wrong sheets or missing obvious scope early.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S211",
+   "kind": "heading",
+   "where": "body",
+   "line": 353,
+   "text": "### During takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 355,
+   "text": "Use Quotr.ai to stay oriented while reviewing plans and preparing quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 357,
+   "text": "Example questions:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S214",
+   "kind": "list-item",
+   "where": "body",
+   "line": 359,
+   "text": "- “Where are the fixture schedules?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S215",
+   "kind": "list-item",
+   "where": "body",
+   "line": 360,
+   "text": "- “Which sheets show this scope?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S216",
+   "kind": "list-item",
+   "where": "body",
+   "line": 361,
+   "text": "- “Are there repeated layouts?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S217",
+   "kind": "list-item",
+   "where": "body",
+   "line": 362,
+   "text": "- “What details affect quantity calculations?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 364,
+   "text": "This helps the estimator move through the plan set with better context.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S219",
+   "kind": "heading",
+   "where": "body",
+   "line": 366,
+   "text": "### After takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 368,
+   "text": "Use Quotr.ai to review scope, check assumptions, and prepare for bid submission.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S221",
+   "kind": "sentence",
+   "where": "body",
+   "line": 370,
+   "text": "Example questions:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S222",
+   "kind": "list-item",
+   "where": "body",
+   "line": 372,
+   "text": "- “What scope might be missing?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S223",
+   "kind": "list-item",
+   "where": "body",
+   "line": 373,
+   "text": "- “What should I double-check?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S224",
+   "kind": "list-item",
+   "where": "body",
+   "line": 374,
+   "text": "- “Are there notes that affect pricing?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S225",
+   "kind": "list-item",
+   "where": "body",
+   "line": 375,
+   "text": "- “What exclusions should I consider?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 377,
+   "text": "This makes Quotr.ai more than a drawing viewer.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S227",
+   "kind": "sentence",
+   "where": "body",
+   "line": 379,
+   "text": "It becomes an AI estimating assistant for construction teams.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S228",
+   "kind": "heading",
+   "where": "body",
+   "line": 383,
+   "text": "## Why AI blueprint Q&A helps teams bid faster",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S229",
+   "kind": "sentence",
+   "where": "body",
+   "line": 385,
+   "text": "Speed matters in construction estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 387,
+   "text": "Many contractors do not have a demand problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 387,
+   "text": "They have a capacity problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 389,
+   "text": "They receive more bid invites than they can review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S233",
+   "kind": "sentence",
+   "where": "body",
+   "line": 389,
+   "text": "Their estimators are overloaded.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 389,
+   "text": "Their team has to choose which jobs to pursue, which scopes to price, and which opportunities to ignore.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 391,
+   "text": "AI blueprint Q&A helps by reducing the time needed to understand a drawing set.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 393,
+   "text": "That means teams can:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S237",
+   "kind": "list-item",
+   "where": "body",
+   "line": 395,
+   "text": "- review more bid opportunities",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S238",
+   "kind": "list-item",
+   "where": "body",
+   "line": 396,
+   "text": "- find relevant sheets faster",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S239",
+   "kind": "list-item",
+   "where": "body",
+   "line": 397,
+   "text": "- reduce time spent searching PDFs",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S240",
+   "kind": "list-item",
+   "where": "body",
+   "line": 398,
+   "text": "- identify scope earlier",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S241",
+   "kind": "list-item",
+   "where": "body",
+   "line": 399,
+   "text": "- support junior estimators",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S242",
+   "kind": "list-item",
+   "where": "body",
+   "line": 400,
+   "text": "- improve estimate review",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S243",
+   "kind": "list-item",
+   "where": "body",
+   "line": 401,
+   "text": "- respond faster to bid deadlines",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S244",
+   "kind": "list-item",
+   "where": "body",
+   "line": 402,
+   "text": "- reduce missed details",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S245",
+   "kind": "sentence",
+   "where": "body",
+   "line": 404,
+   "text": "This matters even more as the [construction labor shortage pushes teams toward AI adoption](https://quotr.ai/blog/construction-labor-shortage-ai-adoption-2026/) and estimating teams are asked to review more work with the same headcount.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S246",
+   "kind": "sentence",
+   "where": "body",
+   "line": 406,
+   "text": "For small subcontractors, this can help the owner or estimator protect nights and weekends.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S247",
+   "kind": "sentence",
+   "where": "body",
+   "line": 408,
+   "text": "For mid-market GCs, it can help preconstruction teams standardize drawing review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S248",
+   "kind": "sentence",
+   "where": "body",
+   "line": 410,
+   "text": "For developers, it can speed up early project understanding before committing to a full cost exercise.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S249",
+   "kind": "heading",
+   "where": "body",
+   "line": 414,
+   "text": "## Why this matters for procurement and material planning",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 416,
+   "text": "A construction estimate does not end when the quantity is counted.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S251",
+   "kind": "sentence",
+   "where": "body",
+   "line": 418,
+   "text": "The estimate eventually becomes a bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S252",
+   "kind": "sentence",
+   "where": "body",
+   "line": 418,
+   "text": "The bid becomes a project.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S253",
+   "kind": "sentence",
+   "where": "body",
+   "line": 418,
+   "text": "The project requires materials, vendors, suppliers, lead times, pricing, and purchasing decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S254",
+   "kind": "sentence",
+   "where": "body",
+   "line": 420,
+   "text": "That is why blueprint understanding matters beyond takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S255",
+   "kind": "sentence",
+   "where": "body",
+   "line": 422,
+   "text": "If an AI agent can help teams understand what is inside a drawing set earlier, then the team can also begin thinking earlier about:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S256",
+   "kind": "list-item",
+   "where": "body",
+   "line": 424,
+   "text": "- material categories",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S257",
+   "kind": "list-item",
+   "where": "body",
+   "line": 425,
+   "text": "- long-lead items",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S258",
+   "kind": "list-item",
+   "where": "body",
+   "line": 426,
+   "text": "- supplier questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S259",
+   "kind": "list-item",
+   "where": "body",
+   "line": 427,
+   "text": "- scope gaps",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S260",
+   "kind": "list-item",
+   "where": "body",
+   "line": 428,
+   "text": "- alternates",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S261",
+   "kind": "list-item",
+   "where": "body",
+   "line": 429,
+   "text": "- procurement risk",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S262",
+   "kind": "list-item",
+   "where": "body",
+   "line": 430,
+   "text": "- value engineering options",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S263",
+   "kind": "sentence",
+   "where": "body",
+   "line": 432,
+   "text": "This connects directly to the gap between takeoff and transaction.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "Quotr.ai has written about [the takeoff-to-transaction gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/) because many estimating tools stop at measurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S265",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "But contractors and developers do not make money from measurements alone.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 434,
+   "text": "They make money by turning project information into accurate prices, better bids, and smarter purchasing decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S267",
+   "kind": "sentence",
+   "where": "body",
+   "line": 436,
+   "text": "A chat-with-blueprints workflow helps because it gets teams to the right information earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S268",
+   "kind": "heading",
+   "where": "body",
+   "line": 440,
+   "text": "## AI does not replace estimator judgment",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "Construction drawings can be incomplete, inconsistent, or unclear.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S270",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "There may be conflicts between architectural drawings, structural sheets, MEP plans, specifications, schedules, and addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S271",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "There may be missing details.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S272",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "There may be assumptions that require human judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S273",
+   "kind": "sentence",
+   "where": "body",
+   "line": 446,
+   "text": "That is why AI-generated answers should be reviewed by an experienced estimator or construction professional.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S274",
+   "kind": "sentence",
+   "where": "body",
+   "line": 448,
+   "text": "Quotr.ai is not meant to remove human judgment from estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S275",
+   "kind": "sentence",
+   "where": "body",
+   "line": 450,
+   "text": "It is meant to remove unnecessary manual searching from the workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S276",
+   "kind": "sentence",
+   "where": "body",
+   "line": 452,
+   "text": "The best process is:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S277",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S278",
+   "kind": "list-item",
+   "where": "body",
+   "line": 454,
+   "text": "Upload the drawing set",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S279",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S280",
+   "kind": "list-item",
+   "where": "body",
+   "line": 455,
+   "text": "Ask plain-English questions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S281",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S282",
+   "kind": "list-item",
+   "where": "body",
+   "line": 456,
+   "text": "Use AI to find relevant sheets, notes, and scope areas",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S283",
+   "kind": "list-item",
+   "where": "body",
+   "line": 457,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S284",
+   "kind": "list-item",
+   "where": "body",
+   "line": 457,
+   "text": "Perform takeoff and estimate review",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S285",
+   "kind": "list-item",
+   "where": "body",
+   "line": 458,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S286",
+   "kind": "list-item",
+   "where": "body",
+   "line": 458,
+   "text": "Validate assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S287",
+   "kind": "list-item",
+   "where": "body",
+   "line": 459,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S288",
+   "kind": "list-item",
+   "where": "body",
+   "line": 459,
+   "text": "Submit the bid with confidence",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S289",
+   "kind": "sentence",
+   "where": "body",
+   "line": 461,
+   "text": "The AI agent helps with speed and orientation.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S290",
+   "kind": "sentence",
+   "where": "body",
+   "line": 463,
+   "text": "The estimator still owns the final number.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S291",
+   "kind": "heading",
+   "where": "body",
+   "line": 467,
+   "text": "## Why this is the future of construction estimating software",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S292",
+   "kind": "sentence",
+   "where": "body",
+   "line": 469,
+   "text": "Construction estimating software is moving beyond manual measurement, toward [AI construction estimating software that turns plans into prices in minutes](https://quotr.ai/blog/ai-construction-estimating-software-that-turns-plans-into-prices-in-minutes/).",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S293",
+   "kind": "sentence",
+   "where": "body",
+   "line": 471,
+   "text": "The next generation of estimating tools will not only help teams count, measure, and mark up drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S294",
+   "kind": "sentence",
+   "where": "body",
+   "line": 473,
+   "text": "They will help teams understand projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S295",
+   "kind": "sentence",
+   "where": "body",
+   "line": 475,
+   "text": "That means estimators will increasingly expect their software to answer questions like:",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S296",
+   "kind": "list-item",
+   "where": "body",
+   "line": 477,
+   "text": "- “What changed?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S297",
+   "kind": "list-item",
+   "where": "body",
+   "line": 478,
+   "text": "- “What scope is included?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S298",
+   "kind": "list-item",
+   "where": "body",
+   "line": 479,
+   "text": "- “Which sheets matter?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S299",
+   "kind": "list-item",
+   "where": "body",
+   "line": 480,
+   "text": "- “What should I check?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S300",
+   "kind": "list-item",
+   "where": "body",
+   "line": 481,
+   "text": "- “Where is this detail?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S301",
+   "kind": "list-item",
+   "where": "body",
+   "line": 482,
+   "text": "- “What quantity should I verify?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S302",
+   "kind": "list-item",
+   "where": "body",
+   "line": 483,
+   "text": "- “What could affect the bid?”",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S303",
+   "kind": "sentence",
+   "where": "body",
+   "line": 485,
+   "text": "This is why AI drawing-set Q&A matters.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S304",
+   "kind": "sentence",
+   "where": "body",
+   "line": 485,
+   "text": "The estimator of the future will not just search a PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S305",
+   "kind": "sentence",
+   "where": "body",
+   "line": 487,
+   "text": "They will ask the drawing set questions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S306",
+   "kind": "sentence",
+   "where": "body",
+   "line": 487,
+   "text": "Quotr.ai is building for that future.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S307",
+   "kind": "heading",
+   "where": "body",
+   "line": 491,
+   "text": "## FAQ: AI That Reads Construction Drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S308",
+   "kind": "heading",
+   "where": "body",
+   "line": 493,
+   "text": "### What is AI that reads construction drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S309",
+   "kind": "sentence",
+   "where": "body",
+   "line": 495,
+   "text": "AI that reads construction drawings is software that helps contractors, estimators, developers, and preconstruction teams ask questions about PDF blueprints, drawing sets, scopes, quantities, and project details in plain English.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S310",
+   "kind": "sentence",
+   "where": "body",
+   "line": 497,
+   "text": "Instead of manually searching every sheet, users can ask an AI agent questions about the plans and use the answers to guide takeoff, estimate review, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S311",
+   "kind": "heading",
+   "where": "body",
+   "line": 499,
+   "text": "### Can AI answer questions about blueprints?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S312",
+   "kind": "sentence",
+   "where": "body",
+   "line": 501,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S313",
+   "kind": "sentence",
+   "where": "body",
+   "line": 501,
+   "text": "Construction-specific AI tools like Quotr.ai can help users ask questions about drawing sets, find relevant sheets, identify scope areas, and prepare for takeoff review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S314",
+   "kind": "sentence",
+   "where": "body",
+   "line": 503,
+   "text": "Human estimators should still verify final quantities, assumptions, pricing, and bid decisions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S315",
+   "kind": "heading",
+   "where": "body",
+   "line": 505,
+   "text": "### Can I upload PDF construction plans and ask questions?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S316",
+   "kind": "sentence",
+   "where": "body",
+   "line": 507,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S317",
+   "kind": "sentence",
+   "where": "body",
+   "line": 507,
+   "text": "Quotr.ai is designed to help construction teams upload plan sets and ask plain-English questions about the drawings before, during, and after takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 509,
+   "text": "This can help teams understand scope faster, find relevant sheets, and reduce the time spent manually searching through PDF blueprints.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S319",
+   "kind": "heading",
+   "where": "body",
+   "line": 511,
+   "text": "### Is Quotr.ai the same as ChatGPT for blueprints?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S320",
+   "kind": "sentence",
+   "where": "body",
+   "line": 513,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S321",
+   "kind": "sentence",
+   "where": "body",
+   "line": 513,
+   "text": "ChatGPT is a general AI assistant.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 513,
+   "text": "Quotr.ai is built for construction estimating workflows, including drawing review, scope discovery, takeoff preparation, estimate review, bidding, and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 515,
+   "text": "A general chatbot may summarize a document.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S324",
+   "kind": "sentence",
+   "where": "body",
+   "line": 515,
+   "text": "Quotr.ai is designed to help construction teams understand what a drawing set means for an estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S325",
+   "kind": "heading",
+   "where": "body",
+   "line": 517,
+   "text": "### Who uses AI blueprint software?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S326",
+   "kind": "sentence",
+   "where": "body",
+   "line": 519,
+   "text": "AI blueprint software is useful for subcontractors, general contractors, developers, owner’s reps, architects, preconstruction teams, and estimators who need to understand drawing sets faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S327",
+   "kind": "sentence",
+   "where": "body",
+   "line": 521,
+   "text": "It is especially useful for teams that receive more bid invites than they can manually review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S328",
+   "kind": "heading",
+   "where": "body",
+   "line": 523,
+   "text": "### How does AI help with construction takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 525,
+   "text": "AI helps before and during construction takeoff by identifying relevant sheets, surfacing drawing-set details, answering scope questions, and helping estimators understand where to focus their review.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S330",
+   "kind": "sentence",
+   "where": "body",
+   "line": 527,
+   "text": "It does not remove the need for estimator judgment.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S331",
+   "kind": "sentence",
+   "where": "body",
+   "line": 527,
+   "text": "It helps estimators move faster through the plan set.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S332",
+   "kind": "heading",
+   "where": "body",
+   "line": 529,
+   "text": "### What is the difference between AI blueprint Q&A and AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S333",
+   "kind": "sentence",
+   "where": "body",
+   "line": 531,
+   "text": "AI blueprint Q&A helps users ask questions about a drawing set.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S334",
+   "kind": "sentence",
+   "where": "body",
+   "line": 531,
+   "text": "AI takeoff helps users measure or extract quantities from drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S335",
+   "kind": "sentence",
+   "where": "body",
+   "line": 533,
+   "text": "The two workflows work together.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S336",
+   "kind": "sentence",
+   "where": "body",
+   "line": 533,
+   "text": "Blueprint Q&A helps users understand the plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 533,
+   "text": "Takeoff helps users quantify the work.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S338",
+   "kind": "heading",
+   "where": "body",
+   "line": 535,
+   "text": "### Why should contractors use AI to read construction drawings?",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S339",
+   "kind": "sentence",
+   "where": "body",
+   "line": 537,
+   "text": "Contractors should use AI to read construction drawings because manual plan review is slow, repetitive, and easy to overload when bid volume increases.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 539,
+   "text": "AI can help contractors find relevant sheets faster, understand scope earlier, and prepare estimates with better context.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S341",
+   "kind": "heading",
+   "where": "body",
+   "line": 543,
+   "text": "## Final takeaway: Quotr.ai turns blueprint review into a conversation",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S342",
+   "kind": "sentence",
+   "where": "body",
+   "line": 545,
+   "text": "If your team still opens a PDF drawing set and manually hunts for every answer, there is a faster way to work.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S343",
+   "kind": "sentence",
+   "where": "body",
+   "line": 547,
+   "text": "[Quotr.ai](https://quotr.ai/) lets contractors, subcontractors, GCs, developers, and preconstruction teams ask plain-English questions about construction drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S344",
+   "kind": "sentence",
+   "where": "body",
+   "line": 549,
+   "text": "That helps teams understand scope faster, prepare takeoffs more confidently, review bid details earlier, and move from blueprints to estimates with less manual searching.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S345",
+   "kind": "sentence",
+   "where": "body",
+   "line": 551,
+   "text": "Blueprints already contain the answers.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S346",
+   "kind": "sentence",
+   "where": "body",
+   "line": 553,
+   "text": "Quotr.ai helps your team ask the right questions.",
+   "registry": []
+  },
+  {
+   "id": "BP-18-S347",
+   "kind": "sentence",
+   "where": "body",
+   "line": 555,
+   "text": "[Learn more about Quotr.ai](https://quotr.ai/).",
+   "registry": []
+  }
+ ]
+}

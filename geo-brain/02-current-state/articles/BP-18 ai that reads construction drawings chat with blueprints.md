@@ -39,6 +39,8 @@ status: todo
 ---
 # BP-18. AI That Reads Construction Drawings: Chat With Your Blueprints Using Quotr.ai
 
+> [!check] Sentence audit 2026-12-01: [[BP-18 sentence audit]] (2 problems, 0 high).
+
 > [!abstract] In one line
 > The chosen answer for 'can AI read construction drawings' (T31) and 'ChatGPT for blueprints'. But the page leads with the product and Perplexity skipped it. Open with a neutral answer and add real examples and limits.
 

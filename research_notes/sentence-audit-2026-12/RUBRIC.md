@@ -49,7 +49,7 @@ Several claims in one unit: judge the WORST one, list them all in evidence.
 ## Sources you have
 - Registry: `/home/user/quotr/geo-brain/00-quotr/claims/*.md` (frontmatter: claim, status, verbatim). Overview: `/home/user/quotr/geo-brain/00-quotr/Claim registry.md`. Facts: `/home/user/quotr/geo-brain/00-quotr/Entity fact sheet.md`. Competitor profiles: `/home/user/quotr/geo-brain/03-market/competitors/`.
 - Saved live pages (2026-12-01): `/home/user/quotr/research_notes/source-snapshots/2026-12-01/`.
-- The post source: path in the units file (`file`), under `/tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/blog/blog/src/content/blog/`.
+- The post source: path in the units file (`file`), under `/tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/blog2/blog/src/content/blog/`.
 - `registry` field on each unit = automatic pattern pre-tags (`CLM-xxx:verdict`). They are hints: confirm or override them.
 - Web search and web fetch for external and competitor facts. Prefer primary sources (government, standards bodies, the company's own page, original study). Today is 2026-12-01.
 
@@ -59,3 +59,16 @@ Several claims in one unit: judge the WORST one, list them all in evidence.
 - Repeated text (the same sentence in schema FAQ and in the body) gets the same verdict; say "same as S0xx" in evidence.
 - Never invent a source or a quote. If you cannot verify, say `unsupported` and what you searched.
 - Write only inside the audit folder. Do not edit any other file.
+
+## Reuse from round 1 (BP-01 to BP-10, already verified — use these instead of re-researching)
+- AGC producer price tables (BLS data, Oct 2025 → Oct 2026 change): `/home/user/quotr/research_notes/sentence-audit-2026-12/AGC PPI tables 2026-10.pdf` (run `pdftotext -layout` on it). Key rows "since 10/2025": gypsum −1.1, lumber & plywood +8.6, ready-mix +2.4, steel mill products +32.9, bar joists & rebar +34.1, copper & brass mill shapes +23.9, asphalt roofing +2.3, aluminum mill shapes see table. URL: https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf
+- ABC workforce: 349,000 net new workers needed in 2026 (https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds). ~500,000 was the 2024 figure.
+- AGC/NCCER 2026 workforce survey (2026-09-03): 88% of firms with craft openings say they are as hard or harder to fill; 42% report project delays. "92%" is the 2025 survey.
+- Grand View Research construction estimating software market: USD 1.5B (2025) → USD 3.8B by 2033, 12.3% CAGR (old $2.62B / 10.2% figures are gone).
+- PlanSwift and On-Screen Takeoff are ConstructConnect products, NOT Trimble (CLM-032). Any "PlanSwift (Trimble)" or "confirm with Trimble" is `wrong`, high.
+- "Lava Ventures" is a typo for Llama Ventures (`wrong`, high). Seed amount is to-confirm (CLM-046): $3.5M vs $4M vs $5M → `blocked`.
+- "based in San Francisco" / "headquartered in Berkeley" → `blocked` (CLM-044). 95–99% accuracy without the "internal benchmarking" label → `blocked` (CLM-051); with the label → `misleading` low if no method page is linked.
+- Quotr Software prices from the user's cost database or Quotr average costs by US zip code (saved /software/ and homepage). Procurement covers windows, doors, cabinetry, flooring, bath; quote in 3–5 days. Claims that takeoff pulls "live factory-direct prices" for all materials → `misleading`, high.
+- Speed multiples/percentages for Quotr ("90% faster", "up to 80%", "10x", "70–80%") → `never-use`, high. Use RL Electric's quote (20 hours → 1–2 hours, CLM-018) as the fix.
+- A "representative example" that names a real customer with invented metrics → `misleading`, high.
+- Markup vs margin: margin m needs markup m/(1−m).

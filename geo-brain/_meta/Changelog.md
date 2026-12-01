@@ -25,6 +25,19 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-01 — Sentence audit round 2 (BP-11 to BP-20) and PlanSwift price sourced
+
+**Type:** New pages / Evidence / Facts
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** coverage script (one verdict per unit for all 10 posts); findings re-checked by hand (BP-16 source text, Quotr plan features, PlanSwift pricing and About pages); claim sweep (0 verbatim problems); the vault check script
+
+**What happened**
+- Audited every unit of BP-11 to BP-20: 2,456 units, 486 factual claims, 212 verified (44%), 293 problems (40 high). Added 10 notes in `02-current-state/sentence-audits/` and extended [[Sentence audit 2026-12]] to cover 20 posts.
+- [[CLM-036 PlanSwift price|CLM-036]] moved from to-confirm to in-review: PlanSwift's own pricing page lists Essential $2,000/yr and Core $3,000/yr (saved copy `research_notes/source-snapshots/2026-12-01/planswift-pricing.txt`). The sweep now flags "$1,749" and "pricing not published" as conflicts. Updated the [[PlanSwift]] profile.
+- Raw round-2 data in `research_notes/sentence-audit-2026-12/`.
+
+**Not changed:** no blog post was edited, and no Quotr fact changed.
+
 ### 2026-12-01 — Sentence audit of BP-01 to BP-10
 
 **Type:** New pages / Evidence

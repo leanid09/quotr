@@ -1,0 +1,2370 @@
+{
+ "post": "BP-15",
+ "results": [
+  {
+   "id": "BP-15-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S004",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-013 (in-review): factory-direct procurement. Togal framing is fair.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Positioning summary; consistent with verified facts (Togal pricing page, Quotr product lines CLM-003).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S011",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Author job title \"Cost Estimator\" for Xian Li is not in the registry or fact sheet.",
+   "fix": "Keep only after Quotr confirms Xian Li's current title."
+  },
+  {
+   "id": "BP-15-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S018",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S021",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "low",
+   "evidence": "Schema operatingSystem \"Web\". CLM-056 (to-confirm): browser use is not stated on live /software/ or /faq/ pages.",
+   "fix": "Keep \"Web\" only after Quotr confirms the product runs in a browser (Q-22)."
+  },
+  {
+   "id": "BP-15-S022",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review) three product lines; CLM-011 (in-review) takeoff, estimating, bid management.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S023",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs may be used only with the \"Quotr internal benchmarking\" label plus a method page. Label present (\"Quotr.ai internal benchmarking\"), but no method page is linked. Sweep pre-tag \"blocked\" overridden per round-1 rule.",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reaches 95–99% accuracy on counts on clean vector PDFs ([NEEDS DATA: link to published method page]), with confidence scores flagging which items to review."
+  },
+  {
+   "id": "BP-15-S024",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation.",
+   "fix": "The Quotr.ai AI Agent reads the full plan set and answers plain-language questions about the drawings."
+  },
+  {
+   "id": "BP-15-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S026",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review) Lite $79.90/seat/mo; CLM-058 (in-review) $828/seat/yr. Live /pricing/ \"$828.00/seat/year\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S027",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review) Lite $79.90/seat/mo; CLM-058 (in-review) $828/seat/yr. Live /pricing/ \"$828.00/seat/year\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S028",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review) Lite $79.90/seat/mo; CLM-058 (in-review) $828/seat/yr. Live /pricing/ \"$828.00/seat/year\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S031",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S032",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review) Plus $299.90/seat/mo; CLM-058 (in-review) $2,999/seat/yr.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S033",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review) Plus $299.90/seat/mo; CLM-058 (in-review) $2,999/seat/yr.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S034",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review) Plus $299.90/seat/mo; CLM-058 (in-review) $2,999/seat/yr.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S035",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S037",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S038",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-006 (in-review): \"Custom for complex teams\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S040",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S041",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S043",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S044",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S045",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; CLM-034 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S046",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; CLM-034 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S047",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; CLM-034 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S048",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S049",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S051",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Quotr side: CLM-003/CLM-011 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Fair framing of Togal strength; see S147 on trade breadth.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S054",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S055",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S056",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"integrates with Ediphi, ServiceTitan, and Zebel\"; procurement and a built-in estimating module are not mentioned",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S058",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S059",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; CLM-034 (in-review) matches.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S060",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Togal's regional licence page (togal.ai/en-au/pricing-licenses, which listed $299.99 month-to-month and $249.99/mo annual prepaid) now returns 404, and togal.ai/pricing-licenses 301-redirects to https://www.togal.ai/pricing, which shows only \"$299 / mo per user, billed yearly\" (checked 2026-12-01).",
+   "fix": "Togal's pricing page lists one public rate, Growth at $299 per user per month billed yearly; ask Togal's sales team for multi-seat or other terms."
+  },
+  {
+   "id": "BP-15-S061",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S062",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review) match. CLM-007 (in-review) 7-day trial; note live page now shows a 30-day holiday offer until Jan 15 (CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S063",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-008",
+    "CLM-012"
+   ],
+   "severity": "high",
+   "evidence": "https://quotr.ai/pricing/ (snapshot 2026-12-01): Plus adds \"Advanced AI / AI area/symbol/wall detection tools / Full Quotr database / 2 hours guided onboarding / Project sharing / 10% off materials through Quotr Procurement\". Neither plan lists bidding as a plan feature; /software/ says the free trial lets you \"run AI takeoff, build estimates, and send bids\". Procurement: \"One price for the job — no subscription\". So Plus does not add procurement (it adds 10% off it), and nothing on the page says bidding is Plus-only.",
+   "fix": "Lite includes unlimited AI takeoff, a basic AI Agent and your own cost database; Plus adds advanced AI, area/symbol/wall detection, the full Quotr database, guided onboarding, project sharing and 10% off materials through Quotr Procurement."
+  },
+  {
+   "id": "BP-15-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S065",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs may be used only with the \"Quotr internal benchmarking\" label plus a method page. Label present (\"internally\"), but no method page is linked. Sweep pre-tag \"blocked\" overridden per round-1 rule.",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reaches 95–99% accuracy on counts on clean vector PDFs ([NEEDS DATA: link to published method page]), with confidence scores flagging which items to review."
+  },
+  {
+   "id": "BP-15-S066",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores appear only in Quotr blog posts (e.g. best-togal-ai-alternatives-2026), not on live /software/, /pricing/ or /faq/ pages, and are not in the registry. The review-by-estimator advice itself is sound.",
+   "fix": "On poor scans or non-standard symbols, an estimator should check the AI's counts before the bid goes out."
+  },
+  {
+   "id": "BP-15-S067",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S068",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr has an AI Agent that answers questions about the drawings.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S069",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation.",
+   "fix": "Quotr.ai's AI Agent reads the whole plan set, so you can ask in plain language for a device count, a room dimension or what is shown on a given sheet."
+  },
+  {
+   "id": "BP-15-S070",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing — \"Unlimited automated takeoffs\", \"Unlimited chat prompts\", \"Unlimited image/symbol searches\", \"Internal collaboration with any users in the account\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S071",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S076",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review); /faq/ \"Development cost estimates, financial pro formas, feasibility testing, and project pricing.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Quotr side: CLM-003 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S083",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S086",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-051",
+    "CLM-053"
+   ],
+   "severity": "high",
+   "evidence": "\"Up to 80%\" is never-use (CLM-064). 95–99% is to-confirm (CLM-051, labelled \"internally\" but no method page). \"$1.2 billion\" is to-confirm (CLM-053, no counting method).",
+   "fix": "For context on the Quotr.ai side: RL Electric says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-15-S087",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://refreshmiami.com/news/patrick-murphy-on-togal-ais-940-growth-in-2023/ — \"Our launch in 2022\"; \"going from 250 users to more than 2,600 users\"; https://www.togal.ai/pricing — \"Trusted every day by thousands of professional builders.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S089",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S092",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"AI counts symbols, measures lengths, and calculates areas\" from PDF or image plans. Togal side: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S093",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Unfair accuracy row: Quotr gets a number (internal, no method page; CLM-051 to-confirm) while Togal gets none, though Togal has a published peer-reviewed study: https://www.togal.ai/case-study/peer-reviewed-study-togal-ai-vs-on-screen-takeoff — \"approximately 70% time savings\"; \"Accuracy remained within a 5% margin compared to On-Screen Takeoff\"",
+   "fix": "| **Takeoff accuracy** | 95–99% on clean vector PDFs (Quotr.ai internal benchmarking, [NEEDS DATA: method page]), with confidence scores | Within 5% of On-Screen Takeoff, about 70% faster, in a peer-reviewed University of Kansas study |"
+  },
+  {
+   "id": "BP-15-S094",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation. Togal side supported: https://www.togal.ai/pricing — \"Unlimited automated takeoffs\", \"Unlimited chat prompts\", \"Unlimited image/symbol searches\", \"Internal collaboration with any users in the account\"",
+   "fix": "| **Ask-the-plans AI chat** | Yes — AI Agent reads the full plan set and answers questions about the drawings | Yes — unlimited chat prompts on every plan |"
+  },
+  {
+   "id": "BP-15-S095",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Quotr side registry-ok (CLM-011). Togal \"Estimating: Available\" has no source: togal.ai lists no estimating module; it \"integrates with Ediphi, ServiceTitan, and Zebel\"; procurement and a built-in estimating module are not mentioned",
+   "fix": "| **Estimating** | Built in (priced line items, your cost data or Quotr's zip-code averages) | Through integrations (for example Ediphi) and exports; no built-in estimating module listed |"
+  },
+  {
+   "id": "BP-15-S096",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): bid management. Togal side is framing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S097",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-012/CLM-013 (in-review). /software/: \"RFQs and bid comparison when you need them\". Togal: procurement not mentioned on https://www.togal.ai/",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S098",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review). Togal pricing page lists only software plans, no estimating service: https://www.togal.ai/pricing — \"Everything in Growth, plus: Onboarding and training assistance\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S099",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058",
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "Quotr prices CLM-004/005/006/058 (in-review); trial CLM-007 (in-review; 30-day holiday offer live until Jan 15, CLM-068). Togal: https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S100",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-045"
+   ],
+   "severity": "medium",
+   "evidence": "\"Founded 2024\" — CLM-045 (to-confirm): 2023 (/disambiguation/, Crunchbase) vs 2024 (PitchBook, seed post). Togal side supported: https://refreshmiami.com/news/patrick-murphy-on-togal-ais-940-growth-in-2023/ — \"Our launch in 2022\"; \"going from 250 users to more than 2,600 users\"",
+   "fix": "| **Maturity** | Newer entrant, shipping fast | On the market since 2022, large-firm adoption |"
+  },
+  {
+   "id": "BP-15-S101",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Togal is framed as rooms/areas/finishes only, and its integrations are hidden. \"integrates with Ediphi, ServiceTitan, and Zebel\"; procurement and a built-in estimating module are not mentioned (https://www.togal.ai/); https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — Togal best for \"Multi-trade specialty subcontractors, including drywall, electrical, mechanical, plumbing...\"; \"Broadest trade coverage of any AI-native platform in this comparison\". Quotr \"Cloud\" not on live pages (CLM-056 to-confirm); \"per-seat\" ok (CLM-004).",
+   "fix": "| **Good to know** | Per-seat subscription (no perpetual license) | Broad trade coverage; integrates with Ediphi, ServiceTitan and Zebel; procurement lives in other systems |"
+  },
+  {
+   "id": "BP-15-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Source note; both links resolve (togal.ai/pricing, quotr.ai/pricing/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S111",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S116",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Togal trade pages include Drywall, Flooring, Painting: https://www.togal.ai/pricing — \"Drywall Takeoff Software\", \"Flooring Takeoff Software for Contractors\", \"Painting Takeoff Software for Contractors\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S117",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing — \"Trusted every day by thousands of professional builders.\"; https://refreshmiami.com/news/patrick-murphy-on-togal-ais-940-growth-in-2023/ — \"Our launch in 2022\"; \"going from 250 users to more than 2,600 users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S118",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Consistent with https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S124",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-059"
+   ],
+   "severity": "medium",
+   "evidence": "\"not just room boundaries\" implies Togal only measures rooms. Togal has an electrical trade page and https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — Togal best for \"Multi-trade specialty subcontractors, including drywall, electrical, mechanical, plumbing...\"; \"Broadest trade coverage of any AI-native platform in this comparison\". Quotr trade list matches /software/ (\"Electrical\", \"Concrete\", \"Plumbing\", \"HVAC\"); trade count is to-confirm (CLM-059).",
+   "fix": "**You bid across trades.** Quotr.ai has workflows for electrical, concrete, drywall, flooring, HVAC and plumbing, and reads mechanical, electrical, plumbing and structural sheets."
+  },
+  {
+   "id": "BP-15-S125",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation.",
+   "fix": "**You want to ask the drawings questions.** Quotr.ai's AI Agent reads the entire plan set, so you can ask in plain language for a count, a dimension or what is on a given sheet, instead of hunting through a 60-page set by hand."
+  },
+  {
+   "id": "BP-15-S126",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) supplier price comparison; CLM-013 (in-review) factory-direct procurement (windows, doors, cabinetry, flooring, bath).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S127",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review); /service/: \"our in-house estimators review the work\". Togal lists no service: https://www.togal.ai/pricing — \"Everything in Growth, plus: Onboarding and training assistance\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S128",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058",
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/058/007 (in-review); /pricing/ \"Per seat, no setup fee\". Note 30-day holiday offer until Jan 15 (CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S131",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S132",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "\"Up to 80% faster\" is never-use (CLM-064). The 20 h → 1–2 h part is RL Electric's quote (CLM-018) but is presented as a typical result.",
+   "fix": "* **Takeoff speed:** RL Electric says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-15-S133",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs may be used only with the \"Quotr internal benchmarking\" label plus a method page. Label present (\"internal benchmarking\", method described in one line), but no method page is linked. Sweep pre-tag \"blocked\" overridden per round-1 rule.",
+   "fix": "* **Accuracy:** 95–99% on clean vector PDFs in Quotr.ai's internal benchmarking against estimator-verified manual counts ([NEEDS DATA: link to method page])."
+  },
+  {
+   "id": "BP-15-S134",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-053"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-053 (to-confirm): \"$1.2B+\" has no counting method; no longer on the live blog index.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-15-S135",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"40% more bids per month\" appears only in Quotr's own seed post (\"customers tell us they're submitting 40% more bids a month\"); no data, sample or method, and not in the registry.",
+   "fix": "delete (or: Customers tell us they submit more bids each month. [NEEDS DATA: survey sample and method])"
+  },
+  {
+   "id": "BP-15-S136",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018",
+    "CLM-017"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review). Case study https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/ — \"More time spent on counting than on strategy\" → \"More capacity to respond with confidence\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S137",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-046",
+    "CLM-064"
+   ],
+   "severity": "medium",
+   "evidence": "\"$4M seed\" is to-confirm (CLM-046: $3.5M vs $4M vs $5M). The cited seed post is also the source of never-use \"up to 80%\" (CLM-064) and to-confirm \"$1.2B\" (CLM-053).",
+   "fix": "*(Accuracy is from Quotr.ai internal benchmarking against manual counts; the customer example is the published [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/).)*"
+  },
+  {
+   "id": "BP-15-S138",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Internal editing note (\"Confirm current before publishing\") is live on the published page; it tells readers the figures above are unchecked.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-15-S139",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S141",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) covers Quotr PDF/image upload. Togal side: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S142",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) covers Quotr AI drawing analysis. Togal side: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S143",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) covers Quotr auto quantity takeoff. Togal side: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S144",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) covers Quotr auto-counting and measurement. Togal side: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S145",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation. Togal side: https://www.togal.ai/pricing — \"Unlimited automated takeoffs\", \"Unlimited chat prompts\", \"Unlimited image/symbol searches\", \"Internal collaboration with any users in the account\"",
+   "fix": "| Ask-the-plans AI chat | Yes (Quotr.ai Agent reads the full set) | Yes (unlimited chat prompts) |"
+  },
+  {
+   "id": "BP-15-S146",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-008"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/pricing/ — Plus: \"AI area/symbol/wall detection tools\" (Lite: \"AI symbol detection\"). Togal: https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S147",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-059"
+   ],
+   "severity": "medium",
+   "evidence": "Togal is framed as strongest on architectural/area scopes while Quotr claims \"all trades\". Togal has an electrical trade page and https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — Togal best for \"Multi-trade specialty subcontractors, including drywall, electrical, mechanical, plumbing...\"; \"Broadest trade coverage of any AI-native platform in this comparison\". Quotr's \"all trades\" is not on live pages (23 trade pages / 26 sub-trades, CLM-059 to-confirm).",
+   "fix": "| Multi-trade sheets (MEP, structural) | Yes; workflows for electrical, HVAC, plumbing, drywall and concrete | Yes; trade pages from drywall and painting to electrical and glazing |"
+  },
+  {
+   "id": "BP-15-S148",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Same as S095: togal.ai lists no estimating module; it integrates with Ediphi.",
+   "fix": "| Estimate creation | Built in | Through integrations (for example Ediphi); no built-in module listed |"
+  },
+  {
+   "id": "BP-15-S149",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): bid management.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S150",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review) supplier price comparison; /software/ \"RFQs and bid comparison when you need them\". Togal lists none.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S151",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ — \"Use your cost database or Quotr's average costs by US zip code.\" Togal pricing page lists no cost database.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S152",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review). Togal lists no service.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S153",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-058",
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "Quotr prices registry-ok; Togal: https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S154",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-007 (in-review) 7-day trial (30-day holiday offer until Jan 15, CLM-068). Togal: https://www.togal.ai/pricing — \"Just hit “Try Now” and book your demo\"; no free trial listed",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S155",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-045"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S100: founding year is TO CONFIRM (CLM-045).",
+   "fix": "| Track record | Newer entrant | On the market since 2022, with large-firm adoption |"
+  },
+  {
+   "id": "BP-15-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S157",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034",
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; Quotr CLM-004/005 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S158",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; https://www.togal.ai/pricing — \"Unlimited automated takeoffs\", \"Unlimited chat prompts\", \"Unlimited image/symbol searches\", \"Internal collaboration with any users in the account\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S159",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "medium",
+   "evidence": "Togal's regional licence page (togal.ai/en-au/pricing-licenses, which listed $299.99 month-to-month and $249.99/mo annual prepaid) now returns 404, and togal.ai/pricing-licenses 301-redirects to https://www.togal.ai/pricing, which shows only \"$299 / mo per user, billed yearly\" (checked 2026-12-01).",
+   "fix": "Togal publishes one public rate: Growth at $299 per user per month, billed yearly. Ask Togal's sales team for multi-seat discounts."
+  },
+  {
+   "id": "BP-15-S160",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "All match registry (in-review). Trial: 30-day holiday offer live until Jan 15 (CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S161",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "Prices match CLM-004/005 and https://www.togal.ai/pricing (2026-12-01). Lite includes a custom cost database (/pricing/); procurement is open to all plans, Plus gets 10% off.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S162",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S163",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-008",
+    "CLM-012"
+   ],
+   "severity": "medium",
+   "evidence": "Procurement is not part of the Plus seat: /pricing/ \"One price for the job — no subscription\"; Plus only adds \"10% off materials through Quotr Procurement\". Estimating is already in Lite.",
+   "fix": "If you want the full workflow, Quotr.ai Plus adds advanced AI detection, the full Quotr database and 10% off materials bought through Quotr Procurement."
+  },
+  {
+   "id": "BP-15-S164",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S167",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S168",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S169",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Bid comparison/quote leveling on /software/ and /service/.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S170",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S171",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S172",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "Same as S076.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S173",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S175",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-057"
+   ],
+   "severity": "",
+   "evidence": "https://refreshmiami.com/news/patrick-murphy-on-togal-ais-940-growth-in-2023/ — \"Our launch in 2022\"; \"going from 250 users to more than 2,600 users\". Honest limitation; integrations are to-confirm (CLM-057).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S176",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores appear only in Quotr blog posts (e.g. best-togal-ai-alternatives-2026), not on live /software/, /pricing/ or /faq/ pages, and are not in the registry.",
+   "fix": "Like all AI takeoff, accuracy is highest on clean vector PDFs; on poor scans or non-standard symbols an estimator should review the counts before the bid goes out."
+  },
+  {
+   "id": "BP-15-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S178",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "/pricing/ \"Per seat, no setup fee\"; CLM-004 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S179",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S180",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"integrates with Ediphi, ServiceTitan, and Zebel\"; procurement and a built-in estimating module are not mentioned",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S181",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S184",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S185",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S186",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Supported by https://refreshmiami.com/news/patrick-murphy-on-togal-ais-940-growth-in-2023/ — \"Our launch in 2022\"; \"going from 250 users to more than 2,600 users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S187",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/058 (in-review); lower than Togal Growth $299 (https://www.togal.ai/pricing (2026-12-01)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S188",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S189",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S190",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S191",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S192",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-059"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S147: Togal covers electrical and multiple trades; https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — Togal best for \"Multi-trade specialty subcontractors, including drywall, electrical, mechanical, plumbing...\"; \"Broadest trade coverage of any AI-native platform in this comparison\"",
+   "fix": "| Multi-trade takeoff plus estimating and procurement in one tool | Quotr.ai |"
+  },
+  {
+   "id": "BP-15-S193",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S194",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S195",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S196",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S197",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S198",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S199",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S200",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S201",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S202",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S203",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S204",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S205",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S206",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S207",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S208",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S209",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"automatically detects, measures, counts, classifies and compares material quantities on construction documents\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S210",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/ — \"integrates with Ediphi, ServiceTitan, and Zebel\"; procurement and a built-in estimating module are not mentioned; same as S056.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S211",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S212",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S213",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-034"
+   ],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing (2026-12-01) — \"$299 / mo per user, billed yearly\"; Business \"Custom\" \"for teams with 4+ users\"; CLM-034 (in-review) matches.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S214",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Togal's regional licence page (togal.ai/en-au/pricing-licenses, which listed $299.99 month-to-month and $249.99/mo annual prepaid) now returns 404, and togal.ai/pricing-licenses 301-redirects to https://www.togal.ai/pricing, which shows only \"$299 / mo per user, billed yearly\" (checked 2026-12-01).",
+   "fix": "Togal's pricing page lists one public rate, Growth at $299 per user per month billed yearly; ask Togal's sales team for multi-seat or other terms."
+  },
+  {
+   "id": "BP-15-S215",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S216",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review) match. CLM-007 (in-review) 7-day trial; note live page now shows a 30-day holiday offer until Jan 15 (CLM-068). Same as S062.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S217",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-008",
+    "CLM-012"
+   ],
+   "severity": "high",
+   "evidence": "https://quotr.ai/pricing/ (snapshot 2026-12-01): Plus adds \"Advanced AI / AI area/symbol/wall detection tools / Full Quotr database / 2 hours guided onboarding / Project sharing / 10% off materials through Quotr Procurement\". Neither plan lists bidding as a plan feature; /software/ says the free trial lets you \"run AI takeoff, build estimates, and send bids\". Procurement: \"One price for the job — no subscription\". So Plus does not add procurement (it adds 10% off it), and nothing on the page says bidding is Plus-only.",
+   "fix": "Lite includes unlimited AI takeoff, a basic AI Agent and your own cost database; Plus adds advanced AI, area/symbol/wall detection, the full Quotr database, guided onboarding, project sharing and 10% off materials through Quotr Procurement."
+  },
+  {
+   "id": "BP-15-S218",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S219",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs may be used only with the \"Quotr internal benchmarking\" label plus a method page. Label present (\"internally\"), but no method page is linked. Sweep pre-tag \"blocked\" overridden per round-1 rule. Same as S065.",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reaches 95–99% accuracy on counts on clean vector PDFs ([NEEDS DATA: link to published method page]), with confidence scores flagging which items to review."
+  },
+  {
+   "id": "BP-15-S220",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores appear only in Quotr blog posts (e.g. best-togal-ai-alternatives-2026), not on live /software/, /pricing/ or /faq/ pages, and are not in the registry. The review-by-estimator advice itself is sound.",
+   "fix": "On poor scans or non-standard symbols, an estimator should check the AI's counts before the bid goes out."
+  },
+  {
+   "id": "BP-15-S221",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S222",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr has an AI Agent that answers questions about the drawings.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S223",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review) covers the Quotr AI Agent (\"reads your plans directly\", quotr.ai/software). \"Cited back to the exact sheet\" is not on any live product page (only Quotr blog posts); needs Quotr confirmation.",
+   "fix": "Quotr.ai's AI Agent reads the whole plan set, so you can ask in plain language for a device count, a room dimension or what is shown on a given sheet."
+  },
+  {
+   "id": "BP-15-S224",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S225",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.togal.ai/pricing — \"Unlimited automated takeoffs\", \"Unlimited chat prompts\", \"Unlimited image/symbol searches\", \"Internal collaboration with any users in the account\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S226",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S227",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S228",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S229",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S230",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S231",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "Same as S076.",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S232",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S233",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S234",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S235",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S236",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S237",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Author role and day-to-day work are not in the registry.",
+   "fix": "Keep after Quotr confirms Xian Li's title and role."
+  },
+  {
+   "id": "BP-15-S238",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S239",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S240",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-15-S241",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

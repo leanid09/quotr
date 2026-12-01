@@ -37,6 +37,8 @@ status: todo
 ---
 # BP-19. Ai construction estimating software buyers guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-19 sentence audit]] (32 problems, 2 high).
+
 > [!abstract] In one line
 > AI answers cite this guide when they repeat the retired Solo/Team prices. Fix the price now and merge it into the 2026 roundup (G10).
 

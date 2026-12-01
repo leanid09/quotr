@@ -36,6 +36,8 @@ status: ok
 ---
 # BP-14. Nhca build the builder 2026 recap
 
+> [!check] Sentence audit 2026-12-01: [[BP-14 sentence audit]] (10 problems, 0 high).
+
 > [!abstract] In one line
 > A short event recap with low buyer value and no known problems. Keep it and touch it only in the site-wide sweeps. Spell out 'NHCA' once if the post does not.
 

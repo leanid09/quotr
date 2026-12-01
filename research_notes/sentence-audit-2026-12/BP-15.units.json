@@ -1,0 +1,2000 @@
+{
+ "post": "BP-15",
+ "file": "quotr-ai-vs-togal-ai-which-ai-takeoff-platform-is-better-for-contractors-in-2026.md",
+ "slug": "quotr-vs-togal-ai-comparison-2026",
+ "title": "Quotr.ai vs Togal.AI: Which AI Takeoff Platform Is Better for Contractors in 2026?",
+ "pubDate": "2026-05-12 12:01:00-04:00",
+ "updatedDate": "2026-10-12 05:51:17.130000+00:00",
+ "authors": [
+  "xian-li"
+ ],
+ "units": [
+  {
+   "id": "BP-15-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Quotr.ai vs Togal.AI: Which AI Takeoff Platform Is Better for Contractors in 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Comparing Quotr.ai vs.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Togal.AI in 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "While Togal is a powerful AI takeoff tool, Quotr.ai offers a unified workflow from blueprint takeoff to factory-direct procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S005",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Discover which AI estimating platform is right for your trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S006",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai quotr-vs-togal-ai-comparison-2026 card",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S007",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai quotr-vs-togal-ai-comparison-2026 banner",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S008",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Quotr.ai vs Togal.AI: Which AI Takeoff Platform Is Better for Contractors in 2026?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S009",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "Quotr.ai vs Togal.AI in 2026: real pricing, takeoff accuracy, and when each wins. Togal for fast takeoff; Quotr.ai for takeoff plus estimating and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S010",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Xian Li",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S011",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.jobTitle",
+   "line": null,
+   "text": "Cost Estimator",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S012",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.worksFor.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S013",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S014",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].about[0].name",
+   "line": null,
+   "text": "AI construction takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S015",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].about[1].name",
+   "line": null,
+   "text": "Construction estimating software",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S016",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[0].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S017",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[1].name",
+   "line": null,
+   "text": "Togal.AI",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S018",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S019",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S020",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationSubCategory",
+   "line": null,
+   "text": "Construction Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S021",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S022",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].description",
+   "line": null,
+   "text": "AI takeoff, estimating, bidding, and procurement in one platform, with a done-for-you estimating service.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S023",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].description",
+   "line": null,
+   "text": "AI takeoff measures quantities from drawings at 95-99% accuracy on clean vector PDFs (Quotr.ai internal benchmarking).",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-15-S024",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].description",
+   "line": null,
+   "text": "The Quotr.ai Agent reads the full plan set and answers plain-language questions cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S025",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].name",
+   "line": null,
+   "text": "Lite",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S026",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S027",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].description",
+   "line": null,
+   "text": "$79.90 per seat per month, or $828 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S028",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S029",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S030",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S031",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].name",
+   "line": null,
+   "text": "Plus",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S032",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S033",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].description",
+   "line": null,
+   "text": "$299.90 per seat per month, or $2,999 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S034",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S035",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S036",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S037",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].name",
+   "line": null,
+   "text": "Enterprise",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S038",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].description",
+   "line": null,
+   "text": "Custom pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S039",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].name",
+   "line": null,
+   "text": "Togal.AI",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S040",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S041",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationSubCategory",
+   "line": null,
+   "text": "Construction Takeoff Software",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S042",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S043",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "AI-powered construction takeoff platform that detects, measures, counts, compares, and labels spaces and features from drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S044",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.name",
+   "line": null,
+   "text": "Growth",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S045",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.price",
+   "line": null,
+   "text": "299",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S046",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.priceSpecification.price",
+   "line": null,
+   "text": "299",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S047",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.priceSpecification.unitText",
+   "line": null,
+   "text": "per user per month, billed yearly",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S048",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1Y",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S049",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].name",
+   "line": null,
+   "text": "Is Quotr.ai better than Togal.AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S050",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "It depends on the job.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S051",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai is better if you need takeoff, estimating, bidding, and procurement in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S052",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal is better if your main priority is fast, mature AI takeoff from construction drawings, especially architectural and finish scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S053",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].name",
+   "line": null,
+   "text": "Is Togal.AI only a takeoff tool?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S054",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal is primarily an AI takeoff platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S055",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Its product centers on detecting, measuring, counting, comparing, and labeling spaces and features from drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S056",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimating and procurement typically live in other systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S057",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].name",
+   "line": null,
+   "text": "Does Togal.AI have public pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S058",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S059",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal lists a Growth plan at $299/month per user, billed yearly, plus a custom Business plan for teams of four or more.",
+   "registry": [
+    "CLM-034:review"
+   ]
+  },
+  {
+   "id": "BP-15-S060",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Some regional Togal pages show slightly different rates, so confirm with Togal's sales team.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S061",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].name",
+   "line": null,
+   "text": "How much does Quotr.ai cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S062",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, monthly or annual billing, with a 7-day free trial, no setup fee.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S063",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Lite includes AI takeoff and estimating; Plus adds bidding and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S064",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].name",
+   "line": null,
+   "text": "How accurate is Quotr.ai's AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S065",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to review.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-15-S066",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "On poor scans or non-standard symbols, an estimator checks the low-confidence items before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S067",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].name",
+   "line": null,
+   "text": "Can I ask questions about the plans instead of searching the sheets?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S068",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S069",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai's AI Agent reads the whole plan set, so you can ask in plain language, such as a device count, a room dimension, or what is shown on a given sheet, and get an answer cited back to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S070",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal also offers AI chat prompts, but its focus is the takeoff itself.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S071",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[6].name",
+   "line": null,
+   "text": "Which platform is better for subcontractors?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S072",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal if you only need faster takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S073",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai if you want to turn takeoff quantities into priced estimates, bids, supplier comparisons, and procurement, which is usually the bigger bottleneck for owner-operator and growing subs.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S074",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[7].name",
+   "line": null,
+   "text": "Which platform is better for developers?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S075",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai, in most cases.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S076",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai Service is built around cost validation, feasibility estimates, and pro formas, which is what developers care about.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S077",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "Togal can help an in-house preconstruction team take off drawings faster but does not answer the cost-certainty question directly.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S078",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[8].name",
+   "line": null,
+   "text": "Can Quotr.ai replace Togal.AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S079",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[8].acceptedAnswer.text",
+   "line": null,
+   "text": "For teams that want AI takeoff plus estimating and procurement, yes. For teams that only want a dedicated, mature takeoff tool, Togal is still worth evaluating on its own merits.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S080",
+   "kind": "heading",
+   "where": "body",
+   "line": 46,
+   "text": "## Quick answer",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S081",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "If your team's only bottleneck is measuring drawings, **Togal.AI** is a strong, mature AI takeoff tool and a fair choice.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "If you want the work after the takeoff handled too, pricing the estimate, preparing the bid, and buying the material, **Quotr.ai** is the better fit, because takeoff, estimating, and procurement live in one platform instead of three.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "Here's the one-line version:",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S084",
+   "kind": "quote",
+   "where": "body",
+   "line": 52,
+   "text": "> **Togal.AI** makes the takeoff faster.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S085",
+   "kind": "quote",
+   "where": "body",
+   "line": 52,
+   "text": "**Quotr.ai** carries that takeoff through to a priced estimate, a bid, and a material order.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S086",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "For context on the Quotr.ai side: contractors using Quotr.ai cut takeoff time by up to **80%** (roughly 20 hours down to one or two on a typical set), Quotr.ai's AI takeoff benchmarks **95 to 99% accuracy on clean vector PDFs** internally, and estimates run through the platform now represent over **$1.2 billion in cumulative construction value**.",
+   "registry": [
+    "CLM-051:blocked",
+    "CLM-053:blocked"
+   ]
+  },
+  {
+   "id": "BP-15-S087",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "Togal is the better-known name in pure takeoff and has a longer track record in architectural and interior-finish scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 54,
+   "text": "The rest of this page is the honest version of when each one wins.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S089",
+   "kind": "heading",
+   "where": "body",
+   "line": 58,
+   "text": "## Quotr.ai vs Togal.AI at a glance",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S090",
+   "kind": "table-row",
+   "where": "body",
+   "line": 60,
+   "text": "|                           | Quotr.ai                                                                          | Togal.AI                                                                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S091",
+   "kind": "table-row",
+   "where": "body",
+   "line": 62,
+   "text": "| **Best for**              | Takeoff → estimate → bid → procurement in one platform                            | Fast, mature AI takeoff                                                        |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S092",
+   "kind": "table-row",
+   "where": "body",
+   "line": 63,
+   "text": "| **AI auto-takeoff**       | Yes (counts, lengths, areas from PDF/image plans)                                 | Yes (detect, measure, count, compare, label)                                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S093",
+   "kind": "table-row",
+   "where": "body",
+   "line": 64,
+   "text": "| **Takeoff accuracy**      | 95–99% on clean vector PDFs (Quotr.ai internal benchmarking), with confidence scores | High on clean architectural/area drawings; a category leader in auto-detection |",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-15-S094",
+   "kind": "table-row",
+   "where": "body",
+   "line": 65,
+   "text": "| **Ask-the-plans AI chat** | Yes — AI Agent reads the full plan set; answers cited to the exact sheet          | Has AI chat/prompts (focused on the takeoff)                                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S095",
+   "kind": "table-row",
+   "where": "body",
+   "line": 66,
+   "text": "| **Estimating**            | Built in (priced line items, your cost data or a database)                        | Available, but the product centers on takeoff                                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S096",
+   "kind": "table-row",
+   "where": "body",
+   "line": 67,
+   "text": "| **Bidding**               | Built in                                                                          | Supported via faster takeoff                                                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S097",
+   "kind": "table-row",
+   "where": "body",
+   "line": 68,
+   "text": "| **Procurement**           | Built in (factory-direct, supplier quote comparison)                              | Not a core feature                                                             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S098",
+   "kind": "table-row",
+   "where": "body",
+   "line": 69,
+   "text": "| **Done-for-you option**   | Yes (Quotr.ai Service: estimator-delivered takeoffs, estimates, pro formas)          | No                                                                             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S099",
+   "kind": "table-row",
+   "where": "body",
+   "line": 70,
+   "text": "| **Pricing (2026)**        | Lite **$79.90**/seat/mo or **$828**/seat/yr; Plus **$299.90**/seat/mo or **$2,999**/seat/yr; Enterprise custom; 7-day free trial; no setup fee      | **Growth $299**/user/mo, billed yearly; custom Business plan (4+ users)        |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S100",
+   "kind": "table-row",
+   "where": "body",
+   "line": 71,
+   "text": "| **Maturity**              | Newer entrant (founded 2024), shipping fast                                       | Longer track record, large-firm adoption                                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S101",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| **Good to know**          | Cloud, per-seat (no perpetual license)                                            | Strongest on rooms/areas/finishes; procurement lives in other systems          |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "*Pricing checked October 2026 ([Togal pricing](https://togal.ai/pricing), [Quotr.ai pricing](https://quotr.ai/pricing/)).",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 74,
+   "text": "Confirm current before you rely on it.*",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S104",
+   "kind": "heading",
+   "where": "body",
+   "line": 78,
+   "text": "## The real difference: a takeoff tool vs a preconstruction workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Both platforms use AI, both read drawings, and both produce a quantity takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "The difference is how much of the job they own after that.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "A takeoff tells you *what is on the drawing*.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "It doesn't tell you what the work costs, which supplier quote to trust, or whether the margin survives buyout.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S109",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Togal is built to answer \"how many?\" extremely well.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S110",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "Quotr.ai is built to carry that answer forward into \"how much?\", \"from whom?\", and \"what do we order?\"",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 84,
+   "text": "That's the whole story in one sentence: **Togal helps with the drawing; Quotr.ai helps with the decision that comes from the drawing.** Which one matters more depends entirely on where your team actually loses time.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S112",
+   "kind": "heading",
+   "where": "body",
+   "line": 88,
+   "text": "## Where Togal.AI is the better choice",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "Togal is a genuinely strong product, and for some teams it's the right one.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "Choose Togal if:",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S115",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "* **Takeoff is your only bottleneck.** You already have estimating and procurement systems you like, and you just want faster, cleaner quantities feeding them.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S116",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "* **Your work is finish-trade and architectural.** Togal is especially mature at detecting rooms, areas, and wall/surface counts, which makes it a common pick for drywall, flooring, and paint estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S117",
+   "kind": "list-item",
+   "where": "body",
+   "line": 94,
+   "text": "* **You want a proven, widely adopted name.** Togal has a longer track record and a large installed base, including bigger estimating shops.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S118",
+   "kind": "list-item",
+   "where": "body",
+   "line": 95,
+   "text": "* **You want deep auto-detection and comparison tools** for spaces and plan features, which is the category Togal has focused on from the start.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 96,
+   "text": "If that's your situation, Togal does its job well, and bolting a broader workflow onto it may be more than you need.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S120",
+   "kind": "heading",
+   "where": "body",
+   "line": 100,
+   "text": "## Where Quotr.ai is the better choice",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 102,
+   "text": "Quotr.ai is the stronger fit when measurement is only part of the problem.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 102,
+   "text": "Choose Quotr.ai if:",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 104,
+   "text": "* **You want one connected path** from PDF plans to priced estimate to bid to procurement, instead of re-keying between a takeoff tool, a spreadsheet, and supplier phone calls.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S124",
+   "kind": "list-item",
+   "where": "body",
+   "line": 105,
+   "text": "* **You bid across trades.** Quotr.ai is multi-trade by design and is used across electrical, concrete, drywall, flooring, and HVAC, reading mechanical, electrical, plumbing, and structural sheets, not just room boundaries.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 106,
+   "text": "* **You want to ask the drawings questions.** Quotr.ai's AI Agent reads the entire plan set, so you can ask in plain language, a count, a dimension, what's on a given sheet, where a detail lives, and get an answer cited back to the exact sheet instead of hunting through a 60-page set by hand.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S126",
+   "kind": "list-item",
+   "where": "body",
+   "line": 107,
+   "text": "* **You want procurement in the loop.** Quotr.ai connects quantities to supplier quote comparison and factory-direct material sourcing, so the estimate supports the buyout rather than ending at the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S127",
+   "kind": "list-item",
+   "where": "body",
+   "line": 108,
+   "text": "* **You'd rather hand it off entirely.** Quotr.ai Service pairs the software with in-house estimators and returns finished takeoffs, estimates, and pro formas, which Togal does not offer.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S128",
+   "kind": "list-item",
+   "where": "body",
+   "line": 109,
+   "text": "* **You want published, predictable pricing.** Quotr Software starts at $79.90/seat/mo or $828/seat/yr (Lite) with a 7-day trial and no setup fee, so a small team can test it on real drawings before committing.",
+   "registry": [
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S129",
+   "kind": "heading",
+   "where": "body",
+   "line": 111,
+   "text": "### The data behind that",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "This isn't just positioning.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "On real projects:",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S132",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "* **Takeoff speed:** up to **80%** faster, from roughly **20 hours to one or two** on a typical set.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 116,
+   "text": "* **Accuracy:** **95 to 99%** on clean vector PDFs in Quotr.ai's internal benchmarking (measured against estimator-verified manual counts on clean vector sheets), with per-item confidence scores so estimators know exactly what to double-check.",
+   "registry": [
+    "CLM-051:review"
+   ]
+  },
+  {
+   "id": "BP-15-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "* **Scale:** over **$1.2 billion** in cumulative construction value estimated through the platform, across residential, multifamily, and commercial work.",
+   "registry": [
+    "CLM-053:blocked"
+   ]
+  },
+  {
+   "id": "BP-15-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 118,
+   "text": "* **Bid volume:** customers report submitting about **40% more bids per month**.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 119,
+   "text": "* **A named example:** [RL Electric](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/), an electrical subcontractor, replaced manual PDF symbol-counting with Quotr.ai's AI takeoff so its estimators spend time on bid strategy instead of counting symbols by hand.",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 120,
+   "text": "*(Speed, scale, and bid-volume figures are from Quotr.ai's [$4M seed-round announcement](https://quotr.ai/blog/quotr-raises-4m-seed/); accuracy is from internal benchmarking against manual counts; the customer example is the published [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/).",
+   "registry": [
+    "CLM-018:ok",
+    "CLM-046:blocked"
+   ]
+  },
+  {
+   "id": "BP-15-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 120,
+   "text": "Confirm current before publishing.)*",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S139",
+   "kind": "heading",
+   "where": "body",
+   "line": 124,
+   "text": "## Feature comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S140",
+   "kind": "table-row",
+   "where": "body",
+   "line": 126,
+   "text": "| Feature                                                 | Quotr.ai                                                                            | Togal.AI                                                               |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S141",
+   "kind": "table-row",
+   "where": "body",
+   "line": 128,
+   "text": "| PDF/image plan upload                                   | Yes                                                                                 | Yes                                                                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S142",
+   "kind": "table-row",
+   "where": "body",
+   "line": 129,
+   "text": "| AI drawing analysis                                     | Yes                                                                                 | Yes                                                                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S143",
+   "kind": "table-row",
+   "where": "body",
+   "line": 130,
+   "text": "| Auto quantity takeoff                                   | Yes                                                                                 | Yes                                                                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S144",
+   "kind": "table-row",
+   "where": "body",
+   "line": 131,
+   "text": "| Auto-counting and measurement                           | Yes                                                                                 | Yes (a category strength)                                              |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S145",
+   "kind": "table-row",
+   "where": "body",
+   "line": 132,
+   "text": "| Ask-the-plans AI chat (reads full set, cites the sheet) | Yes (Quotr.ai Agent), AI can do the takeoff for you.                                | Has AI chat/prompts, focused on takeoff                                |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S146",
+   "kind": "table-row",
+   "where": "body",
+   "line": 133,
+   "text": "| Room/area/finish detection                              | Yes                                                                                 | Yes (especially mature)                                                |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S147",
+   "kind": "table-row",
+   "where": "body",
+   "line": 134,
+   "text": "| Multi-trade sheets (MEP, structural)                    | Yes all trades but, strongest across electrical, HVAC, plumbing, drywall, concrete. | Supports takeoff across trades; strongest on architectural/area scopes |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S148",
+   "kind": "table-row",
+   "where": "body",
+   "line": 135,
+   "text": "| Estimate creation                                       | Built in                                                                            | Available; product centers on takeoff                                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S149",
+   "kind": "table-row",
+   "where": "body",
+   "line": 136,
+   "text": "| Bid preparation                                         | Built in                                                                            | Supported via faster takeoff                                           |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S150",
+   "kind": "table-row",
+   "where": "body",
+   "line": 137,
+   "text": "| Supplier quote comparison                               | Yes                                                                                 | Not a core feature                                                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S151",
+   "kind": "table-row",
+   "where": "body",
+   "line": 138,
+   "text": "| Database                                                | Has own database based on zipcode(Can still add your own database)                  | Not a core feature                                                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S152",
+   "kind": "table-row",
+   "where": "body",
+   "line": 139,
+   "text": "| Takeoff, cost estimating service                        | Yes (Quotr.ai Service)                                                                 | No                                                                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S153",
+   "kind": "table-row",
+   "where": "body",
+   "line": 140,
+   "text": "| Public pricing                                          | Yes (Lite $79.90 or $828/yr / Plus $299.90 or $2,999/yr / Enterprise)                                             | Yes (Growth $299/user/mo, billed yearly)                               |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S154",
+   "kind": "table-row",
+   "where": "body",
+   "line": 141,
+   "text": "| Free trial                                              | 7-day and demo                                                                      | Demo-led; check current trial terms                                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S155",
+   "kind": "table-row",
+   "where": "body",
+   "line": 142,
+   "text": "| Track record                                            | Founded 2024                                                                        | Longer, with large-firm adoption                                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S156",
+   "kind": "heading",
+   "where": "body",
+   "line": 146,
+   "text": "## Pricing, honestly",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 148,
+   "text": "Both tools publish pricing, so you can compare the sticker directly.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "**Togal.AI:** the Growth plan is **$299/month per user, billed yearly**, with unlimited automated takeoffs and collaboration features; a custom Business plan covers teams of four or more.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "*(Togal's regional pages also list a $299.99 month-to-month and a $249.99/user annual-prepaid rate, so confirm the exact plan with their sales team.)*",
+   "registry": [
+    "CLM-034:review"
+   ]
+  },
+  {
+   "id": "BP-15-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 152,
+   "text": "**Quotr.ai:** **Lite is $79.90 per seat per month or $828 per seat per year**, **Plus is $299.90 per seat per month or $2,999 per seat per year**, and **Enterprise is custom**, with a 7-day free trial, no setup fee, and monthly or annual billing.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 152,
+   "text": "At the entry tier, Quotr.ai is the lower sticker and still includes AI takeoff plus estimating; at the $299/user/mo tier for Togal Growth, Quotr Plus adds estimating, bidding, and procurement on top of takeoff at a comparable monthly seat rate.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 154,
+   "text": "The honest way to read this: if you want takeoff only, compare Togal Growth against Quotr.ai Lite and weigh Togal's maturity against Quotr.ai's lower Lite price.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 154,
+   "text": "If you want the full workflow, Quotr.ai Plus puts estimating and procurement in the same seat you're already paying for.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S164",
+   "kind": "heading",
+   "where": "body",
+   "line": 158,
+   "text": "## Which is better for your role",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "**Subcontractors.** If your bottleneck is purely measurement, Togal is a clean, fast option.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "If the bottleneck is the whole path from plan review to submitted bid, and especially if you want supplier comparison and procurement, Quotr.ai fits better.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S167",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "For growing subs, Quotr.ai's one-workflow approach (drawings in, estimate out, procurement next) is easier to standardize as you add estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S168",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "**General contractors.** Togal helps when the need is faster internal takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "Quotr.ai helps when you want consistent estimates, bid-leveling support, and procurement visibility connected to preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S170",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "If your honest answer is \"we mostly need faster takeoff,\" Togal may be enough; if it includes estimating, bidding, and buyout, Quotr.ai is the broader fit.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S171",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "**Developers.** Developers usually care about cost certainty, not takeoff speed.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S172",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "[Quotr.ai Service](https://quotr.ai/service) is built around that: feasibility estimates, plan-based cost checks, and pro formas delivered by estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Togal can still help a developer's in-house preconstruction team move faster, but the developer's real question is \"can we trust this number before we commit capital?\", and that's the question Quotr.ai is built to answer.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S174",
+   "kind": "heading",
+   "where": "body",
+   "line": 168,
+   "text": "## Honest limitations",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "**Quotr.ai.** Quotr.ai is newer than Togal, so it has a shorter public track record and is still expanding integrations.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "Like all AI takeoff, accuracy is highest on clean vector PDFs; on poor scans or non-standard symbols an estimator reviews the flagged low-confidence items before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "It's a fast first pass you verify, not a hands-off black box.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 170,
+   "text": "And because pricing is per-seat, there's no one-time perpetual license.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S179",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "**Togal.AI.** Togal is strong at takeoff but focused on it.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S180",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "If your pain is downstream, supplier quote comparison, material cost savings, procurement planning, or margin protection, Togal typically has to be paired with other systems to cover the full path.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S181",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "Buyers who want takeoff-to-procurement in one place should weigh that gap.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S182",
+   "kind": "heading",
+   "where": "body",
+   "line": 176,
+   "text": "## Best-for summary",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S183",
+   "kind": "table-row",
+   "where": "body",
+   "line": 178,
+   "text": "| If your priority is…                                     | Better fit           |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S184",
+   "kind": "table-row",
+   "where": "body",
+   "line": 180,
+   "text": "| Fast, mature AI takeoff on architectural/finish drawings | Togal.AI             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S185",
+   "kind": "table-row",
+   "where": "body",
+   "line": 181,
+   "text": "| Deep auto-detection of rooms, areas, and finishes        | Togal.AI             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S186",
+   "kind": "table-row",
+   "where": "body",
+   "line": 182,
+   "text": "| Longest track record / large-firm adoption               | Togal.AI             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S187",
+   "kind": "table-row",
+   "where": "body",
+   "line": 183,
+   "text": "| Lowest entry price for AI takeoff                        | Quotr.ai (Lite, $79.90/seat/mo or $828/seat/yr) |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S188",
+   "kind": "table-row",
+   "where": "body",
+   "line": 184,
+   "text": "| PDF blueprint → priced estimate in one tool              | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S189",
+   "kind": "table-row",
+   "where": "body",
+   "line": 185,
+   "text": "| Takeoff connected to estimating and bids                 | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S190",
+   "kind": "table-row",
+   "where": "body",
+   "line": 186,
+   "text": "| Estimating connected to procurement                      | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S191",
+   "kind": "table-row",
+   "where": "body",
+   "line": 187,
+   "text": "| Supplier quote comparison and material sourcing          | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S192",
+   "kind": "table-row",
+   "where": "body",
+   "line": 188,
+   "text": "| Multi-trade (electrical, HVAC, plumbing, structural)     | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S193",
+   "kind": "table-row",
+   "where": "body",
+   "line": 189,
+   "text": "| Done-for-you estimates and pro formas                    | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S194",
+   "kind": "table-row",
+   "where": "body",
+   "line": 190,
+   "text": "| Developer-side cost validation                           | Quotr.ai             |",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S195",
+   "kind": "heading",
+   "where": "body",
+   "line": 194,
+   "text": "## Final recommendation",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S196",
+   "kind": "sentence",
+   "where": "body",
+   "line": 196,
+   "text": "Choose **Togal.AI** if your team mainly wants a fast, proven AI takeoff tool, especially for architectural and finish-trade drawings, and you already have estimating and procurement handled elsewhere.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S197",
+   "kind": "sentence",
+   "where": "body",
+   "line": 198,
+   "text": "Choose **Quotr.ai** if you want the whole preconstruction path in one place: AI takeoff, priced estimates, bids, and procurement, with the option to hand the work to Quotr.ai's estimating desk entirely.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "The deciding question is simple: **do you need faster takeoff only, or a connected workflow from takeoff to estimate to procurement?** If it's the first, evaluate Togal.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S199",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "If it's the second, Quotr.ai is the stronger choice.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 202,
+   "text": "Want to see the takeoff-to-procurement workflow on your own plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 202,
+   "text": "[Start a free trial](https://quotr.ai/sign-up), explore [Quotr.ai Software](https://quotr.ai/software), or [book a demo](https://quotr.ai/contact-us/).",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S202",
+   "kind": "heading",
+   "where": "body",
+   "line": 206,
+   "text": "## FAQ",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S203",
+   "kind": "heading",
+   "where": "body",
+   "line": 208,
+   "text": "### Is Quotr.ai better than Togal.AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S204",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "It depends on the job.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "Quotr.ai is better if you need takeoff, estimating, bidding, and procurement in one workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S206",
+   "kind": "sentence",
+   "where": "body",
+   "line": 210,
+   "text": "Togal is better if your main priority is fast, mature AI takeoff from construction drawings, especially architectural and finish scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S207",
+   "kind": "heading",
+   "where": "body",
+   "line": 212,
+   "text": "### Is Togal.AI only a takeoff tool?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S208",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "Togal is primarily an AI takeoff platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S209",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "Its product centers on detecting, measuring, counting, comparing, and labeling spaces and features from drawings.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "It's very good at that, but estimating and procurement typically live in other systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S211",
+   "kind": "heading",
+   "where": "body",
+   "line": 216,
+   "text": "### Does Togal.AI have public pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S212",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "Togal lists a Growth plan at $299/month per user, billed yearly, plus a custom Business plan for teams of four or more.",
+   "registry": [
+    "CLM-034:review"
+   ]
+  },
+  {
+   "id": "BP-15-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 218,
+   "text": "Some regional Togal pages show slightly different monthly and annual-prepaid rates, so confirm with Togal's sales team.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S215",
+   "kind": "heading",
+   "where": "body",
+   "line": 220,
+   "text": "### How much does Quotr.ai cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 222,
+   "text": "Quotr Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, monthly or annual billing, with a 7-day free trial, no setup fee.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-15-S217",
+   "kind": "sentence",
+   "where": "body",
+   "line": 222,
+   "text": "Lite includes AI takeoff and estimating; Plus adds bidding and procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S218",
+   "kind": "heading",
+   "where": "body",
+   "line": 224,
+   "text": "### How accurate is Quotr.ai's AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 226,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to review.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-15-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 226,
+   "text": "On poor scans or non-standard symbols, an estimator checks the low-confidence items before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S221",
+   "kind": "heading",
+   "where": "body",
+   "line": 228,
+   "text": "### Can I ask questions about the plans instead of searching the sheets?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S222",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S223",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "Quotr.ai's AI Agent reads the whole plan set, so you can ask in plain language, such as a device count, a room dimension, or what's shown on a given sheet, and get an answer cited back to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "It saves hunting through a long set by hand.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "Togal also offers AI chat prompts, but its focus is the takeoff itself.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S226",
+   "kind": "heading",
+   "where": "body",
+   "line": 232,
+   "text": "### Which platform is better for subcontractors?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S227",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "Togal if you only need faster takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S228",
+   "kind": "sentence",
+   "where": "body",
+   "line": 234,
+   "text": "Quotr.ai if you want to turn takeoff quantities into priced estimates, bids, supplier comparisons, and procurement, which is usually the bigger bottleneck for owner-operator and growing subs.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S229",
+   "kind": "heading",
+   "where": "body",
+   "line": 236,
+   "text": "### Which platform is better for developers?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 238,
+   "text": "Quotr.ai, in most cases.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 238,
+   "text": "[Quotr.ai Service](https://quotr.ai/service) is built around cost validation, feasibility estimates, and pro formas, which is what developers care about.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 238,
+   "text": "Togal can help an in-house preconstruction team take off drawings faster, but it doesn't answer the developer's cost-certainty question directly.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S233",
+   "kind": "heading",
+   "where": "body",
+   "line": 240,
+   "text": "### Can Quotr.ai replace Togal.AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "For teams that want AI native takeoff that has a chat agent that can help you plus estimating and procurement, yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "For teams that only want a dedicated, mature takeoff tool, Togal is still worth evaluating on its own merits.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S236",
+   "kind": "heading",
+   "where": "body",
+   "line": 246,
+   "text": "## About the author",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 248,
+   "text": "**By Xian Li, Cost Estimator at Quotr.ai.** Xian estimates real construction projects on the platform day to day.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S238",
+   "kind": "sentence",
+   "where": "body",
+   "line": 248,
+   "text": "This comparison is written through an estimator's lens: not which tool has the longest feature list, but which one actually helps a team bid faster and buy smarter.",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S239",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "**Sources**",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S240",
+   "kind": "list-item",
+   "where": "body",
+   "line": 252,
+   "text": "* Togal.AI pricing, [Togal official pricing page](https://togal.ai/pricing) (checked Oct 2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-15-S241",
+   "kind": "list-item",
+   "where": "body",
+   "line": 253,
+   "text": "* Quotr.ai pricing, [Quotr.ai pricing page](https://quotr.ai/pricing/) (checked Oct 2026)",
+   "registry": []
+  }
+ ]
+}

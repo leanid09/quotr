@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-13. Blueprint to priced estimate workflow
 
+> [!check] Sentence audit 2026-12-01: [[BP-13 sentence audit]] (17 problems, 1 high).
+
 > [!abstract] In one line
 > Search did not return this post. Its own phrase returned other Quotr posts, and the PDF-blueprint post already carries an upload-to-estimate-to-procurement workflow. The agreed G12 map folds it into that post, which reverses the vault's earlier plan.
 

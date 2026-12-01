@@ -42,6 +42,8 @@ status: todo
 ---
 # BP-20. Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procurement (2026)
 
+> [!check] Sentence audit 2026-12-01: [[BP-20 sentence audit]] (92 problems, 20 high).
+
 > [!abstract] In one line
 > Brand head-to-head for D-027 that Perplexity already uses in brand answers. It probably still shows the retired Solo $299.90 / Team $499.90 pricing and is missing from A2's named list. It also blends two PlanSwift prices, has an unclear date, and carries '2026' in the slug and, per a search result, in the title.
 
