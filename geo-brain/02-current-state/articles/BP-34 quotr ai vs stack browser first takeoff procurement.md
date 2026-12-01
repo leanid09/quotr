@@ -39,6 +39,8 @@ status: todo
 ---
 # BP-34. Quotr.ai vs STACK: Browser-First Takeoff With and Without Procurement
 
+> [!check] Sentence audit 2026-12-01: [[BP-34 sentence audit]] (50 problems, 11 high).
+
 > [!abstract] In one line
 > A balanced head-to-head with a clear angle: both tools run in the browser, and the difference is what happens after takeoff. It is the page for D-026 and tracked prompt T21, and Perplexity uses it in brand answers. But its STACK and Quotr prices are unverified, and answers blend it with stack-alternative's errors.
 

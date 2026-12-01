@@ -48,6 +48,8 @@ status: todo
 ---
 # BP-32. The Best Togal.AI Alternative by Trade (2026)
 
+> [!check] Sentence audit 2026-12-01: [[BP-32 sentence audit]] (32 problems, 4 high).
+
 > [!abstract] In one line
 > The Togal post Perplexity cited in V1, the only unbranded answer that named Quotr (low in the list). Protect the URL and rebuild it as the one honest 'by use case' Togal alternatives page.
 

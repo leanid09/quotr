@@ -1,0 +1,1846 @@
+{
+ "post": "BP-37",
+ "results": [
+  {
+   "id": "BP-37-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S011",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "low",
+   "evidence": "Schema operatingSystem \"Web\". CLM-056 (to-confirm); same as BP-15-S021.",
+   "fix": "Web (confirm with Quotr before publishing; CLM-056)."
+  },
+  {
+   "id": "BP-37-S012",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Pricing material and labor fits CLM-011 (in-review). \"Trained on electrical symbology\", device classification, panel-schedule extraction and \"per-item confidence scores\" are not in the registry or on /software/. Quotr must confirm.",
+   "fix": "AI takeoff and estimating software for electrical contractors: reads plan sets, counts symbols, measures lengths, and prices material and labor from your cost database or zip-code averages, with every quantity editable and tied to the drawing."
+  },
+  {
+   "id": "BP-37-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S014",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review): Lite $79.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S015",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058",
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-004: $79.90/seat/mo; CLM-058: Lite $828/seat/yr; CLM-007: 7-day free trial (all in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S017",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review): Plus $299.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S018",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058",
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-005: $299.90/seat/mo; CLM-058: Plus $2,999/seat/yr; CLM-007: 7-day free trial (all in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S019",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S020",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-006 (in-review): Enterprise pricing is custom.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S022",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Buyer criteria; reasonable advice.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S024",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Claims Quotr meets every listed requirement, including \"live material pricing\" and \"per-item confidence scoring\". Software prices takeoffs from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (saved 2026-12-01)). Factory-direct pricing exists only through Quotr Procurement for windows, doors, cabinetry, flooring and bath (CLM-055, in-review), not HVAC equipment, wire or conduit. Confidence scoring is not in the registry.",
+   "fix": "Quotr.ai was built for that workflow: AI takeoff, pricing from your cost database or zip-code averages, and every quantity tied to the drawing."
+  },
+  {
+   "id": "BP-37-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S026",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): \"AI takeoff accuracy: 95–99% on counts on clean vector PDFs (Quotr internal benchmarking)\". No method page is published. Labelled \"internal benchmarking\" but no method page is linked, and the figure is extended to \"panel\" counts.",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reached 95–99% accuracy on device and fixture counts on clean vector PDFs [NEEDS DATA: link method page]."
+  },
+  {
+   "id": "BP-37-S027",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): \"AI takeoff accuracy roughly 80–88% on low-resolution scans.\" Also relies on per-item confidence scoring, which is not in the registry.",
+   "fix": "Accuracy drops on low-resolution scans, which is why a short human review of the AI output matters."
+  },
+  {
+   "id": "BP-37-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S030",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Vague; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S037",
+   "class": "opinion-advice",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): unsourced speed multiples. The only registered speed evidence is RL Electric, 20 hours to 1–2 hours (CLM-018, in-review). \"A full day to a 20–30 minute review\" implies roughly a 16–24x speed-up.",
+   "fix": "RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-37-S038",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review): RL Electric, 20 hours to 1–2 hours with Quotr.ai.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S041",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/service/ (saved 2026-12-01) — \"Every project comes with three deliverables: a PDF takeoff ... a line-item spreadsheet ... and project access to the Quotr.ai software\"; \"Proposal documents prepared as required for bid day.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S051",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-017",
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-017/CLM-018: RL Electric, an electrical contractor, is a named customer.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S052",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S054",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S055",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S058",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable: copper & brass mill shapes +23.9% Oct 2025→Oct 2026 (AGC PPI tables, https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf).",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S060",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S064",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S066",
+   "class": "opinion-advice",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "Same as S037. CLM-064 (never-use): unsourced speed multiples. The only registered speed evidence is RL Electric, 20 hours to 1–2 hours (CLM-018, in-review).",
+   "fix": "RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-37-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S083",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S084",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): \"AI takeoff accuracy: 95–99% on counts on clean vector PDFs (Quotr internal benchmarking)\". No method page is published. The sentence states 95–99% as a market fact, extends it to panel schedules, and cites \"published vendor testing\" that is not named or linked.",
+   "fix": "In Quotr.ai's internal benchmarking on clean vector PDFs, AI takeoff reached 95–99% accuracy on device and fixture counts [NEEDS DATA: link method page]."
+  },
+  {
+   "id": "BP-37-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S086",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S087",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-052 (to-confirm): \"AI takeoff accuracy roughly 80–88% on low-resolution scans.\" The 300 DPI threshold has no source.",
+   "fix": "On low-resolution scanned PDFs, accuracy drops in our testing, so review the results carefully."
+  },
+  {
+   "id": "BP-37-S088",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise example (97% to 84%) with no source, test or method; not in the registry.",
+   "fix": "The same plan set can lose a lot of accuracy between a native PDF and a re-scanned copy."
+  },
+  {
+   "id": "BP-37-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S093",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source in the post. Same figure was searched in earlier rounds (BP-05/BP-20): no study gives 92–96% for experienced manual estimators. \"In our observation\" is not a source. Sweep pre-tag CLM-051 overridden: this is a human-accuracy figure.",
+   "fix": "Manual takeoff is not 100% accurate either, and errors rise under deadline pressure."
+  },
+  {
+   "id": "BP-37-S094",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Consistently outperforms\" is presented as a finding with no data. \"Flagged items\" relies on confidence flags not in the registry.",
+   "fix": "AI plus a short human review is usually faster and more consistent than a solo manual takeoff for standard device and fixture work."
+  },
+  {
+   "id": "BP-37-S095",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S111",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S116",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S122",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S124",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S126",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S128",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S129",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S131",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S134",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Model training data is not in the registry; /software/ lists \"Electrical: Outlets, panels, conduit, fixtures\" as a trade but says nothing about electrical-specific training.",
+   "fix": "**Built for electrical takeoff.** Quotr.ai counts outlets, panels, fixtures and conduit across the full plan set [confirm training scope with Quotr]."
+  },
+  {
+   "id": "BP-37-S135",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Per-item confidence scoring\" is not in the claim registry or on the saved /software/ or /pricing/ pages (which list AI symbol detection, AI agent, custom database). Quotr must confirm the feature exists before reuse.",
+   "fix": "**Every quantity stays editable.** You review and adjust the AI output before the bid leaves your desk."
+  },
+  {
+   "id": "BP-37-S136",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S135. \"Per-item confidence scoring\" is not in the claim registry or on the saved /software/ or /pricing/ pages (which list AI symbol detection, AI agent, custom database). Quotr must confirm the feature exists before reuse.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S137",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-055"
+   ],
+   "severity": "high",
+   "evidence": "Software prices takeoffs from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (saved 2026-12-01)). Factory-direct pricing exists only through Quotr Procurement for windows, doors, cabinetry, flooring and bath (CLM-055, in-review), not HVAC equipment, wire or conduit.",
+   "fix": "**Pricing tied to the plans.** Price wire, conduit and devices with your own cost database or Quotr.ai's zip-code averages, and update them as the market moves."
+  },
+  {
+   "id": "BP-37-S138",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review): RL Electric case study on quotr.ai.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S139",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "CLM-007 (in-review): free trial on every plan.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S140",
+   "class": "structural",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S141",
+   "class": "quotr-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S142",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.neca.asn.au/getmedia/7933d834-a617-4d57-b796-f857555cc485/NECA-USA-Conference-Brochure-2026.pdf and the official show guide (https://www.ecmag.com/docs/default-source/neca-show/official-neca-2026-las-vegas-show-guide.pdf) list \"Oct. 4–7, 2026 • Mandalay Bay Convention Center\", 125th anniversary. Dates, venue and 125th anniversary are correct, but The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited.",
+   "fix": "Quotr.ai exhibited at the NECA 2026 Convention & Trade Show (October 4–7, Mandalay Bay, Las Vegas). [Confirm booth with Quotr, or delete the event box.]"
+  },
+  {
+   "id": "BP-37-S143",
+   "class": "quotr-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited. \"Panel schedules counted in minutes\" and \"every quantity cited to the sheet\" are also not in the registry.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S144",
+   "class": "quotr-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S145",
+   "class": "structural",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "CTA \"Book a time at the booth\" for an event that ended Oct 7, 2026.",
+   "fix": "Book a demo →"
+  },
+  {
+   "id": "BP-37-S146",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S147",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S148",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S149",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S150",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S151",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S152",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S153",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S154",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S023.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S155",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S024. Software prices takeoffs from \"your cost database or Quotr's average costs by US zip code\" (https://quotr.ai/software/ (saved 2026-12-01)). Factory-direct pricing exists only through Quotr Procurement for windows, doors, cabinetry, flooring and bath (CLM-055, in-review), not HVAC equipment, wire or conduit.",
+   "fix": "[Quotr.ai](https://quotr.ai/) was built for that workflow — and if you want the tools compared side by side, see [the best electrical estimating software in 2026](https://quotr.ai/blog/best-electrical-estimating-software-2026/)."
+  },
+  {
+   "id": "BP-37-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S157",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "Same as S026. CLM-051 (to-confirm): \"AI takeoff accuracy: 95–99% on counts on clean vector PDFs (Quotr internal benchmarking)\". No method page is published.",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reached 95–99% accuracy on device and fixture counts on clean vector PDFs [NEEDS DATA: link method page]."
+  },
+  {
+   "id": "BP-37-S158",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-052"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S027. CLM-052 (to-confirm): \"AI takeoff accuracy roughly 80–88% on low-resolution scans.\"",
+   "fix": "Accuracy drops on low-resolution scans, which is why a short human review of the AI output matters."
+  },
+  {
+   "id": "BP-37-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S161",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S162",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S163",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S164",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S167",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S168",
+   "class": "opinion-advice",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "Same as S037. CLM-064 (never-use): unsourced speed multiples. The only registered speed evidence is RL Electric, 20 hours to 1–2 hours (CLM-018, in-review).",
+   "fix": "RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-37-S169",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "Same as S038. CLM-018 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S170",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S171",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S172",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "Same as S041. https://quotr.ai/service/ (saved 2026-12-01) — \"Every project comes with three deliverables ... and project access to the Quotr.ai software\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S173",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S175",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S176",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S177",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S178",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S180",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, proposals in Quotr Software.",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S181",
+   "class": "quotr-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S142. The event (Oct 4–7, 2026) is over as of 2026-12-01, so the invitation is stale. Booth #6432 is not in the fact sheet's \"Events attended\" list; Quotr must confirm it exhibited.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S182",
+   "class": "quotr-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S142: event is over.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S184",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S185",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S187",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S188",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S190",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S191",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S192",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S193",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-003: three product lines; CLM-011: takeoff, estimating, bid management, AI Agent; CLM-013: factory-direct, door-to-door (all in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S194",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Fact sheet conflict #18: target audience is TO CONFIRM (home page says \"Trusted by subcontractors, developers\"; general contractors not stated there).",
+   "fix": "Multi-trade by design and built for trade subcontractors, general contractors and developers [confirm audience with Quotr]."
+  },
+  {
+   "id": "BP-37-S195",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): headquarters is San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-37-S196",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-37-S197",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): headquarters is San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase).",
+   "fix": "Quotr.ai is an AI-powered construction estimating, takeoff and procurement platform.*"
+  }
+ ]
+}

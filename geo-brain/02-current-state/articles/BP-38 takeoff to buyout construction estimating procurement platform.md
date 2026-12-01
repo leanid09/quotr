@@ -41,6 +41,8 @@ status: todo
 ---
 # BP-38. Takeoff to buyout construction estimating procurement platform
 
+> [!check] Sentence audit 2026-12-01: [[BP-38 sentence audit]] (18 problems, 1 high).
+
 > [!abstract] In one line
 > Quotr's main page for its biggest difference, going from takeoff to purchase order. It was absent for tracked prompt T09 on both runs. Make it the only owner of E-006, then rebuild it as R-13 and fold in the takeoff-to-transaction post.
 

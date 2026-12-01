@@ -886,11 +886,11 @@
   {
    "id": "BP-24-S092",
    "class": "opinion-advice",
-   "verdict": "n/a",
+   "verdict": "needs-quotr",
    "claim_ids": [],
-   "severity": "",
-   "evidence": "",
-   "fix": ""
+   "severity": "low",
+   "evidence": "Byline title \"Cost Estimator at Quotr.ai\" for Xian Li is unconfirmed: open question Q-56 asks whether Xian Li is a cost estimator at Quotr. Same as S101 (schema jobTitle).",
+   "fix": "Keep the byline only once Quotr confirms the title (Q-56); otherwise use \"Quotr.ai team\"."
   },
   {
    "id": "BP-24-S093",
@@ -944,6 +944,684 @@
    "severity": "low",
    "evidence": "Cites a \"seed-round announcement\" and \"internal benchmarking\" with no link; the seed amount (CLM-046) and accuracy (CLM-051) are to-confirm. RL Electric link is fine.",
    "fix": "* Quotr.ai figures: [pricing page](https://quotr.ai/pricing/) and [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/)"
+  },
+  {
+   "id": "BP-24-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema headline repeats the title. Same as S001.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S099",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-036",
+    "CLM-037"
+   ],
+   "severity": "medium",
+   "evidence": "Schema-only description: calls a vendor-written ranking \"an estimator's honest comparison ... with real pricing, accuracy\", but the writer works for Quotr.ai (see S021), no test results are published, and the schema pricing for PlanSwift and Beam AI is wrong (see S085).",
+   "fix": "A Quotr.ai cost estimator compares AI construction estimating software in 2026 (Quotr.ai, Togal.AI, PlanSwift, STACK and Beam AI), with pricing checked on each vendor's site and tips on how to choose."
+  },
+  {
+   "id": "BP-24-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Author name matches the frontmatter author xian-li and the body byline (S092).",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S101",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Schema author jobTitle \"Cost Estimator\" (worksFor Quotr.ai) repeats the body byline (S092), but open question Q-56 (status open) still asks Quotr: \"Is Xian Li a cost estimator at Quotr?\" Not in the registry.",
+   "fix": "Keep \"jobTitle\": \"Cost Estimator\" only after Quotr answers Q-56; until then drop jobTitle from the schema."
+  },
+  {
+   "id": "BP-24-S102",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Employer name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Publisher name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"about\" topic.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"about\" topic.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"about\" topic.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S107",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"mentions\" product name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"mentions\" product name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"mentions\" product name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S110",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"mentions\" product name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S111",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema \"mentions\" product name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "ItemList name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List order property; the ranking itself is judged at S115.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List item name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S115",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "medium",
+   "evidence": "Schema ItemList puts Quotr.ai at position 1 as \"Best all-in-one\", a self-ranking by the vendor with no published scores. Same as S006: Quotr ranks itself #1 (\"The best ... is Quotr.ai\") in a post written by a Quotr employee. Criteria are listed (S020) but no scores, test files or results are published for any tool, and the comparison prices Togal against Quotr Lite, which lacks the AI area/wall detection Togal includes (that is Quotr Plus, $299.90/mo). \"A priced estimate in minutes, not days\" has no source. Prices match CLM-004/CLM-058.",
+   "fix": "All-in-one option from Quotr.ai (our product): AI takeoff, estimating and procurement in one platform, with a done-for-you estimating service."
+  },
+  {
+   "id": "BP-24-S116",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List item name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S117",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List item name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List item name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S119",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "List item name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "SoftwareApplication name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S121",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema category value.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S122",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema category value.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S123",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Schema-only claim: \"operatingSystem\": \"Web\" states Quotr runs in a web browser. CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\"; live check 2026-12-01 \"Not stated on the live /software/ or /faq/ pages\" (open question Q-22).",
+   "fix": "Remove \"operatingSystem\" from the schema until Quotr confirms platforms (Q-22)."
+  },
+  {
+   "id": "BP-24-S124",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-011 (in-review): AI takeoff and estimating.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S125",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051",
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Schema text combines S030 and S031: 95–99% with the \"Quotr.ai internal benchmarking\" label but no method page (CLM-051, to-confirm; rubric: misleading, low), and \"cited to the sheet\", which is not on /software/ or in the registry (same as S031, needs-quotr).",
+   "fix": "AI takeoff measures quantities from drawings, reaching 95–99% accuracy on clean vector PDFs in Quotr.ai's internal benchmarking [link to method page], and the Quotr.ai Agent answers plain-language questions about the plan set."
+  },
+  {
+   "id": "BP-24-S126",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review): Lite plan name and price.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S127",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review): Lite $79.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S128",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 / CLM-058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; same as S011.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S129",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004 (in-review): Lite $79.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S130",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Unit text; matches CLM-004 (\"per seat\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Billing period P1M (monthly); matches CLM-004.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S132",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review): Plus plan name and price.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S133",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review): Plus $299.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S134",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 / CLM-058 (in-review): Plus $299.90/seat/mo or $2,999/seat/yr; same as S011.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S135",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-005 (in-review): Plus $299.90 per seat per month.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S136",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Unit text; matches CLM-005 (\"per seat\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S137",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Billing period P1M (monthly); matches CLM-005.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S138",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-006 (in-review): Enterprise plan, custom pricing.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S139",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-006 (in-review): Enterprise pricing is custom.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S140",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Upload a PDF or image plan set and Quotr.ai organizes every sheet. AI counts symbols, measures lengths, and calculates areas across the full set.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S141",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Schema featureList repeats \"cited to the sheet\". Same as S031: Agent answering plan questions = CLM-011 (in-review); /software/: \"Get symbol counts, room dimensions, and spec answers\". \"Cited to the sheet\" is not on the site or in the registry.",
+   "fix": "Quotr.ai Agent: plain-language answers to questions about your plans"
+  },
+  {
+   "id": "BP-24-S142",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Use your cost database or Quotr's average costs by US zip code.\" (Full Quotr database is a Plus feature; Lite has \"Custom database\".)",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S143",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-013 (in-review): Procurement is factory-direct and door to door (DDP).",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S144",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): done-for-you estimating service is one of the three product lines.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S145",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Publisher name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S146",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S076 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S147",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S076.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S148",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S077.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S078 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S150",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S078.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S151",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "Same as S079: CLM-051 (to-confirm). Says \"internally\" but no method page is linked (rubric: misleading, low). \"Confidence scores flagging which items to check\" is not on /software/ or in the registry (/software/: \"Every extracted quantity stays editable\").",
+   "fix": "In Quotr.ai's internal benchmarking, AI takeoff reached 95–99% accuracy on clean vector PDFs [link to method page], and every quantity stays editable so the estimator can check it."
+  },
+  {
+   "id": "BP-24-S152",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S080.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S153",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S081 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S154",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S081.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S155",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S082.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S156",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S083.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S157",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S084 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S084.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S159",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058",
+    "CLM-036"
+   ],
+   "severity": "high",
+   "evidence": "Same as S085: Quotr part registry-ok; STACK supported; Togal supported. \"Beam AI is quote-based\" is wrong (https://www.ibeam.ai/pricing (2026-12-01) — Do It Yourself \"Starts at\" \"$8K\" per year, per trade; Done For You \"Starts at\" \"$25K\" annual license; Done...). PlanSwift \"~$2,000/year\" is only Essential; Core is $3,000.",
+   "fix": "Quotr.ai Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, with a 7-day free trial and no setup fee; STACK is free to start and $299/user per month paid; Togal.AI is $299/user per month billed yearly; PlanSwift is $2,000 (Essential) or $3,000 (Core) a year; Beam AI starts at $8,000 a year per trade."
+  },
+  {
+   "id": "BP-24-S160",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S086 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S161",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S086.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S162",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S087.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S163",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S088: /software/ lists trades incl. electrical, concrete, drywall, flooring, HVAC as supported, but \"is used across\" claims customer usage; only RL Electric (electrical) is a named customer (CLM-017). Trade count is to-confirm (CLM-059).",
+   "fix": "Quotr.ai is multi-trade by design, with takeoff set up for electrical, concrete, drywall, flooring and HVAC, among others."
+  },
+  {
+   "id": "BP-24-S164",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "FAQ question; same as S089 question.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S089.",
+   "fix": ""
+  },
+  {
+   "id": "BP-24-S166",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "",
+   "evidence": "Same as S090: CLM-007 (in-review): 7-day trial; STACK free plan: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — Premium \"$299 per user per month, billed annually\" ",
+   "fix": ""
   }
  ]
 }

@@ -1,0 +1,1618 @@
+{
+ "post": "BP-34",
+ "results": [
+  {
+   "id": "BP-34-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S008",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Author job title; disclosed in body.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S015",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "AI takeoff, estimating and bidding software with an AI Agent that answers questions about your plans, plus factory-direct procurement and a done-for-you estimating service (Quotr.ai Service)."
+  },
+  {
+   "id": "BP-34-S016",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S017",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S018",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S019",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S022",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S023",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S024",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S025",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S026",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S029",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S031",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S034",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "No source supports \"since 2000\". STACK's about page (https://www.stackct.com/about-us/) gives no founding year; builtin.com describes the product as \"Cloud Takeoff ... a web-based SaaS solution\"; company databases found by search give 2008 (CB Insights) or 2012 (PitchBook). None gives 2000.",
+   "fix": "Cloud-based construction takeoff and estimating platform (formerly Cloud Takeoff) with a pre-built item and assembly library, plan overlay and version compare, AI takeoffs and STACK IQ, and bid management."
+  },
+  {
+   "id": "BP-34-S035",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-033"
+   ],
+   "severity": "medium",
+   "evidence": "Undated and cherry-picked: STACK's G2 base is under 100 reviews, but its main review base is Capterra, about 1,400 reviews at about 4.5 (CLM-033, in-review; Quotr's own Togal-alternatives page says \"roughly 4.5/5 across 1,300+ reviews\"). Quoting only the small G2 count understates a competitor strength.",
+   "fix": "Use the Capterra rating and count, dated: about 4.5 from roughly 1,400 reviews (checked [date])."
+  },
+  {
+   "id": "BP-34-S036",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-033"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S035. Undated and cherry-picked: STACK's G2 base is under 100 reviews, but its main review base is Capterra, about 1,400 reviews at about 4.5 (CLM-033, in-review; Quotr's own Togal-alternatives page says \"roughly 4.5/5 across 1,300+ reviews\"). Quoting only the small G2 count understates a competitor strength.",
+   "fix": "Use the Capterra count, dated: roughly 1,400 reviews (checked [date])."
+  },
+  {
+   "id": "BP-34-S037",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,599–$2,999/yr matches neither paid tier ($3,588 and $4,188 a year).",
+   "fix": "Premium $299 per user per month (with AI takeoffs); Pro $349 per user per month; 12-month terms; free plan available"
+  },
+  {
+   "id": "BP-34-S038",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S039",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not stated on the live /software/ or /faq/ pages. STACK side supported: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": "Both are cloud AI takeoff and estimating platforms."
+  },
+  {
+   "id": "BP-34-S040",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S041",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005"
+   ],
+   "severity": "medium",
+   "evidence": "Wrong-plan comparison: Quotr Plus ($299.90/seat/mo, the plan with advanced AI and area/wall detection) costs about the same as STACK Premium ($299/user/mo with AI Takeoffs); STACK also has a free plan. STACK Premium already has \"GPT-powered AI chat\" and STACK IQ, so a plan-reading assistant is not unique. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": "Quotr.ai is AI-native and goes further than the estimate: it adds optional factory-direct procurement and a done-for-you estimating service; its entry plan, Lite, costs less than STACK Premium, while Plus is priced close to it."
+  },
+  {
+   "id": "BP-34-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S043",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,599–$2,999/yr matches neither paid tier ($3,588 and $4,188 a year). \"AI on the higher tier\" is wrong: AI Takeoffs and STACK IQ are in Premium, the entry paid tier, and STACK IQ is \"available to all STACK customers at all subscription levels\" (https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865). Team discounts are not on the pricing page.",
+   "fix": "STACK publishes per-user prices: Premium (with AI takeoffs and STACK IQ) is $299 per user per month and Pro (adds estimating and proposals) is $349, both billed on 12-month terms; there is also a free plan with core takeoff tools (checked December 1, 2026)."
+  },
+  {
+   "id": "BP-34-S044",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S045",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "No source in the post. Quotr's STACK profile cites a G2 review-summary complaint about annual price increases, but G2 could not be fetched to confirm (HTTP 403).",
+   "fix": "add source: link the review page that reports renewal increases, or delete"
+  },
+  {
+   "id": "BP-34-S046",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S047",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S048",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\" STACK Assist launched April 2024 (https://www.constructiondive.com/press-release/20240404-stack-poised-to-eclipse-the-competition-with-new-ai-assist-functionality-1 — \"STACK Poised to Eclipse the Competition With New AI Assist Functionality\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S049",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "Quotr.ai is AI-native, with an AI Agent that answers questions about your plans, and it also connects the estimate to optional procurement and a done-for-you service."
+  },
+  {
+   "id": "BP-34-S050",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S051",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" Procurement is not on the page; purchase orders appear only in a paid ERP connector.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S052",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai builds optional factory-direct procurement into the workflow and offers Quotr.ai Service, where in-house estimators return a priced estimate for you."
+  },
+  {
+   "id": "BP-34-S053",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S055",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "Quotr.ai's AI Agent reads your plan set, so you can ask in plain language for symbol counts, room dimensions or spec answers without hunting through the drawings."
+  },
+  {
+   "id": "BP-34-S056",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "It can also count symbols and measure across the set for you; your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-34-S057",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S060",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not stated on the live /software/ or /faq/ pages. STACK side supported: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": "Quotr.ai and STACK are both cloud AI takeoff and estimating platforms, so this is a true head-to-head."
+  },
+  {
+   "id": "BP-34-S061",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "No source supports \"since 2000\". STACK's about page (https://www.stackct.com/about-us/) gives no founding year; builtin.com describes the product as \"Cloud Takeoff ... a web-based SaaS solution\"; company databases found by search give 2008 (CB Insights) or 2012 (PitchBook). None gives 2000.",
+   "fix": "STACK is the established incumbent (formerly Cloud Takeoff), with a pre-built item and assembly library and a large, loyal user base."
+  },
+  {
+   "id": "BP-34-S062",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003",
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\" CLM-011: AI Agent \"reads your plans directly\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S063",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "medium",
+   "evidence": "STACK has a free plan, and STACK also lets you \"spread payments monthly\" (on 12-month terms). Quotr Lite is cheaper than STACK Premium, but Plus is about the same price. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": "Quotr.ai Lite costs less than STACK's paid plans and has no annual commitment; STACK has a free plan with core takeoff tools."
+  },
+  {
+   "id": "BP-34-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S066",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S067",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm. The \"older tool\" jab ignores that STACK Premium includes AI Takeoffs.",
+   "fix": "- You want AI-native takeoff where every AI count stays editable and tied to the drawing."
+  },
+  {
+   "id": "BP-34-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S069",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-013/CLM-055 (in-review): Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" only. Saying quantities become \"bought materials\" implies all materials. For other items /software/ offers \"quote requests & side-by-side bid comparison\" with your own suppliers.",
+   "fix": "Quotr.ai links quantities to factory-direct sourcing for windows, doors, cabinetry, flooring and bath, and to RFQs with your own suppliers for everything else."
+  },
+  {
+   "id": "BP-34-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S071",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm. STACK side supported: pricing page lists only software plans.",
+   "fix": "Quotr.ai Service returns a priced estimate from Quotr.ai's in-house estimators, which STACK's self-serve model does not offer."
+  },
+  {
+   "id": "BP-34-S072",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "- You want an AI Agent you can ask about your plans in plain language."
+  },
+  {
+   "id": "BP-34-S073",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr prices registry-ok, but \"published pricing ... instead of an annual contract\" implies STACK does not publish prices; it does, and it has a free plan. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": "- You want a low paid entry point with no annual commitment (from $79.90 per seat per month, or $828 per seat per year on Lite)."
+  },
+  {
+   "id": "BP-34-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S079",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S081",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. STACK side omits that Premium has AI Takeoffs (https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\").",
+   "fix": "| **AI takeoff** | AI-native, editable AI counts | AI Takeoffs, STACK IQ and symbol search (Premium and up) |"
+  },
+  {
+   "id": "BP-34-S082",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. STACK side supported: https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\"",
+   "fix": "| **AI assistant** | Ask plan questions in plain language (counts, dimensions, specs) | STACK IQ: natural-language takeoff and estimating (launched September 2026); GPT-powered AI chat |"
+  },
+  {
+   "id": "BP-34-S083",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) — \"Use your cost database or Quotr's average costs by US zip code\"; https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"; estimating is in STACK Pro.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S084",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "CLM-013 (in-review) factory-direct DDP; STACK: no procurement on its pricing page.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S085",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "| **Done-for-you option** | Yes, Quotr.ai Service (in-house estimators return a priced estimate) | No, self-serve software only |"
+  },
+  {
+   "id": "BP-34-S086",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Quotr.ai organizes every sheet\". STACK side: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S087",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side registry-ok (CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).). STACK side: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,599–$2,999/yr matches neither paid tier ($3,588 and $4,188 a year). The free plan is left out.",
+   "fix": "| **Pricing** | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom; 7-day trial; no setup fee | Free plan; Premium $299/user/mo; Pro $349/user/mo; 12-month terms; 7-day Pro trial |"
+  },
+  {
+   "id": "BP-34-S088",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-033"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr side: \"G2 profile live\" needs Quotr to confirm (CLM-067 bars Quotr review claims). STACK side: Undated and cherry-picked: STACK's G2 base is under 100 reviews, but its main review base is Capterra, about 1,400 reviews at about 4.5 (CLM-033, in-review; Quotr's own Togal-alternatives page says \"roughly 4.5/5 across 1,300+ reviews\"). Quoting only the small G2 count understates a competitor strength.",
+   "fix": "| **Reviews** | Newer entrant | About 4.5/5 from roughly 1,400 Capterra reviews (checked [date]) |"
+  },
+  {
+   "id": "BP-34-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S092",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "- AI-native takeoff where every AI count stays editable and tied to the drawing."
+  },
+  {
+   "id": "BP-34-S093",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-013/CLM-055 (in-review): Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" only. Saying quantities become \"bought materials\" implies all materials. For other items /software/ offers \"quote requests & side-by-side bid comparison\" with your own suppliers.",
+   "fix": "- Procurement built in for windows, doors, cabinetry, flooring and bath (factory-direct, DDP), plus RFQs and bid comparison with your own suppliers."
+  },
+  {
+   "id": "BP-34-S094",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "- A done-for-you option (Quotr.ai Service) staffed by in-house estimators, returning a priced, decision-ready estimate."
+  },
+  {
+   "id": "BP-34-S095",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "- An AI Agent that answers plan questions in plain language: counts, dimensions and spec answers."
+  },
+  {
+   "id": "BP-34-S096",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S097",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S098",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "No source supports \"since 2000\". STACK's about page (https://www.stackct.com/about-us/) gives no founding year; builtin.com describes the product as \"Cloud Takeoff ... a web-based SaaS solution\"; company databases found by search give 2008 (CB Insights) or 2012 (PitchBook). None gives 2000. Also: Undated and cherry-picked: STACK's G2 base is under 100 reviews, but its main review base is Capterra, about 1,400 reviews at about 4.5 (CLM-033, in-review; Quotr's own Togal-alternatives page says \"roughly 4.5/5 across 1,300+ reviews\"). Quoting only the small G2 count understates a competitor strength.",
+   "fix": "- A mature, proven platform (formerly Cloud Takeoff), with about 4.5 out of 5 from roughly 1,400 Capterra reviews (checked [date])."
+  },
+  {
+   "id": "BP-34-S099",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S100",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"; \"Symbol Search & Recognition\" and automatic plan naming (Premium).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S101",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S102",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"; \"Bid Management\" listed as a Takeoff & Estimate capability.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S103",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "No source in the post for what reviewers \"consistently\" say; G2 and Capterra could not be fetched (HTTP 403).",
+   "fix": "add source: link the review page, or write \"Many reviewers call it intuitive and easy to learn ([source]).\""
+  },
+  {
+   "id": "BP-34-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S106",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "You ask it questions the way you would ask ChatGPT, and it answers from your actual drawings."
+  },
+  {
+   "id": "BP-34-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S109",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "delete, or confirm the guided mode with Quotr first"
+  },
+  {
+   "id": "BP-34-S110",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "delete, or confirm the guided mode with Quotr first"
+  },
+  {
+   "id": "BP-34-S111",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "- **Automated.** The AI counts symbols and measures across the set, and your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-34-S112",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S115",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S117",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-013/CLM-055 (in-review): Quotr Procurement covers \"Windows, doors, cabinetry, flooring, and bath\" only. Saying quantities become \"bought materials\" implies all materials. For other items /software/ offers \"quote requests & side-by-side bid comparison\" with your own suppliers.",
+   "fix": "- **Procurement.** For windows, doors, cabinetry, flooring and bath, Quotr.ai links your quantities to factory-direct sourcing delivered door-to-door, so the estimate supports the buyout rather than ending at a proposal."
+  },
+  {
+   "id": "BP-34-S118",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled. Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "- **A done-for-you desk.** When you would rather not run a bid in-house, Quotr.ai Service puts its in-house estimators on it and returns a priced estimate, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-34-S119",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" Only software plans are offered; no estimating service.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S122",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S124",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "No source supports \"since 2000\". STACK's about page (https://www.stackct.com/about-us/) gives no founding year; builtin.com describes the product as \"Cloud Takeoff ... a web-based SaaS solution\"; company databases found by search give 2008 (CB Insights) or 2012 (PitchBook). None gives 2000. Also: Undated and cherry-picked: STACK's G2 base is under 100 reviews, but its main review base is Capterra, about 1,400 reviews at about 4.5 (CLM-033, in-review; Quotr's own Togal-alternatives page says \"roughly 4.5/5 across 1,300+ reviews\"). Quoting only the small G2 count understates a competitor strength.",
+   "fix": "It has years of cloud takeoff behind it (formerly Cloud Takeoff), a deep pre-built assembly library, and about 4.5/5 from roughly 1,400 Capterra reviews (checked [date]), which reflects a product teams rely on daily."
+  },
+  {
+   "id": "BP-34-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S127",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S128",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S129",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S130",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,599–$2,999/yr matches neither paid tier ($3,588 and $4,188 a year). \"AI on the higher tier\" is wrong: AI Takeoffs and STACK IQ are in Premium, the entry paid tier, and STACK IQ is \"available to all STACK customers at all subscription levels\" (https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865). Team discounts are not on the pricing page. Renewal claim unsourced (see S045).",
+   "fix": "The things to weigh: STACK sells 12-month terms (Premium $299 and Pro $349 per user per month, checked December 1, 2026), so budget for the full year."
+  },
+  {
+   "id": "BP-34-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S135",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S136",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S137",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-056"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S039. CLM-056 (to-confirm): \"Quotr.ai runs in a web browser on Mac and Windows with no install\" is not stated on the live /software/ or /faq/ pages. STACK side supported: https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": "Both are cloud AI takeoff and estimating platforms."
+  },
+  {
+   "id": "BP-34-S138",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S040. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01) — \"Pre-built item & assembly library\"; \"Overlay to compare drawing versions\"; \"100% Cloud – Access from Anywhere\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S139",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S041. Wrong-plan comparison: Quotr Plus ($299.90/seat/mo, the plan with advanced AI and area/wall detection) costs about the same as STACK Premium ($299/user/mo with AI Takeoffs); STACK also has a free plan. STACK Premium already has \"GPT-powered AI chat\" and STACK IQ, so a plan-reading assistant is not unique. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": "Quotr.ai is AI-native and goes further than the estimate: it adds optional factory-direct procurement and a done-for-you estimating service; its entry plan, Lite, costs less than STACK Premium, while Plus is priced close to it."
+  },
+  {
+   "id": "BP-34-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S141",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-058"
+   ],
+   "severity": "high",
+   "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" $2,599–$2,999/yr matches neither paid tier ($3,588 and $4,188 a year). \"AI on the higher tier\" is wrong: AI Takeoffs and STACK IQ are in Premium, the entry paid tier, and STACK IQ is \"available to all STACK customers at all subscription levels\" (https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865). Team discounts are not on the pricing page.",
+   "fix": "STACK publishes per-user prices: Premium (with AI takeoffs and STACK IQ) is $299 per user per month and Pro (adds estimating and proposals) is $349, both billed on 12-month terms; there is also a free plan with core takeoff tools (checked December 1, 2026)."
+  },
+  {
+   "id": "BP-34-S142",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S143",
+   "class": "competitor-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "No source in the post. Quotr's STACK profile cites a G2 review-summary complaint about annual price increases, but G2 could not be fetched to confirm (HTTP 403).",
+   "fix": "add source: link the review page that reports renewal increases, or delete"
+  },
+  {
+   "id": "BP-34-S144",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S145",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S047. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S146",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.newswire.com/news/stack-construction-technologies-introduces-stack-iq-bringing-22854865 (September 1, 2026) — STACK IQ \"lets STACK users complete takeoff, estimating and other preconstruction tasks\"; \"available to all STACK customers at all subscription levels.\" STACK Assist launched April 2024 (https://www.constructiondive.com/press-release/20240404-stack-poised-to-eclipse-the-competition-with-new-ai-assist-functionality-1 — \"STACK Poised to Eclipse the Competition With New AI Assist Functionality\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S147",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "Quotr.ai is AI-native, with AI takeoff and an AI Agent that answers questions about your plans."
+  },
+  {
+   "id": "BP-34-S148",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S150",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S051. https://www.stackct.com/takeoff-and-estimate-pricing/ (2026-12-01): Premium $299 per user/month billed annually, with AI Takeoffs and STACK IQ; Pro $349 per user/month adds estimating (\"Native Proposal Generation\"); free plan with core takeoff tools, 1 active project a month; \"Try Pro for 7 days\"; \"All STACK subscriptions are 12-month terms.\" Procurement is not on the page; purchase orders appear only in a paid ERP connector.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S151",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai builds optional factory-direct procurement into the workflow and offers Quotr.ai Service, where in-house estimators return a priced estimate for you."
+  },
+  {
+   "id": "BP-34-S152",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S154",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "Quotr.ai's AI Agent reads your plan set, so you can ask in plain language for symbol counts, room dimensions or spec answers without hunting through the drawings."
+  },
+  {
+   "id": "BP-34-S155",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "It can also count symbols and measure across the set for you; your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-34-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S157",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S160",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Author disclosed as a Quotr employee.",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S161",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S162",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Leftover editorial note shown to readers (rubric: drafting notes are misleading, high). \"Re-check ... quarterly\" is an instruction to staff.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-34-S163",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-34-S164",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Leftover editorial note shown to readers (rubric: drafting notes are misleading, high). \"confirm on STACK's site\"; pricing sourced from Dupple and Capterra instead of the vendor, and the figures are wrong (see S043).",
+   "fix": "- STACK pricing, [STACK pricing page](https://www.stackct.com/takeoff-and-estimate-pricing/) (checked December 1, 2026)"
+  },
+  {
+   "id": "BP-34-S165",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

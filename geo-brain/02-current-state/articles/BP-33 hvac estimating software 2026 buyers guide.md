@@ -36,6 +36,8 @@ status: todo
 ---
 # BP-33. Hvac estimating software 2026 buyers guide
 
+> [!check] Sentence audit 2026-12-01: [[BP-33 sentence audit]] (14 problems, 3 high).
+
 > [!abstract] In one line
 > The only Quotr HVAC software guide. It is the oldest of the trade set and was not retrieved for tracked prompt T50, where field-service apps own the answer. Rewrite it around plan-based HVAC takeoff and say honestly when a field-service app fits better.
 

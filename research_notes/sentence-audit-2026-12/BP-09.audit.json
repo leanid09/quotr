@@ -859,6 +859,132 @@
    "severity": "",
    "evidence": "",
    "fix": ""
+  },
+  {
+   "id": "BP-09-S096",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema headline repeats the title. Same as S001.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S097",
+   "class": "quotr-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema description repeats the frontmatter description. Same as S002.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema author is the company byline \"Quotr.ai\", matching frontmatter author quotr-ai.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S099",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Publisher name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S100",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Schema \"mentions\" names Ashish Agrawal as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — \"Hosted by https://quotr.ai/ x RE//Forge SF\"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only \"Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer\". Quotr must confirm names and permission.",
+   "fix": "Remove Ashish Agrawal from schema \"mentions\" until Quotr confirms the speaker name and permission."
+  },
+  {
+   "id": "BP-09-S101",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Schema \"mentions\" names Jonathan Chang as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — \"Hosted by https://quotr.ai/ x RE//Forge SF\"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only \"Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer\". Quotr must confirm names and permission.",
+   "fix": "Remove Jonathan Chang from schema \"mentions\" until Quotr confirms the speaker name and permission."
+  },
+  {
+   "id": "BP-09-S102",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Partner organisation; partnership confirmed in S090 (https://luma.com/b578v7sv).",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S106",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S107",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S108",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
+  },
+  {
+   "id": "BP-09-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Schema keyword.",
+   "fix": ""
   }
  ]
 }

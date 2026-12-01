@@ -669,6 +669,51 @@
    "severity": "",
    "evidence": "",
    "fix": ""
+  },
+  {
+   "id": "BP-29-S075",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Note: this post's schema uses the invalid script type \"application/ld-json\" (must be \"application/ld+json\"), so search engines ignore all of the schema units that follow. The headline itself matches the title (S001). Same tag problem as S005.",
+   "fix": "Change the tag to <script type=\"application/ld+json\"> so search engines can read the schema."
+  },
+  {
+   "id": "BP-29-S076",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S005: schema description promises \"why rigid spreadsheets fail\" and why \"real estate proforma software must adapt\", which the interview does not cover; it differs from the frontmatter description (S002).",
+   "fix": "An interview with a Bay Area multifamily developer on why proformas keep changing as capital tightens and construction costs shift."
+  },
+  {
+   "id": "BP-29-S077",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S005: schema author \"Quotr.ai Preconstruction Desk\" (a company desk, not a person) conflicts with the frontmatter author tianyi-zong.",
+   "fix": "Set \"author\" to {\"@type\": \"Person\", \"name\": \"Tianyi Zong\", \"url\": \"https://quotr.ai/blog/authors/tianyi-zong/\"}."
+  },
+  {
+   "id": "BP-29-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Publisher name.",
+   "fix": ""
+  },
+  {
+   "id": "BP-29-S079",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "URL matches the post slug the-proforma-that-never-stops-changing.",
+   "fix": ""
   }
  ]
 }

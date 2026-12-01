@@ -1,0 +1,1407 @@
+{
+ "post": "BP-39",
+ "file": "quotr-ai-vs-beam-ai-ai-estimating-platform-vs-done-for-you-takeoff-service.md",
+ "slug": "quotr-ai-vs-beam-ai-takeoff-estimating-comparison",
+ "title": "Quotr.ai vs Beam AI: AI Takeoff and Estimating Compared (2026)",
+ "pubDate": "2026-06-10 17:04:00-04:00",
+ "updatedDate": "2026-10-12 07:04:06.297000+00:00",
+ "authors": [
+  "xian-li"
+ ],
+ "units": [
+  {
+   "id": "BP-39-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Quotr.ai vs Beam AI: AI Takeoff and Estimating Compared (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Compare Quotr.ai vs Beam AI for construction takeoff and estimating.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn the difference between an AI estimating platform and a done-for-you takeoff workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Quotr.ai vs Beam AI: AI Estimating Platform vs Done-For-You Takeoff Service banner",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Quotr.ai vs Beam AI: AI Estimating Platform vs Done-For-You Takeoff Service card",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S006",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Quotr.ai vs Beam AI: AI Takeoff and Estimating Compared (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S007",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "Quotr.ai vs Beam AI in 2026: two AI construction takeoff tools compared, their automated takeoff, done-for-you service, AI assistant, and pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S008",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Hanyang Liu",
+   "registry": [
+    "CLM-014:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S009",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.jobTitle",
+   "line": null,
+   "text": "Co-Founder & CEO",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S010",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.worksFor.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S011",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S012",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S013",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S014",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].applicationSubCategory",
+   "line": null,
+   "text": "Construction Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S015",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S016",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].description",
+   "line": null,
+   "text": "AI takeoff, estimating, and bidding software with an AI assistant that answers questions about your plans and can run a takeoff or guide an estimator through one, plus a done-for-you estimating service (Quotr.ai Service) staffed by senior cost estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S017",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].name",
+   "line": null,
+   "text": "Lite",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S018",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S019",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].description",
+   "line": null,
+   "text": "$79.90 per seat per month, or $828 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S020",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.price",
+   "line": null,
+   "text": "79.90",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S021",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S022",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[0].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S023",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].name",
+   "line": null,
+   "text": "Plus",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S024",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S025",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].description",
+   "line": null,
+   "text": "$299.90 per seat per month, or $2,999 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S026",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.price",
+   "line": null,
+   "text": "299.90",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S027",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S028",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[1].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S029",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].name",
+   "line": null,
+   "text": "Enterprise",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S030",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].offers[2].description",
+   "line": null,
+   "text": "Custom pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S031",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].name",
+   "line": null,
+   "text": "Beam AI",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S032",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S033",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationSubCategory",
+   "line": null,
+   "text": "Construction Takeoff Software",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S034",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S035",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "AI construction takeoff software from Attentive.ai with a done-for-you option.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S036",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "Automated multi-trade takeoff (HVAC/mechanical in about 10 minutes) and QA-reviewed takeoffs delivered in roughly 24 to 72 hours.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S037",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers.description",
+   "line": null,
+   "text": "Quote-based pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S038",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].name",
+   "line": null,
+   "text": "What is the difference between Quotr.ai and Beam AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S039",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Both are AI construction takeoff tools offering automated software you run yourself plus a done-for-you option.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S040",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Beam AI leads on fast automated takeoff at scale.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S041",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai goes wider: estimating and bidding are built in, its done-for-you desk returns a priced estimate rather than just quantities, and its AI assistant can run a takeoff or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S042",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai publishes its pricing; Beam's is quote-based.",
+   "registry": [
+    "CLM-037:conflict"
+   ]
+  },
+  {
+   "id": "BP-39-S043",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].name",
+   "line": null,
+   "text": "Does Quotr.ai have a done-for-you option like Beam?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S044",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S045",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai Service is staffed by senior in-house cost estimators who deliver a priced, decision-ready cost estimate in 3 to 4 business days or a pro forma in 2 to 3, scoped per project.",
+   "registry": [
+    "CLM-049:review"
+   ]
+  },
+  {
+   "id": "BP-39-S046",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Beam returns takeoff quantities you still have to price; Quotr.ai Service returns the priced number.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S047",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].name",
+   "line": null,
+   "text": "Can I ask Quotr.ai questions about my plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S048",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S049",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai's AI assistant reads your plan set, so you can ask in plain language and it answers cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S050",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "It can run the takeoff for you, or guide an estimator through one step by step.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S051",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].name",
+   "line": null,
+   "text": "How much do Quotr.ai and Beam AI cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S052",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai publishes pricing: Lite $79.90 per seat per month or $828 per seat per year, Plus $299.90 per seat per month or $2,999 per seat per year, Enterprise custom, 7-day free trial, no setup fee; Quotr.ai Service is priced per project.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S053",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Beam AI pricing is quote-based and not public.",
+   "registry": [
+    "CLM-037:conflict"
+   ]
+  },
+  {
+   "id": "BP-39-S054",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].name",
+   "line": null,
+   "text": "How accurate is Quotr.ai's AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S055",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to review before the bid goes out.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-39-S056",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].name",
+   "line": null,
+   "text": "Which trades do Quotr.ai and Beam cover?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S057",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Both are multi-trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S058",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Beam's automated takeoff has HVAC and mechanical live with plumbing and steel rolling out, and its broader platform reaches MEP, civil, and utility work.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S059",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai is used across electrical, concrete, drywall, flooring, and HVAC.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 43,
+   "text": "Quotr.ai and Beam AI are the same kind of tool: AI construction takeoff products that each give you two ways to work, software your team runs and a done-for-you option when you'd rather hand a bid off.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 43,
+   "text": "They split the work differently, though.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 43,
+   "text": "Beam AI is built for fast automated takeoff across many trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 43,
+   "text": "Quotr.ai goes past takeoff into estimating and bidding, returns a priced estimate from its done-for-you desk, and adds an AI assistant that answers questions about your plans.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 45,
+   "text": "Here is how the two compare on turnaround, estimating, the AI assistant, trade coverage, and pricing.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S065",
+   "kind": "heading",
+   "where": "body",
+   "line": 49,
+   "text": "## Which tool is right for you",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S066",
+   "kind": "heading",
+   "where": "body",
+   "line": 51,
+   "text": "### Choose Quotr.ai if:",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "* You want more than quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S068",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "Estimating and bidding are built into the same tool, so a takeoff becomes a priced number without re-keying into another system.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 54,
+   "text": "* You want a done-for-you option that returns a priced, decision-ready estimate, not just quantities you still have to price yourself.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 55,
+   "text": "* You want an AI assistant you can ask about your plans in plain language, that can run a takeoff for you or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 56,
+   "text": "* You want published, predictable pricing and a free trial before you commit.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 57,
+   "text": "* You bid across electrical, concrete, drywall, flooring, and HVAC and want one workspace for all of it.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S073",
+   "kind": "heading",
+   "where": "body",
+   "line": 59,
+   "text": "### Choose Beam AI if:",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 61,
+   "text": "* Your priority is the fastest automated takeoff, especially HVAC, mechanical, plumbing, and steel.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 62,
+   "text": "* You would rather outsource broad scopes entirely and are happy to get QA'd quantities back in 24 to 72 hours.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 63,
+   "text": "* Your estimating and pricing already work downstream, and you mainly need reliable quantities feeding them.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 64,
+   "text": "* You want bid-tracking tooling from the same vendor as your takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S078",
+   "kind": "heading",
+   "where": "body",
+   "line": 68,
+   "text": "## Quotr.ai vs Beam AI at a glance",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S079",
+   "kind": "table-row",
+   "where": "body",
+   "line": 70,
+   "text": "| Decision criteria       | Quotr.ai ai                                                                                                  | Beam AI                                                               |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S080",
+   "kind": "table-row",
+   "where": "body",
+   "line": 72,
+   "text": "| **Core deliverable**    | Takeoff plus a priced estimate                                                                            | Takeoff quantities                                                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S081",
+   "kind": "table-row",
+   "where": "body",
+   "line": 73,
+   "text": "| **Self-serve software** | AI takeoff, estimating, and bidding you run                                                               | Automated AI takeoff you run                                          |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S082",
+   "kind": "table-row",
+   "where": "body",
+   "line": 74,
+   "text": "| **Done-for-you option** | Senior cost estimators return a priced estimate (3–4 business days; pro forma 2–3)                        | AI plus a review team return QA'd quantities (24–72 hours)            |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S083",
+   "kind": "table-row",
+   "where": "body",
+   "line": 75,
+   "text": "| **AI assistant**        | Ask plan questions in plain language; run a takeoff or guide an estimator through one, cited to the sheet | Confirm with Beam what its product includes                           |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S084",
+   "kind": "table-row",
+   "where": "body",
+   "line": 76,
+   "text": "| **Estimating**          | Built in (your cost data or a database)                                                                   | Extending into it; today returns quantities to price in your tools    |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S085",
+   "kind": "table-row",
+   "where": "body",
+   "line": 77,
+   "text": "| **Trade coverage**      | Electrical, concrete, drywall, flooring, HVAC                                                             | Broad; HVAC/mechanical live, plumbing and steel rolling out           |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S086",
+   "kind": "table-row",
+   "where": "body",
+   "line": 78,
+   "text": "| **Takeoff**             | 95–99% on clean vector PDFs (internal benchmarking), confidence-scored                                    | Fast automated takeoff (HVAC/mechanical in ~10 min, per Attentive.ai) |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S087",
+   "kind": "table-row",
+   "where": "body",
+   "line": 79,
+   "text": "| **Pricing**             | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom; Service per project; 7-day trial; no setup fee                          | Quote-based (not public)                                              |",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S088",
+   "kind": "table-row",
+   "where": "body",
+   "line": 80,
+   "text": "| **Scale**               | $1.2B+ estimated through the platform                                                                     | 1,200+ contractors, 500,000+ takeoffs (Attentive.ai)                  |",
+   "registry": [
+    "CLM-053:blocked"
+   ]
+  },
+  {
+   "id": "BP-39-S089",
+   "kind": "table-row",
+   "where": "body",
+   "line": 81,
+   "text": "| **Best fit**            | Teams wanting takeoff plus estimating and a priced done-for-you option                                    | Teams wanting fast automated takeoff or fully outsourced quantities   |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S090",
+   "kind": "heading",
+   "where": "body",
+   "line": 85,
+   "text": "## What each tool does well",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S091",
+   "kind": "heading",
+   "where": "body",
+   "line": 87,
+   "text": "### Quotr.ai strengths",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 89,
+   "text": "* Takeoff that flows into a priced estimate and bid in one tool, with no re-keying between systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 90,
+   "text": "* A done-for-you desk staffed by senior cost estimators that returns a decision-ready priced number, not just quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 91,
+   "text": "* An AI assistant that answers plan questions (cited to the sheet) and can run a takeoff or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 92,
+   "text": "* Confidence-scored AI takeoff, 95 to 99% on clean vector PDFs in internal benchmarking, with an audit trail back to the drawing.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "* Published per-seat pricing from $79.90 per seat per month (or $828 per seat per year on Lite) and a 7-day free trial.",
+   "registry": [
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S097",
+   "kind": "heading",
+   "where": "body",
+   "line": 95,
+   "text": "### Beam AI strengths",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S098",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "* Fast automated takeoff, HVAC and mechanical in about 10 minutes by Attentive.ai's figures.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S099",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "* A genuine fully-outsourced option, QA'd quantities returned in 24 to 72 hours, when nobody is free to run the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S100",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "* Broad trade coverage, including MEP and steel.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S101",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "* Bid-tracking tooling alongside takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S102",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "* Well-funded and widely adopted: a $30.5M Series B in late 2025 (Insight Partners) and 500,000+ completed takeoffs, by Attentive.ai's count.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S103",
+   "kind": "heading",
+   "where": "body",
+   "line": 105,
+   "text": "## The AI assistant for your plan set",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "The feature that most sets Quotr.ai apart here is its AI assistant.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "It works the way people now expect AI to work: you ask it questions.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "Open your plan set and ask in plain language, the same way you would ask ChatGPT, and it answers from the actual drawings, cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "\"How many receptacles on level 2?\" \"What is the ceiling height in the lobby?\" \"Which sheet has the panel schedule?\" You get the answer without scrolling a 60-page set by hand.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "It works two ways, depending on what you need:",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S109",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "* **Guided.** The assistant walks an estimator through the takeoff one step at a time, pointing to what to measure and where to find it.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S110",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "Useful when an experienced estimator wants a faster pass, or when someone newer is getting up to speed on a set.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S111",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "* **Automated.** The assistant runs the takeoff itself and returns it with per-item confidence scores, so you review the flagged items instead of counting from scratch.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "Either way, the estimator stays in control: the assistant does the clicking and the counting, and the person checks the work and applies the judgement that wins the bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S113",
+   "kind": "heading",
+   "where": "body",
+   "line": 119,
+   "text": "## The done-for-you option service, head to head",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 121,
+   "text": "Both tools offer a done-for-you path, so that is the cleanest direct comparison.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S115",
+   "kind": "table-row",
+   "where": "body",
+   "line": 123,
+   "text": "|                             | Quotr.ai Service                                  | Beam AI (done-for-you)               |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S116",
+   "kind": "table-row",
+   "where": "body",
+   "line": 125,
+   "text": "| Who does it                 | Senior in-house cost estimators                | AI plus a review team                |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S117",
+   "kind": "table-row",
+   "where": "body",
+   "line": 126,
+   "text": "| Turnaround                  | Cost estimate 3–4 business days; pro forma 2–3 | QA'd takeoffs ~24–72 hours           |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S118",
+   "kind": "table-row",
+   "where": "body",
+   "line": 127,
+   "text": "| What you get back           | A priced estimate or pro forma, decision-ready | QA'd quantities, estimate-ready      |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S119",
+   "kind": "table-row",
+   "where": "body",
+   "line": 128,
+   "text": "| Pricing                     | Per project, scoped up front                   | Quote-based                          |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S120",
+   "kind": "table-row",
+   "where": "body",
+   "line": 129,
+   "text": "| If you also run it yourself | Software plus the AI assistant, in-house       | Beam's automated AI takeoff software |",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "Beam can be faster to a raw quantity set.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "Quotr.ai Service returns a priced number from a senior estimator, which is a step closer to a submitted bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 131,
+   "text": "Which matters more depends on whether you want quantities back, or a priced number you can act on.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S124",
+   "kind": "heading",
+   "where": "body",
+   "line": 135,
+   "text": "## When Beam AI is the better pick",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 137,
+   "text": "Trade coverage and raw takeoff speed are the clearest reasons to choose Beam.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 137,
+   "text": "Its instant takeoffs are tuned to HVAC, mechanical, plumbing, and steel, and its wider platform reaches MEP, civil, and utility scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 137,
+   "text": "If most of your bids run through those trades, Beam is pointed at that work in a way worth taking seriously.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S128",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "Staffing is the other one.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "If you have no estimator to put on takeoff at all and want broad scopes fully outsourced, Beam's done-for-you path returns QA'd quantities in 24 to 72 hours, and its bid-tracking tools sit alongside the takeoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "Quotr.ai's answer to that same staffing problem is Quotr.ai Service, but Beam's automated speed on MEP and steel is a real strength, and an honest comparison should say so.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S131",
+   "kind": "heading",
+   "where": "body",
+   "line": 143,
+   "text": "## The proof behind Quotr.ai's numbers",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S132",
+   "kind": "list-item",
+   "where": "body",
+   "line": 145,
+   "text": "* **Takeoff speed:** contractors using Quotr.ai cut takeoff time by up to **80%**, from roughly **20 hours to one or two** on a typical set.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S133",
+   "kind": "list-item",
+   "where": "body",
+   "line": 146,
+   "text": "* **Accuracy:** **95 to 99%** on clean vector PDFs in internal benchmarking, measured against estimator-verified manual counts, with per-item confidence scores.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S134",
+   "kind": "list-item",
+   "where": "body",
+   "line": 147,
+   "text": "* **Scale:** over **$1.2 billion** in cumulative construction value estimated through the platform.",
+   "registry": [
+    "CLM-053:blocked"
+   ]
+  },
+  {
+   "id": "BP-39-S135",
+   "kind": "list-item",
+   "where": "body",
+   "line": 148,
+   "text": "* **Bid volume:** customers report about **40% more bids per month**.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S136",
+   "kind": "list-item",
+   "where": "body",
+   "line": 149,
+   "text": "* **A named example:** [RL Electric](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/) replaced manual PDF symbol-counting with Quotr.ai's AI takeoff.",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "*(Speed, scale, and bid-volume figures from Quotr.ai's [$4M seed-round announcement](https://quotr.ai/blog/quotr-raises-4m-seed/); accuracy from internal benchmarking.",
+   "registry": [
+    "CLM-046:blocked"
+   ]
+  },
+  {
+   "id": "BP-39-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 150,
+   "text": "Confirm current before publishing.)*",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S139",
+   "kind": "heading",
+   "where": "body",
+   "line": 154,
+   "text": "## Try it on your own plans",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S140",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "Upload a plan set and run a real takeoff, estimate, and bid in one session, or hand a bid to Quotr.ai Service and compare what comes back.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "[Start a free trial](https://quotr.ai/sign-up), explore [Quotr.ai Service](https://quotr.ai/service), or [talk to our team](https://quotr.ai/contact-us/).",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S142",
+   "kind": "heading",
+   "where": "body",
+   "line": 160,
+   "text": "## Quotr.ai vs Beam AI: common questions",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S143",
+   "kind": "heading",
+   "where": "body",
+   "line": 162,
+   "text": "### What is the difference between Quotr.ai and Beam AI?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Both are AI construction takeoff tools offering automated software you run yourself plus a done-for-you option.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Beam AI leads on fast automated takeoff at scale across many trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Quotr.ai goes wider: estimating and bidding are built in, its done-for-you desk returns a priced estimate rather than just quantities, and its AI assistant can run a takeoff or guide an estimator through one.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S147",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "Quotr.ai publishes its pricing; Beam's is quote-based.",
+   "registry": [
+    "CLM-037:conflict"
+   ]
+  },
+  {
+   "id": "BP-39-S148",
+   "kind": "heading",
+   "where": "body",
+   "line": 166,
+   "text": "### Does Quotr.ai have a done-for-you option like Beam?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "Yes, and it returns more.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "Quotr.ai Service is staffed by senior in-house cost estimators who deliver a priced, decision-ready cost estimate in 3 to 4 business days or a pro forma in 2 to 3, scoped per project.",
+   "registry": [
+    "CLM-049:review"
+   ]
+  },
+  {
+   "id": "BP-39-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "Beam returns takeoff quantities you still have to price; Quotr.ai Service returns the priced number.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S152",
+   "kind": "heading",
+   "where": "body",
+   "line": 170,
+   "text": "### Can I ask Quotr.ai questions about my plans?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S154",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "Quotr.ai's AI assistant reads your plan set, so you can ask in plain language, such as a device count, a room dimension, or which sheet holds a detail, and it answers cited to the exact sheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 172,
+   "text": "It can run the takeoff for you, or guide an estimator through one step by step.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S156",
+   "kind": "heading",
+   "where": "body",
+   "line": 174,
+   "text": "### How much do Quotr.ai and Beam AI cost?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 176,
+   "text": "Quotr.ai publishes pricing: Lite $79.90 per seat per month or $828 per seat per year, Plus $299.90 per seat per month or $2,999 per seat per year, Enterprise custom, with a 7-day trial and no setup fee; Quotr.ai Service is priced per project.",
+   "registry": [
+    "CLM-004:ok",
+    "CLM-005:ok",
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-058:ok"
+   ]
+  },
+  {
+   "id": "BP-39-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 176,
+   "text": "Beam AI's pricing is quote-based and not public, so you will need to contact them for a number.",
+   "registry": [
+    "CLM-037:conflict"
+   ]
+  },
+  {
+   "id": "BP-39-S159",
+   "kind": "heading",
+   "where": "body",
+   "line": 178,
+   "text": "### How accurate is Quotr.ai's AI takeoff?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 180,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to review.",
+   "registry": [
+    "CLM-051:blocked"
+   ]
+  },
+  {
+   "id": "BP-39-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 180,
+   "text": "An estimator checks the low-confidence items before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S162",
+   "kind": "heading",
+   "where": "body",
+   "line": 182,
+   "text": "### Which trades do they cover?",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "Both are multi-trade.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "Beam's automated takeoff has HVAC and mechanical live with plumbing and steel rolling out, and its broader platform reaches MEP, civil, and utility work.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 184,
+   "text": "Quotr.ai is used across electrical, concrete, drywall, flooring, and HVAC.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S166",
+   "kind": "heading",
+   "where": "body",
+   "line": 188,
+   "text": "## About the author",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S167",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "By Xian Li, Cost Estimator at Quotr.ai.",
+   "registry": []
+  },
+  {
+   "id": "BP-39-S168",
+   "kind": "sentence",
+   "where": "body",
+   "line": 190,
+   "text": "Xian estimates real construction projects on the platform day to day, which is the lens this comparison is written through: not which tool has the longest feature list, but which one an estimator can actually bid faster with.",
+   "registry": []
+  }
+ ]
+}

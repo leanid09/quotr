@@ -1,0 +1,1850 @@
+{
+ "post": "BP-40",
+ "results": [
+  {
+   "id": "BP-40-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S007",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "",
+   "evidence": "CLM-014 (in-review): co-founder Junzhe Shi, PhD (CTO).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S008",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "",
+   "evidence": "CLM-014 (in-review): Junzhe Shi, PhD is a co-founder (CTO).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S010",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Xian Li is not in the registry or fact sheet team list.",
+   "fix": "Xian Li [confirm name and role with Quotr]"
+  },
+  {
+   "id": "BP-40-S011",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S010: job title not in the registry.",
+   "fix": "Cost Estimator [confirm with Quotr]"
+  },
+  {
+   "id": "BP-40-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S016",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S018",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S020",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S021",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "10 14 00 is a Section (Signage) inside Division 10 Specialties, not a Division (https://sweets.construction.com/MasterFormat/Manufacturer/Specialties-10_00_00/Signage-10_14_00). Division 32 (Exterior Improvements) does not normally carry sign foundations; see S050.",
+   "fix": "At minimum: the accessibility information sheet (tactile and braille standards), the code and egress plan (exit and life-safety candidates), the door schedule, interior elevations, the architectural site plan (parking, monument, exterior ID), and spec Section 10 14 00 (Signage) plus Division 26 and any site or structural sections that cover sign foundations."
+  },
+  {
+   "id": "BP-40-S022",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S023",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.access-board.gov/ada/ (2010 ADA Standards) — 703.3: \"Braille shall be contracted (Grade 2)\"; 703.5.1: \"Characters and their background shall have a non-glare finish.\" Counts of 60–100 are the author's example.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S024",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Install times (10 min baseline, 18–22 min finished space) have no source; they come from the author's own case and are not in any published labor guide we found.",
+   "fix": "Install condition matters most: a finished-space install can take roughly twice as long per sign as open new construction [NEEDS DATA: your own production rates]."
+  },
+  {
+   "id": "BP-40-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S026",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "AI Agent that answers questions about drawings = CLM-011 (in-review). \"Every signage-relevant sheet\" is a guarantee no tool can make; the case only shows one package.",
+   "fix": "Yes — AI agents can list the signage-relevant sheets in a large package, keep sign type variants distinct, and show each detection on the drawings for review."
+  },
+  {
+   "id": "BP-40-S027",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"Nx faster\" speed multiples. \"10x faster\" coverage tracking is unsourced (same judgement as BP-30-S132).",
+   "fix": "AI agents can list the signage-relevant sheets in a large package for you to review, while the estimator keeps control of scope rules and pricing."
+  },
+  {
+   "id": "BP-40-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S030",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S034",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S036",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Matches 2010 ADA Standards 703 (tactile characters, braille, pictograms), https://www.access-board.gov/ada/ (2010 ADA Standards).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S045",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable; ADA 216.5 / 502.6 cover accessible parking signs (https://www.access-board.gov/ada/ (2010 ADA Standards)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S047",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S048",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "10 14 00 is Section \"Signage\" within Division 10 Specialties, not a Division (https://sweets.construction.com/MasterFormat/Manufacturer/Specialties-10_00_00/Signage-10_14_00 — \"Signage-10_14_00\" under \"Specialties-10_00_00\").",
+   "fix": "**The spec book carries the upgrades that quietly change the unit cost.** Section 10 14 00 (Signage) covers sign body materials, finish requirements, and brand standards exhibits that the architect references but does not draw."
+  },
+  {
+   "id": "BP-40-S049",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Division 26 = Electrical in MasterFormat; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S050",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Division 32 is Exterior Improvements (paving, site improvements, planting). Sign foundations are usually specified in Section 10 14 00, in Division 03 (concrete) or Division 31 (earthwork), or on structural sheets. Searched MasterFormat sources; none assign monument/pylon foundations to Division 32.",
+   "fix": "Monument and pylon foundations and anchoring may sit in the signage section, in Division 03 or 31, or on the structural sheets, so search the whole spec for them."
+  },
+  {
+   "id": "BP-40-S051",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"The most common reason\" is presented as a finding with no data.",
+   "fix": "Skipping the spec is a common reason a signage bid misses material upgrades or PE-stamped engineering scope."
+  },
+  {
+   "id": "BP-40-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S053",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "AI Agent answering plan questions = CLM-011 (in-review). The screenshot is from a customer/real project; Quotr must confirm the project may be shown and the sheet numbers are real.",
+   "fix": "keep after Quotr confirms the screenshot is cleared for publication"
+  },
+  {
+   "id": "BP-40-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable; ADA 216.2 covers signs identifying permanent rooms such as restrooms.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S066",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.access-board.gov/ada/ (2010 ADA Standards) — 703.4.1: \"48 inches (1220 mm) minimum above the finish floor or ground surface, measured from the baseline of the lowest tactile character and 60 inches (1525 mm) maximum\"; 703.3: \"Braille shall be contracted (Grade 2)\"; 216.4.1: exit doors \"shall be identified by tactile signs\". Substrate and standoffs are product choices, not code.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S073",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S074",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S080",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr Service does development cost estimates and pro formas (CLM-003; /pricing/). That it applies a signage \"prototype-and-multiplier logic\" at underwriting is not stated anywhere.",
+   "fix": "Developers running repeated unit types across multifamily portfolios can use [Quotr.ai Service](https://quotr.ai/service) for development cost estimates and pro formas at the underwriting stage."
+  },
+  {
+   "id": "BP-40-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "\"Can be a five-figure item\" is a reasonable range claim. ASCE 7 Chapter 29 covers design wind loads on \"solid freestanding walls and solid freestanding signs\" (https://skyciv.com/docs/load-generator/wind/asce-7-wind-load-calculations-freestanding-wall-solid-signs/).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable framing; ADA 216.2 and 216.4.1 require tactile signs at permanent rooms and exit doors (https://www.access-board.gov/ada/ (2010 ADA Standards)).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S086",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.access-board.gov/ada/ (2010 ADA Standards) — 703.3: \"Braille shall be contracted (Grade 2)\"; 703.5.1: \"Characters and their background shall have a non-glare finish.\" https://www.access-board.gov/ada/ (2010 ADA Standards) — 703.2.1: \"Raised characters shall be 1/32 inch (0.8 mm) minimum above their background.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S088",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/sign-permits.html (Chicago example) — the business owner \"must first obtain a Department of Buildings (DOB) sign construction permit\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S089",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hedged (\"some\"); reasonable for historic districts.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S090",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://chicago.gov/city/en/progs/inspectionspermitting/signs.html (Chicago) — a sign that extends over the sidewalk \"requires a Public Way Use Permit and a City Council Ordinance\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S094",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S106",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Example from the author's project; see S136.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Caption; same as S107.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S111",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical scenario; reasonable.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical scenario.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S117",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Six-figure\" miss is unsupported and likely overstated: 60 tactile signs at a modest unit cost (the post's own words) plus one five-figure monument (S082) usually totals well under $100,000.",
+   "fix": "The combined miss can run to tens of thousands of dollars of scope eaten at no additional price, on a winning bid that becomes a losing job."
+  },
+  {
+   "id": "BP-40-S118",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S121",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S124",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Opinion; 10-minute baseline is the author's own figure (see S024).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S125",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S024: 18–22 minute install time has no published source.",
+   "fix": "The same install in a finished space with weekend access restrictions and occupied units one floor up can take much longer once layout, adhesive, travel between floors, and cleanup are added."
+  },
+  {
+   "id": "BP-40-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Arithmetic check: 8 min × 100 signs = 800 min = 13.3 hours. Correct.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S127",
+   "class": "opinion-advice",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Arithmetic error. 13.3 extra labor hours (S126) at a burdened rate of even $100–$150/hour is about $1,300–$2,000, not \"low five figures\" ($10,000+). The post's own numbers contradict the claim by roughly 10x.",
+   "fix": "At a burdened wage rate, that single install-condition adjustment moves the bid by over a thousand dollars, and more on larger packages."
+  },
+  {
+   "id": "BP-40-S128",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "ISA does sell installation courses (https://signs.org/topic/installation). Searched for USSC \"engineering standards for sign structures\": the USSC Foundation publishes guideline standards on sign size, legibility, height and lighting (https://usscfoundation.org/wp-content/uploads/2018/03/USSC-Guideline-Standards-for-On-Premise-Signs-2018.pdf), not structural engineering standards.",
+   "fix": "**Signage lacks a NECA Manual of Labor Units equivalent that the whole trade uses as a baseline.** ISA offers installation training, the USSC Foundation publishes on-premise sign guideline standards, and RSMeans carries line items for signage installation, but most signage estimators rely on their own historicals."
+  },
+  {
+   "id": "BP-40-S129",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source for \"30 to 50 percent apart\". Searched for signage bid-spread data; none found.",
+   "fix": "That is part of why two qualified shops can come in far apart on the same scope."
+  },
+  {
+   "id": "BP-40-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S131",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S133",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S134",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S135",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S136",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "First-person case written by Quotr staff (bylines: Junzhe Shi, PhD, Quotr co-founder; Xian Li, Quotr cost estimator) with no disclosure in the body that the estimator works for Quotr. \"Representative recent project\" leaves unclear whether this is one real bid or a composite.",
+   "fix": "Here is a recent bid our Quotr.ai estimating team ran: a multifamily community signage package covering a 45K SF clubhouse plus a leasing office, two amenity outbuildings, and exterior site signage across the property. [Quotr to confirm project and customer consent.]"
+  },
+  {
+   "id": "BP-40-S137",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Project details (175 sheets, 320-page spec, 10-day window) are known only to Quotr; not in the registry.",
+   "fix": "keep after Quotr confirms the project details"
+  },
+  {
+   "id": "BP-40-S138",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S137: project detail only Quotr can confirm.",
+   "fix": "keep after Quotr confirms the project details"
+  },
+  {
+   "id": "BP-40-S139",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S140",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S141",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S136. First-person case written by Quotr staff (bylines: Junzhe Shi, PhD, Quotr co-founder; Xian Li, Quotr cost estimator) with no disclosure in the body that the estimator works for Quotr. \"Representative recent project\" leaves unclear whether this is one real bid or a composite.",
+   "fix": "As a Quotr.ai estimator, I used [Quotr.ai](https://quotr.ai/) for the takeoff and estimate on this bid."
+  },
+  {
+   "id": "BP-40-S142",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"an AI Agent that answers questions about the drawings\"; /software/: \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S143",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Better part of a day\" for the manual pass is the author's estimate; not measured or sourced.",
+   "fix": "Doing the same coverage pass by hand on a 175-sheet package takes hours: reading the index from cover to back, opening every sheet that might carry signage scope, cross-checking the accessibility sheet against the code plan, identifying which categories the site plan carries, and flagging which sheets the addenda revised."
+  },
+  {
+   "id": "BP-40-S144",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"Nx faster\" speed multiples. \"10x faster\" coverage tracking is unsourced (same judgement as BP-30-S132).",
+   "fix": "With the agents, the coverage-tracking step went much faster than doing it by hand. For comparison, RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-40-S145",
+   "class": "quotr-fact",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Custom legend use is consistent with CLM-011 (symbol counts).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S146",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI symbol counts; /software/: \"Line items link to editable markups on the drawing\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S147",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S148",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Per-item confidence scoring\" is not in the claim registry or on the saved /software/ or /pricing/ pages (which list AI symbol detection, AI agent, custom database). Quotr must confirm the feature exists before reuse. A ranked low-confidence review queue is not described anywhere on /software/.",
+   "fix": "Every detection could be reviewed on the drawing, so the time went to the ones worth checking."
+  },
+  {
+   "id": "BP-40-S149",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Every extracted quantity stays editable — full estimator control\"; \"Takeoff and quantity exports\". (A \"message schedule\" export by name is not listed.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S150",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "Supplier pricing = CLM-011 (supplier price comparison) and /software/ \"Layer in your own pricing and supplier costs\". Uploading vendor quote sheets as a pricing source is not described.",
+   "fix": "Material pricing came from the vendor quotes I had already loaded into my cost database ahead of the bid: substrate stock, photopolymer and acrylic faces, vinyl materials, raised character and braille components, and mounting hardware kits (standoffs, anchors, adhesive)."
+  },
+  {
+   "id": "BP-40-S151",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Automatic extraction of item names, specs and unit prices from quote PDFs is not in the registry or on /software/.",
+   "fix": "delete (or keep after Quotr confirms quote extraction exists)"
+  },
+  {
+   "id": "BP-40-S152",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Use your cost database or Quotr's average costs by US zip code\"; \"Material, labor & assembly rates maintained by region. Layer in your own pricing\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S153",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Case detail (18 min vs 10 min, half-day plus crane day) only Quotr can confirm.",
+   "fix": "keep after Quotr confirms the project details"
+  },
+  {
+   "id": "BP-40-S154",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "ISA installation resources exist (https://signs.org/topic/installation).",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S155",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Quantities & pricing stay in sync\"; \"takeoff and pricing stay tied together\". Sweep pre-tag CLM-057 overridden: no export format is claimed.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S156",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (saved 2026-12-01) — \"Use your cost database\"; \"Line items link to editable markups on the drawing\". Scope-status-per-line is the estimator's practice, not a product claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S157",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S159",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S160",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S161",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S162",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S016.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S163",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S164",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S018.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S019.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S166",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S167",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S021. 10 14 00 is a Section (Signage) inside Division 10 Specialties, not a Division (https://sweets.construction.com/MasterFormat/Manufacturer/Specialties-10_00_00/Signage-10_14_00). Division 32 (Exterior Improvements) does not normally carry sign foundations; see S050.",
+   "fix": "At minimum: the accessibility information sheet (tactile and braille standards), the code and egress plan (exit and life-safety candidates), the door schedule, interior elevations, the architectural site plan (parking, monument, exterior ID), and spec Section 10 14 00 (Signage) plus Division 26 and any site or structural sections that cover sign foundations."
+  },
+  {
+   "id": "BP-40-S168",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S169",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S023. https://www.access-board.gov/ada/ (2010 ADA Standards) — 703.3: \"Braille shall be contracted (Grade 2)\"; 703.5.1: \"Characters and their background shall have a non-glare finish.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S170",
+   "class": "opinion-advice",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S024. Install times (10 min baseline, 18–22 min finished space) have no source; they come from the author's own case and are not in any published labor guide we found.",
+   "fix": "Install condition matters most: a finished-space install can take roughly twice as long per sign as open new construction [NEEDS DATA: your own production rates]."
+  },
+  {
+   "id": "BP-40-S171",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S172",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S026. AI Agent that answers questions about drawings = CLM-011 (in-review). \"Every signage-relevant sheet\" is a guarantee no tool can make; the case only shows one package.",
+   "fix": "Yes — AI agents can list the signage-relevant sheets in a large package, keep sign type variants distinct, and show each detection on the drawings for review."
+  },
+  {
+   "id": "BP-40-S173",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "Same as S027. CLM-064 (never-use): \"Nx faster\" speed multiples. \"10x faster\" coverage tracking is unsourced (same judgement as BP-30-S132).",
+   "fix": "AI agents can list the signage-relevant sheets in a large package for you to review, while the estimator keeps control of scope rules and pricing."
+  },
+  {
+   "id": "BP-40-S174",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S175",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S176",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating with your cost database; /software/ \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S177",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S178",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Broken sentence: \"See how other [Quotr.ai Software].\" reads as an unfinished edit.",
+   "fix": "See how other teams use [Quotr.ai Software](https://quotr.ai/software)."
+  },
+  {
+   "id": "BP-40-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S180",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S181",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S184",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S185",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S187",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S188",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S190",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S191",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "ISA is the sign industry trade association; installation training at https://signs.org/topic/installation.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S192",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S193",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S194",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S195",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.access-board.gov/ada/ (2010 ADA Standards) — \"216.2 Designations Interior and exterior signs identifying permanent rooms and spaces shall comply with 703.1, 703.2, and 703.5\"; 703 covers raised characters, braille, pictograms and mounting height.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S196",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S197",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S198",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Reasonable description of NFPA 1 / NFPA 101 scope.",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S199",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S200",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-40-S201",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): takeoff, estimating, proposals and an AI Agent that reads drawings.",
+   "fix": ""
+  }
+ ]
+}

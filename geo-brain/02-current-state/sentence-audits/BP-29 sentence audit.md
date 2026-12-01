@@ -1,6 +1,6 @@
 ---
 type: log
-description: 'Sentence-by-sentence fact audit of BP-29 (Developer Ground Truth #1: A GC’s Price Is Only a Snapshot - A conversation with a Bay Are): 74 units, 13 problems.'
+description: 'Sentence-by-sentence fact audit of BP-29 (Developer Ground Truth #1: A GC’s Price Is Only a Snapshot - A conversation with a Bay Are): 79 units, 16 problems.'
 last_verified: 2026-12-01
 cssclasses:
 - wide
@@ -14,19 +14,19 @@ cssclasses:
 
 ## Result
 
-- **74 units audited**, 32 of them factual claims (the rest are headings, links, opinion or advice).
-- **1 of 32 factual claims verified** (3%): 1 against a source, 0 against the claim registry.
-- **13 problems**: 3 high, 4 medium, 6 low.
+- **79 units audited**, 33 of them factual claims (the rest are headings, links, opinion or advice).
+- **1 of 33 factual claims verified** (3%): 1 against a source, 0 against the claim registry.
+- **16 problems**: 3 high, 5 medium, 8 low.
 
 | Verdict | Units |
 |---|---|
 | wrong | 2 |
 | outdated | 1 |
-| misleading | 5 |
+| misleading | 8 |
 | unsupported | 4 |
 | needs-quotr | 1 |
 | supported | 1 |
-| n/a | 60 |
+| n/a | 62 |
 
 ## Problems to fix (most serious first)
 
@@ -38,10 +38,13 @@ cssclasses:
 | 020 | medium | wrong | With equity hard to find on the market-rate side and public subsidies under pressure on the affordable side, the 25-30% of the capital stack that sits above the bank loan has become the defining challenge of getting a deal across the line. | Internal maths: Sam says 60–70% LTV on market-rate and up to 80% on affordable deals, so the slice above the bank loan is 30–40% (market-rate) or about 20% (affordable), not "25–30%". | With equity hard to find on the market-rate side and public subsidies under pressure on the affordable side, the 20–40% of the capital stack that sits above the bank loan has become the defining challenge of getting a deal across the line. |
 | 050 | medium | outdated | The last two years have actually been softer, closer to 3%, because there is not enough building happening and the subs are hungry. | Fit the data at the time (SF indices up 2–3% a year), but costs jumped after June 2026. https://media.api.sf.gov/documents/Agenda_Item_4_-_2027_AICCIE_Presentation_Nov_2026.pdf (SF Office of Resilience and Capital Planning, Nov 2, 2026) — "San Francisco construction cost indices have risen 2-3% in the past year"; "Costs rose dramatically starting in June, up to 10% as of September 2026"; proposed 2027 escalation "4.7%". | Keep the quote and add an editor's note: since June 2026, San Francisco construction costs have risen sharply, up to 10% by September 2026 (ENR data cited by the City of San Francisco). |
 | 062 | medium | misleading | A ground-up project takes years to complete, yet the most reliable cost prediction window anyone in the industry will commit to is six months. | Generalises one interviewee's six-month GC pricing to "anyone in the industry"; no source. | A ground-up project takes years to complete, yet the GC pricing Sam relies on is good for about six months. |
+| 075 | medium | misleading | Developer Ground Truth #1: A GC’s Price Is Only a Snapshot—A conversation with a Bay Area multifamily developer on why the proforma never stops changing | Note: this post's schema uses the invalid script type "application/ld-json" (must be "application/ld+json"), so search engines ignore all of the schema units that follow. The headline itself matches the title (S001). Same tag problem as S005. | Change the tag to <script type="application/ld+json"> so search engines can read the schema. |
 | 068 | medium | unsupported | San Francisco fell out of the top ten after the pandemic and climbed back to the top three on the back of the AI boom. | Stated as fact by the author with no source. https://www.multifamilyexecutive.com/business-finance/where-real-estate-opportunities-are-emerging-2027 — "San Francisco jumped from No. 45 to No. 5 for overall real estate prospects, boosted by the strength of AI." (ULI/PwC Emerging Trends in Real Estate 2027, Oct 2026). So at publication (May 2026) SF was No. 45 in this ranking, and today it is No. 5, not top three. | San Francisco fell down investor rankings after the pandemic and has jumped back on the AI boom: ULI and PwC's Emerging Trends in Real Estate 2027 moved it from No. 45 to No. 5. |
 | 005 | low | misleading | <script type="application/ld-json"> { "@context": "https://schema.org", "@type": "BlogPosting", "headline": "Developer Ground Truth #1: A GC’s Price Is Only a Snapshot—A conversation with a Bay Area multifamily developer on why the proforma never stops changing", "description": "An interview | Schema tag is type="application/ld-json" (should be application/ld+json), so search engines ignore it; schema author "Quotr.ai Preconstruction Desk" conflicts with frontmatter author tianyi-zong; description promises "why rigid spreadsheets fail", which the interview does not cover. | Change the tag to <script type="application/ld+json">, set author to the named author, and describe the post as an interview with a Bay Area multifamily developer about why proformas keep changing. |
 | 028 | low | misleading | It had fallen out of the top ten markets after the pandemic, and now it is back in the top three because of the AI boom. | Interviewee's ranking claim with no named ranking. https://www.multifamilyexecutive.com/business-finance/where-real-estate-opportunities-are-emerging-2027 — "San Francisco jumped from No. 45 to No. 5 for overall real estate prospects, boosted by the strength of AI." (ULI/PwC Emerging Trends in Real Estate 2027, Oct 2026). So at publication (May 2026) SF was No. 45 in this ranking, and today it is No. 5, not top three. | Keep the quote and add a source note: in ULI and PwC's Emerging Trends in Real Estate 2027, San Francisco jumped from No. 45 to No. 5, helped by AI. |
 | 063 | low | misleading | That means even if you knew exactly what costs looked like today, you would still need to reprice your project eight to ten times before you ever reach stabilization. | Arithmetic does not match the post: 4–6 years (S039, S040) at six-month repricing is 8–12 repricings, not "eight to ten". | That means even if you knew exactly what costs looked like today, you would still need to reprice your project many times, roughly every six months, before you reach stabilization. |
+| 076 | low | misleading | An interview with a Bay Area multifamily developer on why rigid spreadsheets fail and why real estate proforma software must adapt to rolling cost volatility. | Same as S005: schema description promises "why rigid spreadsheets fail" and why "real estate proforma software must adapt", which the interview does not cover; it differs from the frontmatter description (S002). | An interview with a Bay Area multifamily developer on why proformas keep changing as capital tightens and construction costs shift. |
+| 077 | low | misleading | Quotr.ai Preconstruction Desk | Same as S005: schema author "Quotr.ai Preconstruction Desk" (a company desk, not a person) conflicts with the frontmatter author tianyi-zong. | Set "author" to {"@type": "Person", "name": "Tianyi Zong", "url": "https://quotr.ai/blog/authors/tianyi-zong/"}. |
 | 040 | low | unsupported | For a ground-up development that can take five to six years from acquisition to stabilization, the proforma is less a static document and more a living model that has to be constantly re-calibrated against a shifting reality. | "Five to six years from acquisition to stabilization" is the author's figure with no source; the interviewee mentions four years (S039). | For a ground-up development that can take several years from acquisition to stabilization, the proforma is less a static document and more a living model that has to be re-calibrated constantly. |
 | 049 | low | unsupported | Historically hard costs escalate at around 6-7% per year, but after the pandemic we saw years where it jumped by 10%, especially lumber. | Pseudonymous interviewee ("Sam"); no interview date or record in the post or registry. "Historically 6–7% per year" could not be verified; San Francisco's own escalation estimate for 2027 is 4.7%. https://media.api.sf.gov/documents/Agenda_Item_4_-_2027_AICCIE_Presentation_Nov_2026.pdf (SF Office of Resilience and Capital Planning, Nov 2, 2026) — "San Francisco construction cost indices have risen 2-3% in the past year"; "Costs rose dramatically starting in June, up to 10% as of September 2026"; proposed 2027 escalation "4.7%". | Keep as the interviewee's view ("in my experience, hard costs have escalated ..."), or cite an index such as the ENR San Francisco Building Cost Index. |
 | 014 | low | needs-quotr | On market-rate deals, you can typically get 60-70% LTV from a major lender, and on affordable deals that can stretch to 80%. | Pseudonymous interviewee ("Sam"); no interview date or record in the post or registry. Plausible but unverified: trade press puts bank construction leverage at about 55–65% of cost in 2026 (no single authoritative survey found). | Keep as the interviewee's view and record the interview date (e.g. "as of May 2026"). |
@@ -126,6 +129,11 @@ cssclasses:
 | 072 | line 92 | sentence | opinion-advice | n/a | How do you stay ahead of that? |  |  |
 | 073 | line 92 | sentence | opinion-advice | n/a | That is a question Sam raised honestly, and one that we at Quotr.ai are working to help answer. |  |  |
 | 074 | line 92 | sentence | opinion-advice | n/a | Explore our master guide on [How AI Construction Takeoff Works in 2026](https://quotr.ai/blog/how-ai-construction-takeoff-works-in-2026/) to see how we help teams stabilize their numbers before committing capital. |  |  |
+| 075 | schema headline | schema | structural | misleading | Developer Ground Truth #1: A GC’s Price Is Only a Snapshot—A conversation with a Bay Area multifamily developer on why the proforma never stops changing |  | Note: this post's schema uses the invalid script type "application/ld-json" (must be "application/ld+json"), so search engines ignore all of the schema units that follow. The headline itself matches the title (S001). Same tag problem as S005. |
+| 076 | schema description | schema | quotr-fact | misleading | An interview with a Bay Area multifamily developer on why rigid spreadsheets fail and why real estate proforma software must adapt to rolling cost volatility. |  | Same as S005: schema description promises "why rigid spreadsheets fail" and why "real estate proforma software must adapt", which the interview does not cover; it differs from the frontmatter description (S002). |
+| 077 | schema author.name | schema | structural | misleading | Quotr.ai Preconstruction Desk |  | Same as S005: schema author "Quotr.ai Preconstruction Desk" (a company desk, not a person) conflicts with the frontmatter author tianyi-zong. |
+| 078 | schema publisher.name | schema | structural | n/a | Quotr.ai |  | Publisher name. |
+| 079 | schema mainEntityOfPage | schema | structural | n/a | https://quotr.ai/blog/the-proforma-that-never-stops-changing |  | URL matches the post slug the-proforma-that-never-stops-changing. |
 
 ## Related
 

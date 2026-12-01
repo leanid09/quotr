@@ -821,6 +821,644 @@
    "registry": [
     "CLM-018:ok"
    ]
+  },
+  {
+   "id": "BP-24-S098",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Best AI Construction Estimating Software in 2026",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S099",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "An estimator's honest comparison of the best AI construction estimating software in 2026 — Quotr.ai, Togal.ai, PlanSwift, STACK, and Beam AI — with real pricing, accuracy, and how to choose.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S100",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Xian Li",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S101",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.jobTitle",
+   "line": null,
+   "text": "Cost Estimator",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S102",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.worksFor.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S103",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S104",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].about[0].name",
+   "line": null,
+   "text": "Construction estimating software",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S105",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].about[1].name",
+   "line": null,
+   "text": "AI quantity takeoff",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S106",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].about[2].name",
+   "line": null,
+   "text": "Preconstruction",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S107",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[0].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S108",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[1].name",
+   "line": null,
+   "text": "Togal.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S109",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[2].name",
+   "line": null,
+   "text": "PlanSwift",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S110",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[3].name",
+   "line": null,
+   "text": "STACK",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S111",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].mentions[4].name",
+   "line": null,
+   "text": "Beam AI",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S112",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].name",
+   "line": null,
+   "text": "Best AI construction estimating software in 2026",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S113",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListOrder",
+   "line": null,
+   "text": "https://schema.org/ItemListOrderAscending",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S114",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[0].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S115",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[0].description",
+   "line": null,
+   "text": "Best all-in-one: natively unified AI takeoff, estimating, and procurement, with a done-for-you service option.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S116",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[1].name",
+   "line": null,
+   "text": "Togal.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S117",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[2].name",
+   "line": null,
+   "text": "PlanSwift",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S118",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[3].name",
+   "line": null,
+   "text": "STACK",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S119",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].itemListElement[4].name",
+   "line": null,
+   "text": "Beam AI",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S120",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S121",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationCategory",
+   "line": null,
+   "text": "BusinessApplication",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S122",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].applicationSubCategory",
+   "line": null,
+   "text": "Construction Estimating Software",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S123",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].operatingSystem",
+   "line": null,
+   "text": "Web",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S124",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "AI takeoff, estimating, and procurement in one platform, with a done-for-you estimating service.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S125",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].description",
+   "line": null,
+   "text": "AI takeoff measures quantities from drawings at 95–99% accuracy on clean vector PDFs (Quotr.ai internal benchmarking), and the Quotr.ai Agent answers plain-language questions about the plan set cited to the sheet.",
+   "registry": [
+    "CLM-051:blocked"
+   ],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S126",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].name",
+   "line": null,
+   "text": "Lite",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S127",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].price",
+   "line": null,
+   "text": "79.90",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S128",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].description",
+   "line": null,
+   "text": "$79.90 per seat per month, or $828 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S129",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].priceSpecification.price",
+   "line": null,
+   "text": "79.90",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S130",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S131",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[0].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S132",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].name",
+   "line": null,
+   "text": "Plus",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S133",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].price",
+   "line": null,
+   "text": "299.90",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S134",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].description",
+   "line": null,
+   "text": "$299.90 per seat per month, or $2,999 per seat per year",
+   "registry": [
+    "CLM-058:ok"
+   ],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S135",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].priceSpecification.price",
+   "line": null,
+   "text": "299.90",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S136",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].priceSpecification.unitText",
+   "line": null,
+   "text": "per seat per month",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S137",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[1].priceSpecification.billingDuration",
+   "line": null,
+   "text": "P1M",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S138",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[2].name",
+   "line": null,
+   "text": "Enterprise",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S139",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].offers[2].description",
+   "line": null,
+   "text": "Custom pricing",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S140",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].featureList[0]",
+   "line": null,
+   "text": "AI quantity takeoff from PDF and image plan sets",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S141",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].featureList[1]",
+   "line": null,
+   "text": "Quotr.ai Agent: plain-language questions answered and cited to the sheet",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S142",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].featureList[2]",
+   "line": null,
+   "text": "Cost estimating with your own cost data or a built-in database",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S143",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].featureList[3]",
+   "line": null,
+   "text": "Factory-direct procurement (DDP)",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S144",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].featureList[4]",
+   "line": null,
+   "text": "Done-for-you estimating service",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S145",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[2].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S146",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].name",
+   "line": null,
+   "text": "What is AI construction estimating software?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S147",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "It's software that uses AI to measure quantities directly from drawings (takeoff) and turn them into a priced estimate, replacing manual measuring and spreadsheet entry.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S148",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "The best tools also carry the estimate through to bidding and procurement.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S149",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].name",
+   "line": null,
+   "text": "How accurate is AI takeoff?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S150",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Modern AI takeoff gets quantities close to a careful manual count on clean, standard drawings, and far faster.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S151",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai benchmarks 95 to 99% accuracy on clean vector PDFs internally, with confidence scores flagging which items to check.",
+   "registry": [
+    "CLM-051:blocked"
+   ],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S152",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimators still review edge cases (overlapping scopes, non-standard symbols, poor scans), so treat it as a fast first pass you verify, not a black box.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S153",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].name",
+   "line": null,
+   "text": "Is AI estimating better than traditional estimating?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S154",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "For speed and consistency, yes.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S155",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "It removes hours of manual measuring and cuts transcription errors.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S156",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Experienced judgment still matters for pricing, scope, and risk, so the win is pairing AI quantities with an estimator's review rather than replacing them.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S157",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].name",
+   "line": null,
+   "text": "How much does AI construction estimating software cost?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S158",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "It ranges widely.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S159",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai Software is $79.90 per seat per month or $828 per seat per year (Lite), $299.90 per seat per month or $2,999 per seat per year (Plus), Enterprise custom, 7-day free trial, no setup fee; STACK is free to start and $299/user per month paid; Togal.ai is about $299/user per month; PlanSwift runs about $2,000/year for a desktop license; Beam AI is quote-based.",
+   "registry": [
+    "CLM-006:ok",
+    "CLM-007:ok",
+    "CLM-036:conflict",
+    "CLM-036:review",
+    "CLM-037:conflict",
+    "CLM-058:ok"
+   ],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S160",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].name",
+   "line": null,
+   "text": "Can AI handle trade-specific estimating (HVAC, electrical, concrete)?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S161",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Yes.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S162",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "AI takeoff measures the quantities any trade needs (lengths, areas, counts), and trade-specific line items and assemblies turn those into a priced estimate.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S163",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai is multi-trade by design and is used across electrical, concrete, drywall, flooring, and HVAC, among others.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S164",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].name",
+   "line": null,
+   "text": "Is there free AI construction estimating software?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S165",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Fully free AI estimating is rare, but several tools offer a free tier or trial.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-24-S166",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[3].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "STACK has a free plan, and Quotr.ai offers a 7-day free trial (monthly or annual billing) so you can test it on your own drawings before paying.",
+   "registry": [
+    "CLM-007:ok"
+   ],
+   "supplement": true
   }
  ]
 }

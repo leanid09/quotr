@@ -1,0 +1,1631 @@
+{
+ "post": "BP-39",
+ "results": [
+  {
+   "id": "BP-39-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S008",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "medium",
+   "evidence": "Schema author is Hanyang Liu (CEO) but the visible byline and frontmatter author are Xian Li (S167). Conflicting authorship in structured data.",
+   "fix": "Set the schema author to Xian Li, Cost Estimator at Quotr.ai, to match the byline."
+  },
+  {
+   "id": "BP-39-S009",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "",
+   "evidence": "CLM-014 (in-review): Hanyang Liu is CEO and co-founder (title correct; see S008 for the author mismatch).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S013",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S016",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "AI takeoff, estimating and bidding software with an AI Agent that answers questions about your plans, plus a done-for-you estimating service (Quotr.ai Service) staffed by in-house estimators."
+  },
+  {
+   "id": "BP-39-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S018",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S019",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S020",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S022",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S024",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S025",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S026",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-005"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S027",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S030",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-006"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S031",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S033",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S034",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S035",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/about-us (2026-12-01) — \"Attentive.ai is building the future of Outcomes as a Service for construction\"; pricing page lists \"Done For You\" plans.",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S036",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S037",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "From $8K per year per trade (Do It Yourself); from $25K per year (Done For You)"
+  },
+  {
+   "id": "BP-39-S038",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S039",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S041",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Hides Beam strengths. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\". https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": "Quotr.ai's differences are that its done-for-you desk also produces pro formas for developers, its software includes a proposal builder and an AI Agent that answers questions about your plans, and it adds optional factory-direct procurement."
+  },
+  {
+   "id": "BP-39-S042",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "Both publish pricing: Quotr.ai per seat from $79.90 a month; Beam AI from $8K a year per trade (Do It Yourself) or $25K a year (Done For You)."
+  },
+  {
+   "id": "BP-39-S043",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S045",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled. Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai Service is staffed by in-house estimators who deliver a priced, decision-ready cost estimate or pro forma, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-39-S046",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Beam's done-for-you service returns estimates too. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "Both return estimates: Beam's done-for-you service delivers QA-checked takeoffs and estimates in 24–72 hours, while Quotr.ai Service delivers a line-item estimate or a pro forma reviewed by in-house estimators."
+  },
+  {
+   "id": "BP-39-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S049",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai's AI Agent reads your plan set, so you can ask in plain language for symbol counts, room dimensions or spec answers without hunting through the drawings."
+  },
+  {
+   "id": "BP-39-S050",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "It can also count symbols and measure across the set for you; your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-39-S051",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S052",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058",
+    "CLM-009"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068). Service: \"Pricing is project-based\" (/service/), per sq ft (CLM-009/010).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S053",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "Beam AI publishes starting prices: Do It Yourself from $8K a year per trade and Done For You from $25K a year, based on trade and volume (checked December 1, 2026)."
+  },
+  {
+   "id": "BP-39-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S055",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked.",
+   "fix": "Quotr.ai flags each AI count with a confidence score so the estimator knows which items to check before the bid goes out."
+  },
+  {
+   "id": "BP-39-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S057",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ — \"Beam AI supports multiple trades, including HVAC/mechanical, concrete, electrical, plumbing, steel, civil, utilities, and more\"; https://quotr.ai/software/ (snapshot 2026-12-01) lists 23 trades.",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S058",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Outdated. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Available for HVAC, Plumbing, Steel, Electrical, Concrete, Landscaping & Paving\"; https://www.ibeam.ai/ — \"Instant AI takeoffs for HVAC, plumbing & steel\". The \"rolling out\" wording comes from Beam's April 20, 2026 press release.",
+   "fix": "Beam's instant AI takeoffs cover HVAC, plumbing and steel, its Do It Yourself plan also lists electrical, concrete, landscaping and paving, and its done-for-you service covers all trades."
+  },
+  {
+   "id": "BP-39-S059",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) — trade list includes \"Electrical\", \"Concrete\", \"Drywall\", \"Flooring\", \"HVAC\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S060",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S063",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Implies Beam stops at takeoff. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\". https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": "Quotr.ai adds a proposal builder, pro formas from its done-for-you desk, optional factory-direct procurement, and an AI Agent that answers questions about your plans."
+  },
+  {
+   "id": "BP-39-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S066",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S067",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Implies Beam gives only quantities. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "* You want takeoff, estimate and a client-ready proposal in one tool."
+  },
+  {
+   "id": "BP-39-S068",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): estimating, bid management and proposals built in.",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S069",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Beam's done-for-you service also returns estimates. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "* You want a done-for-you option that can also return a development pro forma, not only a takeoff and estimate."
+  },
+  {
+   "id": "BP-39-S070",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "* You want an AI Agent you can ask about your plans in plain language."
+  },
+  {
+   "id": "BP-39-S071",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-007"
+   ],
+   "severity": "medium",
+   "evidence": "Implies Beam does not publish pricing; it does. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). Quotr trial registry-ok (CLM-007).",
+   "fix": "* You want low per-seat pricing (from $79.90 a month) and a free trial before you commit."
+  },
+  {
+   "id": "BP-39-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S074",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ — \"Instant AI takeoffs for HVAC, plumbing & steel\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S075",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S076",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Implies Beam has no estimating. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "* You want AI or done-for-you takeoffs and estimates delivered fast, and your proposals already work downstream."
+  },
+  {
+   "id": "BP-39-S077",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S078",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S079",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Typo in table header: \"Quotr.ai ai\".",
+   "fix": "| Decision criteria | Quotr.ai | Beam AI |"
+  },
+  {
+   "id": "BP-39-S080",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "| **Core deliverable** | Takeoff, estimate and proposal | Takeoff and estimate |"
+  },
+  {
+   "id": "BP-39-S081",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). DIY: \"Do your own takeoffs with AI software\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S082",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled. Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm. Beam side supported: https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": "| **Done-for-you option** | In-house estimators return a priced estimate or pro forma | AI plus QA review return takeoffs and estimates (24–72 hours) |"
+  },
+  {
+   "id": "BP-39-S083",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Leftover editorial note shown to readers (rubric: drafting notes are misleading, high). \"Confirm with Beam what its product includes\" is a research to-do in a published table.",
+   "fix": "| **AI assistant** | Ask plan questions in plain language (counts, dimensions, specs) | Not listed on Beam's product pages (checked December 1, 2026) |"
+  },
+  {
+   "id": "BP-39-S084",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "| **Estimating** | Built in (your cost data or Quotr's database) | Built in: Excel estimates for all trades, in-platform estimating for HVAC and plumbing |"
+  },
+  {
+   "id": "BP-39-S085",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Outdated. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Available for HVAC, Plumbing, Steel, Electrical, Concrete, Landscaping & Paving\"; https://www.ibeam.ai/ — \"Instant AI takeoffs for HVAC, plumbing & steel\". The \"rolling out\" wording comes from Beam's April 20, 2026 press release.",
+   "fix": "| **Trade coverage** | 23 listed trades, incl. electrical, concrete, drywall, flooring, HVAC | Broad: instant AI for HVAC, plumbing and steel; DIY for electrical, concrete, landscaping, paving; done-for-you for all trades |"
+  },
+  {
+   "id": "BP-39-S086",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Beam side supported: https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": "| **Takeoff** | AI takeoff with editable counts | Fast automated takeoff (HVAC/mechanical in about 10 minutes, per Attentive.ai) |"
+  },
+  {
+   "id": "BP-39-S087",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Quotr side registry-ok (CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).). Beam side: https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "| **Pricing** | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom; Service per project; 7-day trial; no setup fee | DIY from $8K/yr per trade; Done For You from $25K/yr |"
+  },
+  {
+   "id": "BP-39-S088",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-053"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-053 (to-confirm): \"$1.2B+ estimated\" has no counting method. Beam side supported: https://www.ibeam.ai/about-us (2026-12-01) — \"1.2K + Businesses trust Attentive.ai 500K + Takeoffs successfully completed\"",
+   "fix": "| **Scale** | [NEEDS DATA] | 1,200+ businesses, 500,000+ takeoffs (Attentive.ai) |"
+  },
+  {
+   "id": "BP-39-S089",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Beam best fit omits its estimates. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "| **Best fit** | Teams wanting takeoff, estimate and proposal in one tool, plus a done-for-you desk | Teams wanting fast automated takeoff and estimates, or fully outsourced takeoffs |"
+  },
+  {
+   "id": "BP-39-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S092",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S093",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "* A done-for-you desk staffed by in-house estimators that returns a decision-ready priced number."
+  },
+  {
+   "id": "BP-39-S094",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "* An AI Agent that answers plan questions in plain language: counts, dimensions and spec answers."
+  },
+  {
+   "id": "BP-39-S095",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "* AI takeoff where every count stays editable and tied to the drawing."
+  },
+  {
+   "id": "BP-39-S096",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-007",
+    "CLM-058"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S097",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S098",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S099",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S100",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ — \"Beam AI supports multiple trades, including HVAC/mechanical, concrete, electrical, plumbing, steel, civil, utilities, and more\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S101",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S102",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.insightpartners.com/ideas/attentive-ai-secures-30-5-million-series-b-to-accelerate-ai-innovation-in-construction/ — \"November 12, 2025\"; \"$30.5 million Series B funding round\" \"led by global software investor Insight Partners\"; https://www.ibeam.ai/about-us (2026-12-01) — \"1.2K + Businesses trust Attentive.ai 500K + Takeoffs successfully completed\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S104",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S106",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Open your plan set and ask in plain language, the same way you would ask ChatGPT, and it answers from the actual drawings."
+  },
+  {
+   "id": "BP-39-S107",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S109",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "delete, or confirm the guided mode with Quotr first"
+  },
+  {
+   "id": "BP-39-S110",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "delete, or confirm the guided mode with Quotr first"
+  },
+  {
+   "id": "BP-39-S111",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm. Per-item confidence scores and an audit trail are not on Quotr's /software/ page (only \"Every extracted quantity stays editable\"; /service/ mentions \"a trail back to source\"). Needs Quotr to confirm.",
+   "fix": "* **Automated.** The AI counts symbols and measures across the set, and your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-39-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S113",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S115",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S116",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "| Who does it | In-house estimators | AI plus a QA review team |"
+  },
+  {
+   "id": "BP-39-S117",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled. Beam side supported: https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"",
+   "fix": "| Turnaround | Confirmed after plan review | QA'd takeoffs and estimates ~24–72 hours |"
+  },
+  {
+   "id": "BP-39-S118",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "| What you get back | A priced estimate or pro forma, decision-ready | QA-checked takeoffs and custom estimates |"
+  },
+  {
+   "id": "BP-39-S119",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "| Pricing | Per project, by square foot, confirmed after plan review | From $25K a year (Done For You) |"
+  },
+  {
+   "id": "BP-39-S120",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). Done For You includes \"Do It Yourself software access\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S122",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai Service returns a priced number reviewed by an in-house estimator, which is a step closer to a submitted bid."
+  },
+  {
+   "id": "BP-39-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S124",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S125",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S126",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ — \"Instant AI takeoffs for HVAC, plumbing & steel\"; \"Beam AI supports multiple trades, including HVAC/mechanical, concrete, electrical, plumbing, steel, civil, utilities, and more\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S128",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S129",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructiondive.com/press-release/20260417-attentiveai-expands-beam-ai-platform-delivering-completed-takeoffs-up-to-1/ (April 20, 2026) — \"complete, estimate-ready material quantities from construction plans in about 10 minutes\"; \"complete, QA-reviewed takeoffs delivered in 24 to 72 hours\"; https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S132",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"Cut takeoff time by up to 80%\". The 20 hours → 1–2 hours figure is one customer (CLM-018), not \"a typical set\".",
+   "fix": "* **Takeoff speed:** RL Electric, an electrical contractor, says takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-39-S133",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked. The method (\"measured against estimator-verified manual counts\") is not documented anywhere Quotr publishes.",
+   "fix": "* **Accuracy:** every AI count carries a confidence score, and an estimator reviews flagged items before the bid goes out."
+  },
+  {
+   "id": "BP-39-S134",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-053"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-053 (to-confirm): \"$1.2B+\" has no counting method and is no longer on Quotr's site.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-39-S135",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Precise customer statistic sourced only to Quotr's own seed-round blog post (\"customers tell us they're submitting 40% more bids a month\"); not in the registry, no method.",
+   "fix": "delete, or [NEEDS DATA]: a named customer quote on bid volume"
+  },
+  {
+   "id": "BP-39-S136",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review): RL Electric case study.",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S137",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-046",
+    "CLM-064",
+    "CLM-053"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-046 (to-confirm): seed $3.5M vs $4M vs $5M. The note cites the seed post for never-use (CLM-064) and to-confirm (CLM-053) figures.",
+   "fix": "*(RL Electric figure from the [RL Electric case study](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/).)*"
+  },
+  {
+   "id": "BP-39-S138",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Leftover editorial note shown to readers (rubric: drafting notes are misleading, high). \"Confirm current before publishing.\"",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-39-S139",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S140",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S141",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S143",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S144",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review). CLM-003 (in-review): \"Quotr offers software, a done-for-you estimating service, and procurement.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S146",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Hides Beam strengths. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\". https://www.ibeam.ai/ (2026-12-01) — \"Bid management Automatically capture ITBs from your inbox, then track bid statuses, due dates, owners, RFIs, and addenda\"",
+   "fix": "Quotr.ai's differences are that its done-for-you desk also produces pro formas for developers, its software includes a proposal builder and an AI Agent that answers questions about your plans, and it adds optional factory-direct procurement."
+  },
+  {
+   "id": "BP-39-S147",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "Both publish pricing: Quotr.ai per seat from $79.90 a month; Beam AI from $8K a year per trade (Do It Yourself) or $25K a year (Done For You)."
+  },
+  {
+   "id": "BP-39-S148",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S149",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"It returns more\" is wrong framing: Beam's done-for-you service also returns estimates. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "Yes."
+  },
+  {
+   "id": "BP-39-S150",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-049"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-049 (to-confirm): pricing page says \"Development cost estimates in 3–4 business days\" / \"Pro formas in 2–3 business days\", but /service/ says \"Turnaround can be as fast as 24 hours, depending on scope\". Stated as settled. Quotr /service/ (snapshot 2026-12-01) says \"our in-house estimators review the work\"; \"senior\" is not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai Service is staffed by in-house estimators who deliver a priced, decision-ready cost estimate or pro forma, priced by project size once they have reviewed your plans."
+  },
+  {
+   "id": "BP-39-S151",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Beam's done-for-you service returns estimates too. https://www.ibeam.ai/ (2026-12-01) — \"99%+ accurate AI estimates & takeoffs in 24-72 hours\"; \"Receive custom estimates aligned with your pricing and workflows\"; \"Beam AI delivers instant Excel estimates across all trades, with in-platform estimating for HVAC and plumbing.\" Pricing page: Done For You includes \"In-platform estimates\" and \"Bid Management tools\".",
+   "fix": "Both return estimates: Beam's done-for-you service delivers QA-checked takeoffs and estimates in 24–72 hours, while Quotr.ai Service delivers a line-item estimate or a pro forma reviewed by in-house estimators."
+  },
+  {
+   "id": "BP-39-S152",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S154",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "Quotr.ai's AI Agent reads your plan set, so you can ask in plain language for symbol counts, room dimensions or spec answers without hunting through the drawings."
+  },
+  {
+   "id": "BP-39-S155",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "low",
+   "evidence": "CLM-011 (in-review): the Quotr AI Agent \"reads your plans directly\" and gives \"symbol counts, room dimensions, and spec answers\"; /software/ says it \"runs workflows\". Answers \"cited to the exact sheet\", a guided step-by-step mode and running a full takeoff are not on any Quotr page. Needs Quotr to confirm.",
+   "fix": "It can also count symbols and measure across the set for you; your estimator reviews and adjusts every quantity."
+  },
+  {
+   "id": "BP-39-S156",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S157",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-004",
+    "CLM-005",
+    "CLM-006",
+    "CLM-007",
+    "CLM-058",
+    "CLM-009"
+   ],
+   "severity": "",
+   "evidence": "CLM-004/005/006/058 (in-review): Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr; Enterprise custom. CLM-007 (in-review): 7-day trial (a 30-day holiday trial runs until Jan 15, 2027, CLM-068). Service: \"Pricing is project-based\" (/service/), per sq ft (CLM-009/010).",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S158",
+   "class": "competitor-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-037"
+   ],
+   "severity": "high",
+   "evidence": "Beam publishes starting prices. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Starts at $8K annual license per trade\"; Done For You \"Starts at $25K annual license\" (CLM-037, in-review).",
+   "fix": "Beam AI publishes starting prices: Do It Yourself from $8K a year per trade and Done For You from $25K a year, based on trade and volume (checked December 1, 2026). Contact Beam for an exact quote."
+  },
+  {
+   "id": "BP-39-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S160",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "low",
+   "evidence": "CLM-051 (to-confirm): 95–99% on clean vector PDFs, Quotr internal benchmarking. Labelled as internal, but no method page is linked.",
+   "fix": "Quotr.ai flags each AI count with a confidence score so you know which items to review."
+  },
+  {
+   "id": "BP-39-S161",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S162",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S163",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.ibeam.ai/ — \"Beam AI supports multiple trades, including HVAC/mechanical, concrete, electrical, plumbing, steel, civil, utilities, and more\"; https://quotr.ai/software/ (snapshot 2026-12-01) lists 23 trades.",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S164",
+   "class": "competitor-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Outdated. https://www.ibeam.ai/pricing (snapshot 2026-12-01) — Do It Yourself \"Available for HVAC, Plumbing, Steel, Electrical, Concrete, Landscaping & Paving\"; https://www.ibeam.ai/ — \"Instant AI takeoffs for HVAC, plumbing & steel\". The \"rolling out\" wording comes from Beam's April 20, 2026 press release.",
+   "fix": "Beam's instant AI takeoffs cover HVAC, plumbing and steel, its Do It Yourself plan also lists electrical, concrete, landscaping and paving, and its done-for-you service covers all trades."
+  },
+  {
+   "id": "BP-39-S165",
+   "class": "quotr-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://quotr.ai/software/ (snapshot 2026-12-01) — trade list includes \"Electrical\", \"Concrete\", \"Drywall\", \"Flooring\", \"HVAC\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S166",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S167",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-39-S168",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  }
+ ]
+}

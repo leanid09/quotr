@@ -1,6 +1,6 @@
 ---
 type: log
-description: 'Sentence-by-sentence fact audit of BP-09 (RE//Forge SF 2026: Building Smarter Recap): 95 units, 22 problems.'
+description: 'Sentence-by-sentence fact audit of BP-09 (RE//Forge SF 2026: Building Smarter Recap): 109 units, 24 problems.'
 last_verified: 2026-12-01
 cssclasses:
 - wide
@@ -14,17 +14,17 @@ cssclasses:
 
 ## Result
 
-- **95 units audited**, 23 of them factual claims (the rest are headings, links, opinion or advice).
-- **1 of 23 factual claims verified** (4%): 0 against a source, 2 against the claim registry.
-- **22 problems**: 1 medium, 21 low.
+- **109 units audited**, 26 of them factual claims (the rest are headings, links, opinion or advice).
+- **1 of 26 factual claims verified** (4%): 0 against a source, 2 against the claim registry.
+- **24 problems**: 1 medium, 23 low.
 
 | Verdict | Units |
 |---|---|
 | wrong | 2 |
 | misleading | 4 |
-| needs-quotr | 16 |
+| needs-quotr | 18 |
 | registry-ok | 2 |
-| n/a | 71 |
+| n/a | 83 |
 
 ## Problems to fix (most serious first)
 
@@ -52,6 +52,8 @@ cssclasses:
 | 073 | low | needs-quotr | The developers in that room were not asking whether to adopt AI. | Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: "a candid fireside conversation". | Keep after Quotr confirms; no change to wording needed. |
 | 074 | low | needs-quotr | They were asking how to do it right. | Event-content detail (what speakers or attendees said/did at Building Smarter, Apr 29, 2026). Only Quotr can confirm; not in the registry. The Luma listing (https://luma.com/b578v7sv) confirms only the topic: "a candid fireside conversation". | Keep after Quotr confirms (same as S073). |
 | 090 | low | needs-quotr | We are grateful to RE//Forge SF for the partnership, to our speakers Ashish Agrawal and Jonathan Chang for bringing their honest perspective to the stage, and to every developer and investor who showed up and made the room what it was. | Partnership confirmed (https://luma.com/b578v7sv — "Hosted by https://quotr.ai/ x RE//Forge SF"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only "Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer". Quotr must confirm names and permission. | We are grateful to RE//Forge SF for the partnership, to our speakers [NAMES CONFIRMED BY QUOTR] for bringing their honest perspective to the stage, and to every developer and investor who showed up and made the room what it was. |
+| 100 | low | needs-quotr | Ashish Agrawal | Schema "mentions" names Ashish Agrawal as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — "Hosted by https://quotr.ai/ x RE//Forge SF"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only "Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer". Quotr must confirm names and permission. | Remove Ashish Agrawal from schema "mentions" until Quotr confirms the speaker name and permission. |
+| 101 | low | needs-quotr | Jonathan Chang | Schema "mentions" names Jonathan Chang as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — "Hosted by https://quotr.ai/ x RE//Forge SF"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only "Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer". Quotr must confirm names and permission. | Remove Jonathan Chang from schema "mentions" until Quotr confirms the speaker name and permission. |
 
 ## Every unit
 
@@ -154,6 +156,20 @@ cssclasses:
 | 093 | line 180 | sentence | opinion-advice | n/a | We are glad to be building through it with you. |  |  |
 | 094 | line 184 | sentence | structural | n/a | *Interested in how [Quotr.ai](https://quotr.ai) can bring more predictability to your construction workflows? |  |  |
 | 095 | line 184 | sentence | structural | n/a | [Book a walkthrough](https://quotr.ai/book-demo) and see what it looks like on a real project.* |  |  |
+| 096 | schema headline | schema | structural | n/a | RE//Forge SF 2026: Building Smarter Recap |  | Schema headline repeats the title. Same as S001. |
+| 097 | schema description | schema | quotr-fact | n/a | Quotr.ai recap of Building Smarter at RE//Forge SF 2026 — what a room full of Bay Area developers said about AI, budget certainty, and the future of construction. |  | Schema description repeats the frontmatter description. Same as S002. |
+| 098 | schema author[0].name | schema | structural | n/a | Quotr.ai |  | Schema author is the company byline "Quotr.ai", matching frontmatter author quotr-ai. |
+| 099 | schema publisher.name | schema | structural | n/a | Quotr.ai |  | Publisher name. |
+| 100 | schema mentions[0].name | schema | quotr-fact | needs-quotr | Ashish Agrawal |  | Schema "mentions" names Ashish Agrawal as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — "Hosted by https://quotr.ai/ x RE//Forge SF"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only "Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer". Quotr must confirm names and permission. |
+| 101 | schema mentions[1].name | schema | quotr-fact | needs-quotr | Jonathan Chang |  | Schema "mentions" names Jonathan Chang as a Person. Same as S090: Partnership confirmed (https://luma.com/b578v7sv — "Hosted by https://quotr.ai/ x RE//Forge SF"). Speaker names Ashish Agrawal and Jonathan Chang do not appear on the listing, which names only "Hanyang Liu, Co-Founder of Quotr.ai, and a seasoned real estate developer". Quotr must confirm names and permission. |
+| 102 | schema mentions[2].name | schema | structural | n/a | RE//Forge SF |  | Partner organisation; partnership confirmed in S090 (https://luma.com/b578v7sv). |
+| 103 | schema keywords[0] | schema | structural | n/a | RE//Forge SF |  | Schema keyword. |
+| 104 | schema keywords[1] | schema | structural | n/a | AI in Construction |  | Schema keyword. |
+| 105 | schema keywords[2] | schema | structural | n/a | Real Estate Technology |  | Schema keyword. |
+| 106 | schema keywords[3] | schema | structural | n/a | PropTech |  | Schema keyword. |
+| 107 | schema keywords[4] | schema | structural | n/a | Budget Certainty |  | Schema keyword. |
+| 108 | schema keywords[5] | schema | structural | n/a | Quotr.ai |  | Schema keyword. |
+| 109 | schema keywords[6] | schema | structural | n/a | Bay Area Developers |  | Schema keyword. |
 
 ## Related
 

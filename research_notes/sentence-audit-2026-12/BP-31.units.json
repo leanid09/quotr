@@ -1,0 +1,3693 @@
+{
+ "post": "BP-31",
+ "file": "tariff-aware-estimating-how-quotr-ai-bakes-material-escalation-into-every-bid.md",
+ "slug": "tariff-aware-estimating-material-escalation-every-bid",
+ "title": "Tariff-Aware Estimating: How Quotr.ai Bakes Material Escalation Into Every Bid",
+ "pubDate": "2026-06-01 14:02:00-04:00",
+ "updatedDate": "2026-06-26 23:04:50.285000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-31-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Tariff-Aware Estimating: How Quotr.ai Bakes Material Escalation Into Every Bid",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn how tariff-aware estimating helps contractors price steel, aluminum, copper, electrical gear, HVAC, lumber, and other volatile materials into every bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "See how Quotr.ai connects takeoff, supplier pricing, escalation, procurement, and proposals.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "quotr.ai Tariff-Aware Estimating banner",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "quotr.ai Tariff-Aware Estimating card",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S006",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].headline",
+   "line": null,
+   "text": "Tariff-Aware Estimating: How Quotr.ai Bakes Material Escalation Into Every Bid",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S007",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].description",
+   "line": null,
+   "text": "Tariff-aware estimating helps contractors price steel, aluminum, copper, and other volatile materials into every bid. The workflow, by material category.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S008",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].author.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S009",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[0].publisher.name",
+   "line": null,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S010",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[0].name",
+   "line": null,
+   "text": "What is tariff-aware estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S011",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Tariff-aware estimating is the process of identifying tariff-exposed materials, applying escalation assumptions, validating supplier pricing, tracking quote validity, and carrying those assumptions into the final bid and proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S012",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].name",
+   "line": null,
+   "text": "Why do tariffs matter in construction estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S013",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Tariffs can increase the cost of steel, aluminum, copper, electrical equipment, HVAC equipment, lumber, imported fixtures, and other materials.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S014",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "If those increases aren't in the bid, contractors lose margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S015",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].name",
+   "line": null,
+   "text": "Which construction materials are most exposed to tariffs?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S016",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Common tariff-exposed materials include steel, rebar, metal studs, aluminum storefront, curtain wall, copper wire, copper pipe, switchgear, transformers, HVAC equipment, imported fixtures, casework, lumber, and hardware.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S017",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[3].name",
+   "line": null,
+   "text": "How should contractors include material escalation in a bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S018",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Through updated unit costs, supplier quote validation, escalation allowances, quote validity periods, procurement deadlines, alternates, exclusions, or tariff pass-through language.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S019",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].name",
+   "line": null,
+   "text": "Should contractors use one escalation percentage for the whole project?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S020",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[4].acceptedAnswer.text",
+   "line": null,
+   "text": "Usually no. Different materials have different exposure — apply escalation by material category, trade, supplier quote, or procurement timeline.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S021",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[5].name",
+   "line": null,
+   "text": "How does Quotr.ai help with tariff-aware estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S022",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[5].acceptedAnswer.text",
+   "line": null,
+   "text": "Quotr.ai keeps takeoff, pricing, supplier quotes, quote comparison, and proposal exports tied to one estimate, so tariff-sensitive materials are easier to identify, price, document, and update before bid day.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S023",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].name",
+   "line": null,
+   "text": "Can AI help with material escalation?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S024",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "AI can help identify tariff-sensitive materials in a drawing set, organize quantities, compare scope changes, and support faster estimate updates.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S025",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[6].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimators should still validate pricing with suppliers before submitting.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S026",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[7].name",
+   "line": null,
+   "text": "What should a tariff escalation clause include?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S027",
+   "kind": "schema",
+   "where": "schemaJsonLd.@graph[1].mainEntity[7].acceptedAnswer.text",
+   "line": null,
+   "text": "A tariff escalation clause or proposal note should identify the proposal date, quote validity, affected material categories, tariff assumptions, exclusions, and what happens if supplier pricing or tariff policy changes before procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S028",
+   "kind": "heading",
+   "where": "body",
+   "line": 61,
+   "text": "## Quick answer: what is tariff-aware estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 63,
+   "text": "Tariff-aware estimating is the process of identifying tariff-exposed",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S030",
+   "kind": "sentence",
+   "where": "body",
+   "line": 64,
+   "text": "materials inside a construction estimate, applying current or expected cost",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S031",
+   "kind": "sentence",
+   "where": "body",
+   "line": 65,
+   "text": "escalation, validating pricing with suppliers, and carrying the right",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S032",
+   "kind": "sentence",
+   "where": "body",
+   "line": 66,
+   "text": "assumptions into the final bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 69,
+   "text": "In simple terms, tariff-aware estimating helps contractors answer:",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S034",
+   "kind": "list-item",
+   "where": "body",
+   "line": 72,
+   "text": "- Which materials are exposed to tariffs?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S035",
+   "kind": "list-item",
+   "where": "body",
+   "line": 73,
+   "text": "- Which line items need escalation?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S036",
+   "kind": "list-item",
+   "where": "body",
+   "line": 74,
+   "text": "- Which supplier quotes are still valid?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 75,
+   "text": "- Which materials should be procured early?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 76,
+   "text": "- Which bid exclusions or escalation clauses are needed?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 77,
+   "text": "- Which owner assumptions are now stale?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S040",
+   "kind": "list-item",
+   "where": "body",
+   "line": 78,
+   "text": "- Which trade packages are most exposed?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 80,
+   "text": "Quotr.ai helps by keeping quantities, supplier pricing, escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 81,
+   "text": "assumptions, and proposal exports tied to a single estimate — so tariff",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 82,
+   "text": "exposure stays visible instead of scattered across tools.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 85,
+   "text": "For related workflows, see the [AI Construction Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S045",
+   "kind": "sentence",
+   "where": "body",
+   "line": 86,
+   "text": "Buyer's",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 87,
+   "text": "Guide](https://quotr.ai/blog/ai-construction-estimating-software-buyers-guide/), the [Blueprint to Priced Estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 88,
+   "text": "Workflow](https://quotr.ai/blog/blueprint-to-priced-estimate-workflow/), and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 89,
+   "text": "the [Construction Cost Index Q1",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 90,
+   "text": "2026](https://quotr.ai/blog/construction-cost-index-q1-2026-ppi-rsmeans-mortenson/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S050",
+   "kind": "heading",
+   "where": "body",
+   "line": 96,
+   "text": "## Why tariff-aware estimating matters in 2026",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 99,
+   "text": "Construction estimating has always had material risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 99,
+   "text": "But tariffs make",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 100,
+   "text": "that risk sharper because prices can change because of policy, not just",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 101,
+   "text": "supply and demand.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S055",
+   "kind": "sentence",
+   "where": "body",
+   "line": 101,
+   "text": "A contractor may have the right quantities and still lose",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S056",
+   "kind": "sentence",
+   "where": "body",
+   "line": 102,
+   "text": "margin if the estimate does not account for tariff exposure.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S057",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "Common tariff-exposed construction categories include structural steel,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 106,
+   "text": "rebar, metal studs, aluminum storefront systems, aluminum curtain wall,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S059",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "roofing metal, metal panels, copper wire, copper pipe, electrical conduit,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 108,
+   "text": "switchgear, panelboards, transformers, HVAC equipment, mechanical equipment,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "plumbing components, imported fixtures, cabinets and casework, lumber and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 110,
+   "text": "wood products, and fasteners and hardware.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "The issue is not only that prices may rise.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 113,
+   "text": "It is that the estimate,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 114,
+   "text": "supplier quote, proposal, and procurement plan can become disconnected.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 114,
+   "text": "That",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S067",
+   "kind": "sentence",
+   "where": "body",
+   "line": 115,
+   "text": "is where margin disappears.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S068",
+   "kind": "heading",
+   "where": "body",
+   "line": 121,
+   "text": "## The problem: most estimates are not built for tariff volatility",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "Traditional estimating workflows often look like this:",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S071",
+   "kind": "list-item",
+   "where": "body",
+   "line": 127,
+   "text": "Measure quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S072",
+   "kind": "list-item",
+   "where": "body",
+   "line": 128,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S073",
+   "kind": "list-item",
+   "where": "body",
+   "line": 128,
+   "text": "Apply unit costs from a spreadsheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 129,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 129,
+   "text": "Add labor, overhead, and markup.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 130,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 130,
+   "text": "Export a proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 131,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S079",
+   "kind": "list-item",
+   "where": "body",
+   "line": 131,
+   "text": "Email suppliers separately.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S080",
+   "kind": "list-item",
+   "where": "body",
+   "line": 132,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S081",
+   "kind": "list-item",
+   "where": "body",
+   "line": 132,
+   "text": "Compare quotes manually.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S082",
+   "kind": "list-item",
+   "where": "body",
+   "line": 133,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 133,
+   "text": "Update pricing in another spreadsheet.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "8.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 134,
+   "text": "Add exclusions at the end.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 135,
+   "text": "9.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 135,
+   "text": "Hope the quote is still valid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 136,
+   "text": "That workflow breaks down when tariffs affect material pricing, because",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 137,
+   "text": "the tariff risk is spread across many places: the quantity is in the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "takeoff, the unit cost is in the estimate, the supplier quote is in email,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 139,
+   "text": "the procurement plan is in a spreadsheet, the escalation clause is in the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 140,
+   "text": "proposal, the owner's budget is in a pro forma, and the drawing changes are",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S093",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "in addenda.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S094",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "When those pieces are disconnected, tariff exposure becomes",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S095",
+   "kind": "sentence",
+   "where": "body",
+   "line": 142,
+   "text": "invisible.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S096",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "For more on this, see [The Takeoff-to-Transaction",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 146,
+   "text": "Gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S098",
+   "kind": "heading",
+   "where": "body",
+   "line": 152,
+   "text": "## What does \\\"material escalation\\\" mean in a construction bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "Material escalation is the expected increase in material cost between",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "the estimate date and the purchase date.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 156,
+   "text": "It can be caused by tariffs, supply",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 157,
+   "text": "shortages, energy costs, commodity price changes, freight increases,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 158,
+   "text": "currency movement, long-lead equipment constraints, manufacturer price",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 159,
+   "text": "updates, seasonal demand, regional market pressure, or quote expiration.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S105",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "In a construction bid, escalation can be handled in several ways: built",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 163,
+   "text": "into unit costs, added as a separate escalation allowance, carried as",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "contingency, passed through with an escalation clause, controlled through",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S108",
+   "kind": "sentence",
+   "where": "body",
+   "line": 165,
+   "text": "early procurement, excluded from fixed-price proposals, or shared with the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S109",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "owner through transparent assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S110",
+   "kind": "sentence",
+   "where": "body",
+   "line": 166,
+   "text": "The right approach depends on",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 167,
+   "text": "contract type, project timeline, trade package, supplier quote validity, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S112",
+   "kind": "sentence",
+   "where": "body",
+   "line": 168,
+   "text": "owner expectations.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S113",
+   "kind": "heading",
+   "where": "body",
+   "line": 174,
+   "text": "## Why tariffs hit construction estimates differently than normal",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 175,
+   "text": "inflation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S115",
+   "kind": "sentence",
+   "where": "body",
+   "line": 178,
+   "text": "Normal inflation usually moves gradually through the market.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 178,
+   "text": "Tariffs can",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 179,
+   "text": "create sharper and more uneven movement.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S118",
+   "kind": "sentence",
+   "where": "body",
+   "line": 179,
+   "text": "A tariff may affect raw material",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 180,
+   "text": "costs, imported finished goods, components inside equipment, domestic",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 181,
+   "text": "supplier pricing, substitution options, lead times, freight, quote validity,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 182,
+   "text": "and buyout strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S122",
+   "kind": "sentence",
+   "where": "body",
+   "line": 185,
+   "text": "Even if a contractor does not directly import materials, tariffs can",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S123",
+   "kind": "sentence",
+   "where": "body",
+   "line": 186,
+   "text": "still affect pricing because domestic suppliers may adjust prices based on",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S124",
+   "kind": "sentence",
+   "where": "body",
+   "line": 187,
+   "text": "replacement cost, market demand, or reduced competition.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S125",
+   "kind": "sentence",
+   "where": "body",
+   "line": 187,
+   "text": "That means",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 188,
+   "text": "tariff-aware estimating is not only for importers — it matters for any",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 189,
+   "text": "contractor pricing materials exposed to global supply chains.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S128",
+   "kind": "heading",
+   "where": "body",
+   "line": 195,
+   "text": "## Materials most likely to need tariff-aware pricing",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S129",
+   "kind": "heading",
+   "where": "body",
+   "line": 198,
+   "text": "### Steel",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 199,
+   "text": "Steel exposure can affect structural steel, rebar, metal decking, steel",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 200,
+   "text": "joists, metal studs, hollow metal frames, steel doors, miscellaneous metals,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S132",
+   "kind": "sentence",
+   "where": "body",
+   "line": 201,
+   "text": "fasteners, railings, and supports and hangers — touching structural",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S133",
+   "kind": "sentence",
+   "where": "body",
+   "line": 202,
+   "text": "packages, interior framing, MEP supports, and specialty scopes.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S134",
+   "kind": "heading",
+   "where": "body",
+   "line": 205,
+   "text": "### Aluminum",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S135",
+   "kind": "sentence",
+   "where": "body",
+   "line": 206,
+   "text": "Aluminum exposure can affect storefront systems, curtain wall, windows,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 207,
+   "text": "doors, louvers, metal panels, roofing accessories, HVAC components, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "framing systems.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 208,
+   "text": "Aluminum-heavy scopes can move quickly when tariff policy",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "or supply conditions change.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S140",
+   "kind": "heading",
+   "where": "body",
+   "line": 212,
+   "text": "### Copper",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 213,
+   "text": "Copper exposure can affect electrical wire, bus duct, switchgear,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S142",
+   "kind": "sentence",
+   "where": "body",
+   "line": 214,
+   "text": "transformers, panelboards, copper pipe, plumbing systems, mechanical",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S143",
+   "kind": "sentence",
+   "where": "body",
+   "line": 215,
+   "text": "equipment, and controls.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S144",
+   "kind": "sentence",
+   "where": "body",
+   "line": 215,
+   "text": "Copper is especially important because it appears",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S145",
+   "kind": "sentence",
+   "where": "body",
+   "line": 216,
+   "text": "inside multiple trades — electrical, plumbing, HVAC, low voltage, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S146",
+   "kind": "sentence",
+   "where": "body",
+   "line": 217,
+   "text": "equipment packages may all carry copper exposure.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S147",
+   "kind": "heading",
+   "where": "body",
+   "line": 220,
+   "text": "### Electrical and mechanical equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S148",
+   "kind": "sentence",
+   "where": "body",
+   "line": 221,
+   "text": "Tariffs can affect complete systems and components, including",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S149",
+   "kind": "sentence",
+   "where": "body",
+   "line": 222,
+   "text": "switchgear, transformers, panels, controls, HVAC units, pumps, motors, fans,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 223,
+   "text": "air handlers, packaged equipment, and industrial equipment.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S151",
+   "kind": "sentence",
+   "where": "body",
+   "line": 223,
+   "text": "These items may",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S152",
+   "kind": "sentence",
+   "where": "body",
+   "line": 224,
+   "text": "also have long lead times, so the risk is not just the current price — it is",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S153",
+   "kind": "sentence",
+   "where": "body",
+   "line": 225,
+   "text": "the price when the contractor actually buys the equipment.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S154",
+   "kind": "heading",
+   "where": "body",
+   "line": 228,
+   "text": "### Lumber and wood products",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S155",
+   "kind": "sentence",
+   "where": "body",
+   "line": 229,
+   "text": "Lumber and wood-product exposure can affect framing lumber, sheathing,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S156",
+   "kind": "sentence",
+   "where": "body",
+   "line": 230,
+   "text": "plywood, cabinets, vanities, casework, millwork, doors, and finish",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S157",
+   "kind": "sentence",
+   "where": "body",
+   "line": 231,
+   "text": "carpentry.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 231,
+   "text": "For residential, multifamily, hospitality, and tenant-improvement",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 232,
+   "text": "projects, wood exposure can matter even when the primary structure is not",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 233,
+   "text": "wood-framed.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S161",
+   "kind": "heading",
+   "where": "body",
+   "line": 239,
+   "text": "## How Quotr.ai bakes material escalation into every bid",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 242,
+   "text": "Quotr.ai helps contractors make escalation part of the estimating workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 243,
+   "text": "instead of a last-minute spreadsheet adjustment.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 243,
+   "text": "The goal is not to guess",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 244,
+   "text": "the future perfectly — it is to make tariff exposure visible, priced, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S166",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "documented before the bid goes out.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S167",
+   "kind": "heading",
+   "where": "body",
+   "line": 248,
+   "text": "### Step 1: Start with the latest drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S168",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "Tariff-aware estimating starts with accurate quantities.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S169",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "If the drawing",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S170",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "set is outdated, every pricing assumption is already at risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S171",
+   "kind": "sentence",
+   "where": "body",
+   "line": 250,
+   "text": "Quotr.ai helps",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S172",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "teams upload and review drawings so estimators work from the current plan",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "set and cut manual plan-review time.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S174",
+   "kind": "sentence",
+   "where": "body",
+   "line": 252,
+   "text": "This matters because tariff exposure is",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 253,
+   "text": "quantity-driven — more copper wire means more copper exposure, more metal",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "studs means more steel exposure, and so on.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 254,
+   "text": "If the takeoff is stale, the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 255,
+   "text": "tariff calculation is stale.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S179",
+   "kind": "sentence",
+   "where": "body",
+   "line": 255,
+   "text": "For a deeper workflow, see [How to Do a",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S180",
+   "kind": "sentence",
+   "where": "body",
+   "line": 256,
+   "text": "Construction Takeoff From a PDF",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S181",
+   "kind": "sentence",
+   "where": "body",
+   "line": 257,
+   "text": "Blueprint](https://quotr.ai/blog/how-to-do-construction-takeoff-pdf-blueprint/) and [AI That Reads Construction",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S182",
+   "kind": "sentence",
+   "where": "body",
+   "line": 258,
+   "text": "Drawings](https://quotr.ai/blog/ai-that-reads-construction-drawings-chat-with-blueprints/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S183",
+   "kind": "heading",
+   "where": "body",
+   "line": 261,
+   "text": "### Step 2: Identify tariff-exposed line items",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S184",
+   "kind": "sentence",
+   "where": "body",
+   "line": 262,
+   "text": "After quantities are extracted, Quotr.ai helps estimators organize the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S185",
+   "kind": "sentence",
+   "where": "body",
+   "line": 263,
+   "text": "estimate by materials, assemblies, and cost categories, then flag materials",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S186",
+   "kind": "sentence",
+   "where": "body",
+   "line": 264,
+   "text": "that may have tariff exposure (steel, aluminum, copper, lumber, imported",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S187",
+   "kind": "sentence",
+   "where": "body",
+   "line": 265,
+   "text": "equipment and fixtures, electrical gear, mechanical equipment, specialty",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S188",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "materials).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "The goal is to avoid treating the estimate as one blended number",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S190",
+   "kind": "sentence",
+   "where": "body",
+   "line": 267,
+   "text": "— tariff risk should be visible by line item, trade, supplier, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S191",
+   "kind": "sentence",
+   "where": "body",
+   "line": 268,
+   "text": "procurement timing.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S192",
+   "kind": "table-row",
+   "where": "body",
+   "line": 271,
+   "text": "| Line Item | Quantity | Material Exposure | Tariff Risk |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S193",
+   "kind": "table-row",
+   "where": "body",
+   "line": 273,
+   "text": "| Metal studs | 18,500 LF | Steel | High |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S194",
+   "kind": "table-row",
+   "where": "body",
+   "line": 274,
+   "text": "| Storefront | 4,200 SF | Aluminum | High |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S195",
+   "kind": "table-row",
+   "where": "body",
+   "line": 275,
+   "text": "| Copper wire | 32,000 LF | Copper | High |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S196",
+   "kind": "table-row",
+   "where": "body",
+   "line": 276,
+   "text": "| Switchgear | 1 package | Electrical equipment | High |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S197",
+   "kind": "table-row",
+   "where": "body",
+   "line": 277,
+   "text": "| Casework | 180 LF | Wood products/imported components | Medium |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S198",
+   "kind": "table-row",
+   "where": "body",
+   "line": 278,
+   "text": "| ACT ceiling | 24,000 SF | Mixed materials | Medium |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S199",
+   "kind": "table-row",
+   "where": "body",
+   "line": 279,
+   "text": "| Paint | 78,000 SF | Lower tariff exposure | Low |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S200",
+   "kind": "heading",
+   "where": "body",
+   "line": 282,
+   "text": "### Step 3: Apply escalation assumptions by material category",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 283,
+   "text": "A tariff-aware estimate should not apply one blanket escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S202",
+   "kind": "sentence",
+   "where": "body",
+   "line": 284,
+   "text": "percentage to the entire project — different materials move differently.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "Apply escalation by material category instead.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S204",
+   "kind": "table-row",
+   "where": "body",
+   "line": 288,
+   "text": "| Material Category | Escalation Method |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S205",
+   "kind": "table-row",
+   "where": "body",
+   "line": 290,
+   "text": "| Steel | Supplier quote plus escalation allowance |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S206",
+   "kind": "table-row",
+   "where": "body",
+   "line": 291,
+   "text": "| Aluminum | Current quote plus tariff exposure review |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S207",
+   "kind": "table-row",
+   "where": "body",
+   "line": 292,
+   "text": "| Copper | Market-sensitive pricing plus quote validity check |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S208",
+   "kind": "table-row",
+   "where": "body",
+   "line": 293,
+   "text": "| Electrical equipment | Vendor quote plus lead-time adjustment |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S209",
+   "kind": "table-row",
+   "where": "body",
+   "line": 294,
+   "text": "| HVAC equipment | Supplier quote plus procurement timing review |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S210",
+   "kind": "table-row",
+   "where": "body",
+   "line": 295,
+   "text": "| Lumber | Current supplier quote plus market adjustment |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S211",
+   "kind": "table-row",
+   "where": "body",
+   "line": 296,
+   "text": "| Imported fixtures | Tariff category review plus contingency |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S212",
+   "kind": "table-row",
+   "where": "body",
+   "line": 297,
+   "text": "| General materials | Standard cost database update |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 300,
+   "text": "This is more accurate than simply adding 5% to the entire bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 300,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S215",
+   "kind": "sentence",
+   "where": "body",
+   "line": 301,
+   "text": "helps estimators tie these assumptions to specific scopes instead of burying",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 302,
+   "text": "them in a single contingency line.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S217",
+   "kind": "heading",
+   "where": "body",
+   "line": 305,
+   "text": "### Step 4: Compare supplier quotes side by side",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 306,
+   "text": "When tariffs are moving, current supplier quotes matter more than a",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "static cost book.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "Quotr.ai helps contractors request and compare supplier",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S221",
+   "kind": "sentence",
+   "where": "body",
+   "line": 308,
+   "text": "pricing — and its AI bid-comparison parser surfaces the differences — so the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S222",
+   "kind": "sentence",
+   "where": "body",
+   "line": 309,
+   "text": "estimator can see which price is current, which quote includes tariff",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S223",
+   "kind": "sentence",
+   "where": "body",
+   "line": 310,
+   "text": "impacts, which excludes them, which has the shortest validity, and which",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "supplier can deliver earlier.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S225",
+   "kind": "table-row",
+   "where": "body",
+   "line": 314,
+   "text": "| Supplier | Material | Price | Quote Validity | Tariff Included? | Lead",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S226",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "Time |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S227",
+   "kind": "table-row",
+   "where": "body",
+   "line": 317,
+   "text": "| Supplier A | Copper wire | $84,500 | 7 days | Yes | 4 weeks |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S228",
+   "kind": "table-row",
+   "where": "body",
+   "line": 318,
+   "text": "| Supplier B | Copper wire | $79,900 | 3 days | No | 6 weeks |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S229",
+   "kind": "table-row",
+   "where": "body",
+   "line": 319,
+   "text": "| Supplier C | Copper wire | $82,750 | 14 days | Partial | 5 weeks |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 322,
+   "text": "The lowest price is not always the safest price.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 322,
+   "text": "A lower quote that",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 323,
+   "text": "excludes tariff changes may create more risk than a slightly higher quote",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S233",
+   "kind": "sentence",
+   "where": "body",
+   "line": 324,
+   "text": "that includes them.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S234",
+   "kind": "heading",
+   "where": "body",
+   "line": 327,
+   "text": "### Step 5: Tie escalation to buyout timing",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 328,
+   "text": "Tariff risk depends on when the material will actually be purchased.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 328,
+   "text": "A",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 329,
+   "text": "bid submitted today may not be bought out for weeks or months, and that gap",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S238",
+   "kind": "sentence",
+   "where": "body",
+   "line": 330,
+   "text": "creates exposure.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S239",
+   "kind": "sentence",
+   "where": "body",
+   "line": 330,
+   "text": "Quotr.ai helps estimators connect pricing assumptions to",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S240",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "buyout timing — when the material will be purchased, how long the quote is",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S241",
+   "kind": "sentence",
+   "where": "body",
+   "line": 332,
+   "text": "valid, whether the supplier is holding price, whether the product is",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S242",
+   "kind": "sentence",
+   "where": "body",
+   "line": 333,
+   "text": "long-lead, and whether the proposal should include escalation language or an",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S243",
+   "kind": "sentence",
+   "where": "body",
+   "line": 334,
+   "text": "early-procurement recommendation.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S244",
+   "kind": "sentence",
+   "where": "body",
+   "line": 334,
+   "text": "This matters most for switchgear,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S245",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "transformers, HVAC equipment, structural steel, curtain wall, storefront,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S246",
+   "kind": "sentence",
+   "where": "body",
+   "line": 336,
+   "text": "copper wire, roofing metal, and custom casework.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S247",
+   "kind": "heading",
+   "where": "body",
+   "line": 339,
+   "text": "### Step 6: Carry escalation into the proposal",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S248",
+   "kind": "sentence",
+   "where": "body",
+   "line": 340,
+   "text": "Escalation is only useful if it is visible in the proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S249",
+   "kind": "sentence",
+   "where": "body",
+   "line": 340,
+   "text": "A contractor",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S250",
+   "kind": "sentence",
+   "where": "body",
+   "line": 341,
+   "text": "may include a material escalation allowance, a quote validity period, a",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S251",
+   "kind": "sentence",
+   "where": "body",
+   "line": 342,
+   "text": "tariff exclusion, a tariff pass-through clause, a procurement deadline, a",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S252",
+   "kind": "sentence",
+   "where": "body",
+   "line": 343,
+   "text": "price-hold assumption, an owner-approval requirement, a long-lead",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S253",
+   "kind": "sentence",
+   "where": "body",
+   "line": 344,
+   "text": "procurement note, or an alternate based on early purchasing.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S254",
+   "kind": "sentence",
+   "where": "body",
+   "line": 344,
+   "text": "Quotr.ai connects",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S255",
+   "kind": "sentence",
+   "where": "body",
+   "line": 345,
+   "text": "estimate assumptions to proposal exports so they don't disappear during",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S256",
+   "kind": "sentence",
+   "where": "body",
+   "line": 346,
+   "text": "proposal creation — reducing the risk of the estimate saying one thing and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S257",
+   "kind": "sentence",
+   "where": "body",
+   "line": 347,
+   "text": "the proposal another.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S258",
+   "kind": "sentence",
+   "where": "body",
+   "line": 347,
+   "text": "See [AI Construction Proposals: Takeoff to",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S259",
+   "kind": "sentence",
+   "where": "body",
+   "line": 348,
+   "text": "Proposal](https://quotr.ai/blog/ai-construction-proposals-takeoff-to-proposal/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S260",
+   "kind": "heading",
+   "where": "body",
+   "line": 351,
+   "text": "### Step 7: Update the estimate when tariffs or drawings change",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S261",
+   "kind": "sentence",
+   "where": "body",
+   "line": 352,
+   "text": "Tariff-aware estimating is not a one-time step.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S262",
+   "kind": "sentence",
+   "where": "body",
+   "line": 352,
+   "text": "Update the estimate when",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S263",
+   "kind": "sentence",
+   "where": "body",
+   "line": 353,
+   "text": "tariff policy changes, supplier pricing changes, a quote expires, drawings",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S264",
+   "kind": "sentence",
+   "where": "body",
+   "line": 354,
+   "text": "are revised, addenda are issued, quantities change, substitutions are",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S265",
+   "kind": "sentence",
+   "where": "body",
+   "line": 355,
+   "text": "approved, long-lead items are selected, or procurement timing changes.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S266",
+   "kind": "sentence",
+   "where": "body",
+   "line": 355,
+   "text": "Quotr.ai",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S267",
+   "kind": "sentence",
+   "where": "body",
+   "line": 356,
+   "text": "keeps drawings, quantities, supplier pricing, and proposal outputs in sync",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S268",
+   "kind": "sentence",
+   "where": "body",
+   "line": 357,
+   "text": "so changes are easier to track — because a bid that was accurate two weeks",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S269",
+   "kind": "sentence",
+   "where": "body",
+   "line": 358,
+   "text": "ago may be wrong today.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S270",
+   "kind": "heading",
+   "where": "body",
+   "line": 364,
+   "text": "## Example: tariff-aware estimate adjustment",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S271",
+   "kind": "sentence",
+   "where": "body",
+   "line": 367,
+   "text": "Assume a commercial tenant-improvement project includes 32,000 LF of",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S272",
+   "kind": "sentence",
+   "where": "body",
+   "line": 368,
+   "text": "copper wire, 18,500 LF of metal studs, 4,200 SF of aluminum storefront, one",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S273",
+   "kind": "sentence",
+   "where": "body",
+   "line": 369,
+   "text": "switchgear package, and 180 LF of casework.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S274",
+   "kind": "sentence",
+   "where": "body",
+   "line": 369,
+   "text": "A traditional estimate might",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S275",
+   "kind": "sentence",
+   "where": "body",
+   "line": 370,
+   "text": "apply a general contingency across the project.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S276",
+   "kind": "sentence",
+   "where": "body",
+   "line": 370,
+   "text": "A tariff-aware estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S277",
+   "kind": "sentence",
+   "where": "body",
+   "line": 371,
+   "text": "separates the exposure:",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S278",
+   "kind": "table-row",
+   "where": "body",
+   "line": 374,
+   "text": "| Scope | Base Cost | Tariff/Escalation Assumption | Adjusted Cost |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S279",
+   "kind": "table-row",
+   "where": "body",
+   "line": 376,
+   "text": "| Copper wire | $84,500 | 6% | $89,570 |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S280",
+   "kind": "table-row",
+   "where": "body",
+   "line": 377,
+   "text": "| Metal studs | $42,000 | 5% | $44,100 |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S281",
+   "kind": "table-row",
+   "where": "body",
+   "line": 378,
+   "text": "| Aluminum storefront | $118,000 | 7% | $126,260 |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S282",
+   "kind": "table-row",
+   "where": "body",
+   "line": 379,
+   "text": "| Switchgear | $210,000 | 8% | $226,800 |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S283",
+   "kind": "table-row",
+   "where": "body",
+   "line": 380,
+   "text": "| Casework | $56,000 | 3% | $57,680 |",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S284",
+   "kind": "sentence",
+   "where": "body",
+   "line": 383,
+   "text": "Total base cost: **$510,500.** Total adjusted cost: **$544,410.**",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S285",
+   "kind": "sentence",
+   "where": "body",
+   "line": 384,
+   "text": "Escalation impact: **$33,910.** (Figures illustrative.) The contractor can",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S286",
+   "kind": "sentence",
+   "where": "body",
+   "line": 385,
+   "text": "show the owner exactly where the escalation risk comes from instead of",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S287",
+   "kind": "sentence",
+   "where": "body",
+   "line": 386,
+   "text": "hiding it inside a general markup.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S288",
+   "kind": "heading",
+   "where": "body",
+   "line": 392,
+   "text": "## Why tariff-aware estimating improves bid quality",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S289",
+   "kind": "sentence",
+   "where": "body",
+   "line": 395,
+   "text": "Tariff-aware estimating makes assumptions explicit, which improves",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S290",
+   "kind": "sentence",
+   "where": "body",
+   "line": 396,
+   "text": "pricing accuracy, margin protection, supplier coordination, owner",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S291",
+   "kind": "sentence",
+   "where": "body",
+   "line": 397,
+   "text": "communication, procurement planning, bid transparency, risk documentation,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S292",
+   "kind": "sentence",
+   "where": "body",
+   "line": 398,
+   "text": "proposal quality, change tracking, and buyout readiness.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S293",
+   "kind": "sentence",
+   "where": "body",
+   "line": 398,
+   "text": "It also helps",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S294",
+   "kind": "sentence",
+   "where": "body",
+   "line": 399,
+   "text": "estimators avoid the most dangerous mistake in a volatile market: using",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S295",
+   "kind": "sentence",
+   "where": "body",
+   "line": 400,
+   "text": "correct quantities with stale prices.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S296",
+   "kind": "heading",
+   "where": "body",
+   "line": 406,
+   "text": "## What contractors should include in a tariff-aware bid",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S297",
+   "kind": "sentence",
+   "where": "body",
+   "line": 409,
+   "text": "A tariff-aware bid should clearly document the estimate date, drawing",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S298",
+   "kind": "sentence",
+   "where": "body",
+   "line": 410,
+   "text": "version, supplier quote date, quote validity period, materials with tariff",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S299",
+   "kind": "sentence",
+   "where": "body",
+   "line": 411,
+   "text": "exposure, escalation assumptions, procurement assumptions, long-lead items,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S300",
+   "kind": "sentence",
+   "where": "body",
+   "line": 412,
+   "text": "exclusions, allowances, alternates, tariff pass-through language (if",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S301",
+   "kind": "sentence",
+   "where": "body",
+   "line": 413,
+   "text": "applicable), owner approval deadlines, and substitution options.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S302",
+   "kind": "sentence",
+   "where": "body",
+   "line": 413,
+   "text": "This",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S303",
+   "kind": "sentence",
+   "where": "body",
+   "line": 414,
+   "text": "doesn't mean every bid needs a complicated legal clause — it means the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S304",
+   "kind": "sentence",
+   "where": "body",
+   "line": 415,
+   "text": "pricing assumptions should be visible before the contract is signed.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S305",
+   "kind": "heading",
+   "where": "body",
+   "line": 418,
+   "text": "## Sample tariff escalation language for a proposal",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S306",
+   "kind": "sentence",
+   "where": "body",
+   "line": 421,
+   "text": "Always have legal counsel review contract language, but a plain-English",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S307",
+   "kind": "sentence",
+   "where": "body",
+   "line": 422,
+   "text": "proposal note may look like this:",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S308",
+   "kind": "quote",
+   "where": "body",
+   "line": 425,
+   "text": "> \\\"Pricing is based on supplier quotes and tariff conditions available",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S309",
+   "kind": "sentence",
+   "where": "body",
+   "line": 426,
+   "text": "as of the proposal date.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S310",
+   "kind": "sentence",
+   "where": "body",
+   "line": 426,
+   "text": "Materials subject to tariff-driven cost changes —",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S311",
+   "kind": "sentence",
+   "where": "body",
+   "line": 427,
+   "text": "including steel, aluminum, copper, electrical equipment, mechanical",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S312",
+   "kind": "sentence",
+   "where": "body",
+   "line": 428,
+   "text": "equipment, and imported materials — may require price adjustment if supplier",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S313",
+   "kind": "sentence",
+   "where": "body",
+   "line": 429,
+   "text": "quotes expire, tariff policy changes, or procurement is delayed beyond the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S314",
+   "kind": "sentence",
+   "where": "body",
+   "line": 430,
+   "text": "stated validity period.\\\"",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S315",
+   "kind": "sentence",
+   "where": "body",
+   "line": 433,
+   "text": "Or:",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S316",
+   "kind": "quote",
+   "where": "body",
+   "line": 436,
+   "text": "> \\\"This proposal includes current material pricing based on available",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S317",
+   "kind": "sentence",
+   "where": "body",
+   "line": 437,
+   "text": "supplier quotes.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S318",
+   "kind": "sentence",
+   "where": "body",
+   "line": 437,
+   "text": "Tariff-related increases, manufacturer price updates, or",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S319",
+   "kind": "sentence",
+   "where": "body",
+   "line": 438,
+   "text": "material escalation occurring after quote expiration are excluded unless",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S320",
+   "kind": "sentence",
+   "where": "body",
+   "line": 439,
+   "text": "specifically included as an allowance.\\\"",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S321",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "The key is to avoid silent risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S322",
+   "kind": "sentence",
+   "where": "body",
+   "line": 442,
+   "text": "If the bid assumes a price hold, say",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S323",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "so.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S324",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "If it excludes future tariffs, say so.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S325",
+   "kind": "sentence",
+   "where": "body",
+   "line": 443,
+   "text": "If it includes an escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S326",
+   "kind": "sentence",
+   "where": "body",
+   "line": 444,
+   "text": "allowance, say so.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S327",
+   "kind": "heading",
+   "where": "body",
+   "line": 450,
+   "text": "## Tariff-aware estimating by role",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S328",
+   "kind": "sentence",
+   "where": "body",
+   "line": 453,
+   "text": "**Subcontractors** are often the most exposed because they buy specific",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S329",
+   "kind": "sentence",
+   "where": "body",
+   "line": 454,
+   "text": "materials directly — electrical (copper wire, conduit, switchgear, panels,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S330",
+   "kind": "sentence",
+   "where": "body",
+   "line": 455,
+   "text": "controls), mechanical (HVAC equipment, ductwork, motors, pumps, controls),",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S331",
+   "kind": "sentence",
+   "where": "body",
+   "line": 456,
+   "text": "framing (metal studs, track, fasteners), glazing (aluminum storefront,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S332",
+   "kind": "sentence",
+   "where": "body",
+   "line": 457,
+   "text": "curtain wall, hardware), roofing (metal panels, fasteners, insulation), and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S333",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "millwork (imported panels, hardware, wood products).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S334",
+   "kind": "sentence",
+   "where": "body",
+   "line": 458,
+   "text": "They should bake",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S335",
+   "kind": "sentence",
+   "where": "body",
+   "line": 459,
+   "text": "escalation and quote validity into the bid, not discover changes after",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S336",
+   "kind": "sentence",
+   "where": "body",
+   "line": 460,
+   "text": "award.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S337",
+   "kind": "sentence",
+   "where": "body",
+   "line": 460,
+   "text": "See [How to Bid Commercial Construction Projects as a",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S338",
+   "kind": "sentence",
+   "where": "body",
+   "line": 461,
+   "text": "Subcontractor](https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S339",
+   "kind": "sentence",
+   "where": "body",
+   "line": 464,
+   "text": "**General contractors** carry risk across multiple tariff-sensitive",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S340",
+   "kind": "sentence",
+   "where": "body",
+   "line": 465,
+   "text": "trades — through subcontractor pricing, allowances, alternates, owner",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S341",
+   "kind": "sentence",
+   "where": "body",
+   "line": 466,
+   "text": "budgets, and buyout timing — even when they don't buy materials directly.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S342",
+   "kind": "sentence",
+   "where": "body",
+   "line": 467,
+   "text": "GCs should ask which trade packages are most exposed, which sub quotes",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S343",
+   "kind": "sentence",
+   "where": "body",
+   "line": 468,
+   "text": "include or exclude tariff risk, which materials should be bought early, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S344",
+   "kind": "sentence",
+   "where": "body",
+   "line": 469,
+   "text": "which scopes need escalation allowances.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S345",
+   "kind": "sentence",
+   "where": "body",
+   "line": 472,
+   "text": "**Developers and owners** need tariff-aware estimating because tariffs",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S346",
+   "kind": "sentence",
+   "where": "body",
+   "line": 473,
+   "text": "can affect feasibility and pro forma assumptions.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S347",
+   "kind": "sentence",
+   "where": "body",
+   "line": 473,
+   "text": "A project that penciled",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S348",
+   "kind": "sentence",
+   "where": "body",
+   "line": 474,
+   "text": "with last month's pricing may need review if materials, equipment, or",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S349",
+   "kind": "sentence",
+   "where": "body",
+   "line": 475,
+   "text": "procurement timing changed.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S350",
+   "kind": "sentence",
+   "where": "body",
+   "line": 475,
+   "text": "See [The Pro Forma That Never Stops",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S351",
+   "kind": "sentence",
+   "where": "body",
+   "line": 476,
+   "text": "Changing](https://quotr.ai/blog/the-proforma-that-never-stops-changing/),",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S352",
+   "kind": "sentence",
+   "where": "body",
+   "line": 477,
+   "text": "the [Real Estate Pro Forma Software",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S353",
+   "kind": "sentence",
+   "where": "body",
+   "line": 478,
+   "text": "Comparison](https://quotr.ai/blog/real-estate-pro-forma-software-comparison/), and the [Quotr.ai Developer",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S354",
+   "kind": "sentence",
+   "where": "body",
+   "line": 479,
+   "text": "Desk](https://quotr.ai/blog/quotr-developer-desk-underwriting-grade-estimates-72-hours/).",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S355",
+   "kind": "heading",
+   "where": "body",
+   "line": 485,
+   "text": "## Practical checklist: tariff-aware estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S356",
+   "kind": "sentence",
+   "where": "body",
+   "line": 488,
+   "text": "**Drawing & quantity review:** latest drawing set confirmed · addenda",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S357",
+   "kind": "sentence",
+   "where": "body",
+   "line": 489,
+   "text": "reviewed · quantities updated · scope changes identified · tariff-exposed",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S358",
+   "kind": "sentence",
+   "where": "body",
+   "line": 490,
+   "text": "materials flagged · long-lead items identified · alternates reviewed ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S359",
+   "kind": "sentence",
+   "where": "body",
+   "line": 491,
+   "text": "substitutions considered.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S360",
+   "kind": "sentence",
+   "where": "body",
+   "line": 494,
+   "text": "**Pricing review:** supplier quotes refreshed · quote validity checked ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S361",
+   "kind": "sentence",
+   "where": "body",
+   "line": 495,
+   "text": "tariff inclusion confirmed · tariff exclusions confirmed · escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S362",
+   "kind": "sentence",
+   "where": "body",
+   "line": 496,
+   "text": "applied by category · freight and delivery reviewed · lead times confirmed ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S363",
+   "kind": "sentence",
+   "where": "body",
+   "line": 497,
+   "text": "location-based pricing checked · cost database updated.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S364",
+   "kind": "sentence",
+   "where": "body",
+   "line": 500,
+   "text": "**Procurement review:** early-procurement candidates identified ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S365",
+   "kind": "sentence",
+   "where": "body",
+   "line": 501,
+   "text": "supplier availability confirmed · quote comparison completed · buyout timing",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S366",
+   "kind": "sentence",
+   "where": "body",
+   "line": 502,
+   "text": "reviewed · owner approval deadlines listed · long-lead equipment flagged ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S367",
+   "kind": "sentence",
+   "where": "body",
+   "line": 503,
+   "text": "procurement risk documented.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S368",
+   "kind": "sentence",
+   "where": "body",
+   "line": 506,
+   "text": "**Proposal review:** estimate date · drawing version · quote validity ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S369",
+   "kind": "sentence",
+   "where": "body",
+   "line": 507,
+   "text": "escalation assumptions · tariff exclusions (if needed) · allowances ·",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S370",
+   "kind": "sentence",
+   "where": "body",
+   "line": 508,
+   "text": "alternates · procurement deadlines · proposal synced with estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S371",
+   "kind": "heading",
+   "where": "body",
+   "line": 514,
+   "text": "## Common mistakes in tariff-aware estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S372",
+   "kind": "list-item",
+   "where": "body",
+   "line": 517,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S373",
+   "kind": "list-item",
+   "where": "body",
+   "line": 517,
+   "text": "**Applying one escalation percentage to the whole bid.** Steel,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S374",
+   "kind": "sentence",
+   "where": "body",
+   "line": 518,
+   "text": "aluminum, copper, equipment, lumber, and general materials don't move the",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S375",
+   "kind": "sentence",
+   "where": "body",
+   "line": 519,
+   "text": "same way — escalate by category.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S376",
+   "kind": "list-item",
+   "where": "body",
+   "line": 520,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S377",
+   "kind": "list-item",
+   "where": "body",
+   "line": 520,
+   "text": "**Forgetting quote validity.** A quote that expires in seven days",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S378",
+   "kind": "sentence",
+   "where": "body",
+   "line": 521,
+   "text": "won't protect a contractor awarded in six weeks.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S379",
+   "kind": "list-item",
+   "where": "body",
+   "line": 522,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S380",
+   "kind": "list-item",
+   "where": "body",
+   "line": 522,
+   "text": "**Assuming tariffs only affect imported materials.** Domestic",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S381",
+   "kind": "sentence",
+   "where": "body",
+   "line": 523,
+   "text": "suppliers also adjust on replacement cost, demand, and reduced competition.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S382",
+   "kind": "list-item",
+   "where": "body",
+   "line": 524,
+   "text": "4.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S383",
+   "kind": "list-item",
+   "where": "body",
+   "line": 524,
+   "text": "**Separating estimating from procurement.** If quote comparison",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S384",
+   "kind": "sentence",
+   "where": "body",
+   "line": 525,
+   "text": "happens outside the estimate, tariff exposure can vanish from the final bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S385",
+   "kind": "list-item",
+   "where": "body",
+   "line": 526,
+   "text": "5.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S386",
+   "kind": "list-item",
+   "where": "body",
+   "line": 526,
+   "text": "**Not updating proposals when pricing changes.** A proposal should",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S387",
+   "kind": "sentence",
+   "where": "body",
+   "line": 527,
+   "text": "reflect current assumptions, not outdated data.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S388",
+   "kind": "list-item",
+   "where": "body",
+   "line": 528,
+   "text": "6.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S389",
+   "kind": "list-item",
+   "where": "body",
+   "line": 528,
+   "text": "**Ignoring long-lead equipment.** Electrical and mechanical equipment",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S390",
+   "kind": "sentence",
+   "where": "body",
+   "line": 529,
+   "text": "carries both tariff and lead-time risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S391",
+   "kind": "list-item",
+   "where": "body",
+   "line": 530,
+   "text": "7.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S392",
+   "kind": "list-item",
+   "where": "body",
+   "line": 530,
+   "text": "**Hiding escalation in markup.** Clear assumptions are easier to",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S393",
+   "kind": "sentence",
+   "where": "body",
+   "line": 531,
+   "text": "defend than hidden contingency.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S394",
+   "kind": "heading",
+   "where": "body",
+   "line": 535,
+   "text": "## Frequently asked questions",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S395",
+   "kind": "heading",
+   "where": "body",
+   "line": 538,
+   "text": "### What is tariff-aware estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S396",
+   "kind": "sentence",
+   "where": "body",
+   "line": 539,
+   "text": "Tariff-aware estimating is the process of identifying tariff-exposed",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S397",
+   "kind": "sentence",
+   "where": "body",
+   "line": 540,
+   "text": "materials, applying escalation assumptions, validating supplier pricing,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S398",
+   "kind": "sentence",
+   "where": "body",
+   "line": 541,
+   "text": "tracking quote validity, and carrying those assumptions into the final bid",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S399",
+   "kind": "sentence",
+   "where": "body",
+   "line": 542,
+   "text": "and proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S400",
+   "kind": "heading",
+   "where": "body",
+   "line": 545,
+   "text": "### Why do tariffs matter in construction estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S401",
+   "kind": "sentence",
+   "where": "body",
+   "line": 546,
+   "text": "Tariffs can increase the cost of steel, aluminum, copper, electrical",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S402",
+   "kind": "sentence",
+   "where": "body",
+   "line": 547,
+   "text": "equipment, HVAC equipment, lumber, imported fixtures, and other materials.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S403",
+   "kind": "sentence",
+   "where": "body",
+   "line": 548,
+   "text": "If those increases aren't in the bid, contractors lose margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S404",
+   "kind": "heading",
+   "where": "body",
+   "line": 551,
+   "text": "### Which construction materials are most exposed to tariffs?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S405",
+   "kind": "sentence",
+   "where": "body",
+   "line": 552,
+   "text": "Common tariff-exposed materials include steel, rebar, metal studs,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S406",
+   "kind": "sentence",
+   "where": "body",
+   "line": 553,
+   "text": "aluminum storefront, curtain wall, copper wire, copper pipe, switchgear,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S407",
+   "kind": "sentence",
+   "where": "body",
+   "line": 554,
+   "text": "transformers, HVAC equipment, imported fixtures, casework, lumber, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S408",
+   "kind": "sentence",
+   "where": "body",
+   "line": 555,
+   "text": "hardware.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S409",
+   "kind": "heading",
+   "where": "body",
+   "line": 558,
+   "text": "### How should contractors include material escalation in a bid?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S410",
+   "kind": "sentence",
+   "where": "body",
+   "line": 559,
+   "text": "Through updated unit costs, supplier quote validation, escalation",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S411",
+   "kind": "sentence",
+   "where": "body",
+   "line": 560,
+   "text": "allowances, quote validity periods, procurement deadlines, alternates,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S412",
+   "kind": "sentence",
+   "where": "body",
+   "line": 561,
+   "text": "exclusions, or tariff pass-through language.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S413",
+   "kind": "heading",
+   "where": "body",
+   "line": 564,
+   "text": "### Should contractors use one escalation percentage for the whole",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S414",
+   "kind": "sentence",
+   "where": "body",
+   "line": 565,
+   "text": "project?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S415",
+   "kind": "sentence",
+   "where": "body",
+   "line": 566,
+   "text": "Usually no.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S416",
+   "kind": "sentence",
+   "where": "body",
+   "line": 566,
+   "text": "Different materials have different exposure — apply",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S417",
+   "kind": "sentence",
+   "where": "body",
+   "line": 567,
+   "text": "escalation by material category, trade, supplier quote, or procurement",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S418",
+   "kind": "sentence",
+   "where": "body",
+   "line": 568,
+   "text": "timeline.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S419",
+   "kind": "heading",
+   "where": "body",
+   "line": 571,
+   "text": "### How does Quotr.ai help with tariff-aware estimating?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S420",
+   "kind": "sentence",
+   "where": "body",
+   "line": 572,
+   "text": "Quotr.ai keeps takeoff, pricing, supplier quotes, quote comparison, and",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S421",
+   "kind": "sentence",
+   "where": "body",
+   "line": 573,
+   "text": "proposal exports tied to one estimate, so tariff-sensitive materials are",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S422",
+   "kind": "sentence",
+   "where": "body",
+   "line": 574,
+   "text": "easier to identify, price, document, and update before bid day.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S423",
+   "kind": "heading",
+   "where": "body",
+   "line": 577,
+   "text": "### Can AI help with material escalation?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S424",
+   "kind": "sentence",
+   "where": "body",
+   "line": 578,
+   "text": "AI can help identify tariff-sensitive materials in a drawing set,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S425",
+   "kind": "sentence",
+   "where": "body",
+   "line": 579,
+   "text": "organize quantities, compare scope changes, and support faster estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S426",
+   "kind": "sentence",
+   "where": "body",
+   "line": 580,
+   "text": "updates.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S427",
+   "kind": "sentence",
+   "where": "body",
+   "line": 580,
+   "text": "Estimators should still validate pricing with suppliers and review",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S428",
+   "kind": "sentence",
+   "where": "body",
+   "line": 581,
+   "text": "tariff assumptions before submitting.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S429",
+   "kind": "heading",
+   "where": "body",
+   "line": 584,
+   "text": "### What should a tariff escalation clause include?",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S430",
+   "kind": "sentence",
+   "where": "body",
+   "line": 585,
+   "text": "A tariff escalation clause or proposal note should identify the proposal",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S431",
+   "kind": "sentence",
+   "where": "body",
+   "line": 586,
+   "text": "date, quote validity, affected material categories, tariff assumptions,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S432",
+   "kind": "sentence",
+   "where": "body",
+   "line": 587,
+   "text": "exclusions, and what happens if supplier pricing or tariff policy changes",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S433",
+   "kind": "sentence",
+   "where": "body",
+   "line": 588,
+   "text": "before procurement.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S434",
+   "kind": "heading",
+   "where": "body",
+   "line": 594,
+   "text": "## Final thoughts",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S435",
+   "kind": "sentence",
+   "where": "body",
+   "line": 597,
+   "text": "Tariffs create a simple but serious problem: the takeoff can be right,",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S436",
+   "kind": "sentence",
+   "where": "body",
+   "line": 598,
+   "text": "but the bid can still be wrong.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S437",
+   "kind": "sentence",
+   "where": "body",
+   "line": 598,
+   "text": "If steel, aluminum, copper, electrical or",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S438",
+   "kind": "sentence",
+   "where": "body",
+   "line": 599,
+   "text": "HVAC equipment, lumber, or imported materials move after the estimate is",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S439",
+   "kind": "sentence",
+   "where": "body",
+   "line": 600,
+   "text": "created, margin can disappear before the job starts.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S440",
+   "kind": "sentence",
+   "where": "body",
+   "line": 600,
+   "text": "That's why tariff-aware",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S441",
+   "kind": "sentence",
+   "where": "body",
+   "line": 601,
+   "text": "estimating matters — and why making assumptions explicit beats hiding them",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S442",
+   "kind": "sentence",
+   "where": "body",
+   "line": 602,
+   "text": "in markup.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S443",
+   "kind": "sentence",
+   "where": "body",
+   "line": 605,
+   "text": "See it on a live project: explore [Quotr.ai Software](https://quotr.ai/software), [start a free",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S444",
+   "kind": "sentence",
+   "where": "body",
+   "line": 606,
+   "text": "trial](https://quotr.ai/sign-up), or [talk to our",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S445",
+   "kind": "sentence",
+   "where": "body",
+   "line": 607,
+   "text": "team](https://quotr.ai/contact-us) about pricing volatile materials into",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S446",
+   "kind": "sentence",
+   "where": "body",
+   "line": 608,
+   "text": "your next bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S447",
+   "kind": "heading",
+   "where": "body",
+   "line": 611,
+   "text": "## Related reading",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S448",
+   "kind": "list-item",
+   "where": "body",
+   "line": 614,
+   "text": "- [The Takeoff-to-Transaction",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S449",
+   "kind": "sentence",
+   "where": "body",
+   "line": 615,
+   "text": "Gap](https://quotr.ai/blog/the-takeoff-to-transaction-gap/)",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S450",
+   "kind": "list-item",
+   "where": "body",
+   "line": 616,
+   "text": "- [Construction Cost Index Q1",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S451",
+   "kind": "sentence",
+   "where": "body",
+   "line": 617,
+   "text": "2026](https://quotr.ai/blog/construction-cost-index-q1-2026-ppi-rsmeans-mortenson/)",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S452",
+   "kind": "list-item",
+   "where": "body",
+   "line": 618,
+   "text": "- [Tariff Impact on US Construction Costs",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S453",
+   "kind": "sentence",
+   "where": "body",
+   "line": 619,
+   "text": "2026](https://quotr.ai/blog/tariff-impact-construction-costs-2026-steel-aluminum-copper/)",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S454",
+   "kind": "list-item",
+   "where": "body",
+   "line": 620,
+   "text": "- [What Is AI Construction Estimating",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S455",
+   "kind": "sentence",
+   "where": "body",
+   "line": 621,
+   "text": "Software?](https://quotr.ai/blog/what-is-ai-construction-estimating-software/)",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S456",
+   "kind": "list-item",
+   "where": "body",
+   "line": 622,
+   "text": "- [AI Construction Estimating Software: Buyer's",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S457",
+   "kind": "sentence",
+   "where": "body",
+   "line": 623,
+   "text": "Guide](https://quotr.ai/blog/ai-construction-estimating-software-buyers-guide/)",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S458",
+   "kind": "sentence",
+   "where": "body",
+   "line": 625,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S459",
+   "kind": "sentence",
+   "where": "body",
+   "line": 625,
+   "text": "Quotr.ai is an AI-powered construction",
+   "registry": []
+  },
+  {
+   "id": "BP-31-S460",
+   "kind": "sentence",
+   "where": "body",
+   "line": 626,
+   "text": "estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": []
+  }
+ ]
+}

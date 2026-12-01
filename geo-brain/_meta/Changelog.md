@@ -25,6 +25,19 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-01 — Sentence audit round 4 (BP-31 to BP-40) and schema top-up
+
+**Type:** New pages / Evidence
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** coverage script (one verdict per unit for all 10 posts and the 6 topped-up posts); findings re-checked by hand (STACK pricing page, BP-40 arithmetic); the vault check script
+
+**What happened**
+- Audited every unit of BP-31 to BP-40: 2,845 units, 583 factual claims, 286 verified (49%), 319 problems (71 high). Added 10 notes in `02-current-state/sentence-audits/`; [[Sentence audit 2026-12]] now covers 40 posts.
+- Fixed a gap in the audit extractor: schema wrapped in a `<script>` tag was recorded as one unparsed unit. Audited the 145 missed schema strings in BP-09, BP-24, BP-29, BP-30, BP-35 and BP-36 and re-rendered those notes; their figures on the summary page changed.
+- Saved STACK's pricing page (`research_notes/source-snapshots/2026-12-01/stack-pricing.txt`). Raw round-4 data in `research_notes/sentence-audit-2026-12/`.
+
+**Not changed:** no blog post was edited, and no Quotr fact changed.
+
 ### 2026-12-01 — Sentence audit round 3 (BP-21 to BP-30) and Beam AI price sourced
 
 **Type:** New pages / Evidence / Facts

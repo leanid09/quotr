@@ -1445,6 +1445,132 @@
    "line": 203,
    "text": "Closing this loop maps quantity takeoffs directly to live cost databases, localized wages, and actionable supplier purchasing channels.",
    "registry": []
+  },
+  {
+   "id": "BP-30-S180",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].name",
+   "line": null,
+   "text": "What are the most common sheets missed during a commercial electrical takeoff?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S181",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "The most expensive omissions in commercial electrical bids happen outside the standard E-series drawing sheets.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S182",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[0].acceptedAnswer.text",
+   "line": null,
+   "text": "Estimators frequently overlook the M-series equipment schedules (governing HVAC and plumbing electrical disconnects and terminations), the civil/site drawings (detailing exterior landscaping lighting and underground trenching runs), and separate low-voltage subsets (FA/F sheets) tracking complex fire alarm grids.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S183",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].name",
+   "line": null,
+   "text": "Why do standard symbol-counting tools generate errors on commercial drawings?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S184",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Standalone shape-counting software relies strictly on vector pixel matching, completely ignoring engineering context.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S185",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "On an electrical blueprint, an identical circular device symbol can represent a standard duplex receptacle, a specialized GFCI, an isolated ground, or a floor box.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S186",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[1].acceptedAnswer.text",
+   "line": null,
+   "text": "Without cross-referencing text labels and unique legend keys on every sheet, automated counters can misclassify material costs and labor assemblies by up to 5x per device.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S187",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].name",
+   "line": null,
+   "text": "How does the NECA Manual of Labor Units (MLU) impact an electrical estimate?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S188",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "The NECA Manual of Labor Units provides a highly defensible baseline for labor productivity hours, but its primary value lies in its installation condition modifiers.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S189",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[2].acceptedAnswer.text",
+   "line": null,
+   "text": "Bidding an open-ceiling new construction build uses a radically different production rate than a finished-space healthcare or commercial remodel with tight vertical overhead access and occupied facilities above.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S190",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].name",
+   "line": null,
+   "text": "What is the 'Takeoff-to-Transaction Gap' in commercial estimating software?",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S191",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "The Takeoff-to-Transaction Gap refers to the dangerous disconnect between raw drawing measurements and finalized material procurement.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S192",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Standard point-solutions leave estimators stranded with a raw quantity spreadsheet, forcing them to manually re-key lines of data into Excel or Word templates to finish their bid.",
+   "registry": [],
+   "supplement": true
+  },
+  {
+   "id": "BP-30-S193",
+   "kind": "schema",
+   "where": "schemaJsonLd.mainEntity[3].acceptedAnswer.text",
+   "line": null,
+   "text": "Closing this loop maps quantity takeoffs directly to live cost databases.",
+   "registry": [],
+   "supplement": true
   }
  ]
 }

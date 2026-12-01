@@ -38,6 +38,8 @@ status: todo
 ---
 # BP-31. Tariff aware estimating material escalation every bid
 
+> [!check] Sentence audit 2026-12-01: [[BP-31 sentence audit]] (52 problems, 27 high).
+
 > [!abstract] In one line
 > This is a how-to on building price escalation into bids. The page was not read. Its slug does not use the buyer's words ('escalation clause', 'bid valid'), and no Quotr example is known. A targeted update can make it the single answer for L-020, L-021 and L-123.
 
