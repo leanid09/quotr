@@ -1,0 +1,61 @@
+# Sentence audit rubric (Quotr blog, 2026-12-01)
+
+You audit EVERY unit in `<BP>.units.json`. One result per unit id, no skips, no merges. Write `<BP>.audit.json`:
+
+```json
+{"post": "BP-02", "results": [
+  {"id": "BP-02-S001", "class": "structural", "verdict": "n/a", "claim_ids": [], "severity": "", "evidence": "", "fix": ""},
+  ...
+]}
+```
+
+## class (pick one)
+- `quotr-fact`: a factual statement about Quotr.ai (company, people, product, features, prices, customers, performance, speed, accuracy, savings, data it holds, what "we" did/saw).
+- `competitor-fact`: a factual statement about another named company or product (owner, price, features, platform, reviews).
+- `external-fact`: a checkable statement about the world: statistics, prices, market trends, laws/tariffs/codes, dates, studies, events, named organisations.
+- `attributed-quote`: words or views attributed to a named person or source ("Professor Minh said…", "according to AGC…").
+- `definition`: defines a term or concept (check it is correct and not misleading).
+- `opinion-advice`: a position, argument, recommendation, how-to step, rhetorical framing. Not checkable as true/false, but can be misleading.
+- `structural`: heading, CTA, link list, alt text, title fragment with no claim, filler.
+
+Several claims in one unit: judge the WORST one, list them all in evidence.
+
+## verdict (pick one)
+- `supported`: you verified it against a primary or reputable source. Evidence must include URL + a short exact quote from that source.
+- `registry-ok`: matches a Quotr claim in the registry whose status is `in-review` or `confirmed` (give the CLM id). Check the claim note's wording; a different number is NOT registry-ok.
+- `wrong`: a source contradicts it (give the source and the correct value).
+- `outdated`: was true, no longer true (give the current value and date).
+- `blocked`: states as settled a fact the registry marks `to-confirm` (HQ, founding year, funding amount, factory count, savings %, turnaround, accuracy %, $1.2B/300+, lead time, browser/Mac, exports, trades count…).
+- `never-use`: uses wording the registry marks `never-use` (e.g. "up to 80%", "90% faster", "Nx faster", "easily integrates", "not software…", "1% acceptance", Solo/Team pricing, Quotr Pro ratings, any review count/rating/award for Quotr).
+- `unsupported`: a factual claim with no source in the post that you could not verify (searched, nothing credible), OR an invented-looking statistic/precise number with no source ("5–10% chance of transcription error", "after auditing thousands of bid sheets").
+- `needs-quotr`: a claim only Quotr can confirm (internal data, event details, customer statements, what happened at a booth) that is not in the registry. Not wrong, but must be confirmed before reuse.
+- `misleading`: technically defensible but likely to mislead (e.g. floor price presented as typical, a competitor framed unfairly, a correlation presented as cause, a self-serving comparison with no criteria).
+- `n/a`: structural or pure opinion/advice that is reasonable. (If advice is unsound or dangerous, use `misleading`.)
+
+## severity (only when verdict is not supported / registry-ok / n/a)
+- `high`: wrong fact about Quotr or a competitor, wrong price, never-use wording, fabricated-looking statistic, legal/tariff error, wrong attribution of a quote.
+- `medium`: blocked TO CONFIRM fact, unsupported external statistic, outdated figure, misleading framing.
+- `low`: needs-quotr detail, minor imprecision, missing date or unit.
+
+## evidence
+- For verified items: `URL — "exact short quote"`.
+- For registry items: `CLM-0xx (status): …`.
+- For problems: what is wrong and what the source says. Keep under ~60 words.
+
+## fix
+- For every problem: a ready-to-paste replacement sentence in plain, confident English (or "delete" / "add source: <URL>"). Keep the author's meaning where it is true. Never invent a replacement number; if no number is verifiable, write it without one or with [NEEDS DATA].
+- Empty for supported / registry-ok / n/a.
+
+## Sources you have
+- Registry: `/home/user/quotr/geo-brain/00-quotr/claims/*.md` (frontmatter: claim, status, verbatim). Overview: `/home/user/quotr/geo-brain/00-quotr/Claim registry.md`. Facts: `/home/user/quotr/geo-brain/00-quotr/Entity fact sheet.md`. Competitor profiles: `/home/user/quotr/geo-brain/03-market/competitors/`.
+- Saved live pages (2026-12-01): `/home/user/quotr/research_notes/source-snapshots/2026-12-01/`.
+- The post source: path in the units file (`file`), under `/tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/blog/blog/src/content/blog/`.
+- `registry` field on each unit = automatic pattern pre-tags (`CLM-xxx:verdict`). They are hints: confirm or override them.
+- Web search and web fetch for external and competitor facts. Prefer primary sources (government, standards bodies, the company's own page, original study). Today is 2026-12-01.
+
+## Rules
+- Every unit gets a result. Run `python3 -I /tmp/claude-0/-home-user/765442b9-1db0-54d6-b012-5fc7cd07545b/scratchpad/tools/check_audit.py <BP>` until it prints OK.
+- Verify every external, competitor and attributed-quote unit that contains a number, date, price, name or legal statement. For vague general statements ("material prices are volatile"), `n/a`/opinion is fine if reasonable.
+- Repeated text (the same sentence in schema FAQ and in the body) gets the same verdict; say "same as S0xx" in evidence.
+- Never invent a source or a quote. If you cannot verify, say `unsupported` and what you searched.
+- Write only inside the audit folder. Do not edit any other file.

@@ -1,0 +1,381 @@
+{
+ "post": "BP-01",
+ "results": [
+  {
+   "id": "BP-01-S001",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "medium",
+   "evidence": "Title says \"Vanderbilt University is Revolutionizing\" estimation; the registry (CLM-023) supports only that one adjunct instructor uses Quotr.ai in his classroom. Implies institutional adoption/endorsement.",
+   "fix": "How a Vanderbilt Instructor Is Teaching Construction Estimation with AI"
+  },
+  {
+   "id": "BP-01-S002",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "",
+   "evidence": "CLM-023 (in-review): \"Quotr.ai's software has been used in a Vanderbilt University construction classroom.\" Note: confirm with the instructor before quoting him elsewhere.",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S003",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S004",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Core fact matches CLM-023 (in-review). \"VCE\" is unexplained and is not the Vanderbilt department name (Civil and Environmental Engineering); Quotr must confirm what VCE refers to.",
+   "fix": "Professor Minh Nghiem (Vanderbilt University) discusses the adoption of AI in the construction industry."
+  },
+  {
+   "id": "BP-01-S005",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S006",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "",
+   "evidence": "CLM-023 (in-review): \"Quotr.ai's software has been used in a Vanderbilt University construction classroom.\" Note: confirm with the instructor before quoting him elsewhere. Exact verbatim of the registry source sentence.",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S007",
+   "class": "attributed-quote",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Summary of what Minh Nghiem says in the YouTube interview (video exists: youtube.com/watch?v=m7chxJgLuUI, title \"How Vanderbilt Uses AI for Construction Estimation | Case Study by Quotr.ai\"). Transcript not checked; CLM-023 note says confirm with the instructor before quoting.",
+   "fix": "Keep, after Quotr confirms the paraphrase against the interview and with Minh Nghiem."
+  },
+  {
+   "id": "BP-01-S008",
+   "class": "attributed-quote",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Attributes views on reducing overhead/accelerating takeoffs to Minh Nghiem; not verifiable from transcript here. Confirm with the instructor (CLM-023 note).",
+   "fix": "Keep, after Quotr confirms the paraphrase against the interview and with Minh Nghiem."
+  },
+  {
+   "id": "BP-01-S009",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "",
+   "evidence": "Embed markup; video exists (YouTube oEmbed title \"How Vanderbilt Uses AI for Construction Estimation | Case Study by Quotr.ai\").",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S013",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Active industry professional and educator\": no independent source found. Another Quotr post (BP-73) calls him COO of a Vietnamese construction firm; not verified. Vanderbilt CEE people directory (https://engineering.vanderbilt.edu/people/civil-environmental-engineering/) shows no listing for Minh Nghiem, incl. the Adjunct section; web search found no independent page.",
+   "fix": "Our guest, Minh Nghiem, P.E., M.E., brings the perspective of both an industry practitioner and an educator. [confirm role with Minh Nghiem]"
+  },
+  {
+   "id": "BP-01-S014",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Registry (CLM-023 live check) records \"Adjunct Instructor\", but this is only the post itself. Vanderbilt CEE people directory (https://engineering.vanderbilt.edu/people/civil-environmental-engineering/) shows no listing for Minh Nghiem, incl. the Adjunct section; web search found no independent page. Also \"Professor\" is a stretch for an adjunct instructor title.",
+   "fix": "* Vanderbilt University: Minh Nghiem teaches as an Adjunct Instructor in the Department of Civil and Environmental Engineering, where he helps students connect traditional engineering mechanics with modern technology. [confirm title with Vanderbilt/Minh Nghiem]"
+  },
+  {
+   "id": "BP-01-S015",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "P.E. licence and M.E. degree not verified (no public licence record found by search; state not named). \"Rigorous technical and ethical standards\" is puffery attached to an endorsement.",
+   "fix": "* Professional credentials: Minh Nghiem is a licensed Professional Engineer (P.E.) with a Master of Engineering (M.E.). [confirm licensing state with Minh Nghiem]"
+  },
+  {
+   "id": "BP-01-S016",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "His \"work with the UC Berkeley Extension program\" is not described or verifiable; search of extension.berkeley.edu found no listing. Only CLM-023 says he was \"introduced through UC Berkeley Extension\".",
+   "fix": "* UC Berkeley Extension: Quotr.ai was introduced to Minh Nghiem through UC Berkeley Extension."
+  },
+  {
+   "id": "BP-01-S017",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S018",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "medium",
+   "evidence": "Attributes the whole benefit list below (incl. never-use \"90%\" figure) to \"Professor Minh's firsthand experience\" and claims \"industry leaders and academic institutions are making the shift\". Registry supports one instructor using it in class; no source for institutions shifting.",
+   "fix": "Here are the benefits Quotr.ai is built to deliver:"
+  },
+  {
+   "id": "BP-01-S019",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-064 (never-use): \"90% faster\"/\"up to 80%\" style speed claims must never be published. \"Minutes rather than days\" is also unsourced. Use the RL Electric quote (CLM-018, in-review).",
+   "fix": "* Faster takeoffs: RL Electric reports that takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-01-S020",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "\"Eliminates manual data entry errors\" is absolute and unsourced; \"cross-reference digital blueprints with real-time material specs\" is not in the registry. CLM-011 (in-review) supports AI counts/lengths/areas from PDF/image plans that the estimator reviews.",
+   "fix": "* Fewer manual errors: AI counts symbols, measures lengths and calculates areas across the full plan set, and your estimator reviews the output instead of re-keying it."
+  },
+  {
+   "id": "BP-01-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S022",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-056",
+    "CLM-057",
+    "CLM-065"
+   ],
+   "severity": "medium",
+   "evidence": "Implies BIM integration (\"bridges the gap between BIM and final procurement\"); registry shows Quotr works from PDF/image plans (CLM-011). Integrations/exports and browser/cloud claims are to-confirm (CLM-057, CLM-056); \"seamless integration\" echoes never-use CLM-065.",
+   "fix": "* From spreadsheets to one workflow: takeoff, estimating, supplier price comparison and proposals in one place, with optional factory-direct procurement."
+  },
+  {
+   "id": "BP-01-S023",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S024",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Significantly increasing the probability of winning\" is an unsourced causal claim; more bids does not raise the win rate per bid.",
+   "fix": "* More bids out the door: faster turnarounds let you bid more jobs with the same team."
+  },
+  {
+   "id": "BP-01-S025",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S026",
+   "class": "attributed-quote",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Paraphrase of Minh Nghiem; not checked against the video transcript. Confirm with the instructor (CLM-023 note).",
+   "fix": "Keep, after Quotr confirms the paraphrase with Minh Nghiem."
+  },
+  {
+   "id": "BP-01-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S028",
+   "class": "attributed-quote",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-023"
+   ],
+   "severity": "low",
+   "evidence": "Presented as what \"Professor Minh notes\"; the exact wording is not verified against the interview. Confirm or quote verbatim from the video.",
+   "fix": "Keep, after Quotr confirms the wording against the interview and with Minh Nghiem."
+  },
+  {
+   "id": "BP-01-S029",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S030",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Instantly\" overstates AI takeoff; industry guides describe hours reduced to minutes, and outputs need review. ConstructConnect 2026 guide (https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026): \"promises to cut hours of manual work down to minutes\".",
+   "fix": "**How is AI used in construction estimation?** AI automates the takeoff by reading plans and drawings to identify materials and count or measure quantities in minutes, which the estimator then reviews."
+  },
+  {
+   "id": "BP-01-S031",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "AI takeoff tools generally price from cost databases or supplier inputs, not \"real-time market data\"; Quotr's own BP-02 says there is \"no real-time ticker for rebar\". \"Reduces human error\" is fine.",
+   "fix": "It reduces manual counting errors, and estimating tools then apply your cost database or supplier prices to the quantities."
+  },
+  {
+   "id": "BP-01-S032",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S036",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Ensuring high accuracy\" is an absolute guarantee with no source; accuracy figures for Quotr are to-confirm (CLM-051).",
+   "fix": "It lets them bid on more projects with the same staff and turn bids around faster."
+  },
+  {
+   "id": "BP-01-S037",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-01-S038",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ city disputed, San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase). Do not state as fact.",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform built by FLOZ Inc.*"
+  }
+ ]
+}

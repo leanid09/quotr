@@ -1,0 +1,1235 @@
+{
+ "post": "BP-05",
+ "results": [
+  {
+   "id": "BP-05-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S003",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S006",
+   "class": "definition",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Calls MTO and QTO aliases of one thing, but the post's own FAQ (S106) says they differ. https://en.wikipedia.org/wiki/Takeoff_(construction) — \"There are two variants of the term.\" Material + labor scope is fine: \"Quantity takeoff (QTO) refers to a detailed measurement of materials and labor\".",
+   "fix": "A **construction takeoff** is the process of measuring and quantifying the materials, labor components, and assemblies required to complete a construction project. It comes in two variants: a **material takeoff (MTO)** and a broader **quantity takeoff (QTO)**."
+  },
+  {
+   "id": "BP-05-S007",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S010",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S012",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S013",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S014",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S015",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S016",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other — \"Metals prices have shot up since tariffs of up to 50% were imposed in 2025.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S017",
+   "class": "attributed-quote",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other — \"Prices jumped year-over-year by 32.9% for steel mill products, 23.3% for aluminum mill shapes and 23.9% for copper and brass mill shapes.\" (Oct 2026). Note: the post only cites the agc.org homepage; link this release instead.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S018",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/09/03/construction-workforce-shortages-remain-acute-despite-soft-market-conditions-data-centers-strain — \"making workforce shortages the most commonly cited cause of project delays.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S019",
+   "class": "attributed-quote",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "True for the 2025 survey (https://www.agc.org/news/2025/08/28/construction-workforce-shortages-are-leading-cause-project-delays-immigration-enforcement-affects: \"92 percent of contractors report they are having a hard time filling open positions\"), but AGC/NCCER released the 2026 survey on Sep 3, 2026 (https://www.agc.org/news/2026/09/03/construction-workforce-shortages-remain-acute-despite-soft-market-conditions-data-centers-strain): \"Among firms with craft openings, 88 percent report that those positions are as hard or harder to fill than a year ago\"; 42% cite shortages for delays. ENR source is sponsored content.",
+   "fix": "According to the 2026 AGC and NCCER Workforce Survey, 88% of firms with craft openings say those positions are as hard or harder to fill than a year ago, and worker shortages remain the most commonly cited cause of project delays. (add source: https://www.agc.org/news/2026/09/03/construction-workforce-shortages-remain-acute-despite-soft-market-conditions-data-centers-strain)"
+  },
+  {
+   "id": "BP-05-S020",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/index%2ephp/news/2026/07/15/construction-input-costs-remain-sharply-higher-year-ago-despite-june-decline-aluminum-copper-and-0 — \"The 7.1 percent annual increase in construction input prices was roughly double the 3.5 percent increase in contractors' bid prices for new nonresidential buildings\". Post names no source (\"Industry analysis\"); cite AGC.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S021",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Illustrative arithmetic; 5% x $2,000,000 = $100,000 is correct.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S023",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S026",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S028",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S030",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S039",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S040",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S043",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Industry case studies consistently show...\" — no case study named or linked. Searched for independent studies of AI vs manual takeoff productivity; found only vendor marketing (e.g., Oncenter, Trimble blogs), nothing independent showing a consistent result.",
+   "fix": "Vendors and early adopters report faster, more repeatable takeoffs than fully manual workflows, though results vary by plan quality and trade."
+  },
+  {
+   "id": "BP-05-S044",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S045",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S046",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S050",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S051",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S052",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S054",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S056",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S058",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S060",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S062",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source. Searched for surveys on the share of estimating time spent on takeoff; only vendor claims (Oncenter white paper \"80%\") — no independent study showing takeoff is \"the majority of estimating time\".",
+   "fix": "Takeoff is one of the most time-consuming steps in estimating, which makes it a high-leverage point for improving efficiency."
+  },
+  {
+   "id": "BP-05-S063",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S065",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S069",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S070",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): Quotr Software does takeoff, estimating, supplier price comparison. /software/: \"Line items link to editable markups on the drawing — takeoff and pricing stay tied together.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S071",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S072",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S074",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S075",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S077",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S081",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S086",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S087",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S088",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S089",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Some platforms report potential cost savings\" — no platform or source named; reads as an indirect nod to Quotr's material-savings % (CLM-048, to-confirm). Not verifiable as written.",
+   "fix": "Some platforms now pair estimating with sourcing options for specific material categories, particularly where traditional supply chains involve multiple distribution layers."
+  },
+  {
+   "id": "BP-05-S090",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S091",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S092",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S093",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S094",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S095",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S098",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S099",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S100",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S102",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S103",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S104",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S105",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S106",
+   "class": "definition",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://en.wikipedia.org/wiki/Takeoff_(construction) — \"Material takeoff identifies, lists and quantifies the raw materials needed for a project, while quantity takeoff is a broader analysis including not just materials but also labor and equipment.\" (Usage varies; some sources treat them as synonyms — align S006.)",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S107",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S111",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S112",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S113",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\" General AI takeoff works on 2D PDFs; BIM not required.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S115",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S116",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S117",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S118",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S120",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S123",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "General framing or advice; reasonable, no checkable specifics.",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S124",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S125",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S126",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S127",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S128",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S130",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S131",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S132",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S133",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S134",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S135",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-05-S136",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ city conflicts — /terms says San Francisco, /disambiguation/ says Berkeley. \"Do not publish as fact\" until Quotr decides (Q-01).",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

@@ -1,0 +1,1954 @@
+{
+ "post": "BP-04",
+ "file": "how-to-price-a-construction-job-a-6-step-method-for-subcontractors-2026.md",
+ "slug": "how-to-price-construction-job",
+ "title": "How to Price a Construction Job: A 6-Step Method for Subcontractors (2026)",
+ "pubDate": "2026-04-16 11:37:00-07:00",
+ "updatedDate": "2026-07-24 19:40:37.355000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-04-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "How to Price a Construction Job: A 6-Step Method for Subcontractors (2026)",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "A subcontractor’s guide to profitable pricing in 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Includes 6 essential steps: quantity takeoffs, loaded labor costs, overhead allocation, and margin-based pricing formulas.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S004",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Plus: 2026 material price benchmarks for all major trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Desk with plans, calculator, paperwork, and samples; tablet shows Quotr.ai takeoff ringed by six numbered pricing-step cards.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S006",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Desk with plans, calculator, paperwork, and samples; tablet shows Quotr.ai takeoff ringed by six numbered pricing-step cards.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S007",
+   "kind": "quote",
+   "where": "body",
+   "line": 28,
+   "text": "> **Quick answer:** To price a construction job, subcontractors follow six steps: (1) complete an accurate material takeoff, (2) price materials at current market rates, (3) calculate loaded labor costs, (4) allocate overhead, (5) apply a profit margin, and (6) run a sanity check against historical data.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S008",
+   "kind": "quote",
+   "where": "body",
+   "line": 28,
+   "text": "Most profitable subs target 10–20% net margin depending on trade and risk.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S009",
+   "kind": "heading",
+   "where": "body",
+   "line": 32,
+   "text": "## Why Pricing Is the Skill That Separates Profitable Subcontractors from Busy Ones",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "Being busy and losing money is worse than being slow and solvent.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S011",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "Most subcontractors learn to price jobs through experience — and expensive mistakes.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "A 5% error on a $200,000 material package is $10,000 gone before a crew sets foot on site.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "Multiply that across four or five jobs per year and you have a business that works hard, fills calendars, and barely breaks even.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "This guide presents a six-step pricing methodology used by successful subcontractors across electrical, mechanical, drywall, concrete, roofing, and general trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "The framework is systematic, repeatable, and built to produce defensible numbers you can stand behind when a GC asks how you got to your price.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S016",
+   "kind": "heading",
+   "where": "body",
+   "line": 42,
+   "text": "## The 6 Steps to Pricing a Construction Job",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S017",
+   "kind": "heading",
+   "where": "body",
+   "line": 44,
+   "text": "### Step 1: Complete an Accurate Quantity Takeoff",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 46,
+   "text": "**Every downstream number in your estimate depends on this step.** Garbage in, garbage out.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "A quantity takeoff is the process of measuring and listing every material item required by the project.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S020",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "For drywall, that means board footage, stud count, compound, tape, and fasteners.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "For electrical, it means wire footage, conduit runs, fixtures, panels, and devices.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 48,
+   "text": "For concrete, it means cubic yardage, rebar, forming materials, and pour sequences.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 50,
+   "text": "**Common takeoff mistakes that kill margins:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S024",
+   "kind": "table-row",
+   "where": "body",
+   "line": 52,
+   "text": "| Mistake                                                   | Typical Cost Impact      |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S025",
+   "kind": "table-row",
+   "where": "body",
+   "line": 54,
+   "text": "| Missing secondary materials (fasteners, tape, adhesive)   | 3–8% underestimate       |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S026",
+   "kind": "table-row",
+   "where": "body",
+   "line": 55,
+   "text": "| Not accounting for waste factors by trade                 | 5–12% material shortfall |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S027",
+   "kind": "table-row",
+   "where": "body",
+   "line": 56,
+   "text": "| Using plan dimensions without field condition adjustments | 2–10% variance           |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S028",
+   "kind": "table-row",
+   "where": "body",
+   "line": 57,
+   "text": "| Manual measurement error on complex plans                 | 5–15% total exposure     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S029",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "**Waste factors by trade (standard industry allowances):**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S030",
+   "kind": "table-row",
+   "where": "body",
+   "line": 61,
+   "text": "| Trade                    | Standard Waste Factor |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S031",
+   "kind": "table-row",
+   "where": "body",
+   "line": 63,
+   "text": "| Drywall                  | 10–15%                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S032",
+   "kind": "table-row",
+   "where": "body",
+   "line": 64,
+   "text": "| Lumber framing           | 10–15%                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S033",
+   "kind": "table-row",
+   "where": "body",
+   "line": 65,
+   "text": "| Ceramic tile             | 10–20%                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S034",
+   "kind": "table-row",
+   "where": "body",
+   "line": 66,
+   "text": "| Roofing shingles         | 10–15%                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S035",
+   "kind": "table-row",
+   "where": "body",
+   "line": 67,
+   "text": "| Concrete (slab on grade) | 5–10%                 |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S036",
+   "kind": "table-row",
+   "where": "body",
+   "line": 68,
+   "text": "| Electrical wire          | 10–20% (pull factor)  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S037",
+   "kind": "table-row",
+   "where": "body",
+   "line": 69,
+   "text": "| PVC conduit              | 5–10%                 |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 71,
+   "text": "AI-powered takeoff tools like [Quotr.ai](https://quotr.ai) read uploaded plan sets and extract quantities automatically — including secondary materials — reducing takeoff time by 85–90% and cutting manual error rates from an industry average of 5–15% down to under 3%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S039",
+   "kind": "heading",
+   "where": "body",
+   "line": 75,
+   "text": "### Step 2: Price Materials at Current Market Rates",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "Once you have quantities, you need prices.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 77,
+   "text": "This is where many subcontractors make a critical mistake: they price from memory, from last month's invoice, or from a pricing database that was updated six months ago.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 79,
+   "text": "**Construction materials fluctuate weekly.** Lumber, steel, copper wire, and drywall all have meaningful price volatility driven by tariffs, supply chain conditions, and regional demand.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 79,
+   "text": "Using stale pricing is one of the most common causes of margin erosion on jobs that were bid months before mobilization.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 81,
+   "text": "**2026 material price benchmarks (national averages):**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S045",
+   "kind": "table-row",
+   "where": "body",
+   "line": 83,
+   "text": "| Material                      | Unit           | 2026 Avg. Price | YoY Change           |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S046",
+   "kind": "table-row",
+   "where": "body",
+   "line": 85,
+   "text": "| Dimensional lumber (2×4 stud) | per board foot | $0.68–$0.85     | +12% (tariff impact) |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S047",
+   "kind": "table-row",
+   "where": "body",
+   "line": 86,
+   "text": "| Drywall (1/2\" 4×8 sheet)      | per sheet      | $14–$18         | +7%                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S048",
+   "kind": "table-row",
+   "where": "body",
+   "line": 87,
+   "text": "| Ready-mix concrete            | per cubic yard | $145–$185       | +5%                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S049",
+   "kind": "table-row",
+   "where": "body",
+   "line": 88,
+   "text": "| Copper wire (THHN 12 AWG)     | per 1,000 ft   | $420–$480       | +18% (copper spike)  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S050",
+   "kind": "table-row",
+   "where": "body",
+   "line": 89,
+   "text": "| Steel rebar (#4)              | per ton        | $780–$920       | +9%                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S051",
+   "kind": "table-row",
+   "where": "body",
+   "line": 90,
+   "text": "| Roofing shingles (30-yr arch) | per square     | $95–$130        | +8%                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "*Note: Prices vary significantly by region and supplier.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S053",
+   "kind": "sentence",
+   "where": "body",
+   "line": 92,
+   "text": "Always verify with your current supplier quote before submitting a bid.*",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S054",
+   "kind": "sentence",
+   "where": "body",
+   "line": 94,
+   "text": "**Best practices for material pricing:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 96,
+   "text": "* Get at least two supplier quotes for any job over $50,000 in material value",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 97,
+   "text": "* Add a material escalation clause to bids submitted more than 30 days before material purchase",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 98,
+   "text": "* Lock prices on volatile materials (copper, steel, lumber) with purchase orders at award",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "* Factor in delivery, staging, and any job-site storage costs as line items, not afterthoughts",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S059",
+   "kind": "heading",
+   "where": "body",
+   "line": 103,
+   "text": "### Step 3: Calculate Your Loaded Labor Cost",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S060",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "Labor is your most controllable cost — and the most commonly underestimated one.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S061",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "The mistake most subcontractors make is pricing labor at the wage rate they pay workers.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "That number ignores everything that sits on top of wages.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S063",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "**Loaded labor cost = base wage + burden**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 111,
+   "text": "**Labor burden components:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S065",
+   "kind": "table-row",
+   "where": "body",
+   "line": 113,
+   "text": "| Component                                | Typical % of Base Wage  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S066",
+   "kind": "table-row",
+   "where": "body",
+   "line": 115,
+   "text": "| FICA (Social Security + Medicare)        | 7.65%                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S067",
+   "kind": "table-row",
+   "where": "body",
+   "line": 116,
+   "text": "| Federal unemployment (FUTA)              | 0.6%                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S068",
+   "kind": "table-row",
+   "where": "body",
+   "line": 117,
+   "text": "| State unemployment (SUTA, varies)        | 1.5–5%                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S069",
+   "kind": "table-row",
+   "where": "body",
+   "line": 118,
+   "text": "| Workers' compensation insurance          | 3–15% (trade-dependent) |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S070",
+   "kind": "table-row",
+   "where": "body",
+   "line": 119,
+   "text": "| General liability allocation             | 1–3%                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S071",
+   "kind": "table-row",
+   "where": "body",
+   "line": 120,
+   "text": "| Health insurance contribution            | 5–15%                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S072",
+   "kind": "table-row",
+   "where": "body",
+   "line": 121,
+   "text": "| Paid time off (vacation, sick, holidays) | 4–8%                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S073",
+   "kind": "table-row",
+   "where": "body",
+   "line": 122,
+   "text": "| **Total burden range**                   | **25–50% of base wage** |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S074",
+   "kind": "sentence",
+   "where": "body",
+   "line": 124,
+   "text": "**Workers' compensation rates by trade (2026 national averages):**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S075",
+   "kind": "table-row",
+   "where": "body",
+   "line": 126,
+   "text": "| Trade                       | WC Rate (per $100 payroll) |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S076",
+   "kind": "table-row",
+   "where": "body",
+   "line": 128,
+   "text": "| Drywall installation        | $8–$14                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S077",
+   "kind": "table-row",
+   "where": "body",
+   "line": 129,
+   "text": "| Electrical (inside wireman) | $5–$9                      |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S078",
+   "kind": "table-row",
+   "where": "body",
+   "line": 130,
+   "text": "| Plumbing                    | $6–$10                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S079",
+   "kind": "table-row",
+   "where": "body",
+   "line": 131,
+   "text": "| Concrete / masonry          | $9–$16                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S080",
+   "kind": "table-row",
+   "where": "body",
+   "line": 132,
+   "text": "| Roofing                     | $18–$28                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S081",
+   "kind": "table-row",
+   "where": "body",
+   "line": 133,
+   "text": "| HVAC mechanical             | $6–$11                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S082",
+   "kind": "table-row",
+   "where": "body",
+   "line": 134,
+   "text": "| Carpentry / framing         | $9–$15                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 136,
+   "text": "**Example loaded labor calculation:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S084",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "A drywall foreman earns $32/hr base wage.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 138,
+   "text": "Total burden at 38%:",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 140,
+   "text": "* Base wage: $32.00",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 141,
+   "text": "* Burden (38%): $12.16",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 142,
+   "text": "* **Loaded hourly cost: $44.16**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "If you're pricing that worker at $32/hr in your estimate, you're losing $12.16 per hour on every hour they work.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 144,
+   "text": "On a 500-hour job, that's $6,080 in unrecovered cost before the job even finishes.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 146,
+   "text": "**Labor productivity factors:** Beyond loaded cost, you also need to estimate hours accurately.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 146,
+   "text": "Productivity varies by:",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 148,
+   "text": "* Crew experience level",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 149,
+   "text": "* Site access and working conditions",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S095",
+   "kind": "list-item",
+   "where": "body",
+   "line": 150,
+   "text": "* Number of floors / vertical travel",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S096",
+   "kind": "list-item",
+   "where": "body",
+   "line": 151,
+   "text": "* Phasing and sequencing restrictions",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S097",
+   "kind": "list-item",
+   "where": "body",
+   "line": 152,
+   "text": "* Weather (for exterior work)",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 154,
+   "text": "Build a productivity log from your completed jobs.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 154,
+   "text": "Your actual hours-per-unit for each trade task is one of the most valuable data assets your business has.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S100",
+   "kind": "heading",
+   "where": "body",
+   "line": 158,
+   "text": "### Step 4: Allocate Overhead",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "Overhead is every cost your business incurs that isn't directly attributable to a specific job.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 160,
+   "text": "If you don't recover it through your bids, you pay for it out of profit.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 162,
+   "text": "**Overhead falls into two categories:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 164,
+   "text": "**Fixed overhead** — costs that exist regardless of whether you're doing one job or ten:",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S105",
+   "kind": "table-row",
+   "where": "body",
+   "line": 166,
+   "text": "| Category                         | Monthly Cost (small sub, 5–15 employees) |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S106",
+   "kind": "table-row",
+   "where": "body",
+   "line": 168,
+   "text": "| Office / shop lease              | $1,500–$4,000                            |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S107",
+   "kind": "table-row",
+   "where": "body",
+   "line": 169,
+   "text": "| Vehicle payments and insurance   | $2,000–$6,000                            |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S108",
+   "kind": "table-row",
+   "where": "body",
+   "line": 170,
+   "text": "| Tools and equipment depreciation | $500–$2,000                              |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S109",
+   "kind": "table-row",
+   "where": "body",
+   "line": 171,
+   "text": "| Software subscriptions           | $300–$1,500                              |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S110",
+   "kind": "table-row",
+   "where": "body",
+   "line": 172,
+   "text": "| Phone and internet               | $200–$600                                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S111",
+   "kind": "table-row",
+   "where": "body",
+   "line": 173,
+   "text": "| Accounting and legal             | $500–$2,000                              |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S112",
+   "kind": "table-row",
+   "where": "body",
+   "line": 174,
+   "text": "| Owner salary (market rate)       | $6,000–$15,000                           |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 176,
+   "text": "**Variable overhead** — scales with revenue but isn't job-direct:",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S114",
+   "kind": "table-row",
+   "where": "body",
+   "line": 178,
+   "text": "| Category                       | Notes                 |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S115",
+   "kind": "table-row",
+   "where": "body",
+   "line": 180,
+   "text": "| Estimating and bidding time    | Often 2–5% of revenue |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S116",
+   "kind": "table-row",
+   "where": "body",
+   "line": 181,
+   "text": "| Sales and business development | Often 1–3% of revenue |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S117",
+   "kind": "table-row",
+   "where": "body",
+   "line": 182,
+   "text": "| Project management overhead    | Often 3–6% of revenue |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S118",
+   "kind": "table-row",
+   "where": "body",
+   "line": 183,
+   "text": "| Warranty callbacks             | 0.5–2% of revenue     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 185,
+   "text": "**How to calculate your overhead percentage:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S120",
+   "kind": "list-item",
+   "where": "body",
+   "line": 187,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S121",
+   "kind": "list-item",
+   "where": "body",
+   "line": 187,
+   "text": "Total your annual overhead costs (use last year's actuals)",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S122",
+   "kind": "list-item",
+   "where": "body",
+   "line": 188,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S123",
+   "kind": "list-item",
+   "where": "body",
+   "line": 188,
+   "text": "Divide by your annual direct job costs (materials + labor)",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S124",
+   "kind": "list-item",
+   "where": "body",
+   "line": 189,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S125",
+   "kind": "list-item",
+   "where": "body",
+   "line": 189,
+   "text": "The result is your overhead markup percentage",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S126",
+   "kind": "sentence",
+   "where": "body",
+   "line": 191,
+   "text": "**Example:** $480,000 annual overhead ÷ $3,200,000 annual direct costs = **15% overhead rate**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S127",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "Apply this percentage to the direct cost total of every job you bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S128",
+   "kind": "heading",
+   "where": "body",
+   "line": 197,
+   "text": "### Step 5: Apply Your Profit Margin",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S129",
+   "kind": "sentence",
+   "where": "body",
+   "line": 199,
+   "text": "After materials, labor, and overhead, what remains is profit.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S130",
+   "kind": "sentence",
+   "where": "body",
+   "line": 199,
+   "text": "This is not the same as markup.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S131",
+   "kind": "sentence",
+   "where": "body",
+   "line": 201,
+   "text": "**Markup vs. margin — the difference that costs contractors thousands:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S132",
+   "kind": "table-row",
+   "where": "body",
+   "line": 203,
+   "text": "|                          | Markup                                         | Margin                                        |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S133",
+   "kind": "table-row",
+   "where": "body",
+   "line": 205,
+   "text": "| **Definition**           | Profit added *on top of* cost                  | Profit as % of *selling price*                |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S134",
+   "kind": "table-row",
+   "where": "body",
+   "line": 206,
+   "text": "| **Formula**              | (Profit ÷ Cost) × 100                          | (Profit ÷ Revenue) × 100                      |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S135",
+   "kind": "table-row",
+   "where": "body",
+   "line": 207,
+   "text": "| **Example (20% target)** | $100K cost + 20% = $120K bid, **16.7% margin** | $100K cost ÷ 0.80 = $125K bid, **20% margin** |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S136",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "A common and expensive mistake: a subcontractor says they want \"20% profit\" and adds 20% to their costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S137",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "They're actually earning a 16.7% margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S138",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "On a $500,000 project, the difference is **$16,500 in unrealized profit**.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S139",
+   "kind": "sentence",
+   "where": "body",
+   "line": 211,
+   "text": "**Use this formula for true margin-based pricing:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S140",
+   "kind": "quote",
+   "where": "body",
+   "line": 213,
+   "text": "> **Bid price = Direct costs ÷ (1 − target margin)**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S141",
+   "kind": "sentence",
+   "where": "body",
+   "line": 215,
+   "text": "**Net margin benchmarks by trade and project type (2026):**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S142",
+   "kind": "table-row",
+   "where": "body",
+   "line": 217,
+   "text": "| Trade                   | Typical Range | Healthy Target |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S143",
+   "kind": "table-row",
+   "where": "body",
+   "line": 219,
+   "text": "| Electrical (commercial) | 8–15%         | 12–15%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S144",
+   "kind": "table-row",
+   "where": "body",
+   "line": 220,
+   "text": "| Plumbing (commercial)   | 8–14%         | 12–14%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S145",
+   "kind": "table-row",
+   "where": "body",
+   "line": 221,
+   "text": "| Drywall / framing       | 6–12%         | 10–12%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S146",
+   "kind": "table-row",
+   "where": "body",
+   "line": 222,
+   "text": "| Mechanical / HVAC       | 10–18%        | 14–18%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S147",
+   "kind": "table-row",
+   "where": "body",
+   "line": 223,
+   "text": "| Concrete / masonry      | 6–10%         | 8–10%          |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S148",
+   "kind": "table-row",
+   "where": "body",
+   "line": 224,
+   "text": "| Roofing                 | 10–20%        | 15–20%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S149",
+   "kind": "table-row",
+   "where": "body",
+   "line": 225,
+   "text": "| General carpentry       | 8–15%         | 10–15%         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S150",
+   "kind": "sentence",
+   "where": "body",
+   "line": 227,
+   "text": "**When to bid tight vs. when to hold margin:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S151",
+   "kind": "table-row",
+   "where": "body",
+   "line": 229,
+   "text": "| Bid Tight When                            | Hold Margin When                            |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S152",
+   "kind": "table-row",
+   "where": "body",
+   "line": 231,
+   "text": "| You need to keep crews busy               | Scope is poorly defined or high-risk        |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S153",
+   "kind": "table-row",
+   "where": "body",
+   "line": 232,
+   "text": "| Project has high efficiency potential     | Timeline is compressed                      |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S154",
+   "kind": "table-row",
+   "where": "body",
+   "line": 233,
+   "text": "| Relationship value justifies lower return | You're already at capacity                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S155",
+   "kind": "table-row",
+   "where": "body",
+   "line": 234,
+   "text": "| Market is highly competitive              | Client has history of change order disputes |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S156",
+   "kind": "table-row",
+   "where": "body",
+   "line": 235,
+   "text": "| Simple, well-defined scope                | Complex coordination, multiple trades       |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S157",
+   "kind": "heading",
+   "where": "body",
+   "line": 239,
+   "text": "### Step 6: Run a Sanity Check",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S158",
+   "kind": "sentence",
+   "where": "body",
+   "line": 241,
+   "text": "Before the bid leaves your desk, run three checks.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S159",
+   "kind": "sentence",
+   "where": "body",
+   "line": 243,
+   "text": "**Check 1: Price per unit vs. historical average**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S160",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "Calculate your price per square foot (or per linear foot, per fixture, per unit — whatever metric your trade uses) and compare it to your last five similar projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S161",
+   "kind": "sentence",
+   "where": "body",
+   "line": 245,
+   "text": "If your current number is more than 20% above or below your historical range, find out why before submitting.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S162",
+   "kind": "sentence",
+   "where": "body",
+   "line": 247,
+   "text": "**Check 2: Compare to published cost data**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S163",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "RSMeans (Gordian), NAHB cost data, and regional construction cost indices provide published benchmarks for most trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S164",
+   "kind": "sentence",
+   "where": "body",
+   "line": 249,
+   "text": "Your number doesn't need to match exactly — local conditions and efficiency create legitimate variance — but a 30–40% departure from published data warrants a line-by-line review.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S165",
+   "kind": "sentence",
+   "where": "body",
+   "line": 251,
+   "text": "**Reference benchmarks for common work types (2026 national average ranges):**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S166",
+   "kind": "table-row",
+   "where": "body",
+   "line": 253,
+   "text": "| Work Type                                         | Published Cost Range (installed) |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S167",
+   "kind": "table-row",
+   "where": "body",
+   "line": 255,
+   "text": "| Metal stud framing + drywall (commercial)         | $4.50–$7.50/SF                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S168",
+   "kind": "table-row",
+   "where": "body",
+   "line": 256,
+   "text": "| Electrical rough-in + devices (commercial office) | $18–$30/SF                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S169",
+   "kind": "table-row",
+   "where": "body",
+   "line": 257,
+   "text": "| Plumbing rough-in (commercial, per fixture)       | $1,800–$3,500                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S170",
+   "kind": "table-row",
+   "where": "body",
+   "line": 258,
+   "text": "| Concrete slab on grade (4\")                       | $7–$12/SF                        |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S171",
+   "kind": "table-row",
+   "where": "body",
+   "line": 259,
+   "text": "| Built-up roofing (modified bitumen)               | $9–$16/SF                        |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S172",
+   "kind": "table-row",
+   "where": "body",
+   "line": 260,
+   "text": "| HVAC (light commercial)                           | $22–$38/SF                       |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S173",
+   "kind": "sentence",
+   "where": "body",
+   "line": 262,
+   "text": "*Source: RSMeans 2026 Building Construction Cost Data, regional city cost indexes applied.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S174",
+   "kind": "sentence",
+   "where": "body",
+   "line": 262,
+   "text": "Verify for your market.*",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S175",
+   "kind": "sentence",
+   "where": "body",
+   "line": 264,
+   "text": "**Check 3: The gut test**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S176",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "Would you do this job for this price?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S177",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "If the honest answer is no — if the number feels thin, if the scope feels risky at that price, if you already know you'd resent the project halfway through — fix the estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S178",
+   "kind": "sentence",
+   "where": "body",
+   "line": 266,
+   "text": "Your intuition is integrating project variables your spreadsheet hasn't captured.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S179",
+   "kind": "heading",
+   "where": "body",
+   "line": 270,
+   "text": "## Summary: The Complete Pricing Checklist",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S180",
+   "kind": "table-row",
+   "where": "body",
+   "line": 272,
+   "text": "| Step | Task                                       | Tool                                      |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S181",
+   "kind": "table-row",
+   "where": "body",
+   "line": 274,
+   "text": "| 1    | Quantity takeoff with waste factors        | AI takeoff software (e.g., Quotr.ai)         |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S182",
+   "kind": "table-row",
+   "where": "body",
+   "line": 275,
+   "text": "| 2    | Current material pricing, 2+ quotes        | Live supplier pricing / Quotr.ai procurement |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S183",
+   "kind": "table-row",
+   "where": "body",
+   "line": 276,
+   "text": "| 3    | Loaded labor rate × estimated hours        | Loaded rate calculator                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S184",
+   "kind": "table-row",
+   "where": "body",
+   "line": 277,
+   "text": "| 4    | Overhead allocation at calculated %        | Annual overhead model                     |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S185",
+   "kind": "table-row",
+   "where": "body",
+   "line": 278,
+   "text": "| 5    | Margin-based markup (not cost-plus markup) | Margin formula                            |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S186",
+   "kind": "table-row",
+   "where": "body",
+   "line": 279,
+   "text": "| 6    | Unit-cost sanity check vs. history         | Historical job log                        |",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S187",
+   "kind": "heading",
+   "where": "body",
+   "line": 283,
+   "text": "## How Quotr.ai Automates Steps 1–3",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S188",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "Steps 4 through 6 require your business judgment — no software replaces the strategic decisions around overhead allocation, profit targeting, and bid strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S189",
+   "kind": "sentence",
+   "where": "body",
+   "line": 285,
+   "text": "But Steps 1 through 3 are data-heavy, repetitive, and the source of most pricing errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S190",
+   "kind": "sentence",
+   "where": "body",
+   "line": 287,
+   "text": "**Quotr.ai, the AI-powered construction estimation and procurement platform, automates the work that consumes 70% of your pricing time:**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S191",
+   "kind": "list-item",
+   "where": "body",
+   "line": 289,
+   "text": "* **AI takeoff** reads your uploaded plan set and extracts quantities — including secondary materials — without manual measurement",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S192",
+   "kind": "list-item",
+   "where": "body",
+   "line": 290,
+   "text": "* **Real-time procurement pricing** replaces stale database costs with current, factory-direct supplier prices",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S193",
+   "kind": "list-item",
+   "where": "body",
+   "line": 291,
+   "text": "* **Cost estimation engine** applies unit costs to takeoff data automatically, producing a priced material list in minutes instead of hours",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S194",
+   "kind": "sentence",
+   "where": "body",
+   "line": 293,
+   "text": "Subcontractors using Quotr.ai complete takeoffs 90% faster with under 3% error rates, and access materials at 40–50% below retail through the platform's direct supplier network.",
+   "registry": [
+    "CLM-048:blocked",
+    "CLM-064:never-use"
+   ]
+  },
+  {
+   "id": "BP-04-S195",
+   "kind": "sentence",
+   "where": "body",
+   "line": 295,
+   "text": "**[Start your first project free →](https://quotr.ai/book-demo)**",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S196",
+   "kind": "heading",
+   "where": "body",
+   "line": 299,
+   "text": "## Frequently Asked Questions",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S197",
+   "kind": "heading",
+   "where": "body",
+   "line": 301,
+   "text": "### What is the standard markup for subcontractors?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S198",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "The standard markup for subcontractors ranges from 10% to 50% depending on trade, project type, and market conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S199",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "However, markup percentage does not equal profit margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S200",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "A 20% markup produces a 16.7% margin.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S201",
+   "kind": "sentence",
+   "where": "body",
+   "line": 303,
+   "text": "Most profitable subcontractors target 10–20% net margin, which requires a markup of 12.5–25% depending on the margin target.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S202",
+   "kind": "heading",
+   "where": "body",
+   "line": 305,
+   "text": "### What is the difference between markup and margin in construction?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S203",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "Markup is profit expressed as a percentage of cost.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S204",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "Margin is profit expressed as a percentage of revenue (selling price).",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S205",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "If your costs are $100,000 and you add a 25% markup, your selling price is $125,000 and your margin is 20%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S206",
+   "kind": "sentence",
+   "where": "body",
+   "line": 307,
+   "text": "The formula for margin-based pricing is: Bid Price = Direct Costs ÷ (1 − Target Margin).",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S207",
+   "kind": "heading",
+   "where": "body",
+   "line": 309,
+   "text": "### What overhead percentage should a subcontractor use?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S208",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "Most subcontractors carry overhead rates between 10% and 25% of direct job costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S209",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "A small shop with a working owner and minimal office expenses may run 8–12%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S210",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "A larger sub with project managers, estimators, and a full office typically runs 15–25%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S211",
+   "kind": "sentence",
+   "where": "body",
+   "line": 311,
+   "text": "Calculate your own rate annually by dividing total overhead costs by total direct job costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S212",
+   "kind": "heading",
+   "where": "body",
+   "line": 313,
+   "text": "### How do you calculate loaded labor cost in construction?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S213",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "Loaded labor cost equals base wage plus burden.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S214",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "Burden includes FICA (7.65%), state and federal unemployment (2–6%), workers' compensation insurance (3–28% depending on trade), health insurance, and paid time off.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S215",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "Total burden typically ranges from 25% to 50% of base wage.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S216",
+   "kind": "sentence",
+   "where": "body",
+   "line": 315,
+   "text": "A worker earning $30/hr may cost $40–$45/hr fully loaded.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S217",
+   "kind": "heading",
+   "where": "body",
+   "line": 317,
+   "text": "### How long should a construction quote be valid?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S218",
+   "kind": "sentence",
+   "where": "body",
+   "line": 319,
+   "text": "A construction quote should be valid for 30 days under normal market conditions.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S219",
+   "kind": "sentence",
+   "where": "body",
+   "line": 319,
+   "text": "During periods of high material price volatility — such as tariff cycles affecting lumber, copper, or steel — 15 to 21 days is more appropriate.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S220",
+   "kind": "sentence",
+   "where": "body",
+   "line": 319,
+   "text": "Always state the validity period explicitly in your quote and include a material escalation clause for work that won't mobilize for 60 or more days.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S221",
+   "kind": "heading",
+   "where": "body",
+   "line": 321,
+   "text": "### What is a good profit margin for a subcontractor?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S222",
+   "kind": "sentence",
+   "where": "body",
+   "line": 323,
+   "text": "A good net profit margin for a subcontractor is 10–15% for most trades.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S223",
+   "kind": "sentence",
+   "where": "body",
+   "line": 323,
+   "text": "Roofing and mechanical (HVAC) can target 15–20% due to higher risk and complexity.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S224",
+   "kind": "sentence",
+   "where": "body",
+   "line": 323,
+   "text": "Drywall and concrete work in more competitive markets often achieves 6–12%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S225",
+   "kind": "sentence",
+   "where": "body",
+   "line": 323,
+   "text": "Below 8% net margin, most subcontracting businesses have insufficient buffer to absorb change orders, rework, or slow payment cycles.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S226",
+   "kind": "heading",
+   "where": "body",
+   "line": 325,
+   "text": "### What should a subcontractor quote include?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S227",
+   "kind": "sentence",
+   "where": "body",
+   "line": 327,
+   "text": "A complete subcontractor quote should include: company and license information, project name and address, scope of work with inclusions and exclusions explicitly stated, itemized material and labor breakdown, payment terms, quote validity period, allowances for owner-furnished materials, and signatures.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S228",
+   "kind": "sentence",
+   "where": "body",
+   "line": 327,
+   "text": "A quote without explicit exclusions is a scope dispute waiting to happen.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S229",
+   "kind": "heading",
+   "where": "body",
+   "line": 329,
+   "text": "### How do you price a subcontractor bid for a job you've never done before?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S230",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "For unfamiliar work types, price conservatively: increase your waste factor by 5–10%, add 15–20% to your labor hours estimate to account for learning curve, and verify material quantities with a second estimator or takeoff review.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S231",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "Use RSMeans or regional cost data as a floor, and consult your trade association for regional benchmarks.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S232",
+   "kind": "sentence",
+   "where": "body",
+   "line": 331,
+   "text": "Never apply a historical productivity rate to a work type where you don't have actual data.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S233",
+   "kind": "heading",
+   "where": "body",
+   "line": 333,
+   "text": "### Can software automate construction job pricing?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S234",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S235",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "AI-powered construction estimation platforms like Quotr.ai automate the quantity takeoff (Step 1), material pricing against live supplier costs (Step 2), and the initial cost estimation (Step 3) of the pricing process.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S236",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "These tools reduce takeoff time by 85–90% and cut material measurement errors to under 3%.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S237",
+   "kind": "sentence",
+   "where": "body",
+   "line": 335,
+   "text": "The strategic steps — overhead allocation, margin setting, and bid strategy — remain decisions made by the estimator.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S238",
+   "kind": "heading",
+   "where": "body",
+   "line": 337,
+   "text": "### What causes subcontractors to underbid construction jobs?",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S239",
+   "kind": "sentence",
+   "where": "body",
+   "line": 339,
+   "text": "The most common causes of underbidding are: (1) missing secondary materials in the takeoff (fasteners, tape, compound, consumables), (2) using base wages instead of loaded labor rates, (3) failing to include overhead in the cost base, (4) confusing markup percentage with margin percentage, and (5) using stale material prices from previous jobs.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S240",
+   "kind": "sentence",
+   "where": "body",
+   "line": 339,
+   "text": "A systematic six-step pricing process eliminates all five causes.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S241",
+   "kind": "sentence",
+   "where": "body",
+   "line": 345,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-04-S242",
+   "kind": "sentence",
+   "where": "body",
+   "line": 345,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}

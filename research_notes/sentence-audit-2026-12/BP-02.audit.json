@@ -1,0 +1,1755 @@
+{
+ "post": "BP-02",
+ "results": [
+  {
+   "id": "BP-02-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S002",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S003",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S007",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact. Schema description.",
+   "fix": "Speed-to-count is the wrong benchmark for AI estimation. The Takeoff-to-Transaction Gap is the lag between AI quantities and a priced, procurement-ready bid."
+  },
+  {
+   "id": "BP-02-S008",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "medium",
+   "evidence": "Hanyang Liu is co-founder/CEO (CLM-014, in-review), but the schema author (\"Hanyang Liu, Co-Founder & CEO\") conflicts with the post frontmatter author `quotr-ai`; the visible byline and structured data name different authors (the body also speaks in first person, \"I want to give this problem a name\").",
+   "fix": "Make them match: set frontmatter authors to Hanyang Liu (if he wrote it), or change the schema author to {\"@type\": \"Organization\", \"name\": \"Quotr.ai\"}."
+  },
+  {
+   "id": "BP-02-S009",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "",
+   "evidence": "CLM-014 (in-review): founded by Hanyang Liu (CEO); fact sheet: \"Co-founder and CEO\". See S008 for the author/byline mismatch.",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S010",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S011",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S012",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S013",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S014",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact.",
+   "fix": "In the subcontractor workflows we have observed, the TTG is often two to four days, even with an AI takeoff tool. [NEEDS DATA: sample and method]"
+  },
+  {
+   "id": "BP-02-S015",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S016",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S017",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S018",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S021",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S022",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S023",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Implies Quotr closes the 2–4 day lag to a \"same-session\" bid via \"factory-direct sourcing\"; Quotr's own procurement page says \"Quote in 3–5 days\" (https://quotr.ai/procurement/, snapshot 2026-12-01). Supplier quote requests also depend on supplier response times.",
+   "fix": "Same-session pricing is possible when you price against your own suppliers' quotes in Quotr.ai; factory-direct quotes through Quotr.ai Procurement take a few days."
+  },
+  {
+   "id": "BP-02-S024",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S025",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S026",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Speed figures (18 min, 8 min, 72 hours) come from the body's hypothetical scenario but are stated in the FAQ answer as if typical; no source.",
+   "fix": "Cutting a count from minutes to fewer minutes saves little when the pricing phase still takes days."
+  },
+  {
+   "id": "BP-02-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S028",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S029",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S030",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Futures markets exist for both: CME Lumber futures (LBR) deliver dimension lumber, https://cftc.gov/filings/ptc/ptc072222cmedcm001.pdf — \"A delivery unit shall be 27,500 board feet of random length 2x4's\"; LME Steel Rebar futures, https://www.lme.com/-/media/Files/Metals/Ferrous/From-the-LME-Research-Team-Understanding-rebar-and-the-new-LME-ferrous-contracts.pdf — \"LME Steel Rebar will begin trading on the London Metal Exchange (LME) on\" 23 Nov 2015. The point (contractor buy prices vary locally) holds, but the absolute statement is misleading.",
+   "fix": "There's no single price list contractors can buy from: lumber and rebar trade on futures markets, but the price you actually pay varies by region, quantity, supplier relationship and week."
+  },
+  {
+   "id": "BP-02-S031",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/10/15/construction-input-costs-rise-119-september-2025-september-2026-price-increases-spread-fuel-metals — \"Prices climbed year-over-year by 25.2% for aluminum mill shapes, 27.6% for steel mill products\" ... \"and 30.0% for copper and brass mill shapes.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S032",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S033",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S034",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S035",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S037",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S038",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S039",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S040",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S042",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S043",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-012"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): software includes \"supplier price comparison\"; https://quotr.ai/software/ snapshot: \"use Quotr.ai to send quote requests to your own suppliers and compare bids side by side\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S044",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-047",
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-047 (to-confirm): factory count disputed, \"220+ vetted vs 50+ audited vs 30+ audited\"; live homepage/procurement say \"50+ audited manufacturers\", so \"30+\" conflicts with the live site. CLM-048 (to-confirm): savings % disputed (40–50% / 40–55% / up to 50%). \"US-certified\" loosely matches \"Certification packages per category — NFRC, CARB, cUPC\". Door-to-door factory-direct = CLM-013 (in-review).",
+   "fix": "For sharper pricing, Quotr.ai Procurement acts as a dedicated sourcing partner: factory-direct windows, doors, cabinetry, flooring and bath, with one door-to-door price that covers factory cost, export packing, ocean freight, US customs clearance and delivery to your jobsite."
+  },
+  {
+   "id": "BP-02-S045",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S046",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-051 (to-confirm): \"95–99% accuracy on counts on clean vector PDFs (Quotr internal benchmarking)\" — do not publish as fact; only with a method page. \"Per-item confidence scoring\" is not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "On clean, vector-based PDFs, Quotr.ai's AI counts symbols, measures lengths and calculates areas across the full plan set, and your estimator reviews and adjusts the output before the bid goes out."
+  },
+  {
+   "id": "BP-02-S047",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Qualitative statement is reasonable; \"flagged items\" relies on the per-item confidence scoring feature, which is not in the registry or on /software/. Quotr to confirm the feature exists.",
+   "fix": "Accuracy drops on low-resolution scans, which is why a short human review of the AI output matters before the bid goes out."
+  },
+  {
+   "id": "BP-02-S048",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S049",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S050",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S051",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S052",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact. \"Averages 2–4 days\" also gives a range as an average.",
+   "fix": "In the subcontractor workflows we have observed, the TTG often runs two to four days, even for AI-equipped contractors. [NEEDS DATA]"
+  },
+  {
+   "id": "BP-02-S053",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S055",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S056",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S057",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S058",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S059",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S062",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S064",
+   "class": "competitor-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026 — \"In 2023, ConstructConnect added Takeoff Boost™, an AI-assisted suite\"; same guide profiles STACK, Togal.AI and Beam AI; Kreo profile in registry (CLM-038); https://www.civils.ai/ — \"Accurate AI takeoffs & drawing checks before you break ground.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S066",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "ConstructConnect 2026 guide (https://www.constructconnect.com/blog/ai-powered-takeoff-and-estimating-software-a-contractors-guide-to-the-top-players-in-2026): AI takeoff \"promises to cut hours of manual work down to minutes\" — hours, not days.",
+   "fix": "They use computer vision and pattern recognition to extract quantities from construction drawings in minutes instead of hours."
+  },
+  {
+   "id": "BP-02-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S068",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S069",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Sweeping framing of named competitors: several do more than count (ConstructConnect guide: STACK has estimating and \"STACK Assist Plan Chat\"; Beam AI sells done-for-you takeoff and estimating, CLM-037). No criteria given.",
+   "fix": "And most of them are marketed on the same benchmark: speed-to-count."
+  },
+  {
+   "id": "BP-02-S070",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S071",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S072",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S073",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S074",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Thousands of times a day\" is an unsourced frequency claim; no data found.",
+   "fix": "Here is a scenario that plays out every day across the construction industry."
+  },
+  {
+   "id": "BP-02-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S077",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Unsourced accuracy figure for AI takeoff tools in general (\"95%+\"); no independent benchmark found. Quotr's own 95–99% figure is to-confirm (CLM-051).",
+   "fix": "Quantities are extracted quickly, with a short review of anything the AI is unsure of."
+  },
+  {
+   "id": "BP-02-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S079",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S080",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S082",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S083",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S084",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S085",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S086",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact. Here inside the scenario.",
+   "fix": "A few days later, they have a priced bid."
+  },
+  {
+   "id": "BP-02-S087",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S088",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S089",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact. \"Average subcontractor\" implies a measured average.",
+   "fix": "In the subcontractor workflows we have observed, the TTG is often two to four days, even with an AI takeoff tool. [NEEDS DATA: sample and method]"
+  },
+  {
+   "id": "BP-02-S090",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S091",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S092",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S093",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S094",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Futures markets exist for both: CME Lumber futures (LBR) deliver dimension lumber, https://cftc.gov/filings/ptc/ptc072222cmedcm001.pdf — \"A delivery unit shall be 27,500 board feet of random length 2x4's\"; LME Steel Rebar futures, https://www.lme.com/-/media/Files/Metals/Ferrous/From-the-LME-Research-Team-Understanding-rebar-and-the-new-LME-ferrous-contracts.pdf — \"LME Steel Rebar will begin trading on the London Metal Exchange (LME) on\" 23 Nov 2015. The point (contractor buy prices vary locally) holds, but the absolute statement is misleading.",
+   "fix": "Lumber futures trade on the CME, but there is no exchange where a contractor can buy dimensional lumber at a single posted price."
+  },
+  {
+   "id": "BP-02-S095",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Futures markets exist for both: CME Lumber futures (LBR) deliver dimension lumber, https://cftc.gov/filings/ptc/ptc072222cmedcm001.pdf — \"A delivery unit shall be 27,500 board feet of random length 2x4's\"; LME Steel Rebar futures, https://www.lme.com/-/media/Files/Metals/Ferrous/From-the-LME-Research-Team-Understanding-rebar-and-the-new-LME-ferrous-contracts.pdf — \"LME Steel Rebar will begin trading on the London Metal Exchange (LME) on\" 23 Nov 2015. The point (contractor buy prices vary locally) holds, but the absolute statement is misleading.",
+   "fix": "Rebar futures trade on the LME, but there is no live price feed for what your local supplier will charge you for rebar."
+  },
+  {
+   "id": "BP-02-S096",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S097",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S098",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S100",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S101",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S102",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S103",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S104",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S105",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S106",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S107",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S108",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S109",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S110",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S111",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S114",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S116",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S117",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S118",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S121",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S122",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S123",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S124",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S125",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "low",
+   "evidence": "Supplier quotes in-app = CLM-011 (in-review); factory-direct delivered to jobsite = CLM-013 (in-review). \"Per-item confidence scoring\" is not in the registry or on /software/; Quotr to confirm.",
+   "fix": "Quotr.ai's [AI takeoff](https://quotr.ai/blog/what-is-ai-construction-estimating-software/) extracts quantities you review and adjust, then connects them straight to pricing: add your own suppliers and compare their quotes inside Quotr.ai — or use [Quotr.ai Procurement](https://quotr.ai/procurement) as a dedicated sourcing partner for factory-direct materials delivered to the jobsite — so the quantities don't stall in a spreadsheet waiting on callbacks."
+  },
+  {
+   "id": "BP-02-S126",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S127",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S128",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-003"
+   ],
+   "severity": "",
+   "evidence": "CLM-003 (in-review): Quotr Service is a done-for-you estimating service; /software/ snapshot lists \"Pro formas in 2–3 business days\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S129",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S131",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S132",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S133",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S134",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same framing issue as S069: several named tools include estimating or done-for-you pricing (STACK, Beam AI per ConstructConnect 2026 guide; CLM-037).",
+   "fix": "But many of them stop at quantities."
+  },
+  {
+   "id": "BP-02-S135",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S136",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S137",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S138",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S139",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S141",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S143",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S144",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S145",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S014. The \"2–4 day\" TTG figure is Quotr's own estimate (\"original analysis based on observed subcontractor workflows\", References 1); no data, sample or method is published and it is not in the registry. Stated as a market-wide 2026 fact.",
+   "fix": "In the subcontractor workflows we have observed, the TTG is often two to four days, even with an AI takeoff tool. [NEEDS DATA: sample and method]"
+  },
+  {
+   "id": "BP-02-S146",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S147",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S148",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S149",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S150",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S151",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S152",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S153",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S154",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S023. Implies Quotr closes the 2–4 day lag to a \"same-session\" bid via \"factory-direct sourcing\"; Quotr's own procurement page says \"Quote in 3–5 days\" (https://quotr.ai/procurement/, snapshot 2026-12-01). Supplier quote requests also depend on supplier response times.",
+   "fix": "Same-session pricing is possible when you price against your own suppliers' quotes in Quotr.ai; factory-direct quotes through Quotr.ai Procurement take a few days."
+  },
+  {
+   "id": "BP-02-S155",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S156",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S157",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S026. Speed figures (18 min, 8 min, 72 hours) come from the body's hypothetical scenario but are stated in the FAQ answer as if typical; no source.",
+   "fix": "Cutting a count from minutes to fewer minutes saves little when the pricing phase still takes days."
+  },
+  {
+   "id": "BP-02-S158",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S159",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S160",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S161",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S030. Futures markets exist for both: CME Lumber futures (LBR) deliver dimension lumber, https://cftc.gov/filings/ptc/ptc072222cmedcm001.pdf — \"A delivery unit shall be 27,500 board feet of random length 2x4's\"; LME Steel Rebar futures, https://www.lme.com/-/media/Files/Metals/Ferrous/From-the-LME-Research-Team-Understanding-rebar-and-the-new-LME-ferrous-contracts.pdf — \"LME Steel Rebar will begin trading on the London Metal Exchange (LME) on\" 23 Nov 2015. The point (contractor buy prices vary locally) holds, but the absolute statement is misleading.",
+   "fix": "There's no single price list contractors can buy from: lumber and rebar trade on futures markets, but the price you actually pay varies by region, quantity, supplier relationship and week."
+  },
+  {
+   "id": "BP-02-S162",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Same as S031. https://www.agc.org/news/2026/10/15/construction-input-costs-rise-119-september-2025-september-2026-price-increases-spread-fuel-metals — \"Prices climbed year-over-year by 25.2% for aluminum mill shapes, 27.6% for steel mill products\" ... \"and 30.0% for copper and brass mill shapes.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S163",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S164",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S165",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S166",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S167",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S168",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S169",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S170",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S171",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S172",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S173",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S174",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-012"
+   ],
+   "severity": "",
+   "evidence": "Same as S043. CLM-011 (in-review): software includes \"supplier price comparison\"; https://quotr.ai/software/ snapshot: \"use Quotr.ai to send quote requests to your own suppliers and compare bids side by side\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S175",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-047",
+    "CLM-048"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S044. CLM-047 (to-confirm): factory count disputed, \"220+ vetted vs 50+ audited vs 30+ audited\"; live homepage/procurement say \"50+ audited manufacturers\", so \"30+\" conflicts with the live site. CLM-048 (to-confirm): savings % disputed (40–50% / 40–55% / up to 50%). \"US-certified\" loosely matches \"Certification packages per category — NFRC, CARB, cUPC\". Door-to-door factory-direct = CLM-013 (in-review).",
+   "fix": "For sharper pricing, [Quotr.ai Procurement](https://quotr.ai/procurement) acts as a dedicated sourcing partner: factory-direct windows, doors, cabinetry, flooring and bath, with one door-to-door price that covers factory cost, export packing, ocean freight, US customs clearance and delivery to your jobsite."
+  },
+  {
+   "id": "BP-02-S176",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S177",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S046. CLM-051 (to-confirm): \"95–99% accuracy on counts on clean vector PDFs (Quotr internal benchmarking)\" — do not publish as fact; only with a method page. \"Per-item confidence scoring\" is not in the registry or on /software/ (which says \"AI detects rooms, counts & openings — you review and adjust\").",
+   "fix": "On clean, vector-based PDFs, Quotr.ai's AI counts symbols, measures lengths and calculates areas across the full plan set, and your estimator reviews and adjusts the output before the bid goes out."
+  },
+  {
+   "id": "BP-02-S178",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Same as S047. Qualitative statement is reasonable; \"flagged items\" relies on the per-item confidence scoring feature, which is not in the registry or on /software/. Quotr to confirm the feature exists.",
+   "fix": "Accuracy drops on low-resolution scans, which is why a short human review of the AI output matters before the bid goes out."
+  },
+  {
+   "id": "BP-02-S179",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S180",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S181",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S182",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S183",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S184",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S185",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S186",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S187",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Honest disclosure that the 2–4 day figure is Quotr's own analysis, but the underlying observations (number of workflows, period, method) are not published or in the registry.",
+   "fix": "The Takeoff-to-Transaction Gap framework and 2–4 day estimate are Quotr.ai's original analysis based on [NEEDS DATA: number] subcontractor workflows observed in [NEEDS DATA: period]."
+  },
+  {
+   "id": "BP-02-S188",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S189",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "",
+   "evidence": "Reference link to quotr.ai/procurement; procurement is factory-direct (CLM-013, in-review).",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S190",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-02-S191",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ city disputed, San Francisco (/terms, PitchBook) vs Berkeley (/disambiguation/, Crunchbase). Do not state as fact.",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform built by FLOZ Inc."
+  }
+ ]
+}

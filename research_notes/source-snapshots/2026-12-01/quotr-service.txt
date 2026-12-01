@@ -1,0 +1,195 @@
+URL: https://quotr.ai/service/
+RETRIEVED: 2026-12-01
+
+Quotr.ai Service — AI Estimating and Pro Forma Support
+Holiday offer: 30 days free
+on every plan, until Jan 15
+Holiday offer: 30 days free on every plan, until
+Jan 15
+Start free trial →
+Software Service
+Procurement
+Pricing
+Resources
+Sign in
+Dashboard
+Contact
+About us Learn about Quotr and what we are building for construction teams.
+Case studies See how teams use Quotr in real workflows and on live projects.
+Tutorials Watch product walk-throughs, setup guides, and feature deep dives.
+Prompt library Ready-to-ask questions for Quotr AI about drawings, scope, and pricing.
+Research Papers behind Quotr material pricing and automated takeoff.
+FAQ Find quick answers to common questions about Quotr.ai.
+Blog Product updates, industry insights, and construction technology resources.
+Contact Talk to our team about your next project, pricing, or a live demo.
+Software Service Procurement Pricing
+Resources
+About us Case studies Tutorials Prompt library Research FAQ Blog
+Contact
+Sign in
+Dashboard
+AI estimating service
+Your takeoff or estimate starts with Quotr.ai
+A few questions to pin down your scope, trades, and deliverable. Quotr.ai's estimators do the pricing.
+Upload your plans and talk
+We get in touch within 1 business day
+You get your estimate in as little as 24 hours
+Go to portalSee examples
+Upload plans, drawings, or specs · we'll email your sign-up address within one business day
+Animated demo of the Quotr.ai agent: a contractor uploads plans, asks for an electrical estimate, and confirms the scoped request for estimators.
+Describe the estimate you need...
+How it works
+From drawings to a decision-ready estimate
+Send us your project details, let our team and AI-assisted workflow handle the estimating work, and review the finished deliverables through Quotr.ai.
+01/ 06
+Submit
+01
+Submit your project & talk to the AI
+Upload your drawings in the estimate portal — then chat with our AI to explore the plans, ask about scope, trades, or specific details, and clarify what you need estimated before it reaches our team.
+Drawings / plan set
+Project location
+Scope of work
+Estimate type
+Timeline
+Relevant assumptions
+Go to portal
+02
+We confirm scope & send your invoice
+Quotr.ai reviews your plan set, scope, and trades, then reaches out to confirm the details and send a project-specific invoice.
+Plan set reviewed
+Scope & trades confirmed
+Invoice sent
+03
+Payment & project kickoff
+Once payment is received, your project is initiated and the estimating work begins.
+04
+We analyze & our experts review
+Our estimating workflow extracts quantities and analyzes cost information, then our in-house estimators review the work to ensure accuracy before anything is delivered.
+05
+Receive your deliverables
+Your completed takeoff, detailed line-item estimate, and supporting documents are delivered as fast as 24 hours, depending on scope.
+See sample deliverables →
+06
+Edit & share in the Quotr.ai software
+Your project comes with access to the Quotr.ai software, where you can review and adjust your takeoff directly — and share it with teammates who already have an account.
+Sample deliverables
+See the work before you request a quote
+Real estimate and takeoff documents delivered to clients. Search by title, trade, service, or project type, then open any sample to review scope coverage, line-item detail, and formatting.
+Any project typeCommercialResidential
+Any serviceEstimateTakeoff
+Any tradeAll TradesElectricalHVACInterior FinishesMasonryPlumbingRoofing
+Clear filters
+Showing 1–9 of 9 documents
+All Trade Takeoff (Residential)
+All Trade Cost Estimation (Commercial)
+Fast Cost Estimation (Residential LA Fire Rebuilding)
+Electrical Takeoff (Commercial)
+Masonry Cost Estimation (Commercial)
+HVAC Cost Estimation (Commercial)
+Interior Finish Takeoff (Commercial)
+Roof Cost Estimation (Commercial)
+Plumbing Cost Estimation (Commercial)
+Service scope
+From first drawings through bid day
+Takeoff, pricing, bid support, and advisory — scoped to the trades you submit.
+Estimating
+Quantity takeoff, detailed costing, and conceptual budgets.
+Bid & procurement
+Bid packages, quote leveling, and RFQ support.
+Project controls
+Schedules, change orders, and independent estimate review.
+Advisory
+Rebuild, code upgrades, value engineering, and ongoing support.
+Why Quotr.ai Service
+Estimating support when your team needs more capacity
+Use Quotr.ai when your team needs a project estimated but doesn't have the time or internal capacity to complete the work themselves.
+More estimating capacity
+Handle additional projects without immediately expanding your in-house estimating team.
+Clearer project handoff
+Submit your plans, scope, and requirements in one structured workflow instead of managing scattered emails and files.
+Deliverables you can review
+See the underlying takeoff, assumptions, and project documentation instead of receiving only a final number.
+Typical deliverables
+Decision-ready deliverables, not just a number
+You get a workspace you can check, drawings you can follow, and a cost file you can use. Bid documents, schedules, and your own templates are included when the project needs them.
+Shared project workspace
+A project-specific workspace in Quotr.ai with an AI agent, an editable takeoff and estimate, and a trail back to source.
+Marked-up PDF drawings
+Clear quantity and measurement markups on the plan set.
+Excel / BOQ
+A detailed takeoff and cost breakdown covering material, labor, equipment, and markup.
+Assumptions & clarifications
+Key assumptions, exclusions, and open questions documented with the estimate.
+Custom client format
+As needed
+Delivered in your required template when the project needs it.
+Proposal / bid package
+As needed
+Proposal documents prepared as required for bid day.
+Project schedule / timeline
+As needed
+A project timeline prepared as required for the bid or rebuild.
+Revision / addendum updates
+As needed
+Updated quantities and pricing when drawings or scope change.
+FAQ
+Quotr.ai Service questions, answered
+Quick answers on deliverables, delivery timelines, pricing, and how this service fits
+your internal preconstruction workflow.
+What do I need to submit?
+Start with your project drawings or plan set, project location, and a short description of the scope you need estimated. You can also include your timeline, material preferences, assumptions, or other project requirements that may affect the estimate.
+What file types can I upload?
+You can submit common construction drawing and image formats such as PDF, DWG, PNG, or JPG. If additional documents are needed after review, the Quotr.ai team can request them as part of the project intake process.
+How long does an estimate take?
+Turnaround can be as fast as 24 hours, depending on scope. You'll be notified by email when your completed deliverables are ready.
+What will I receive?
+Every project comes with three deliverables: a PDF takeoff — your plan set with the takeoff marked up; a line-item spreadsheet — a detailed breakdown of quantities and costs; and project access to the Quotr.ai software — review, adjust, and share your estimate directly in our system.
+What types of projects or trades do you support?
+Quotr.ai supports multi-trade estimating for both commercial and residential plans, including commercial buildings, single-family homes, and multifamily housing, currently spanning 26 sub-trades. Available scope depends on the project, so the best way to confirm coverage is to send your plans and project requirements for review.
+How is pricing determined?
+Pricing is project-based and scales with size, scope, and trades — your exact quote is confirmed after we review your plans.
+Can I see examples before submitting a project?
+Yes. The Sample Deliverables library above contains real examples of estimates, takeoffs, and supporting documents so you can review the level of detail and formatting before requesting a quote.
+Are my project drawings kept confidential?
+Project files are used only to evaluate and prepare your estimating work and are handled according to Quotr.ai's current privacy and confidentiality practices.
+Do I need a Quotr.ai account to submit a project?
+No. You can submit your initial project information without creating an account. If additional access is needed later to review or manage deliverables, Quotr.ai will guide you through the next step.
+Get started
+Ready to get your estimate?
+Start with the Quotr.ai Portal to share your project scope, upload your plans, and provide the details our estimating team needs.
+Guided project intake
+Upload plans directly
+Review your details before submitting
+Quotr.ai Portal
+Tell us what you're estimating and we'll guide you through the information needed to get started.
+01 Describe your project
+02 Upload your plans
+03 Confirm your requirements
+Go to portal →
+Prefer to talk first? Contact us
+The all-in-one estimation platform. Takeoff, estimates, bids, and procurement — built for
+teams that want to win more work.
+Product
+Software
+Service
+Procurement
+Pricing
+ROI calculator
+Resources
+Case studies
+FAQ
+Tutorials
+Prompt library
+Research
+Blog
+Contact
+Company
+About us
+Customer stories
+Book a demo
+Legal
+Privacy Policy
+Terms of Service
+© 2026 Quotr.ai. All rights reserved.
+Quotr.ai is not Quotation Construction dictionary
+The all-in-one estimation platform.

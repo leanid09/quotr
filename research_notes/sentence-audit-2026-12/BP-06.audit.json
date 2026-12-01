@@ -1,0 +1,1411 @@
+{
+ "post": "BP-06",
+ "results": [
+  {
+   "id": "BP-06-S001",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S002",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S003",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"With real numbers\": the figures are hypothetical or taken from unsourced vendor blogs (see S023, S025, S028), and the case study uses invented metrics.",
+   "fix": "See how Quotr.ai connects AI takeoff, pricing and procurement, with a worked ROI example you can run on your own numbers."
+  },
+  {
+   "id": "BP-06-S004",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S005",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S006",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S007",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S008",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S009",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S010",
+   "class": "definition",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Quotr's own coined term, presented as such.",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S011",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S012",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "Superlative \"different from every other estimating tool\" with no comparison criteria; other platforms also link takeoff, estimating and supplier pricing.",
+   "fix": "## What Makes Quotr.ai Different From Takeoff-Only Tools"
+  },
+  {
+   "id": "BP-06-S013",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013",
+    "CLM-012"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-011/CLM-013 (in-review) support AI takeoff + factory-direct procurement, but Quotr has no \"live marketplace\": quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\" Procurement is optional (CLM-012).",
+   "fix": "Quotr.ai combines AI takeoff and estimating with optional factory-direct procurement for windows, doors, cabinetry, flooring and bath, so one platform covers takeoff, pricing and buying."
+  },
+  {
+   "id": "BP-06-S014",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "AGC part is correct (https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"soared 30.5 percent from December 2024 to last December\"). But \"lock in material pricing within the same session as the takeoff\" is wrong: quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\" Quotr Procurement does not cover aluminum, steel or copper.",
+   "fix": "In a 2026 market where AGC reports double-digit increases in aluminum, steel and copper prices, keeping takeoff quantities and current pricing in one workflow protects margin."
+  },
+  {
+   "id": "BP-06-S015",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.grandviewresearch.com/industry-analysis/construction-estimating-software-market-report now says \"valued at USD 1.5 billion in 2025\", \"projected to grow from USD 1.7 billion in 2026 to USD 3.8 billion by 2033\", \"at a CAGR of 12.3% from 2026 to 2033\". \"$2.62 billion\" and \"10.2%\" no longer appear.",
+   "fix": "Grand View Research values the global construction estimating software market at USD 1.5 billion in 2025 and projects USD 3.8 billion by 2033, a 12.3% CAGR from 2026 to 2033."
+  },
+  {
+   "id": "BP-06-S016",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S017",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "No source for \"the majority of that spending\" going to legacy platforms; Grand View Research gives no such split.",
+   "fix": "Much of that spending still goes to tools that digitized the old process without changing it."
+  },
+  {
+   "id": "BP-06-S018",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S019",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S020",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Hypothetical worked example; arithmetic correct (75,000 × 60% = 45,000).",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S021",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The $45,000 figure is a hypothetical, and the 60–70% figure it leans on is illustrative in the source (https://www.construction-backoffice.com/ai-tools-every-construction-estimator-should-use-2026/ — \"Think about it this way\"), not documented research.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S022",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "The $45,000 figure is a hypothetical, and the 60–70% figure it leans on is illustrative in the source (https://www.construction-backoffice.com/ai-tools-every-construction-estimator-should-use-2026/ — \"Think about it this way\"), not documented research.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S023",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.construction-backoffice.com/ai-tools-every-construction-estimator-should-use-2026/ — \"when you're spending 60-70% of your time on manual takeoffs and transaction entry\": an illustrative line from a takeoff-services vendor, no research cited. \"Automate entirely\" is not in the source and contradicts Quotr's own \"Every extracted quantity stays editable\".",
+   "fix": "Construction Back Office, a takeoff services firm, estimates that estimators can spend 60–70% of their time on manual takeoffs and data entry, much of which AI tools can speed up."
+  },
+  {
+   "id": "BP-06-S024",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S025",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ gives \"5–10%\" and AI \"<1.5%\" only in a table marked \"[Based on 2026 industry avg]\"; no study, dataset or method named. A vendor blog with no underlying data is not a benchmark.",
+   "fix": "Manual takeoffs are prone to counting and measuring errors, especially on dense plan sets under deadline pressure."
+  },
+  {
+   "id": "BP-06-S026",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Treats a 5–10% quantity error as the same % of total bid value lost as margin. Quantity errors affect only the miscounted lines, can run over or under, and the 5–10% rate itself is unsourced (S025).",
+   "fix": "A counting error on a high-value line item can wipe out the margin on that item before the job starts."
+  },
+  {
+   "id": "BP-06-S027",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S028",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "Presented as \"The Quotr.ai shift\" but the source is another vendor's own service claim: https://www.construction-backoffice.com/ai-tools-every-construction-estimator-should-use-2026/ — \"We deliver takeoffs 70-80% faster than traditional methods\". CLM-064 (never-use) rejects \"up to 80%\" style speed claims; use the RL Electric quote (CLM-018).",
+   "fix": "RL Electric reports that \"takeoffs that used to take us 20 hours can now be completed in just 1–2 hours with Quotr.ai.\""
+  },
+  {
+   "id": "BP-06-S029",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Listed under \"The Quotr.ai shift\", so it reads as Quotr's error rate. Quotr accuracy is CLM-051 (to-confirm, internal benchmarking only). https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ gives \"5–10%\" and AI \"<1.5%\" only in a table marked \"[Based on 2026 industry avg]\"; no study, dataset or method named.",
+   "fix": "AI takeoff reduces manual counting errors, and every quantity stays editable so your estimator can check it before you bid."
+  },
+  {
+   "id": "BP-06-S030",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-011"
+   ],
+   "severity": "high",
+   "evidence": "Quotr does not lock material pricing during the takeoff session. quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\" quotr.ai/software/ (snapshot): pricing comes from \"your cost database or Quotr's average costs by US zip code\".",
+   "fix": "Quotr.ai ties your takeoff quantities to your cost database or Quotr's zip-code average costs, and for windows, doors, cabinetry, flooring and bath you can request a factory-direct, door-to-door quote through Quotr Procurement."
+  },
+  {
+   "id": "BP-06-S031",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S032",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Derived by applying the unsourced 80% time cut and <1.5% error rate (S025, S028, S029) to Quotr; no Quotr data behind \"$9,000\" or \"under $7,500\".",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S033",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S034",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Derived by applying the unsourced 80% time cut and <1.5% error rate (S025, S028, S029) to Quotr; no Quotr data behind \"$9,000\" or \"under $7,500\".",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S035",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-004"
+   ],
+   "severity": "medium",
+   "evidence": "No data showing recovered margin on one project exceeds the platform cost; rests on the hypothetical error figures above.",
+   "fix": "Run the numbers on your own projects: Quotr.ai Lite is $79.90 per seat per month, so the time saved on a few takeoffs can cover it."
+  },
+  {
+   "id": "BP-06-S036",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S037",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S038",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"soared 30.5 percent from December 2024 to last December\"; steel \"jumped 17 percent in 2025\"; copper and brass \"climbed 11.8 percent last year\". Release dated 01/30/2026.",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S039",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — \"the steep tariffs on imported metals and products are enabling U.S. sellers to push up costs\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S040",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.mannpublications.com/mannreport/2026/02/27/skanska-report-construction-market-entering-cautious-transition/ — \"Construction costs remain volatile.\" (summary of Skanska Winter 2026 report; the interactive report page itself did not render text).",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S041",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S042",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S043",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S044",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S045",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "Takeoff and database pricing are tied together (quotr.ai/software/ (snapshot): pricing comes from \"your cost database or Quotr's average costs by US zip code\", \"takeoff and pricing stay tied together\"), but there is no \"live factory-direct marketplace\" price in the session: quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\"",
+   "fix": "Quotr.ai ties your takeoff quantities to your cost database or Quotr's zip-code average costs, and for windows, doors, cabinetry, flooring and bath you can request a factory-direct, door-to-door quote through Quotr Procurement."
+  },
+  {
+   "id": "BP-06-S046",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "medium",
+   "evidence": "Same as S045: pricing comes from a cost database or zip-code averages, not \"current market data\" fed live into the takeoff.",
+   "fix": "The quantities you measure stay tied to your pricing, so a change in quantity or unit cost flows straight into the estimate."
+  },
+  {
+   "id": "BP-06-S047",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S048",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S049",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "The cited study is from 2015 and covers construction workers in general (NHIS data), not estimators; \"now peer-reviewed\" overstates it.",
+   "fix": "A 2015 peer-reviewed study of US construction workers links fatigue to cognitive difficulty."
+  },
+  {
+   "id": "BP-06-S050",
+   "class": "external-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4377329/ — \"workers who felt 'tired some days' (AOR = 2.27; 95% CI 1.06–4.88)\" vs \"Compared with those feeling 'never tired'\". The 2.27 is for the \"some days\" group only, adjusted odds in a cross-sectional survey, not all fatigued workers; \"confirmed\" overstates it.",
+   "fix": "A 2015 study in Occupational Medicine found that construction workers who felt tired on some days had 2.27 times the adjusted odds of cognitive difficulty (trouble concentrating or remembering) compared with workers who never felt tired."
+  },
+  {
+   "id": "BP-06-S051",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Extrapolates from a survey of field construction workers to estimators and to error rates; the study measured self-reported cognitive difficulty, not estimating errors.",
+   "fix": "For estimators working late-night bid sessions, fatigue is a plausible source of counting mistakes."
+  },
+  {
+   "id": "BP-06-S052",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "low",
+   "evidence": "\"Removes human variability\" overstates it; Quotr says \"Every extracted quantity stays editable — full estimator control\" (quotr.ai/software/ snapshot) and review is still needed.",
+   "fix": "This is where AI pattern recognition helps: it does the repetitive counting, and your estimator reviews the result."
+  },
+  {
+   "id": "BP-06-S053",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): AI reads PDF/image plans and counts symbols. The $15,000 line is an illustration, not a claim.",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S054",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S055",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ gives \"5–10%\" and AI \"<1.5%\" only in a table marked \"[Based on 2026 industry avg]\"; no study, dataset or method named. A vendor blog with no underlying data is not a benchmark.",
+   "fix": "Manual takeoffs are prone to counting and measuring errors, especially on dense plan sets under deadline pressure."
+  },
+  {
+   "id": "BP-06-S056",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ says \"98% to 99% accuracy\" and \"<1.5%\" with no source; \"97–99%\" appears nowhere. No published benchmark found.",
+   "fix": "AI takeoff tools are most reliable on clean vector PDFs; check the vendor's own accuracy method before relying on any percentage."
+  },
+  {
+   "id": "BP-06-S057",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Treats a 5–10% quantity error as the same % of total bid value lost as margin. Quantity errors affect only the miscounted lines, can run over or under, and the 5–10% rate itself is unsourced (S025).",
+   "fix": "A counting error on a high-value line item can wipe out the margin on that item before the job starts."
+  },
+  {
+   "id": "BP-06-S058",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Treats a 5–10% quantity error as the same % of total bid value lost as margin. Quantity errors affect only the miscounted lines, can run over or under, and the 5–10% rate itself is unsourced (S025).",
+   "fix": "A counting error on a high-value line item can wipe out the margin on that item before the job starts."
+  },
+  {
+   "id": "BP-06-S059",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S060",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S061",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S062",
+   "class": "competitor-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Bluebeam is framed as manual-only, but Bluebeam Max (unveiled Oct 2025, global launch May 2026, https://press.bluebeam.com/2026/05/bluebeam-max-launches-globally-bringing-ai-powered-productivity-to-aec-teams-everywhere/) adds AI features incl. Magic Markups to speed takeoffs.",
+   "fix": "Clicking through a PDF in a markup-first takeoff tool is still largely the same process as paper, just on a screen."
+  },
+  {
+   "id": "BP-06-S063",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S064",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S065",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S066",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S067",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S068",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S069",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"AI counts symbols, measures lengths, and calculates areas across the full set.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S070",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr's pricing source is not a live marketplace: quotr.ai/software/ (snapshot): pricing comes from \"your cost database or Quotr's average costs by US zip code\"; procurement is quote-based (quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\").",
+   "fix": "| Pricing source         | Supplier sheets (days old) | Your cost database or Quotr zip-code averages, tied to the takeoff |"
+  },
+  {
+   "id": "BP-06-S071",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "A Quotr error rate (<1.5%) stated as fact; Quotr accuracy is CLM-051 (to-confirm, internal benchmarking only).",
+   "fix": "| Error source           | Human cognitive fatigue    | Model detection errors, reviewed by the estimator |"
+  },
+  {
+   "id": "BP-06-S072",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "",
+   "evidence": "CLM-018 (in-review): RL Electric, \"20 hours ... 1–2 hours\" fits \"hours or less\" as a customer-reported result.",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S073",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): supplier price comparison; /software/ lists \"Quote requests & side-by-side bid comparison in-app\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S074",
+   "class": "external-fact",
+   "verdict": "wrong",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://www.grandviewresearch.com/industry-analysis/construction-estimating-software-market-report does not call AI/ML the primary driver: it lists \"Opportunity: Expansion of AI-powered cost estimation and bid optimization solutions\" and names BIM-integrated estimating adoption as the main driver.",
+   "fix": "Grand View Research names AI-powered cost estimation as a major growth opportunity for the estimating software market."
+  },
+  {
+   "id": "BP-06-S075",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S076",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S077",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "CIC repeats an early-2025 projection. Current ABC figure: https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds — \"The construction industry needs to attract an estimated 349,000 net new workers in 2026\" (Jan 15, 2026). Also a hiring need, not an estimator shortage.",
+   "fix": "Associated Builders and Contractors estimates the industry must attract about 349,000 net new workers in 2026, which keeps pressure on every role, estimating included."
+  },
+  {
+   "id": "BP-06-S078",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S079",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "Unsourced output multiple (\"two to three estimators\"); CLM-064 rejects unsourced speed/output multiples. Use the RL Electric quote (CLM-018).",
+   "fix": "RL Electric reports that takeoffs that used to take 20 hours now take 1–2 hours with Quotr.ai, which frees estimator time for more bids."
+  },
+  {
+   "id": "BP-06-S080",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S081",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S082",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S083",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "\"Under 1 hour per set\" and \"70–80%\" for Quotr: CLM-064 (never-use) speed claim, and it contradicts CLM-018 (1–2 hours from 20).",
+   "fix": "| **Takeoff Time**      | Up to 20 hours per set (RL Electric) | 1–2 hours per set (RL Electric) | More estimator time for review and bidding |"
+  },
+  {
+   "id": "BP-06-S084",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-051"
+   ],
+   "severity": "medium",
+   "evidence": "Quotr error rate \"<1.5%\" is CLM-051 (to-confirm); the $25K–$50K recovery repeats the misleading %-of-bid math (S026).",
+   "fix": "| **Error Rate**        | Manual counting errors | AI counts, estimator-reviewed | Fewer missed items on high-value lines |"
+  },
+  {
+   "id": "BP-06-S085",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "No live factory-direct pricing in Quotr Software: quotr.ai/software/ (snapshot): pricing comes from \"your cost database or Quotr's average costs by US zip code\"; procurement is a quote in 3–5 days for a few categories.",
+   "fix": "| **Pricing Freshness** | Supplier sheets 1–3 weeks old | Cost database and zip-code averages tied to the takeoff | Fewer stale prices in the bid |"
+  },
+  {
+   "id": "BP-06-S086",
+   "class": "quotr-fact",
+   "verdict": "never-use",
+   "claim_ids": [
+    "CLM-064"
+   ],
+   "severity": "high",
+   "evidence": "\"15+ bids\" and \"3–4x revenue pipeline\" are unsourced Nx multiples for Quotr (CLM-064).",
+   "fix": "| **Bids Per Month**    | Capacity-limited | More capacity per estimator | More bids on the same headcount |"
+  },
+  {
+   "id": "BP-06-S087",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "high",
+   "evidence": "\"Locked at takeoff via marketplace\" is wrong (quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\"); Quotr Procurement covers windows, doors, cabinetry, flooring and bath, not the steel/aluminum commodities the 17–30% refers to.",
+   "fix": "| **Material Cost**     | Volatile, priced late | Factory-direct door-to-door quotes for windows, doors, cabinetry, flooring and bath | Fixed price per job on those categories |"
+  },
+  {
+   "id": "BP-06-S088",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012"
+   ],
+   "severity": "medium",
+   "evidence": "\"Closed\" and \"margin protected\" overstate it: procurement is optional (CLM-012) and quote-based, so volatility between estimate and purchase is reduced, not eliminated.",
+   "fix": "| **Risk Exposure**     | High — TTG creates a pricing gap | Reduced — takeoff, estimate and procurement in one platform | Less time between estimate and purchase |"
+  },
+  {
+   "id": "BP-06-S089",
+   "class": "structural",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Heading calls it a case study, but S090 says it is a \"representative example\".",
+   "fix": "## Example: What the Shift Can Look Like in Practice"
+  },
+  {
+   "id": "BP-06-S090",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-017",
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "A \"representative example\" that names a real Quotr customer (RL Electric, CLM-017/018) and gives it invented metrics. Readers will take it as RL Electric's real results.",
+   "fix": "The following is an illustrative example of a mid-size electrical subcontractor, not a specific customer."
+  },
+  {
+   "id": "BP-06-S091",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-017"
+   ],
+   "severity": "low",
+   "evidence": "RL Electric is a named electrical subcontractor customer (quotr.ai/case-studies: \"Subcontractor · Electrical\"), but \"mid-size\" and \"competitive regional market\" are not in the registry. Naming it inside an invented example is the S090 problem.",
+   "fix": "A mid-size electrical subcontractor operating in a competitive regional market."
+  },
+  {
+   "id": "BP-06-S092",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "Contradicts CLM-018 (in-review): RL Electric says takeoffs \"used to take us 20 hours\", not 5–6 hours; \"single estimator\" and \"4 bids per month\" are not in any source.",
+   "fix": "Before adopting AI estimating, the firm's takeoffs took many hours each, followed by separate pricing lookups and spreadsheet assembly."
+  },
+  {
+   "id": "BP-06-S093",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Invented-looking detail attributed to a named customer; no source.",
+   "fix": "Capacity, not win rate, was the ceiling."
+  },
+  {
+   "id": "BP-06-S094",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S095",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-018: RL Electric's takeoffs took about 20 hours before Quotr, not 5–6.",
+   "fix": "* Takeoff time per bid: **about 20 hours** (RL Electric)"
+  },
+  {
+   "id": "BP-06-S096",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Precise metrics attributed (via the named example) to RL Electric with no source; not in the registry or on the RL Electric case study.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S097",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Precise metrics attributed (via the named example) to RL Electric with no source; not in the registry or on the RL Electric case study.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S098",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Precise metrics attributed (via the named example) to RL Electric with no source; not in the registry or on the RL Electric case study.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S099",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S100",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "high",
+   "evidence": "CLM-018: RL Electric reports 1–2 hours, not \"under 1 hour\".",
+   "fix": "* Takeoff time per bid: **1–2 hours** (RL Electric)"
+  },
+  {
+   "id": "BP-06-S101",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Precise metrics attributed (via the named example) to RL Electric with no source; not in the registry or on the RL Electric case study.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S102",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "Precise metrics attributed (via the named example) to RL Electric with no source; not in the registry or on the RL Electric case study.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S103",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013",
+    "CLM-055"
+   ],
+   "severity": "high",
+   "evidence": "No pricing lock at takeoff and no live marketplace (quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\"); Quotr Procurement does not sell electrical materials.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S104",
+   "class": "quotr-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "high",
+   "evidence": "\"$85,000 average bid\" and \"$900,000 additional pipeline per month\" are invented for a named customer; no source.",
+   "fix": "delete"
+  },
+  {
+   "id": "BP-06-S105",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "Attributes the TTG narrative to a real customer (RL Electric) without any customer statement.",
+   "fix": "For a firm like this, the Takeoff-to-Transaction Gap was limiting how many bids it could take on."
+  },
+  {
+   "id": "BP-06-S106",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "Attributes the TTG narrative to a real customer (RL Electric) without any customer statement.",
+   "fix": "For a firm like this, the Takeoff-to-Transaction Gap was limiting how many bids it could take on."
+  },
+  {
+   "id": "BP-06-S107",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S108",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S109",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S110",
+   "class": "external-fact",
+   "verdict": "supported",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction — aluminum \"soared 30.5 percent from December 2024 to last December\"; steel \"jumped 17 percent in 2025\"; copper \"climbed 11.8 percent last year\".",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S111",
+   "class": "external-fact",
+   "verdict": "outdated",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S077. https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds — \"needs to attract an estimated 349,000 net new workers in 2026\".",
+   "fix": "In a labor market where the industry must attract about 349,000 net new workers in 2026, manual workflows are an expensive use of skilled capacity."
+  },
+  {
+   "id": "BP-06-S112",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S113",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S114",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S115",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S116",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [
+    "CLM-018"
+   ],
+   "severity": "medium",
+   "evidence": "Only source is a vendor FAQ with no data: https://www.construction-backoffice.com/ai-tools-every-construction-estimator-should-use-2026/ — \"AI-powered takeoff software typically reduces takeoff time by 70-80%\", attributed vaguely to \"industry research\".",
+   "fix": "AI takeoff cuts takeoff time sharply; RL Electric reports going from about 20 hours to 1–2 hours with Quotr.ai."
+  },
+  {
+   "id": "BP-06-S117",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"4–6 hours\" to \"under an hour\" has no source; it is the same unsourced benchmark as S083.",
+   "fix": "Takeoffs that used to take a full day or more can be finished in a few hours with AI takeoff tools."
+  },
+  {
+   "id": "BP-06-S118",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Math is inconsistent: 450 hours / 150 proposals = 3 h saved each, and 450 h at 4–6 h per manual bid is 75–112 bids, so \"over 100\" is not reliable; built on unsourced inputs.",
+   "fix": "For a firm submitting 150 proposals a year, saving even 3 hours per proposal frees about 450 hours a year for more bids."
+  },
+  {
+   "id": "BP-06-S119",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S120",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "Answer lead-in; see S121–S123.",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S121",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ says \"98% to 99% accuracy\" with no source; no published benchmark for \"97–99%\" found.",
+   "fix": "AI takeoff platforms are most accurate on clean vector plan sets; ask each vendor how it measures accuracy."
+  },
+  {
+   "id": "BP-06-S122",
+   "class": "external-fact",
+   "verdict": "unsupported",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Same as S025/S056: https://nedesestimating.com/how-ai-is-transforming-material-takeoffs-in-2026/ gives \"5–10%\" and AI \"<1.5%\" only in a table marked \"[Based on 2026 industry avg]\"; no study, dataset or method named.",
+   "fix": "AI-assisted takeoff reduces counting errors, and estimator review catches what the model misses."
+  },
+  {
+   "id": "BP-06-S123",
+   "class": "opinion-advice",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "\"Statistical accuracy advantage is well-established\" — no peer-reviewed or independent benchmark cited or found; the only figures are unsourced vendor numbers.",
+   "fix": "Human review is still recommended for non-standard symbols or ambiguous notes."
+  },
+  {
+   "id": "BP-06-S124",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S125",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-011",
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "Quotr does not give live marketplace pricing in the takeoff session. quotr.ai/software/ (snapshot): pricing comes from \"your cost database or Quotr's average costs by US zip code\"; quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\"",
+   "fix": "Quotr.ai ties your takeoff quantities to your cost database or Quotr's zip-code average costs, and for windows, doors, cabinetry, flooring and bath you can request a factory-direct, door-to-door quote through Quotr Procurement."
+  },
+  {
+   "id": "BP-06-S126",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"Closes\" the gap overstates it: procurement is optional and quote-based (CLM-012, CLM-013).",
+   "fix": "Keeping takeoff, estimate and procurement in one platform shortens the Takeoff-to-Transaction Gap: the lag between completing a takeoff and locking in material costs."
+  },
+  {
+   "id": "BP-06-S127",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-013"
+   ],
+   "severity": "high",
+   "evidence": "The 11–30% range matches AGC (https://www.agc.org/news/2026/01/30/double-digit-increases-aluminum-steel-and-copper-costs-drive-producer-price-indexes-construction, 11.8%–30.5%), but \"lock pricing at the moment of takeoff\" is wrong (see S030; quotr.ai/procurement/ (snapshot 2026-12-01): \"Factory match — Quote in 3–5 days\"; categories \"Windows, doors, cabinetry, flooring, and bath\"; FAQ \"Send us your drawings ... We'll come back with a quote.\").",
+   "fix": "In a market where key metals rose 11–30% in 2025, the less time between takeoff and purchase, the less price risk you carry."
+  },
+  {
+   "id": "BP-06-S128",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S129",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S130",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S131",
+   "class": "quotr-fact",
+   "verdict": "wrong",
+   "claim_ids": [
+    "CLM-014"
+   ],
+   "severity": "high",
+   "evidence": "CLM-014 (in-review): founded by Hanyang Liu (trained architect) and Junzhe Shi, PhD (AI and systems engineering at Apple and UC Berkeley), not \"estimators\".",
+   "fix": "Quotr.ai was founded by an architect and an AI engineer who saw that the gap between counting quantities and buying materials was where margin went to die."
+  },
+  {
+   "id": "BP-06-S132",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [
+    "CLM-012",
+    "CLM-013"
+   ],
+   "severity": "medium",
+   "evidence": "\"Automatically, in the same session, with live pricing\" overstates it: procurement is an optional, quote-based service (CLM-012, CLM-013).",
+   "fix": "The platform shortens that gap by keeping takeoff, pricing and procurement in one place."
+  },
+  {
+   "id": "BP-06-S133",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S134",
+   "class": "quotr-fact",
+   "verdict": "misleading",
+   "claim_ids": [],
+   "severity": "medium",
+   "evidence": "Pricing page: \"Book a 30-minute demo. See takeoff, estimates, and bid management\". No \"real-time pricing from the marketplace\" exists (S030).",
+   "fix": "**[Schedule a Demo](https://quotr.ai/book-demo)** — In a 30-minute demo, see takeoff, estimates and bid management on your own plans."
+  },
+  {
+   "id": "BP-06-S135",
+   "class": "quotr-fact",
+   "verdict": "needs-quotr",
+   "claim_ids": [
+    "CLM-007",
+    "CLM-068"
+   ],
+   "severity": "low",
+   "evidence": "Free trial is CLM-007 (7 days; 30 days until Jan 15 per CLM-068). \"No credit card required\" is not on the pricing page or in the registry.",
+   "fix": "**[Start Your Free Trial](https://quotr.ai/pricing)** — 7 days free on every plan (30 days until January 15, 2027)."
+  },
+  {
+   "id": "BP-06-S136",
+   "class": "quotr-fact",
+   "verdict": "registry-ok",
+   "claim_ids": [
+    "CLM-011"
+   ],
+   "severity": "",
+   "evidence": "CLM-011 (in-review): \"Upload a PDF or image plan set and Quotr.ai organizes every sheet.\"",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S137",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S138",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S139",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S140",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S141",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S142",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S143",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S144",
+   "class": "structural",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S145",
+   "class": "opinion-advice",
+   "verdict": "n/a",
+   "claim_ids": [],
+   "severity": "",
+   "evidence": "",
+   "fix": ""
+  },
+  {
+   "id": "BP-06-S146",
+   "class": "quotr-fact",
+   "verdict": "blocked",
+   "claim_ids": [
+    "CLM-044"
+   ],
+   "severity": "medium",
+   "evidence": "CLM-044 (to-confirm): HQ is San Francisco (/terms) vs Berkeley (/disambiguation/).",
+   "fix": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform.*"
+  }
+ ]
+}

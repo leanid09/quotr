@@ -1,0 +1,855 @@
+{
+ "post": "BP-03",
+ "file": "residential-construction-cost-trends-in-2026-what-builders-need-to-know.md",
+ "slug": "construction-cost-trends-2026",
+ "title": "2026 Construction Cost Trends: Materials, Labor & What Builders Should Expect",
+ "pubDate": "2026-04-02 12:10:00-05:00",
+ "updatedDate": "2026-07-24 19:32:48.598000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-03-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "2026 Construction Cost Trends: Materials, Labor & What Builders Should Expect",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Construction costs are reshaping residential building in 2026.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Learn the key material and labor trends driving overruns — and how AI estimating tools are helping firms protect margins.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Framing site tablet shows Quotr.ai totals plus floating trends, commodities, labor, and AI panels beside a hard hat.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Framing site tablet shows Quotr.ai totals plus floating trends, commodities, labor, and AI panels beside a hard hat.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "If you're a residential builder trying to hold your margins in 2026, you already know that **construction costs** are not behaving the way they used to.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "Material prices are swinging on a monthly basis.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "Skilled labor is increasingly hard to find and harder to keep.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 26,
+   "text": "And the estimating processes most firms still rely on — spreadsheets, manual takeoffs, phone-based supplier quotes — were not designed for this level of volatility.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S010",
+   "kind": "sentence",
+   "where": "body",
+   "line": 28,
+   "text": "This post breaks down the most important **construction cost trends in 2026**, the structural forces driving them, and what separates firms that are protecting their margins from those that are watching bids go sideways before a single footing is poured.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S011",
+   "kind": "heading",
+   "where": "body",
+   "line": 30,
+   "text": "## **The Bifurcation Nobody Is Talking About**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S012",
+   "kind": "sentence",
+   "where": "body",
+   "line": 32,
+   "text": "The residential construction industry in 2026 is splitting into two camps.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "The first group — firms that have modernized their preconstruction workflows with AI — are reporting stronger project margins even in volatile markets, with some industry observers citing ranges of **8–12%** for AI-assisted firms relative to their manual counterparts.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S014",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "They're adjusting estimates in real time, catching cost drift before it compounds, and submitting more bids without adding headcount.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S015",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "The second group — firms still running manual workflows — are absorbing the full force of two simultaneous crises: a **500,000-worker shortage** and **annualized input price spikes running at 12.6%** in key material categories.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 36,
+   "text": "For these firms, the margin is not shrinking — it's evaporating.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S017",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "This is not a technology adoption story.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "It's a survival story.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 38,
+   "text": "Explore Quotr.ai's [automated takeoff features](https://quotr.ai) to understand what the transition looks like in practice.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S020",
+   "kind": "heading",
+   "where": "body",
+   "line": 40,
+   "text": "## **2026 Material Cost Forecasts for Residential Construction**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S021",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "The table below reflects current and projected cost pressures across the materials most relevant to residential builds.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S022",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "These are baseline escalation ranges, not worst-case scenarios.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 42,
+   "text": "Tariff-driven volatility can push the upper end significantly higher.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S024",
+   "kind": "table-row",
+   "where": "body",
+   "line": 44,
+   "text": "| Material                | 2025 Avg. Price Change (YoY) | 2026 Forecast Trend          | Primary Driver                                                         |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S025",
+   "kind": "table-row",
+   "where": "body",
+   "line": 46,
+   "text": "| Copper wire & conduit   | +22–36% (wire & cable, YoY)  | Continued pressure (+15–25%) | AI data center demand, global supply deficit                           |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S026",
+   "kind": "table-row",
+   "where": "body",
+   "line": 47,
+   "text": "| Framing lumber          | +8–12%                       | Moderate (+5–8%)             | Tariff risk on Canadian imports (USMCA renegotiation)                  |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S027",
+   "kind": "table-row",
+   "where": "body",
+   "line": 48,
+   "text": "| Structural steel        | +14%                         | Elevated (+10–15%)           | Section 232 tariffs, infrastructure competition                        |",
+   "registry": [
+    "CLM-024:review"
+   ]
+  },
+  {
+   "id": "BP-03-S028",
+   "kind": "table-row",
+   "where": "body",
+   "line": 49,
+   "text": "| Concrete/cement         | +6%                          | Stable (+4–6%)               | Regional demand variation, energy cost pass-through                    |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S029",
+   "kind": "table-row",
+   "where": "body",
+   "line": 50,
+   "text": "| HVAC equipment          | +10–18%                      | High (+12–20%)               | Refrigerant transition (A2L), supply chain lead time                   |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S030",
+   "kind": "table-row",
+   "where": "body",
+   "line": 51,
+   "text": "| Electrical switchgear   | Shortage-driven              | Critical (2–4 yr lead times) | Data center buildout diverting domestic supply                         |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S031",
+   "kind": "table-row",
+   "where": "body",
+   "line": 52,
+   "text": "| Aluminum products       | +30–33% (mill shapes, PPI)   | Elevated (+15–20%)           | Section 232 tariffs doubled to 50% in June 2025, reshoring constraints |",
+   "registry": [
+    "CLM-024:review"
+   ]
+  },
+  {
+   "id": "BP-03-S032",
+   "kind": "table-row",
+   "where": "body",
+   "line": 53,
+   "text": "| Insulation (spray foam) | +5%                          | Stable (+3–6%)               | Petrochemical pricing, modest improvement                              |",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S033",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "*Sources: JLL Materials Report 2025, KPMG Construction Spending Analysis Feb 2026, Bloomberg Electrical Components Report April 2026, U.S.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S034",
+   "kind": "sentence",
+   "where": "body",
+   "line": 55,
+   "text": "Bureau of Labor Statistics PPI*",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S035",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "The standout risk for residential builders is **copper and electrical switchgear**.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "A single 1-GW AI data center now consumes up to 50,000 metric tons of copper — 3–4× more than a conventional facility.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S037",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "That demand is directly competing with residential electrical contractors for the same wire, panels, and gear.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S038",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "Lead times for switchgear in some markets have stretched to **2–4 years**, and residential projects are not at the front of that queue.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S039",
+   "kind": "heading",
+   "where": "body",
+   "line": 59,
+   "text": "## **The Labor Shortage Is Not a Temporary Problem**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 61,
+   "text": "Understanding **construction cost overrun causes and solutions** in 2026 starts with the labor market.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 61,
+   "text": "The [Associated Builders and Contractors](https://www.abc.org/News-Media/News-Releases/abc-construction-industry-must-attract-349000-workers-in-2026-despite-macroeconomic-headwinds) estimated the industry needs to attract **499,000 net new workers** this year just to maintain equilibrium — and that's before accounting for the 41% of the current workforce projected to retire by 2031.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S042",
+   "kind": "sentence",
+   "where": "body",
+   "line": 63,
+   "text": "The practical result on job sites:",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S043",
+   "kind": "list-item",
+   "where": "body",
+   "line": 65,
+   "text": "* **92% of contractors** report difficulty filling skilled trade positions (AGC-NCCER 2025 Workforce Survey)",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S044",
+   "kind": "list-item",
+   "where": "body",
+   "line": 66,
+   "text": "* **45% of contractors** experienced at least one project delay in the past year because of workforce gaps",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 67,
+   "text": "* Electricians are in the most acute shortage — with roughly 1 in 5 over age 55 — precisely at the moment when data center construction is competing for the same talent",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S046",
+   "kind": "sentence",
+   "where": "body",
+   "line": 69,
+   "text": "For residential builders, this translates directly into schedule extensions, overtime premiums, and subcontractor price increases that were not in the original estimate.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S047",
+   "kind": "sentence",
+   "where": "body",
+   "line": 69,
+   "text": "Browse [industry insights on the Quotr.ai blog](https://quotr.ai/blog/industry-insights/) to see how other firms are navigating workforce constraints without stalling bid volume.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S048",
+   "kind": "heading",
+   "where": "body",
+   "line": 71,
+   "text": "## **Why Construction Estimating Errors Cost Overruns Are Accelerating**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S049",
+   "kind": "sentence",
+   "where": "body",
+   "line": 73,
+   "text": "The data on budget performance is consistent and unforgiving.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 73,
+   "text": "According to [KPMG's Global Construction Survey](https://assets.kpmg.com/content/dam/kpmg/pdf/2015/05/construction-survey-201502.pdf) — a benchmark cited across the industry — **only 31% of projects come within 10% of their original budget**.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 73,
+   "text": "The construction industry as a whole loses an estimated **$273 billion annually** to avoidable errors.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S052",
+   "kind": "sentence",
+   "where": "body",
+   "line": 75,
+   "text": "In 2026, three factors are making **construction estimating errors and cost overruns** worse:",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 77,
+   "text": "1.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 77,
+   "text": "**Stale pricing.** A project estimated in October 2025 using static material prices from a spreadsheet is likely underpriced before it even breaks ground.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 77,
+   "text": "Input costs have risen more than 43% since early 2020, with no return to pre-COVID baselines in sight.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 78,
+   "text": "2.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 78,
+   "text": "**Scope drift under labor pressure.** When crews are stretched thin, change orders pile up.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S058",
+   "kind": "list-item",
+   "where": "body",
+   "line": 78,
+   "text": "Change orders cost the U.S. construction industry an estimated **$44 billion per year in direct costs** — with total rework and delay impact estimated far higher — and are responsible for a significant share of budget creep that firms fail to anticipate at bid time.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 79,
+   "text": "3.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 79,
+   "text": "**Manual workflows can't keep pace.** When estimators are spending 3–5 days per project doing manual quantity takeoffs and calling suppliers for current pricing, they lack the bandwidth to update assumptions mid-project or catch cost drift early.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 79,
+   "text": "By the time the variance is visible, the margin is already gone.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 81,
+   "text": "Review how Quotr.ai approaches this problem through [Quotr.ai Software](https://quotr.ai/software), built around real-time cost visibility.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S063",
+   "kind": "heading",
+   "where": "body",
+   "line": 83,
+   "text": "## **How AI in Construction Industry 2026 Is Changing the Math**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 85,
+   "text": "The use of **AI in the construction industry in 2026** is no longer a forward-looking discussion — it's happening on job sites and in preconstruction offices now.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S065",
+   "kind": "sentence",
+   "where": "body",
+   "line": 85,
+   "text": "Here's what the workflow shift looks like:",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S066",
+   "kind": "sentence",
+   "where": "body",
+   "line": 87,
+   "text": "**Manual workflow (status quo for most firms):**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 89,
+   "text": "* Upload PDF plans → hand-count quantities → enter into spreadsheet → call suppliers for pricing → format estimate → submit bid → repeat from scratch next project",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "**AI-assisted workflow:**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S069",
+   "kind": "list-item",
+   "where": "body",
+   "line": 93,
+   "text": "* Upload plans → AI reads and quantifies → estimator reviews and adjusts → pricing updated in real time → bid submitted faster → historical data feeds the next estimate",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S070",
+   "kind": "sentence",
+   "where": "body",
+   "line": 95,
+   "text": "The second workflow doesn't replace estimators.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 95,
+   "text": "It removes the most time-consuming, tedious parts of their job — the symbol counting, the data entry, the spreadsheet maintenance — and redirects that time toward scope strategy, pricing judgment, and winning more work.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "**Knowing how to automate quantity takeoffs** is now a competitive differentiator, not an optional upgrade.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "Firms that have made the shift report:",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S074",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "* Faster estimate turnaround, enabling more bids with the same team",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S075",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "* More consistent line-item pricing across projects",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "* Better alignment between estimated and actual costs as real-time pricing replaces static assumptions",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S077",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "The most common pushback is that AI estimating tools are complex to adopt or expensive to justify.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S078",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "Neither holds up.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "Most modern platforms — including Quotr.ai — are designed for estimators who've never used AI before, and the cost is recovered in the first few bids.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S080",
+   "kind": "sentence",
+   "where": "body",
+   "line": 105,
+   "text": "For residential developers evaluating preconstruction tools, [Quotr.ai Service](https://quotr.ai/service) is purpose-built for the project types and volume that characterize residential pipelines.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S081",
+   "kind": "heading",
+   "where": "body",
+   "line": 107,
+   "text": "## **What Builders Should Do Before Q3 2026**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S082",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "The firms absorbing the least pain right now share a few common practices:",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S083",
+   "kind": "list-item",
+   "where": "body",
+   "line": 111,
+   "text": "* **Lock in material pricing earlier.** Don't wait until bid submission to confirm supplier costs.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S084",
+   "kind": "list-item",
+   "where": "body",
+   "line": 111,
+   "text": "Use your estimate as the trigger for procurement conversations, not the final handoff.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S085",
+   "kind": "list-item",
+   "where": "body",
+   "line": 112,
+   "text": "* **Add escalation clauses.** Fixed-price contracts without tariff adjustment language expose your firm to input cost swings that fall entirely outside your control.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "* **Invest in estimating speed.** In a volatile market, the ability to reprice a project quickly — or submit a revised bid within 24 hours — is a margin protection strategy.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "* **Track job-level cost in real time.** The firms catching overruns early are the ones with systems that surface cost drift at the line-item level during construction, not after final billing.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S088",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "The **construction cost trends in 2026** are not going to normalize in Q2 or Q3.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "The structural forces — demographic labor shifts, data center-driven material demand, persistent tariff pressure — are multi-year in nature.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 116,
+   "text": "The builders who protect their margins this year will be the ones who stopped treating estimating as a back-office function and started treating it as a competitive weapon.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 118,
+   "text": "*Teams like RL Electric have already made this shift — going from fully manual takeoffs to AI-assisted estimates that hit deadlines with less stress.",
+   "registry": [
+    "CLM-018:ok"
+   ]
+  },
+  {
+   "id": "BP-03-S092",
+   "kind": "sentence",
+   "where": "body",
+   "line": 118,
+   "text": "If you're ready to see what that looks like for your projects, [book a demo with Quotr.ai](https://quotr.ai/book-demo) — most teams are up and running on their first takeoff the same day.*",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S093",
+   "kind": "heading",
+   "where": "body",
+   "line": 120,
+   "text": "## **Frequently Asked Questions**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S094",
+   "kind": "sentence",
+   "where": "body",
+   "line": 122,
+   "text": "**Why are construction costs so high in 2026?**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S095",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "Construction costs in 2026 are elevated due to three overlapping pressures: a 500,000-worker labor shortage driving up wages and overtime, tariff-driven material cost increases (copper wire and cable up 22–36% YoY, aluminum up 30–33%), and annualized input price spikes running at 12.6% through the first two months of the year.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S096",
+   "kind": "sentence",
+   "where": "body",
+   "line": 123,
+   "text": "These are structural forces — not a temporary spike — and are unlikely to reverse in the near term.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 125,
+   "text": "**How does AI help reduce construction cost overruns?**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S098",
+   "kind": "sentence",
+   "where": "body",
+   "line": 126,
+   "text": "AI estimating tools reduce cost overruns by replacing static, manually-entered pricing with real-time material cost data, automating quantity takeoffs from plan sets so estimators spend less time counting and more time refining scope, and flagging cost drift at the line-item level during a project — not after final billing.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 126,
+   "text": "The result is faster, more consistent estimates that stay closer to actual costs throughout the project lifecycle.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S100",
+   "kind": "sentence",
+   "where": "body",
+   "line": 128,
+   "text": "**What materials are most expensive for residential construction in 2026?**",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 129,
+   "text": "The highest-risk materials for residential builders in 2026 are copper wire and conduit (up 22–36% YoY, driven by AI data center demand), aluminum products (up 30–33%, driven by Section 232 tariffs doubling to 50%), and HVAC equipment (up 10–18% due to the mandatory A2L refrigerant transition effective January 1, 2026).",
+   "registry": [
+    "CLM-024:review"
+   ]
+  },
+  {
+   "id": "BP-03-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 129,
+   "text": "Electrical switchgear is in a separate category — it is facing supply shortages with lead times stretching 2–4 years in some markets.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S103",
+   "kind": "sentence",
+   "where": "body",
+   "line": 133,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-03-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 133,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}

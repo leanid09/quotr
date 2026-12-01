@@ -1,0 +1,983 @@
+{
+ "post": "BP-08",
+ "file": "ai-construction-proposals-from-takeoff-to-proposal-in-quotr.md",
+ "slug": "ai-construction-proposals-takeoff-to-proposal",
+ "title": "Construction Estimating Software: Turn Takeoffs Into Proposals (Quotr.ai 2026 Update)",
+ "pubDate": "2026-04-30 18:05:00-04:00",
+ "updatedDate": "2026-07-24 19:55:48.969000+00:00",
+ "authors": [
+  "quotr-ai"
+ ],
+ "units": [
+  {
+   "id": "BP-08-S001",
+   "kind": "meta",
+   "where": "frontmatter.title",
+   "line": null,
+   "text": "Construction Estimating Software: Turn Takeoffs Into Proposals (Quotr.ai 2026 Update)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S002",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Streamline preconstruction with Quotr.ai’s AI-powered construction estimating software.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S003",
+   "kind": "meta",
+   "where": "frontmatter.description",
+   "line": null,
+   "text": "Turn takeoffs into proposals, reuse bid templates, and build an AI cost database from Excel or PDF.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S004",
+   "kind": "alt-text",
+   "where": "frontmatter.bannerImageAlt",
+   "line": null,
+   "text": "Bold TAKEOFFS-to-PROPOSALS graphic with teal shadow text over a blurred electrical wiring proposal preview in Quotr.ai.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S005",
+   "kind": "alt-text",
+   "where": "frontmatter.postBannerImageAlt",
+   "line": null,
+   "text": "Angled Electrical Wiring Proposal screen with contractor header, client fields, scope table, teal wave, blurred sidebar.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S006",
+   "kind": "sentence",
+   "where": "body",
+   "line": 30,
+   "text": "Preconstruction is still handled in disconnected steps.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S007",
+   "kind": "sentence",
+   "where": "body",
+   "line": 32,
+   "text": "Teams complete takeoffs in one tool, build estimates in another, and create proposals separately.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S008",
+   "kind": "sentence",
+   "where": "body",
+   "line": 32,
+   "text": "The same data is copied, reformatted, and rebuilt for every project.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S009",
+   "kind": "sentence",
+   "where": "body",
+   "line": 34,
+   "text": "Quotr.ai brings this into a single, connected workflow.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S010",
+   "kind": "quote",
+   "where": "body",
+   "line": 36,
+   "text": "> Upload once.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S011",
+   "kind": "quote",
+   "where": "body",
+   "line": 36,
+   "text": "Reuse every time—from takeoff to finished proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S012",
+   "kind": "heading",
+   "where": "body",
+   "line": 38,
+   "text": "## What’s New in Quotr.ai’s Construction Estimating Software",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S013",
+   "kind": "sentence",
+   "where": "body",
+   "line": 40,
+   "text": "This release focuses on two core areas of AI construction estimating software:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S014",
+   "kind": "list-item",
+   "where": "body",
+   "line": 42,
+   "text": "* **Proposal automation for construction bids**",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S015",
+   "kind": "list-item",
+   "where": "body",
+   "line": 43,
+   "text": "* **An AI powered data upload (upload the data into the database from just old bids and files)**",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S016",
+   "kind": "sentence",
+   "where": "body",
+   "line": 45,
+   "text": "Both are designed to reduce manual work and speed up the path from plans to a completed proposal.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S017",
+   "kind": "heading",
+   "where": "body",
+   "line": 47,
+   "text": "## Proposal Automation Software for Construction Bids",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S018",
+   "kind": "sentence",
+   "where": "body",
+   "line": 49,
+   "text": "Creating proposals is one of the most repetitive parts of the estimating process.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S019",
+   "kind": "sentence",
+   "where": "body",
+   "line": 51,
+   "text": "Teams often:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S020",
+   "kind": "list-item",
+   "where": "body",
+   "line": 53,
+   "text": "* reuse outdated files",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S021",
+   "kind": "list-item",
+   "where": "body",
+   "line": 54,
+   "text": "* reformat estimates manually",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S022",
+   "kind": "list-item",
+   "where": "body",
+   "line": 55,
+   "text": "* copy and paste data into templates",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S023",
+   "kind": "sentence",
+   "where": "body",
+   "line": 57,
+   "text": "This slows down bid turnaround and introduces inconsistencies across projects.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S024",
+   "kind": "sentence",
+   "where": "body",
+   "line": 59,
+   "text": "Quotr.ai removes that rework with AI-powered proposal automation.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S025",
+   "kind": "heading",
+   "where": "body",
+   "line": 61,
+   "text": "## How Quotr.ai Automates Proposal Generation",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S026",
+   "kind": "sentence",
+   "where": "body",
+   "line": 63,
+   "text": "Quotr.ai turns any past bid into a reusable construction bid proposal template.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S027",
+   "kind": "heading",
+   "where": "body",
+   "line": 65,
+   "text": "### Upload a previous proposal or bid PDF",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S028",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 67,
+   "text": "quotr.ai-proposal-upload",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S029",
+   "kind": "heading",
+   "where": "body",
+   "line": 69,
+   "text": "### Quotr.ai analyzes and learns the structure automatically",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S030",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 71,
+   "text": "quotr.ai-proposal-structure",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S031",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 73,
+   "text": "quotr.ai-proposal-analyze",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S032",
+   "kind": "heading",
+   "where": "body",
+   "line": 75,
+   "text": "### A reusable proposal template is created instantly",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S033",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 77,
+   "text": "quotr.ai-proposal-created",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S034",
+   "kind": "heading",
+   "where": "body",
+   "line": 79,
+   "text": "### The proposal is ready and can be directly exported as a PDF",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S035",
+   "kind": "alt-text",
+   "where": "body image",
+   "line": 81,
+   "text": "quotr.ai-proposal-upload",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S036",
+   "kind": "sentence",
+   "where": "body",
+   "line": 83,
+   "text": "Once a template is saved:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S037",
+   "kind": "list-item",
+   "where": "body",
+   "line": 85,
+   "text": "* Every takeoff feeds directly into that template",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S038",
+   "kind": "list-item",
+   "where": "body",
+   "line": 86,
+   "text": "* Proposals are generated automatically as you work",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S039",
+   "kind": "list-item",
+   "where": "body",
+   "line": 87,
+   "text": "* No reformatting or rebuilding is required",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S040",
+   "kind": "sentence",
+   "where": "body",
+   "line": 89,
+   "text": "When your takeoff is complete, your proposal is already finished.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S041",
+   "kind": "sentence",
+   "where": "body",
+   "line": 91,
+   "text": "You can export a polished, ready-to-send proposal for each project, with autosave keeping everything up to date.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S042",
+   "kind": "heading",
+   "where": "body",
+   "line": 93,
+   "text": "## Managing Multiple Proposal Templates",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S043",
+   "kind": "sentence",
+   "where": "body",
+   "line": 95,
+   "text": "Many contractors need different proposal formats for different trades, divisions, or client types.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S044",
+   "kind": "sentence",
+   "where": "body",
+   "line": 97,
+   "text": "Quotr.ai lets you maintain a library of proposal templates, such as:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S045",
+   "kind": "list-item",
+   "where": "body",
+   "line": 99,
+   "text": "* Electrical wiring proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S046",
+   "kind": "list-item",
+   "where": "body",
+   "line": 100,
+   "text": "* Carpentry or framing proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S047",
+   "kind": "list-item",
+   "where": "body",
+   "line": 101,
+   "text": "* General contracting or full-scope proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S048",
+   "kind": "sentence",
+   "where": "body",
+   "line": 103,
+   "text": "For each project, you simply choose the right template and export.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S049",
+   "kind": "heading",
+   "where": "body",
+   "line": 105,
+   "text": "## AI Upload Database for Construction Estimates",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S050",
+   "kind": "sentence",
+   "where": "body",
+   "line": 107,
+   "text": "Most teams already have cost data—but it usually lives in messy spreadsheets and PDFs that are hard to use on a new job.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S051",
+   "kind": "sentence",
+   "where": "body",
+   "line": 109,
+   "text": "Quotr.ai turns those uploaded database files into a live construction cost database using AI.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S052",
+   "kind": "heading",
+   "where": "body",
+   "line": 111,
+   "text": "### How the AI Powered Data Upload Works",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S053",
+   "kind": "list-item",
+   "where": "body",
+   "line": 113,
+   "text": "* ### Upload your Excel or PDF cost files",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S054",
+   "kind": "list-item",
+   "where": "body",
+   "line": 114,
+   "text": "* ![quotr.ai-database-upload](/blog/images/posts/database1.png)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S055",
+   "kind": "list-item",
+   "where": "body",
+   "line": 115,
+   "text": "* ### Quotr.ai’s AI scans the file, searches for items, and matches them to costs",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S056",
+   "kind": "list-item",
+   "where": "body",
+   "line": 116,
+   "text": "* ![quotr.ai-database-scans-upload](/blog/images/posts/database2.png)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S057",
+   "kind": "list-item",
+   "where": "body",
+   "line": 117,
+   "text": "* The items are added to your database automatically—no manual formatting",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S058",
+   "kind": "sentence",
+   "where": "body",
+   "line": 119,
+   "text": "You don’t need to:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S059",
+   "kind": "list-item",
+   "where": "body",
+   "line": 121,
+   "text": "* build item lists line by line",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S060",
+   "kind": "list-item",
+   "where": "body",
+   "line": 122,
+   "text": "* reformat columns and headers",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S061",
+   "kind": "list-item",
+   "where": "body",
+   "line": 123,
+   "text": "* enter the same materials and assemblies into the software over and over",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S062",
+   "kind": "sentence",
+   "where": "body",
+   "line": 125,
+   "text": "Once your data is in the database, you can search for items, reuse them across projects, and connect them directly to your takeoffs, estimates, and proposals.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S063",
+   "kind": "heading",
+   "where": "body",
+   "line": 127,
+   "text": "## From Takeoff to Proposal: A Connected Preconstruction Workflow",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S064",
+   "kind": "sentence",
+   "where": "body",
+   "line": 129,
+   "text": "Traditional construction estimating workflows look like this:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S065",
+   "kind": "list-item",
+   "where": "body",
+   "line": 131,
+   "text": "* Takeoff → export",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S066",
+   "kind": "list-item",
+   "where": "body",
+   "line": 132,
+   "text": "* Estimate → adjust",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S067",
+   "kind": "list-item",
+   "where": "body",
+   "line": 133,
+   "text": "* Proposal → rebuild",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S068",
+   "kind": "sentence",
+   "where": "body",
+   "line": 135,
+   "text": "Each handoff introduces risk, delay, and extra work.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S069",
+   "kind": "sentence",
+   "where": "body",
+   "line": 137,
+   "text": "With Quotr.ai, the process becomes:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S070",
+   "kind": "list-item",
+   "where": "body",
+   "line": 139,
+   "text": "* Takeoff → estimate → proposal",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S071",
+   "kind": "sentence",
+   "where": "body",
+   "line": 141,
+   "text": "All within one platform.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S072",
+   "kind": "sentence",
+   "where": "body",
+   "line": 143,
+   "text": "This connected system removes duplicate steps and keeps your quantities, pricing, and client-facing proposals in sync across every stage of preconstruction.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S073",
+   "kind": "sentence",
+   "where": "body",
+   "line": 145,
+   "text": "For a deeper dive into the broader process, see our full [construction estimating workflow guide](https://quotr.ai/blog/).",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S074",
+   "kind": "heading",
+   "where": "body",
+   "line": 147,
+   "text": "## Why Proposal Automation and the AI Powered Uploading of Data Matter",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S075",
+   "kind": "sentence",
+   "where": "body",
+   "line": 149,
+   "text": "Across contractors and subcontractors, the same challenges appear:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S076",
+   "kind": "list-item",
+   "where": "body",
+   "line": 151,
+   "text": "* Proposals take too long to complete",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S077",
+   "kind": "list-item",
+   "where": "body",
+   "line": 152,
+   "text": "* Cost data is difficult to maintain and reuse",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S078",
+   "kind": "list-item",
+   "where": "body",
+   "line": 153,
+   "text": "* Multiple tools create inefficiencies and errors",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S079",
+   "kind": "sentence",
+   "where": "body",
+   "line": 155,
+   "text": "These issues directly impact:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S080",
+   "kind": "list-item",
+   "where": "body",
+   "line": 157,
+   "text": "* Bid turnaround time",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S081",
+   "kind": "list-item",
+   "where": "body",
+   "line": 158,
+   "text": "* Project volume capacity",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S082",
+   "kind": "list-item",
+   "where": "body",
+   "line": 159,
+   "text": "* Consistency across estimates and proposals",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S083",
+   "kind": "sentence",
+   "where": "body",
+   "line": 161,
+   "text": "By combining construction proposal automation with an AI-driven cost database, Quotr.ai reduces friction in the estimating process and helps teams move faster with more consistent results.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S084",
+   "kind": "heading",
+   "where": "body",
+   "line": 163,
+   "text": "## Who This Construction Estimating Software Is For",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S085",
+   "kind": "sentence",
+   "where": "body",
+   "line": 165,
+   "text": "This update is designed for:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S086",
+   "kind": "list-item",
+   "where": "body",
+   "line": 167,
+   "text": "* General contractors managing multiple bids at once",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S087",
+   "kind": "list-item",
+   "where": "body",
+   "line": 168,
+   "text": "* Subcontractors preparing detailed proposals for GCs",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S088",
+   "kind": "list-item",
+   "where": "body",
+   "line": 169,
+   "text": "* Teams handling high project volume with tight deadlines",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S089",
+   "kind": "sentence",
+   "where": "body",
+   "line": 171,
+   "text": "If your current workflow depends on spreadsheets, copy-paste, and manual formatting, the difference is immediate.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S090",
+   "kind": "sentence",
+   "where": "body",
+   "line": 173,
+   "text": "Learn more about [Quotr.ai Software](https://quotr.ai/software) and [Quotr.ai Service](https://quotr.ai/service).",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S091",
+   "kind": "sentence",
+   "where": "body",
+   "line": 175,
+   "text": "To see how this works in practice, you can:",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S092",
+   "kind": "list-item",
+   "where": "body",
+   "line": 177,
+   "text": "* Explore the [Quotr.ai platform](https://quotr.ai/)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S093",
+   "kind": "list-item",
+   "where": "body",
+   "line": 178,
+   "text": "* Review [pricing and plans](https://quotr.ai/pricing)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S094",
+   "kind": "list-item",
+   "where": "body",
+   "line": 179,
+   "text": "* Read more on the [construction insights blog](https://quotr.ai/blog/)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S095",
+   "kind": "heading",
+   "where": "body",
+   "line": 181,
+   "text": "## FREQUENTLY ASKED QUESTIONS (FAQ)",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S096",
+   "kind": "heading",
+   "where": "body",
+   "line": 183,
+   "text": "### What is Quotr.ai and how does it help with construction proposals?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S097",
+   "kind": "sentence",
+   "where": "body",
+   "line": 185,
+   "text": "Quotr.ai is AI-powered construction estimating software that connects takeoff, estimating, and proposal generation in one workflow so contractors can create proposals automatically instead of rebuilding them from scratch for every bid.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S098",
+   "kind": "heading",
+   "where": "body",
+   "line": 187,
+   "text": "### How does Quotr.ai’s AI proposal automation work?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S099",
+   "kind": "sentence",
+   "where": "body",
+   "line": 189,
+   "text": "You upload a previous bid or proposal PDF, Quotr.ai learns the structure and saves it as a reusable template, and each new project can export a ready-to-send proposal using that format with no extra formatting work.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S100",
+   "kind": "heading",
+   "where": "body",
+   "line": 191,
+   "text": "### Can existing proposal templates be reused in Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S101",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S102",
+   "kind": "sentence",
+   "where": "body",
+   "line": 193,
+   "text": "An old proposal can be uploaded, converted into a template, and reused across projects so proposals stay consistent across clients and jobs.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S103",
+   "kind": "heading",
+   "where": "body",
+   "line": 195,
+   "text": "### How does the AI cost database feature work with Excel or PDF files?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S104",
+   "kind": "sentence",
+   "where": "body",
+   "line": 197,
+   "text": "You upload Excel or PDF cost documents, Quotr.ai’s AI searches for items and matches them to costs, and those items are added directly into the cost database without manual formatting or re-entry.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S105",
+   "kind": "heading",
+   "where": "body",
+   "line": 199,
+   "text": "### Do spreadsheets need to be cleaned before importing?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S106",
+   "kind": "sentence",
+   "where": "body",
+   "line": 201,
+   "text": "No.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S107",
+   "kind": "sentence",
+   "where": "body",
+   "line": 201,
+   "text": "Quotr.ai is designed to work with real-world contractor spreadsheets and PDFs, so the AI organizes and maps items instead of requiring a perfectly formatted import file.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S108",
+   "kind": "heading",
+   "where": "body",
+   "line": 203,
+   "text": "### What parts of the preconstruction workflow does Quotr.ai cover?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S109",
+   "kind": "sentence",
+   "where": "body",
+   "line": 205,
+   "text": "Quotr.ai connects the full preconstruction workflow—from takeoff to estimate to proposal—so teams can manage quantities, pricing, and client-facing documents within the same system.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S110",
+   "kind": "heading",
+   "where": "body",
+   "line": 207,
+   "text": "### Who is Quotr.ai best suited for?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S111",
+   "kind": "sentence",
+   "where": "body",
+   "line": 209,
+   "text": "Quotr.ai is built for general contractors, subcontractors, and teams managing multiple bids who want to reduce manual data entry, speed up bid turnaround, and keep proposals consistent.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S112",
+   "kind": "heading",
+   "where": "body",
+   "line": 211,
+   "text": "### Can proposals created in Quotr.ai be downloaded and shared?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S113",
+   "kind": "sentence",
+   "where": "body",
+   "line": 213,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S114",
+   "kind": "sentence",
+   "where": "body",
+   "line": 213,
+   "text": "Once the takeoff and estimate are complete, a proposal PDF can be downloaded per project, with autosave helping keep proposal data current and ready to send.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S115",
+   "kind": "heading",
+   "where": "body",
+   "line": 215,
+   "text": "### Does Quotr.ai support multiple proposal templates?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S116",
+   "kind": "sentence",
+   "where": "body",
+   "line": 217,
+   "text": "Yes.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S117",
+   "kind": "sentence",
+   "where": "body",
+   "line": 217,
+   "text": "Teams can maintain a library of proposal templates—such as electrical, carpentry, or general contracting—and choose the right template for each project before exporting.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S118",
+   "kind": "heading",
+   "where": "body",
+   "line": 219,
+   "text": "### How do teams get started with Quotr.ai?",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S119",
+   "kind": "sentence",
+   "where": "body",
+   "line": 221,
+   "text": "Teams can explore the platform, review pricing, and start a free trial, then upload an existing bid to see how proposal automation and the AI cost database work with their own data.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S120",
+   "kind": "sentence",
+   "where": "body",
+   "line": 223,
+   "text": "*Published on the Quotr.ai blog.",
+   "registry": []
+  },
+  {
+   "id": "BP-08-S121",
+   "kind": "sentence",
+   "where": "body",
+   "line": 223,
+   "text": "Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*",
+   "registry": [
+    "CLM-044:blocked"
+   ]
+  }
+ ]
+}
