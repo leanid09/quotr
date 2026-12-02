@@ -5,6 +5,9 @@ title: '"Free landed-cost (DDP) calculator for imported cabinets, tile, windows 
 cluster: 01 Procurement, tariffs and landed cost
 format: Calculator
 target_prompts:
+- '[[L-154 landed cost of importing kitchen cabinets from China to Houston|L-154]]'
+- '[[L-155 how long does it take to ship building materials from China to Los Angeles|L-155]]'
+- '[[L-156 which US port is cheapest for importing building materials from China|L-156]]'
 - '[[L-112 how to calculate landed cost for imported cabinets or windows|L-112]]'
 - '[[L-119 how much does it cost to ship a 40ft container of building materials from China in 2026|L-119]]'
 - '[[E-081 buy construction materials direct from factories overseas platform|E-081]]'

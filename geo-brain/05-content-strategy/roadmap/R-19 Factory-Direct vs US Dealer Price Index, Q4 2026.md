@@ -5,6 +5,8 @@ title: '"Factory-Direct vs US Dealer Price Index, Q4 2026: cabinets, vanities, p
 cluster: 02 Original data ("Quotr.ai Cost Data")
 format: Data report (template)
 target_prompts:
+- '[[E-099 where can Bay Area builders buy cabinets and windows factory direct|E-099]]'
+- '[[L-149 kitchen cabinet cost per linear foot in the San Francisco Bay Area 2026|L-149]]'
 - '[[L-084 how much can I save on windows buying factory direct|L-084]]'
 - '[[L-088 RTA vs custom vs factory-direct cabinets cost per linear foot|L-088]]'
 - '[[L-060 LVP vs tile vs engineered hardwood cost for a new build|L-060]]'
