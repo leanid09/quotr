@@ -405,6 +405,16 @@ Personas: [[Audiences and personas]]. Template: no dedicated persona-hub templat
 
 ---
 
+## Geographic content: localize the data, never the product
+
+Added 2026-12-02 from [[Geographic GEO for Quotr]].
+
+- **Build a place-specific page or section only when 2 of 3 hold:** the rules differ there (codes, permits), prices differ there, and Quotr has its own data from there. Today only California passes.
+- **Default:** one national page per question, with a regional table or section where the facts differ. A separate place URL only when that content is large and unique.
+- **Never:** "[software or use case] for [trade] in [state]" pages. The product is the same everywhere, and Google's spam policy names region and city pages that "funnel users to one page" as doorways.
+- **First wave (California-backed):** [[R-21 Cost to rebuild a house in Los Angeles after the fires (2026)|R-21]] LA rebuild guide, [[R-19 Factory-Direct vs US Dealer Price Index, Q4 2026|R-19]] Bay Area factory-direct vs dealer prices, [[R-20 Free landed-cost (DDP) calculator for imported cabinets|R-20]] landed cost with a section per US port, and a fix or merge of BP-84.
+- **Texas, Florida and other states wait for data, not a date:** [[G1 Send Quotr the geography data request|G1]] and [[G2 Run the located AI test on 30 regional prompts|G2]] decide them.
+
 ## Priorities by persona and trade
 
 Which content types matter most for each buyer. **●** = primary, **○** = supporting. Persona detail: [[Audiences and personas]].

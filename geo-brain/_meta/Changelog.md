@@ -25,6 +25,21 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-02 — Geographic GEO research, located AI test set and regional rules
+
+**Type:** New pages / Plans / Structure
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** the vault check script (no new problems); research claims graded known, likely or speculative in the report (not yet reviewed by Quotr)
+
+**What happened**
+- New report [[Geographic GEO for Quotr]] and four research notes in `research_notes/Geographic GEO for Quotr/`. Finding: localize cost, price, port and code content where Quotr has local data; never build "[software] for [trade] in [state]" pages. Only California has Quotr evidence today.
+- Added 30 prompt notes for the located test (E-089 to E-103, L-147 to L-161; test IDs RG-01 to RG-30) and the run kit [[Located AI test 2026-12]].
+- New tasks [[G1 Send Quotr the geography data request|G1]], [[G2 Run the located AI test on 30 regional prompts|G2]] and [[G3 Limit regional pages in the tooling and the Content OS workbook|G3]].
+- New section "Geographic content" in [[Content priorities]]. Added regional prompts to R-19 and R-20.
+- gtm-flywheel (other repo): parked Texas, Florida, Arizona and Illinois as location entities; California stays.
+
+**Not changed:** no blog post was edited, no Quotr fact changed, and the Content OS workbook's 26 Regional GEO rows are untouched (G3, needs sign-off).
+
 ### 2026-12-01 — Sentence audit round 3 (BP-21 to BP-30) and Beam AI price sourced
 
 **Type:** New pages / Evidence / Facts
