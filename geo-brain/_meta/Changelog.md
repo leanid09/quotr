@@ -25,6 +25,23 @@ last_verified: 2026-09-25
 
 ## Entries
 
+### 2026-12-02 — Four new roadmap pieces from the Search Console export (R-63 to R-66)
+
+**Type:** Plan
+**Changed by:** Claude (AI helper), at the GEO consultant's request
+**Checked by:** the vault check script
+
+**What happened**
+- Added 4 roadmap items for searches Quotr already shows up for but earns almost no clicks on. Evidence: Search Console export (web search, last 3 months to 2026-11-30, pulled 2026-12-02).
+  - [[R-63 Quoting software for electricians 2027|R-63]] (P1, Jan 2027): about 6,700 impressions, 0 clicks on electrician quoting searches.
+  - [[R-64 Waterproofing estimating and takeoff software|R-64]] (P2, Jan 2027): 1,141 impressions at position 13.
+  - [[R-65 Door frame and hardware estimating software|R-65]] (P2, Jan 2027): doors-hardware trade page at 2.1% CTR; searches at position 16.
+  - [[R-66 2027 construction material price outlook|R-66]] (P1, Dec 2026): rebuild of construction-cost-trends-2026 (13,802 impressions, 0.14% CTR).
+- Moved prompt E-037 from [[R-58 Window and door schedule takeoff to purchase order|R-58]] to R-65, so one page answers the door software question.
+- [[Content roadmap]] now counts 72 items (30 P1); Dec and Jan calendar rows updated.
+
+**Not changed:** no blog post was edited, and no Quotr fact changed. Refreshes and merges from the same review were not added.
+
 ### 2026-12-01 — Sentence audit round 3 (BP-21 to BP-30) and Beam AI price sourced
 
 **Type:** New pages / Evidence / Facts

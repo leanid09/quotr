@@ -1,6 +1,6 @@
 ---
 type: plan
-description: 68 planned pieces in topic clusters, October 2026 to March 2027, with priorities and months.
+description: 72 planned pieces in topic clusters, October 2026 to March 2027, with priorities and months.
 aliases:
 - Roadmap
 last_verified: 2026-09-25
@@ -8,7 +8,7 @@ verify_every_days: 30
 cssclasses:
 - wide
 ---
-# Content Roadmap: Topic Clusters and 68 Pieces, October 2026 to March 2027
+# Content Roadmap: Topic Clusters and 72 Pieces, October 2026 to March 2027
 
 > [!abstract] What this page is for
 > The month-by-month plan of new and rebuilt content for Quotr.ai, organised into topic clusters (hubs). Each piece has a working title, format and template, target AI prompts, funnel stage, persona or trade, the unique Quotr data or angle that makes it worth publishing, a priority and a suggested month. Use it to plan production, brief writers and brief AI writing tools.
@@ -74,10 +74,10 @@ A cluster is one strong pillar page plus the pieces that support it, linked to e
 | # | Cluster | Pillar page (proposed) | Why this cluster | Pieces |
 |---|---|---|---|---|
 | 1 | **Procurement, tariffs and landed cost** | R-08 "What is factory-direct construction procurement?" + [/procurement/](https://quotr.ai/procurement/) | Tariff, importing and factory-direct questions cite **no software vendor** today; Quotr's unique mix (white space #1–#2) | R-07, R-08, R-09, R-10, R-11, R-12, R-13, R-20, R-27, R-30, R-31, R-59, R-62 |
-| 2 | **Original data ("Quotr.ai Cost Data")** | R-19 data hub (proposed URL /data/, **TO CONFIRM**) | Primary research earns about 3.3× more citations per page (Growth Memo); Quotr's numbers exist only as claims today | R-19, R-29, R-38, R-40, R-41, R-51 |
+| 2 | **Original data ("Quotr.ai Cost Data")** | R-19 data hub (proposed URL /data/, **TO CONFIRM**) | Primary research earns about 3.3× more citations per page (Growth Memo); Quotr's numbers exist only as claims today | R-19, R-29, R-38, R-40, R-41, R-51, R-66 |
 | 3 | **Cost guides** | Linked from the data hub | Small vendors (Meltplan, Exayard) get cited next to RSMeans; LA-rebuild question cites no vendor (white space #3, #6) | R-21, R-32, R-48, R-55 |
 | 4 | **By persona** | Four hubs | Quotr was absent from every persona prompt tested (C2, C8, C13; S1, S2) | R-14, R-22, R-34, R-60, R-54 |
-| 5 | **By trade** | R-46 trades hub at /software/trades/ | Trade pages are thin (drywall: about 25 unique words); no rival pairs trade pages with material prices (white space #8) | R-23, R-24, R-43, R-44, R-45, R-46, R-56, R-57, R-58 |
+| 5 | **By trade** | R-46 trades hub at /software/trades/ | Trade pages are thin (drywall: about 25 unique words); no rival pairs trade pages with material prices (white space #8) | R-23, R-24, R-43, R-44, R-45, R-46, R-56, R-57, R-58, R-63, R-64, R-65 |
 | 6 | **Estimating how-tos** | Existing guides; Estimating 101 hub later (backlog) | Quotr's how-tos already get cited, unnamed (P5, N2) | R-06, R-33, R-49, R-53 |
 | 7 | **Comparisons** | R-35 comparison hub | "X vs Y" searches show an AI Overview 95.4% of the time (Seer); keep 5–8 honest head-to-heads | R-04, R-18, R-25, R-35, R-36, R-47 |
 | 8 | **Glossary** | [/dictionary/](https://quotr.ai/dictionary/) | Deepen the terms tied to Quotr's strengths; add procurement terms | R-28, R-50 |
@@ -141,7 +141,7 @@ A cluster is one strong pillar page plus the pieces that support it, linked to e
 
 ![[Content roadmap.base#Cluster 12 · Video (YouTube, embedded on matching pages)]]
 
-**Count:** 62 written pieces (R-01 to R-62) + 6 video items (V-01 to V-06) = **68 roadmap items**. Of these, 28 are P1.
+**Count:** 66 written pieces (R-01 to R-66) + 6 video items (V-01 to V-06) = **72 roadmap items**. Of these, 30 are P1. R-63 to R-66 were added on 2026-12-02 from the Search Console export (searches Quotr already shows up for but does not get clicks on).
 
 ---
 
@@ -151,8 +151,8 @@ A cluster is one strong pillar page plus the pieces that support it, linked to e
 |---|---|---|---|
 | **Oct 2026** | R-01, R-02, R-03, R-04, R-05, R-06, R-07 (7) | Rebuild the pages AI already reads; entity and pricing clean-up. Runs alongside the P0 fact-fix sweep ([[Optimize vs create]]) | Approved fact sheet; author bios and photos |
 | **Nov 2026** | R-08, R-09, R-10, R-11, R-12, R-13, R-14, R-15, R-16, R-17, R-18; V-01 (12) | Open the procurement and tariff cluster; residential hub; first proof pieces; seed-round announcement | Procurement categories and delivery area confirmed; customer permissions (RL Electric); funding facts; expert reviewer for tariffs |
-| **Dec 2026** | R-19, R-20, R-21, R-22, R-23, R-24, R-25, R-26, R-27, R-28; V-02 (11) | First original dataset (price index) and the first tool (landed cost); LA rebuild guide; developer hub | Price data approved for publication; calculator build (developer time); LA estimate anonymized |
-| **Jan 2027** | R-29, R-30, R-31, R-32, R-33, R-34, R-35, R-36, R-37, R-38, R-39; V-03 (12) | Tariff-per-house data timed with the Jan 1, 2027 cabinet tariff date; bid leveling; comparisons; security | Current tariff rates checked by an expert; security facts; lead-time data |
+| **Dec 2026** | R-19, R-20, R-21, R-22, R-23, R-24, R-25, R-26, R-27, R-28, R-66; V-02 (12) | First original dataset (price index) and the first tool (landed cost); LA rebuild guide; developer hub | Price data approved for publication; calculator build (developer time); LA estimate anonymized |
+| **Jan 2027** | R-29, R-30, R-31, R-32, R-33, R-34, R-35, R-36, R-37, R-38, R-39, R-63, R-64, R-65; V-03 (15) | Tariff-per-house data timed with the Jan 1, 2027 cabinet tariff date; bid leveling; comparisons; security | Current tariff rates checked by an expert; security facts; lead-time data |
 | **Feb 2027** | R-40, R-41, R-42, R-43, R-44, R-45, R-46, R-47, R-48, R-49, R-50; V-04 (12) | Two big datasets (cost per sq ft; accuracy benchmark); trade depth | Service data export and method; accuracy test run (and outside reviewer if used) |
 | **Mar 2027** | R-51, R-52, R-53, R-54, R-55, R-56, R-57, R-58, R-59, R-60, R-61, R-62; V-05, V-06 (14) | Second price-index edition; developer and California cost guides; remaining trades; review hub if reviews exist | Q1 price data; 10+ real reviews for R-61 |
 
